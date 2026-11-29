@@ -5,11 +5,27 @@
  "gender": "M",
  "born": "1991-11-30",
  "hand": "Right",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "ASC Grünwettersbach",
+   "league": "TTBL",
+   "to": "2026"
+  },
+  {
+   "club": "1. FC Saarbrücken",
+   "league": "TTBL",
+   "from": "2026",
+   "current": true
+  }
+ ],
  "honours": [],
  "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=109946"
+  "https://www.worldtabletennis.com/playerDescription?playerId=109946",
+  "http://ttbl.de/news/post/1-fc-saarbruecken-tischtennis-holt-ricardo-walther"
  ],
  "checked": "2026-11-10",
- "stub": true
+ "stub": true,
+ "notes": [
+  "29 November 2026: signed a six-month contract with 1. FC Saarbrücken for the second half of the 2026-27 Bundesliga season after his contract at Grünwettersbach ended; not eligible for the German Cup or Champions League this season."
+ ]
 }
