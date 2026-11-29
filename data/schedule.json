@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:38:00Z",
+  "updated": "2026-11-29T07:08:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -2882,16 +2882,6 @@
       "detail": "Table 4"
     },
     {
-      "id": "wtt-3269-ttemdoublesrnd2000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Jakub Dyjas / Samuel Kulczycki v Satoshi Aida / Panagiotis Gionis, men's doubles, qualifying round 2",
-      "start": "2026-11-29T16:35:00Z",
-      "end": "2026-11-29T17:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------RND2000300----------",
-      "detail": "Table 3"
-    },
-    {
       "id": "wtt-3269-ttemdoublesrnd2000100",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Mykhailo Lovha / Samuel Arpas v Ondrej Kveton / Jiri Martinko, men's doubles, qualifying round 2",
@@ -2910,6 +2900,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEMDOUBLES-----------RND2000200----------",
       "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3269-ttemdoublesrnd2000300",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Jakub Dyjas / Samuel Kulczycki v Satoshi Aida / Panagiotis Gionis, men's doubles, qualifying round 2",
+      "start": "2026-11-29T16:35:00Z",
+      "end": "2026-11-29T17:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------RND2000300----------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttemdoublesrnd2000400",
