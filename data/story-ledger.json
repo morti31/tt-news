@@ -15205,7 +15205,6 @@
    "published": "2026-11-26T20:35:00Z",
    "event": "world-youth-championships-2026",
    "draw": "3377",
-   "top": true,
    "headline": "World Youth Championships day six: Wen Ruibo and Jiang Yiyi win mixed gold as two fourth seeds fall",
    "summary": "China's Wen Ruibo and Jiang Yiyi beat Li Hechen and Yao Ruixuan 3-1 for the U19 mixed doubles title in Istanbul, and France's Antoine Noirault and Leana Hochart knocked out fourth seeds in the singles.",
    "sources": [
@@ -15448,6 +15447,1136 @@
     {
      "name": "WTT: World Youth Championships 2026 (event 3377)",
      "url": "https://www.worldtabletennis.com/eventInfo?eventId=3377"
+    }
+   ]
+  },
+  "mixed-team-world-cup-2026-day2-preview": {
+   "id": "mixed-team-world-cup-2026-day2-preview",
+   "category": "International",
+   "kind": "Preview",
+   "day": 2,
+   "event": "mixed-team-world-cup-2026",
+   "date": "2026-11-30",
+   "published": "2026-11-29T20:40:00Z",
+   "headline": "Mixed Team World Cup day two preview: China meet Hong Kong and Japan face Germany as unbeaten teams collide",
+   "summary": "China play Hong Kong and Japan meet Germany, last year's semi-final opponents, as the four unbeaten teams in Chengdu face each other on Monday.",
+   "sources": [
+    {
+     "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026 (event 3378)",
+     "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+    }
+   ]
+  },
+  "world-youth-championships-2026-day8-preview": {
+   "id": "world-youth-championships-2026-day8-preview",
+   "category": "International",
+   "date": "2026-11-28",
+   "published": "2026-11-28T08:10:00Z",
+   "headline": "World Youth Championships day eight preview: Wen Ruibo and Jiang Yiyi go for a fourth gold on finals day",
+   "summary": "Wen Ruibo meets Shunto Iwaida and Jiang Yiyi plays the world No 21 Hana Goda in Saturday's U19 singles semi-finals in Istanbul, with both finals in the afternoon.",
+   "sources": [
+    {
+     "name": "WTT: World Youth Championships 2026, schedule, draws and official results (event 3377)",
+     "url": "https://www.worldtabletennis.com/eventInfo?eventId=3377"
+    },
+    {
+     "name": "ITTF world ranking, week 48",
+     "url": "https://www.worldtabletennis.com/rankings"
+    },
+    {
+     "name": "ITTF: Singles finals crown new champions as ITTF World Youth Championships 2024 concludes",
+     "url": "https://ittf.com/2024/11/29/singles-finals-crown-new-champions-as-ittf-world-youth-championships-2024-concl"
+    },
+    {
+     "name": "Wikipedia: 2025 ITTF World Youth Championships",
+     "url": "https://en.wikipedia.org/wiki/2025_ITTF_World_Youth_Championships"
+    }
+   ],
+   "kind": "Preview",
+   "day": 8,
+   "event": "world-youth-championships-2026",
+   "draw": "3377"
+  },
+  "world-youth-championships-2026-day8-review": {
+   "id": "world-youth-championships-2026-day8-review",
+   "category": "International",
+   "date": "2026-11-28",
+   "published": "2026-11-28T16:20:00Z",
+   "headline": "Hana Goda makes history for Africa and Wen Ruibo wins a fourth gold at the World Youth Championships",
+   "summary": "Egypt's Hana Goda beat Jiang Yiyi and Leana Hochart to win the girls' U19 singles in Istanbul, the first title in the event for Africa, as Wen Ruibo beat Li Hechen for his fourth gold.",
+   "sources": [
+    {
+     "name": "WTT: World Youth Championships 2026, schedule, draws and official results (event 3377)",
+     "url": "https://www.worldtabletennis.com/eventInfo?eventId=3377"
+    },
+    {
+     "name": "ITTF world ranking, week 48",
+     "url": "https://www.worldtabletennis.com/rankings"
+    },
+    {
+     "name": "ITTF: Singles finals crown new champions as ITTF World Youth Championships 2024 concludes",
+     "url": "https://ittf.com/2024/11/29/singles-finals-crown-new-champions-as-ittf-world-youth-championships-2024-concl"
+    },
+    {
+     "name": "Wikipedia: 2025 ITTF World Youth Championships",
+     "url": "https://en.wikipedia.org/wiki/2025_ITTF_World_Youth_Championships"
+    }
+   ],
+   "kind": "Review",
+   "day": 8,
+   "event": "world-youth-championships-2026",
+   "draw": "3377",
+   "matches": [
+    {
+     "label": "Women's U19 singles, final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Hana Goda",
+       "nat": "EGY"
+      },
+      {
+       "name": "Leana Hochart",
+       "nat": "FRA"
+      }
+     ],
+     "score": [
+      4,
+      1
+     ],
+     "games": [
+      [
+       19,
+       17
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       11,
+       3
+      ]
+     ]
+    },
+    {
+     "label": "Men's U19 singles, final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Wen Ruibo",
+       "nat": "CHN"
+      },
+      {
+       "name": "Li Hechen",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      4,
+      2
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       14,
+       12
+      ]
+     ]
+    },
+    {
+     "label": "Women's U19 singles, semi-final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Hana Goda",
+       "nat": "EGY"
+      },
+      {
+       "name": "Jiang Yiyi",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      4,
+      1
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       14,
+       16
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       5
+      ]
+     ]
+    },
+    {
+     "label": "Men's U19 singles, semi-final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Wen Ruibo",
+       "nat": "CHN"
+      },
+      {
+       "name": "Shunto Iwaida",
+       "nat": "JPN"
+      }
+     ],
+     "score": [
+      4,
+      1
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ]
+    }
+   ],
+   "tags": [
+    "Hana Goda",
+    "Wen Ruibo",
+    "Li Hechen",
+    "Leana Hochart",
+    "Jiang Yiyi"
+   ]
+  },
+  "mixed-team-world-cup-2026-day1-preview": {
+   "id": "mixed-team-world-cup-2026-day1-preview",
+   "category": "International",
+   "date": "2026-11-29",
+   "published": "2026-11-29T01:15:00Z",
+   "headline": "Mixed Team World Cup day one preview: China open against Brazil and India as 20 teams start in Chengdu",
+   "summary": "China play Brazil and India on the opening day in Chengdu, where the draw put China and South Korea in Group 1 and Japan and Germany in Group 2.",
+   "sources": [
+    {
+     "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+     "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+    },
+    {
+     "name": "Table Tennis England: ITTF Mixed Team World Cup draw revealed",
+     "url": "https://www.tabletennisengland.co.uk/news/2026/ittf-mixed-team-world-cup-draw-revealed/"
+    },
+    {
+     "name": "ITTF: Mixed Team World Cup Chengdu 2026 entry list, playing system, qualified teams and general schedule",
+     "url": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
+    },
+    {
+     "name": "ITTF world ranking, week 48",
+     "url": "https://www.worldtabletennis.com/rankings"
+    }
+   ],
+   "kind": "Preview",
+   "day": 1,
+   "event": "mixed-team-world-cup-2026"
+  },
+  "mixed-team-world-cup-2026-day1-review": {
+   "id": "mixed-team-world-cup-2026-day1-review",
+   "category": "International",
+   "date": "2026-11-29",
+   "published": "2026-11-29T13:20:00Z",
+   "headline": "Mixed Team World Cup day one: China win twice as Redzimski beats Dang Qiu and the US edge Australia 8-7",
+   "summary": "China beat Brazil and India 8-1, Japan, Germany and Hong Kong also won twice, and Poland's Milosz Redzimski beat Dang Qiu, the world No 16, on the first day in Chengdu.",
+   "sources": [
+    {
+     "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+     "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+    },
+    {
+     "name": "Sina Finance (Chinese): 国乒8:1印度，一天之内小组赛两连胜 王楚钦：看似比分2:1，但是发挥比自己预想的要好",
+     "url": "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkamrhc0304598.shtml"
+    },
+    {
+     "name": "Sina (Chinese): 首日双赛双胜！“莎头”组合亮相，国乒8比1轻取印度队",
+     "url": "https://news.sina.cn/2026-11-29/detail-inkamrfw8326209.d.html"
+    },
+    {
+     "name": "Lianhe Zaobao (Chinese): 乒乓球混合团体世界杯 新加坡首战1比8不敌法国",
+     "url": "https://www.zaobao.com.sg/news/sports/story20261129-10077229"
+    }
+   ],
+   "kind": "Review",
+   "day": 1,
+   "event": "mixed-team-world-cup-2026",
+   "matches": [
+    {
+     "label": "Mixed teams, Group 1",
+     "event": "Mixed Team World Cup, Chengdu",
+     "sides": [
+      {
+       "name": "China",
+       "nat": "CHN"
+      },
+      {
+       "name": "India",
+       "nat": "IND"
+      }
+     ],
+     "score": [
+      8,
+      1
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Sun Yingsha / Wang Chuqin"
+        },
+        {
+         "name": "Diya Chitale / Manush Shah"
+        }
+       ],
+       "score": [
+        2,
+        1
+       ],
+       "games": [
+        [
+         12,
+         10
+        ],
+        [
+         11,
+         8
+        ],
+        [
+         10,
+         12
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Wang Manyu"
+        },
+        {
+         "name": "Yashaswini Ghorpade"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ],
+       "games": [
+        [
+         11,
+         5
+        ],
+        [
+         11,
+         8
+        ],
+        [
+         11,
+         8
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Lin Shidong"
+        },
+        {
+         "name": "Manav Thakkar"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ],
+       "games": [
+        [
+         11,
+         7
+        ],
+        [
+         11,
+         2
+        ],
+        [
+         11,
+         4
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's singles, Germany v Poland",
+     "event": "Mixed Team World Cup, Chengdu",
+     "sides": [
+      {
+       "name": "Milosz Redzimski",
+       "nat": "POL"
+      },
+      {
+       "name": "Dang Qiu",
+       "nat": "GER"
+      }
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       13,
+       11
+      ]
+     ]
+    },
+    {
+     "label": "Women's singles, Japan v Russia",
+     "event": "Mixed Team World Cup, Chengdu",
+     "sides": [
+      {
+       "name": "Miwa Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Elizabet Abraamian",
+       "nat": "RUS"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       13,
+       11
+      ]
+     ]
+    },
+    {
+     "label": "Men's singles, Japan v Russia",
+     "event": "Mixed Team World Cup, Chengdu",
+     "sides": [
+      {
+       "name": "Tomokazu Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Vladimir Sidorenko",
+       "nat": "RUS"
+      }
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       8,
+       11
+      ]
+     ]
+    },
+    {
+     "label": "Women's singles, China v Brazil",
+     "event": "Mixed Team World Cup, Chengdu",
+     "sides": [
+      {
+       "name": "Sun Yingsha",
+       "nat": "CHN"
+      },
+      {
+       "name": "Laura Watanabe",
+       "nat": "BRA"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       4
+      ]
+     ]
+    }
+   ],
+   "top": true,
+   "tags": [
+    "Milosz Redzimski",
+    "Dang Qiu",
+    "Sun Yingsha",
+    "Wang Chuqin"
+   ]
+  },
+  "liang-jingkun-joins-fakel-gazprom-orenburg-russia": {
+   "id": "liang-jingkun-joins-fakel-gazprom-orenburg-russia",
+   "category": "Clubs",
+   "lang": "Chinese",
+   "date": "2026-11-28",
+   "published": "2026-11-28T08:20:00Z",
+   "headline": "Liang Jingkun agrees to play for Fakel Gazprom Orenburg in the Russian Super League",
+   "summary": "Liang Jingkun told Xinhua he has agreed to play the 2026-27 season for the Russian club, but described the move on Weibo as a week-long friendly exchange.",
+   "tags": [
+    "Liang Jingkun",
+    "Fang Bo"
+   ],
+   "sources": [
+    {
+     "name": "Tencent News (Chinese): 梁靖崑加盟俄超：去俄罗斯交流一周",
+     "url": "https://news.qq.com/rain/a/20261128A0BVNO00"
+    },
+    {
+     "name": "Sohu (Chinese): 梁靖崑回应赴俄超打球：以一周交流适配恢复节奏",
+     "url": "https://www.sohu.com/a/1107652368_260616"
+    },
+    {
+     "name": "Sina (Chinese): 梁靖崑加盟俄超是怎么回事？",
+     "url": "https://k.sina.com.cn/article_7879995911_1d5af3207068037i2v.html"
+    },
+    {
+     "name": "Sina (Chinese): 梁靖崑加盟俄超劲旅！本人回应：短期交流，身份未变",
+     "url": "https://k.sina.cn/article_7879995911_1d5af3207068037his.html"
+    }
+   ]
+  },
+  "ttbl-2026-27-ricardo-walther-signs-saarbrucken": {
+   "id": "ttbl-2026-27-ricardo-walther-signs-saarbrucken",
+   "kind": "Update",
+   "category": "Clubs",
+   "league": "bundesliga",
+   "lang": "German",
+   "date": "2026-11-29",
+   "published": "2026-11-29T10:20:00Z",
+   "headline": "Ricardo Walther signs for Saarbrücken for the second half of the Bundesliga season",
+   "summary": "The Germany international, released by ASC Grünwettersbach, has a six-month contract with 1. FC Saarbrücken and will play only in the Tischtennis Bundesliga.",
+   "tags": [
+    "Ricardo Walther",
+    "1. FC Saarbrücken"
+   ],
+   "body": [
+    "Ricardo Walther has signed a six-month contract with 1. FC Saarbrücken and will play for them in the Tischtennis Bundesliga in the second half of the 2026-27 season, the club announced on Sunday. The 34-year-old Germany international, the world No 88, became available after his contract with ASC Grünwettersbach ended recently.",
+    "Saarbrücken said the signing gives them more options as their international players' schedules grow busier, with preparation for the Los Angeles 2028 Olympics starting next year. Walther is not eligible to play in the German Cup or the Champions League this season, so he will play only in the league.",
+    "\"In Ricardo we are gaining an experienced Bundesliga player with exceptional touch and huge quality,\" said Nicolas Barrois, the team manager. \"In doubles in particular he is one of the strongest players in the league.\" Barrois added that Walther was well on the way back to his old level after an injury. Walther said it was a great honour to join a club that had been one of the most successful in Europe for years (translated from German).",
+    "It is the second Bundesliga signing for the second half of the season in three days, after [Fang Bo joined Fulda-Maberzell](/news/fang-bo-signs-ttc-fulda-maberzell-tischtennis-bundesliga-2026-27.html) on Friday. The table is on Eleven's [Bundesliga page](/clubs/bundesliga.html)."
+   ],
+   "sources": [
+    {
+     "name": "Tischtennis Bundesliga (German): 1. FC Saarbrücken Tischtennis holt Ricardo Walther",
+     "url": "http://ttbl.de/news/post/1-fc-saarbruecken-tischtennis-holt-ricardo-walther"
+    },
+    {
+     "name": "ITTF world ranking, week 48",
+     "url": "https://www.worldtabletennis.com/rankings"
+    }
+   ]
+  },
+  "world-youth-championships-2026-day7-review": {
+   "id": "world-youth-championships-2026-day7-review",
+   "kind": "Review",
+   "day": 7,
+   "category": "International",
+   "date": "2026-11-27",
+   "published": "2026-11-27T17:45:00Z",
+   "event": "world-youth-championships-2026",
+   "draw": "3377",
+   "headline": "World Youth Championships day seven: Wen Ruibo and Jiang Yiyi win third golds as Hochart beats Yao Ruixuan",
+   "summary": "China won both under-19 doubles titles in Istanbul on Friday, giving Wen Ruibo and Jiang Yiyi a third gold each, as France's Leana Hochart beat Yao Ruixuan to reach the girls' singles semi-finals.",
+   "sources": [
+    {
+     "name": "WTT: World Youth Championships 2026, schedule, draws and official results (event 3377)",
+     "url": "https://www.worldtabletennis.com/eventInfo?eventId=3377"
+    },
+    {
+     "name": "ITTF world ranking, week 48",
+     "url": "https://www.worldtabletennis.com/rankings"
+    },
+    {
+     "name": "Sohu (Chinese): 世青赛单打四强产生！国乒8进7",
+     "url": "https://m.sohu.com/a/1107353098_120828774"
+    }
+   ],
+   "matches": [
+    {
+     "label": "Women's U19 doubles, final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Jiang Yiyi / Yao Ruixuan",
+       "nat": "CHN"
+      },
+      {
+       "name": "Jeong Yein / Heo Yerim",
+       "nat": "KOR"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ]
+    },
+    {
+     "label": "Men's U19 doubles, final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Wen Ruibo / Li Hechen",
+       "nat": "CHN"
+      },
+      {
+       "name": "Kim Daehwan / Lee Hyeonho",
+       "nat": "KOR"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       4
+      ]
+     ]
+    },
+    {
+     "label": "Women's U19 singles, quarter-final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Leana Hochart",
+       "nat": "FRA"
+      },
+      {
+       "name": "Yao Ruixuan",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      4,
+      2
+     ],
+     "games": [
+      [
+       4,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ]
+     ]
+    },
+    {
+     "label": "Men's U19 singles, quarter-final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Li Hechen",
+       "nat": "CHN"
+      },
+      {
+       "name": "Emanuel Otalvaro",
+       "nat": "COL"
+      }
+     ],
+     "score": [
+      4,
+      2
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ]
+     ]
+    },
+    {
+     "label": "Women's U19 singles, quarter-final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Jiang Yiyi",
+       "nat": "CHN"
+      },
+      {
+       "name": "Wu Ying Syuan",
+       "nat": "TPE"
+      }
+     ],
+     "score": [
+      4,
+      3
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       4
+      ]
+     ]
+    },
+    {
+     "label": "Men's U19 singles, quarter-final",
+     "event": "World Youth Championships, Istanbul",
+     "sides": [
+      {
+       "name": "Aditya Sareen",
+       "nat": "AUS"
+      },
+      {
+       "name": "Antoine Noirault",
+       "nat": "FRA"
+      }
+     ],
+     "score": [
+      4,
+      3
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "wtt-feeder-dusseldorf-ii-2026-bertelsmeier-shan-xiaona-titles": {
+   "id": "wtt-feeder-dusseldorf-ii-2026-bertelsmeier-shan-xiaona-titles",
+   "kind": "Update",
+   "category": "International",
+   "event": "wtt-feeder-dusseldorf-ii-2026",
+   "date": "2026-11-27",
+   "published": "2026-11-27T17:20:00Z",
+   "headline": "Andre Bertelsmeier and Shan Xiaona win WTT Feeder Düsseldorf II singles titles for Germany",
+   "summary": "Andre Bertelsmeier beat his Germany teammate Wim Verdonschot 3-1 in the men's final at WTT Feeder Düsseldorf II, and 43-year-old Shan Xiaona came from two games down to beat Japan's Asuka Sasao 3-2.",
+   "body": [
+    "Germany's Andre Bertelsmeier won the men's singles at WTT Feeder Düsseldorf II on Friday, beating his doubles partner Wim Verdonschot 11-6, 14-12, 4-11, 11-5, and Shan Xiaona, 43, won the women's title from two games down against Japan's Asuka Sasao, 11-13, 6-11, 11-6, 11-9, 11-5.",
+    "Bertelsmeier, 21 and the world No 57, reached his first WTT singles final in Eleven's records and did not drop a game in the semi-final, beating India's Sathiyan Gnanasekaran 11-7, 11-7, 11-9. Verdonschot, the world No 41 and top German in the draw, needed five games against Greece's Panagiotis Gionis. The two had already won the men's doubles together on Thursday, beating Belgium's Martin Allegro and Adrien Rassenfosse 3-1.",
+    "Shan, the world No 76, won this event's women's singles in 2022 and beat Japan's Rin Mende 11-9, 11-7, 11-8 in Friday morning's semi-final. Sasao, 26 and ranked 102nd, led the final 2-0 before Shan won three games in a row in 47 minutes. Shan also won the mixed doubles with Verdonschot, beating Bertelsmeier and Yuan Wan 11-6, 11-4, 10-12, 15-13, and Wan won the women's doubles with Thailand's Orawan Paranang, beating South Korea's Ryu Hanna and Choi Nahyun 3-1.",
+    "Feeder events are the lowest tier of the WTT Series. The next, WTT Feeder Gdansk, starts on Saturday. Results and the full draws are on Eleven's [event page](/events/wtt-feeder-dusseldorf-ii-2026.html)."
+   ],
+   "sources": [
+    {
+     "name": "WTT: WTT Feeder Düsseldorf II 2026, official results (event 3352)",
+     "url": "https://www.worldtabletennis.com/eventInfo?eventId=3352"
+    },
+    {
+     "name": "ITTF world ranking, week 48",
+     "url": "https://www.worldtabletennis.com/rankings"
+    }
+   ],
+   "matches": [
+    {
+     "label": "Men's singles, final",
+     "event": "WTT Feeder Düsseldorf II",
+     "sides": [
+      {
+       "name": "Andre Bertelsmeier",
+       "nat": "GER"
+      },
+      {
+       "name": "Wim Verdonschot",
+       "nat": "GER"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       5
+      ]
+     ]
+    },
+    {
+     "label": "Women's singles, final",
+     "event": "WTT Feeder Düsseldorf II",
+     "sides": [
+      {
+       "name": "Shan Xiaona",
+       "nat": "GER"
+      },
+      {
+       "name": "Asuka Sasao",
+       "nat": "JPN"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ]
+     ]
+    },
+    {
+     "label": "Mixed doubles, final",
+     "event": "WTT Feeder Düsseldorf II",
+     "sides": [
+      {
+       "name": "Wim Verdonschot / Shan Xiaona",
+       "nat": "GER"
+      },
+      {
+       "name": "Andre Bertelsmeier / Yuan Wan",
+       "nat": "GER"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       15,
+       13
+      ]
+     ]
+    },
+    {
+     "label": "Men's doubles, final",
+     "event": "WTT Feeder Düsseldorf II",
+     "sides": [
+      {
+       "name": "Andre Bertelsmeier / Wim Verdonschot",
+       "nat": "GER"
+      },
+      {
+       "name": "Martin Allegro / Adrien Rassenfosse",
+       "nat": "BEL"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       9
+      ]
+     ]
+    },
+    {
+     "label": "Women's doubles, final",
+     "event": "WTT Feeder Düsseldorf II",
+     "sides": [
+      {
+       "name": "Orawan Paranang / Yuan Wan",
+       "nat": "THA/GER"
+      },
+      {
+       "name": "Ryu Hanna / Choi Nahyun",
+       "nat": "KOR"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       13,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "ttbl-2026-27-fang-bo-signs-fulda-maberzell": {
+   "id": "ttbl-2026-27-fang-bo-signs-fulda-maberzell",
+   "category": "Clubs",
+   "league": "bundesliga",
+   "date": "2026-11-27",
+   "published": "2026-11-27T12:25:00Z",
+   "headline": "Fang Bo, the 2015 world finalist, signs for Fulda-Maberzell in the Tischtennis Bundesliga",
+   "summary": "The 34-year-old, who won WTT Contender Istanbul for Kazakhstan this month, joins the eighth-placed club until the end of the season in place of Andrei Istrate.",
+   "tags": [
+    "Fang Bo",
+    "TTC Fulda-Maberzell"
+   ],
+   "sources": [
+    {
+     "name": "Tischtennis Bundesliga: Transfer-Coup für den TTC RhönSprudel Fulda-Maberzell (German)",
+     "url": "http://ttbl.de/news/post/transfer-coup-fuer-den-ttc-rhoensprudel-fulda-maberzell-ex-vizeweltmeister-fang-bo-verstaerkt-die-osthessen"
+    },
+    {
+     "name": "Fuldaer Zeitung (German): Früherer Vizeweltmeister Fang Bo wechselt zum TTC Fulda-Maberzell",
+     "url": "https://www.fuldaerzeitung.de/fulda/frueherer-vizeweltmeister-fang-bo-wechselt-zum-ttc-fulda-maberzell-94611066.html"
+    },
+    {
+     "name": "Osthessen News (German): Ehemaliger chinesischer Nationalspieler Fang Bo wechselt nach Fulda",
+     "url": "https://osthessen-news.de/n11803959/ehemaliger-chinesischer-nationalspieler-fang-bo-wechselt-nach-fulda.html"
     }
    ]
   }

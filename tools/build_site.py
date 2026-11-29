@@ -553,6 +553,9 @@ def short_when(iso):
 
 def block(p):
     """One body item: "## Heading", a list ("- item" lines), "*a note in italics*", or a paragraph."""
+    m = re.fullmatch(r"\{\{groups:(\d+):([0-9T:Z-]+)\}\}", p.strip())   # group tables as they stood at a time (previews, reviews)
+    if m:
+        return build_events.standings_block(m.group(1), m.group(2))
     if p.startswith("## "):
         return f'<h2 class="body-h" id="{re.sub(r"[^a-z0-9]+", "-", p[3:].lower()).strip("-")}">{e(p[3:])}</h2>'
     if len(p) > 2 and p[0] == "*" and p[-1] == "*" and not p.startswith("**"):   # *a note in italics*, e.g. a closing line

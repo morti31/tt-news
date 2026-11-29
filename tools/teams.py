@@ -76,6 +76,43 @@ def _utc(s):
     return f"{m[3]}-{int(m[1]):02d}-{int(m[2]):02d}T{int(m[4]):02d}:{m[5]}:00Z" if m else None
 
 
+def tables(teams, ties, until=None):
+    """Group tables from the ties played so far (two points for a win, one for a defeat). `until` is an ISO UTC time:
+    only ties that started before it count, which gives the standings as they stood then (used by previews and reviews)."""
+    ties = {k: v for k, v in ties.items() if not until or (v.get("when") or "") < until}
+    groups = {}
+    for nat, t in teams.items():
+        if t.get("group"):
+            groups.setdefault(t["group"], {})[nat] = {"nat": nat, "name": t["name"], "p": 0, "w": 0, "l": 0, "pts": 0, "gf": 0, "ga": 0}
+    for t in ties.values():
+        if t["group"] not in groups or t["winner"] is None:
+            continue
+        for i in (0, 1):
+            row = groups[t["group"]].get(t["sides"][i])
+            if not row:
+                continue
+            row["p"] += 1
+            row["gf"] += t["score"][i]
+            row["ga"] += t["score"][1 - i]
+            if t["winner"] == i:
+                row["w"] += 1; row["pts"] += 2
+            else:
+                row["l"] += 1; row["pts"] += 1
+    seed = lambda n: teams.get(n, {}).get("seed") or 99
+    beat = {(t["sides"][t["winner"]], t["sides"][1 - t["winner"]]) for t in ties.values() if t["group"] and t["winner"] is not None}
+    def order(rows):
+        rows = sorted(rows, key=lambda r: (-r["pts"], -(r["gf"] - r["ga"]), -r["gf"], seed(r["nat"])))
+        # two teams level on points: the winner of the tie between them goes above (the ITTF's first tie-break)
+        for i in range(len(rows) - 1):
+            a, b = rows[i], rows[i + 1]
+            level = [r for r in rows if r["pts"] == a["pts"]]
+            if len(level) == 2 and a["pts"] == b["pts"] and (b["nat"], a["nat"]) in beat:
+                rows[i], rows[i + 1] = b, a
+        return rows
+    gl = [{"name": g, "rows": order(list(rows.values()))} for g, rows in sorted(groups.items())]
+    return gl
+
+
 def build(wid, get):
     """Fetch the event's team ties from WTT and return the data for data/teams/<wid>.json, or None for an event
     with no team ties. `get` is wtt_sync.get (WTT's API needs its headers and decompression)."""
@@ -152,37 +189,7 @@ def build(wid, get):
                 teams[o]["group"] = group
         ties[code] = {"code": code, "when": _utc((mc.get("matchDateTime") or {}).get("startDateUTC")), "round": rnd, "group": group,
                       "sides": orgs, "score": score, "winner": winner, "rubbers": rubs}
-    # Group tables: two points for a win, one for a defeat (the ITTF's team scoring)
-    groups = {}
-    for nat, t in teams.items():
-        if t.get("group"):
-            groups.setdefault(t["group"], {})[nat] = {"nat": nat, "name": t["name"], "p": 0, "w": 0, "l": 0, "pts": 0, "gf": 0, "ga": 0}
-    for t in ties.values():
-        if t["group"] not in groups or t["winner"] is None:
-            continue
-        for i in (0, 1):
-            row = groups[t["group"]].get(t["sides"][i])
-            if not row:
-                continue
-            row["p"] += 1
-            row["gf"] += t["score"][i]
-            row["ga"] += t["score"][1 - i]
-            if t["winner"] == i:
-                row["w"] += 1; row["pts"] += 2
-            else:
-                row["l"] += 1; row["pts"] += 1
-    seed = lambda n: teams.get(n, {}).get("seed") or 99
-    beat = {(t["sides"][t["winner"]], t["sides"][1 - t["winner"]]) for t in ties.values() if t["group"] and t["winner"] is not None}
-    def order(rows):
-        rows = sorted(rows, key=lambda r: (-r["pts"], -(r["gf"] - r["ga"]), -r["gf"], seed(r["nat"])))
-        # two teams level on points: the winner of the tie between them goes above (the ITTF's first tie-break)
-        for i in range(len(rows) - 1):
-            a, b = rows[i], rows[i + 1]
-            level = [r for r in rows if r["pts"] == a["pts"]]
-            if len(level) == 2 and a["pts"] == b["pts"] and (b["nat"], a["nat"]) in beat:
-                rows[i], rows[i + 1] = b, a
-        return rows
-    gl = [{"name": g, "rows": order(list(rows.values()))} for g, rows in sorted(groups.items())]
+    gl = tables(teams, ties)
     return {"event": str(wid), "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:00Z"),
             "format": "games" if to_games else "rubbers", "teams": teams,
             "ties": sorted(ties.values(), key=lambda t: t["when"] or ""), "groups": gl}

@@ -257,16 +257,10 @@ def rules_sec(ev):
             '</ul><p class="small">Full guide: <a href="/guide/team-table-tennis-format.html">how team matches work</a>.</p></section>')
 
 
-def groups_sec(ev):
-    """Group tables for a team event, from data/teams/<WTT id>.json (tools/teams.py): two points for a win, one for a
-    defeat. "qualify" on the event page marks how many from each group go through."""
-    td = teams.load(ev.get("wtt_id"))
-    if not td or not td.get("groups"):
-        return ""
-    q = ev.get("qualify") or 0
-    games = td.get("format") == "games"
+def group_tables(groups, games, q=0):
+    """The group tables as on the event page: one table per group, top `q` shaded."""
     out = []
-    for g in td["groups"]:
+    for g in groups:
         rows = "".join(
             f'<tr{" class=q" if q and i < q else ""}><td class="pos">{i + 1}</td><th scope="row">{components.flag(r["nat"])}{e(r["name"])}</th>'
             f'<td>{r["p"]}</td><td>{r["w"]}</td><td>{r["l"]}</td><td>{r["gf"]}-{r["ga"]}</td><td class="pts">{r["pts"]}</td></tr>'
@@ -275,8 +269,33 @@ def groups_sec(ev):
                    f'<th scope="col">Team</th><th scope="col" title="Played">P</th><th scope="col" title="Won">W</th><th scope="col" title="Lost">L</th>'
                    f'<th scope="col" title="{"Games won and lost" if games else "Matches won and lost"}">{"Games" if games else "Matches"}</th>'
                    f'<th scope="col" title="Points">Pts</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    return f'<div class="cl-tables">{"".join(out)}</div>'
+
+
+def standings_block(wid, until):
+    """Body marker {{groups:<WTT id>:<UTC time>}} in a preview or review: the group tables as they stood at that time."""
+    td = teams.load(wid)
+    if not td:
+        return ""
+    ev = next((x for x in load()["events"] if x.get("wtt_id") == str(wid) and x.get("qualify")), None) or {}
+    q = ev.get("qualify") or 0
+    games = td.get("format") == "games"
+    gl = teams.tables(td["teams"], {t["code"]: t for t in td["ties"]}, until)
+    note = (f'<p class="small">Two points for a win and one for a defeat.{f" The top {q} in each group, shaded, go through." if q else ""} '
+            f'Level teams are ordered by the result between them, then by {"game" if games else "match"} difference.</p>')
+    return f'<div class="body-standings">{group_tables(gl, games, q)}{note}</div>'
+
+
+def groups_sec(ev):
+    """Group tables for a team event, from data/teams/<WTT id>.json (tools/teams.py): two points for a win, one for a
+    defeat. "qualify" on the event page marks how many from each group go through."""
+    td = teams.load(ev.get("wtt_id"))
+    if not td or not td.get("groups"):
+        return ""
+    q = ev.get("qualify") or 0
+    games = td.get("format") == "games"
     qnote = f" The top {q} in each group, shaded, go through." if q else ""
-    return (f'<section class="hub-sec" id="groups"><h2 class="section-title">Groups</h2><div class="cl-tables">{"".join(out)}</div>'
+    return (f'<section class="hub-sec" id="groups"><h2 class="section-title">Groups</h2>{group_tables(td["groups"], games, q)}'
             f'<p class="small">Two points for a win and one for a defeat.{qnote} Teams level on points are ordered by the result between them, '
             f'then by {"game" if games else "match"} difference; the ITTF\'s full tie-break rules decide the final places. Updated every 30 minutes from World Table Tennis.</p></section>')
 

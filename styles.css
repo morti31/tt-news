@@ -1743,3 +1743,5 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 .score-card.watch-card .wc-sub:hover { text-decoration: underline; }
 
 .hub-rules{margin:0 0 .5rem;padding-left:1.1rem;max-width:46rem}.hub-rules li{margin:.35rem 0;line-height:1.45}
+
+.body-standings{margin:1rem 0}
