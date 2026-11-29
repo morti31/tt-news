@@ -236,6 +236,27 @@ def squads_sec(ev, st):
             f'<ul class="sq-grid">{"".join(cards)}</ul>{wait_html}</section>')
 
 
+def rules_sec(ev):
+    """Short "How it works" panel for team events (any event with a teams file), so every team tournament page explains its format."""
+    td = teams.load(ev.get("wtt_id"))
+    if not td:
+        return ""
+    q = ev.get("qualify") or 0
+    if td.get("format") == "games":
+        n = len(td.get("teams") or [])
+        grp = len(td.get("groups") or [])
+        pts = [
+            f"<li><b>A tie</b> is the meeting of two teams: five matches in a fixed pattern. Mixed doubles first, then a men's singles and a women's singles, then men's and women's doubles. A player takes part in at most two.</li>",
+            "<li><b>Games, not matches, win it.</b> Every match is three games and all three are played, because each game counts. The first team to win eight games takes the tie, so a later match can stop after one or two games. The longest tie is 8-7.</li>",
+            "<li><b>The table.</b> " + (f"{n} teams in {grp} groups, each team playing every other in its group. " if n and grp else "Teams play a round robin. ") + "A win earns two points and a defeat one." + (f" The top {q} in each group go to the semi-finals; the rest play placing ties." if q else "") + "</li>",
+        ]
+    else:
+        pts = ["<li><b>A tie</b> is a series of individual matches between two teams, and the first team to win a majority of them wins the tie. The order of play and whether a doubles is included depend on the event.</li>",
+               "<li><b>The table.</b> Group tables give points for ties won; the event's playing system sets how many teams go through.</li>"]
+    return ('<section class="hub-sec" id="rules"><h2 class="section-title">How it works</h2><ul class="hub-rules">' + "".join(pts) +
+            '</ul><p class="small">Full guide: <a href="/guide/team-table-tennis-format.html">how team matches work</a>.</p></section>')
+
+
 def groups_sec(ev):
     """Group tables for a team event, from data/teams/<WTT id>.json (tools/teams.py): two points for a win, one for a
     defeat. "qualify" on the event page marks how many from each group go through."""
@@ -334,8 +355,9 @@ def hub(ev, items, schedule, today, news):
     fixtures = "" if mc else _fixtures(ev, schedule)
     squads = squads_sec(ev, st)
     groups = groups_sec(ev)
+    rules = rules_sec(ev)
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
-    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures),
+    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
     facts = "".join(f"<dt>{k}</dt><dd>{e(v)}</dd>" for k, v in (("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
                                                                    ("Level", ev.get("level") or TIER_NAMES.get(ev["tier"], ""))) if v)
@@ -343,8 +365,8 @@ def hub(ev, items, schedule, today, news):
     # the long sections (draw, schedule, highlights, news) run full width below it, so there is no
     # empty column on the right.
     # Squads sit high before play starts (the reader's first question) and after the matches once it has
-    order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, results, squads, draw, fixtures, watch, news_sec) if st != "next" else
-                         (squads, champ_sec, story_sec, live_sec, mc, groups, results, draw, fixtures, watch, news_sec)) if x]
+    order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, rules, results, squads, draw, fixtures, watch, news_sec) if st != "next" else
+                         (squads, champ_sec, story_sec, live_sec, mc, groups, rules, results, draw, fixtures, watch, news_sec)) if x]
     top = [x for x in (champ_sec, story_sec, live_sec, mc, results) if x] or order[:1]
     top_html = empty + "".join(top)
     below_html = "".join(x for x in order if x not in top)

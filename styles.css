@@ -1741,3 +1741,5 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 .score-card.watch-card .wc-stream::after { content: ""; position: absolute; inset: 0; }
 .score-card.watch-card .wc-sub { position: relative; z-index: 1; display: block; margin-top: 5px; padding-top: 4px; border-top: 1px solid rgba(255,255,255,.35); color: #fff; font-size: 13px; text-decoration: none; }
 .score-card.watch-card .wc-sub:hover { text-decoration: underline; }
+
+.hub-rules{margin:0 0 .5rem;padding-left:1.1rem;max-width:46rem}.hub-rules li{margin:.35rem 0;line-height:1.45}
