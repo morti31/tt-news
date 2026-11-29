@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:08:00Z",
+  "updated": "2026-11-29T10:38:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -954,56 +954,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3377",
       "code": "TTEWSINGLES--------U19SFNL000100----------",
       "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp11000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Mille Stoffregen v Malamatenia Papadimitriou, women's singles, group 11",
-      "start": "2026-11-28T09:30:00Z",
-      "end": "2026-11-28T10:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP11000200----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp15000100",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Tania Plaian v Yuan Ito, women's singles, group 15",
-      "start": "2026-11-28T09:30:00Z",
-      "end": "2026-11-28T10:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP15000100----------",
-      "detail": "Table 5"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp14000100",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Anais Salpin v Alicja Lebek, women's singles, group 14",
-      "start": "2026-11-28T09:30:00Z",
-      "end": "2026-11-28T10:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP14000100----------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp05000100",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Alice Nilsson v Ulyana Miashchanskaya, women's singles, group 5",
-      "start": "2026-11-28T09:30:00Z",
-      "end": "2026-11-28T10:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP05000100----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp12000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Choi Nahyun v Ana Nikoiani, women's singles, group 12",
-      "start": "2026-11-28T09:30:00Z",
-      "end": "2026-11-28T10:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP12000200----------",
-      "detail": "Table 4"
     },
     {
       "id": "wtt-3269-ttemsinglesgp01000200",
@@ -2232,6 +2182,26 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
+      "id": "wtt-3269-ttewsinglesgp12000600",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Ana Nikoiani v Martine Toftaker, women's singles, group 12",
+      "start": "2026-11-29T09:45:00Z",
+      "end": "2026-11-29T10:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------GP12000600----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3269-ttewsinglesgp12000500",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Kim Eunseo v Choi Nahyun, women's singles, group 12",
+      "start": "2026-11-29T09:45:00Z",
+      "end": "2026-11-29T10:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------GP12000500----------",
+      "detail": "Table 5"
+    },
+    {
       "id": "wtt-3269-ttewsinglesgp13000500",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Eva Brito v Pauline Chasselin, women's singles, group 13",
@@ -2270,26 +2240,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEWSINGLES-----------GP05000300----------",
       "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp12000600",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Ana Nikoiani v Martine Toftaker, women's singles, group 12",
-      "start": "2026-11-29T09:45:00Z",
-      "end": "2026-11-29T10:20:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP12000600----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp12000500",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Kim Eunseo v Choi Nahyun, women's singles, group 12",
-      "start": "2026-11-29T09:45:00Z",
-      "end": "2026-11-29T10:20:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP12000500----------",
-      "detail": "Table 5"
     },
     {
       "id": "wtt-3269-ttewsinglesgp07000300",
