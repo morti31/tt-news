@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:09:00Z",
+  "updated": "2026-11-29T13:39:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -914,46 +914,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3352",
       "code": "TTEMSINGLES-----------FNL-000100----------",
       "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttewdoublesrnd1000400",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Elinor Davidov / Eva Brito v Alexandra Chiriacova / Sara Tokic, women's doubles, qualifying round 1",
-      "start": "2026-11-28T12:30:00Z",
-      "end": "2026-11-28T13:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWDOUBLES-----------RND1000400----------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp14000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Hugo Deschamps v Nikon Shutov, men's singles, group 14",
-      "start": "2026-11-28T12:30:00Z",
-      "end": "2026-11-28T13:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP14000200----------",
-      "detail": "Table 6"
-    },
-    {
-      "id": "wtt-3269-ttewdoublesrnd1000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Karolina Holda / Aleksandra Nawrocka v Martine Toftaker / Mille Stoffregen, women's doubles, qualifying round 1",
-      "start": "2026-11-28T12:30:00Z",
-      "end": "2026-11-28T13:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWDOUBLES-----------RND1000200----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttewdoublesrnd1000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Choi Haeeun / Kim Eunseo v Zuzanna Pawelec / Natalia Gajewska, women's doubles, qualifying round 1",
-      "start": "2026-11-28T12:30:00Z",
-      "end": "2026-11-28T13:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWDOUBLES-----------RND1000300----------",
-      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttemsinglesgp15000100",
@@ -2132,6 +2092,36 @@
       "detail": "Table 2"
     },
     {
+      "id": "wtt-3269-ttemsinglesgp11000600",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Carlos Franco v Francesco Trevisan, men's singles, group 11",
+      "start": "2026-11-29T12:40:00Z",
+      "end": "2026-11-29T13:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------GP11000600----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3269-ttemsinglesgp12000600",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Peter Hribar v Radim Moravek, men's singles, group 12",
+      "start": "2026-11-29T12:40:00Z",
+      "end": "2026-11-29T13:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------GP12000600----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3269-ttemsinglesgp12000500",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Choi Jiwook v Horia Stefan Ursut, men's singles, group 12",
+      "start": "2026-11-29T12:40:00Z",
+      "end": "2026-11-29T13:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------GP12000500----------",
+      "detail": "Table 5"
+    },
+    {
       "id": "wtt-3269-ttemsinglesgp11000500",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Tiago Abiodun v Ma Yeongmin, men's singles, group 11",
@@ -2162,34 +2152,14 @@
       "detail": "Table 1"
     },
     {
-      "id": "wtt-3269-ttemsinglesgp11000600",
+      "id": "wtt-3269-ttemsinglesgp14000500",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Carlos Franco v Francesco Trevisan, men's singles, group 11",
-      "start": "2026-11-29T12:40:00Z",
-      "end": "2026-11-29T13:15:00Z",
+      "name": "WTT Feeder Gdansk: Lee Seungsoo v Hugo Deschamps, men's singles, group 14",
+      "start": "2026-11-29T13:15:00Z",
+      "end": "2026-11-29T13:50:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP11000600----------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp12000500",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Choi Jiwook v Horia Stefan Ursut, men's singles, group 12",
-      "start": "2026-11-29T12:40:00Z",
-      "end": "2026-11-29T13:15:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP12000500----------",
-      "detail": "Table 5"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp12000600",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Peter Hribar v Radim Moravek, men's singles, group 12",
-      "start": "2026-11-29T12:40:00Z",
-      "end": "2026-11-29T13:15:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP12000600----------",
-      "detail": "Table 6"
+      "code": "TTEMSINGLES-----------GP14000500----------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttemsinglesgp13000500",
@@ -2210,16 +2180,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEMSINGLES-----------GP13000600----------",
       "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp14000500",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Lee Seungsoo v Hugo Deschamps, men's singles, group 14",
-      "start": "2026-11-29T13:15:00Z",
-      "end": "2026-11-29T13:50:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP14000500----------",
-      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttemsinglesgp14000600",
