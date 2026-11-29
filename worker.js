@@ -287,6 +287,7 @@ async function captured(eventId, code, env, origin, ctx) {
 
 // ---- WTT's YouTube streams: what's live now, or the latest finished stream to watch back
 const CHANNEL = "https://www.youtube.com/@WTTGlobal";
+const ITTF_CHANNEL = "https://www.youtube.com/@ITTFWorld";  // streams the ITTF-run events (Mixed Team World Cup, World Championships)
 const YT_HEADERS = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36", "Accept-Language": "en-GB,en;q=0.9" };
 
 async function page(url, ctx, ttl) {
@@ -320,7 +321,10 @@ function streamList(html) {
 
 async function stream(ctx, q) {
   // q: words that identify the event in WTT's stream titles, e.g. "Montpellier"
-  const all = streamList(await page(`${CHANNEL}/streams`, ctx, 60));
+  const lists = await Promise.all([[CHANNEL, "World Table Tennis"], [ITTF_CHANNEL, "ITTF"]].map(async ([c, name]) => {
+    try { return streamList(await page(`${c}/streams`, ctx, 60)).map((v) => ({ ...v, channel: name })); } catch (e) { return []; }
+  }));
+  const all = lists.flat();
   const words = String(q || "").toLowerCase().split(/[\s,]+/).filter(Boolean);
   const has = (ws) => (v) => !ws.length || ws.every((w) => v.title.toLowerCase().includes(w));
   // WTT's stream titles name some events with the year ("Montpellier 2026") and others without ("WTT Star Contender Muscat"),
@@ -328,11 +332,11 @@ async function stream(ctx, q) {
   let list = all.filter(has(words));
   if (!list.length) list = all.filter(has(words.filter((w) => !/^\d{4}$/.test(w))));
   const live = list.filter((v) => v.live);
-  if (live.length) return { status: "live", ...live[0], channel: "World Table Tennis", more: live.slice(1, 4) };
+  if (live.length) return { status: "live", ...live[0], more: live.slice(1, 4) };
   const done = list.find((v) => !v.upcoming && !v.live);  // newest finished stream first, as the tab lists them
   const next = list.find((v) => v.upcoming);
-  if (done) return { status: "replay", ...done, channel: "World Table Tennis", next: next || null };
-  if (next) return { status: "upcoming", ...next, channel: "World Table Tennis" };
+  if (done) return { status: "replay", ...done, next: next || null };
+  if (next) return { status: "upcoming", ...next };
   return { status: "none" };
 }
 
