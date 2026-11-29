@@ -113,6 +113,7 @@ Paths are under `https://wtt-website-api-vm-frontdoor-hhaec5epbhdyfugz.a01.azure
 - 2026-11-15: Why the world's best table tennis players still play in Germany's Bundesliga (`why-best-table-tennis-players-play-in-germany-bundesliga`) [Expert]
 - 2026-11-17: The serve, explained: why table tennis's first shot has the strictest rule (`table-tennis-serve-rules-explained`) [New]
 - 2026-11-24: Russia's road back to table tennis, from the 2022 ban to Chengdu (`russia-return-table-tennis-ittf-ban`) [Both] (requested by Tom)
+- 2026-11-29: Mixed team table tennis, explained: the format that puts men and women on one scoreboard (`mixed-team-table-tennis-format-explained`) [New] (new topic, tied to the Mixed Team World Cup in Chengdu; published in the catch-up after the 07:21 run missed on the usage limit)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
