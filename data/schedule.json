@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:39:00Z",
+  "updated": "2026-11-29T12:09:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -916,26 +916,6 @@
       "detail": "Table 1"
     },
     {
-      "id": "wtt-3377-ttemsinglesu19sfnl000200",
-      "event_id": "world-youth-championships-2026",
-      "name": "World Youth Championships Istanbul: Aditya Sareen v Li Hechen, u19 boys' singles, semifinal",
-      "start": "2026-11-28T08:30:00Z",
-      "end": "2026-11-28T09:15:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3377",
-      "code": "TTEMSINGLES--------U19SFNL000200----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3377-ttemsinglesu19sfnl000100",
-      "event_id": "world-youth-championships-2026",
-      "name": "World Youth Championships Istanbul: Wen Ruibo v Shunto Iwaida, u19 boys' singles, semifinal",
-      "start": "2026-11-28T08:30:00Z",
-      "end": "2026-11-28T09:15:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3377",
-      "code": "TTEMSINGLES--------U19SFNL000100----------",
-      "detail": "Table 1"
-    },
-    {
       "id": "wtt-3377-ttewsinglesu19sfnl000200",
       "event_id": "world-youth-championships-2026",
       "name": "World Youth Championships Istanbul: Leana Hochart v Mao Takamori, u19 girls' singles, semifinal",
@@ -954,66 +934,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3377",
       "code": "TTEWSINGLES--------U19SFNL000100----------",
       "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp07000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Steffen Mengel v Bakdaulet Akimali, men's singles, group 7",
-      "start": "2026-11-28T11:00:00Z",
-      "end": "2026-11-28T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP07000200----------",
-      "detail": "Table 5"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp05000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Albert Vilardell v Carlo Rossi, men's singles, group 5",
-      "start": "2026-11-28T11:00:00Z",
-      "end": "2026-11-28T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP05000200----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp07000100",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Ylane Batix v Johan Havsteen, men's singles, group 7",
-      "start": "2026-11-28T11:00:00Z",
-      "end": "2026-11-28T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP07000100----------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp08000100",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Romain Brard v Sebastian Bedoya, men's singles, group 8",
-      "start": "2026-11-28T11:00:00Z",
-      "end": "2026-11-28T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP08000100----------",
-      "detail": "Table 6"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp06000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Clement Laine v Martin Friis, men's singles, group 6",
-      "start": "2026-11-28T11:00:00Z",
-      "end": "2026-11-28T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP06000200----------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp06000100",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Juan Perez v Patryk Zyworonek, men's singles, group 6",
-      "start": "2026-11-28T11:00:00Z",
-      "end": "2026-11-28T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP06000100----------",
-      "detail": "Table 2"
     },
     {
       "id": "wtt-3269-ttemsinglesgp08000200",
@@ -2172,6 +2092,16 @@
       "detail": "Table 5"
     },
     {
+      "id": "wtt-3269-ttemsinglesgp01000500",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Joao Monteiro v Samuel Arpas, men's singles, group 1",
+      "start": "2026-11-29T10:55:00Z",
+      "end": "2026-11-29T11:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------GP01000500----------",
+      "detail": "Table 1"
+    },
+    {
       "id": "wtt-3269-ttemsinglesgp01000600",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Miguel Pantoja v Daniil Vitorski, men's singles, group 1",
@@ -2222,24 +2152,14 @@
       "detail": "Table 4"
     },
     {
-      "id": "wtt-3269-ttemsinglesgp01000500",
+      "id": "wtt-3269-ttemsinglesgp06000600",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Joao Monteiro v Samuel Arpas, men's singles, group 1",
-      "start": "2026-11-29T10:55:00Z",
-      "end": "2026-11-29T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP01000500----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesgp04000500",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Diego Lillo v Mael Van Dessel, men's singles, group 4",
+      "name": "WTT Feeder Gdansk: Martin Friis v Patryk Zyworonek, men's singles, group 6",
       "start": "2026-11-29T11:30:00Z",
       "end": "2026-11-29T12:05:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP04000500----------",
-      "detail": "Table 1"
+      "code": "TTEMSINGLES-----------GP06000600----------",
+      "detail": "Table 6"
     },
     {
       "id": "wtt-3269-ttemsinglesgp04000600",
@@ -2262,16 +2182,6 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3269-ttemsinglesgp05000600",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Carlo Rossi v Lee Seongmin, men's singles, group 5",
-      "start": "2026-11-29T11:30:00Z",
-      "end": "2026-11-29T12:05:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP05000600----------",
-      "detail": "Table 4"
-    },
-    {
       "id": "wtt-3269-ttemsinglesgp06000500",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Juan Perez v Clement Laine, men's singles, group 6",
@@ -2282,14 +2192,24 @@
       "detail": "Table 5"
     },
     {
-      "id": "wtt-3269-ttemsinglesgp06000600",
+      "id": "wtt-3269-ttemsinglesgp04000500",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Martin Friis v Patryk Zyworonek, men's singles, group 6",
+      "name": "WTT Feeder Gdansk: Diego Lillo v Mael Van Dessel, men's singles, group 4",
       "start": "2026-11-29T11:30:00Z",
       "end": "2026-11-29T12:05:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------GP06000600----------",
-      "detail": "Table 6"
+      "code": "TTEMSINGLES-----------GP04000500----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3269-ttemsinglesgp05000600",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Carlo Rossi v Lee Seongmin, men's singles, group 5",
+      "start": "2026-11-29T11:30:00Z",
+      "end": "2026-11-29T12:05:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------GP05000600----------",
+      "detail": "Table 4"
     },
     {
       "id": "wtt-3269-ttemsinglesgp07000500",
