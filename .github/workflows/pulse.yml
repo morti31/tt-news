@@ -30,6 +30,14 @@ jobs:
           live_now() {
             gh api "repos/$REPO/contents/data/schedule.json" -H "Accept: application/vnd.github.raw" 2>/dev/null | python3 <(gh api "repos/$REPO/contents/tools/live_now.py" -H "Accept: application/vnd.github.raw") || echo yes
           }
+          # A team event (one with data/teams/<id>.json) on today
+          team_on() {
+            gh api "repos/$REPO/contents/data/events.json" -H "Accept: application/vnd.github.raw" 2>/dev/null | python3 -c '
+          import json, sys, datetime, urllib.request
+          d = json.load(sys.stdin); t = datetime.date.today().isoformat()
+          on = [e for e in d["events"] if e.get("wtt_id") and e.get("start", "9") <= t <= e.get("end", "0")]
+          print("yes" if any(("team" in (e.get("events", "") + e.get("name", "")).lower()) for e in on) else "no")' || echo no
+          }
           # one tick every 10 minutes for 5 hours 30 minutes
           for t in $(seq 0 10 320); do
             [ $((t % 30)) -eq 0 ] && run wtt-sync.yml          # draws, results, order of play, rankings
@@ -43,6 +51,8 @@ jobs:
               if [ $((t % 60)) -eq 10 ] || [ "$(live_now)" = yes ]; then run deploy.yml; else echo "$(date -u +%H:%M) no tournament on: deploy skipped"; fi
             fi
             [ "$t" -eq 0 ] && run league-sync.yml              # league player results
+            # point by point for team ties (tools/pbp_capture.py) while a team event is on and no capture is running
+            if [ "$(team_on)" = yes ] && [ -z "$(gh run list -R "$REPO" --workflow pbp-capture.yml --status in_progress --json databaseId -q '.[].databaseId' 2>/dev/null)" ]; then run pbp-capture.yml; fi
             sleep 600
           done
       - name: Start the next Pulse

@@ -9,7 +9,23 @@
   // World ranking (top 100 only), added by /api/live from data/rankings.json
   const wr = (s) => (s && s.rank ? `<span class="wr" title="World No ${s.rank}">${s.rank}</span>` : "");
 
+  // The matches inside a team tie: one line each, opening point by point
+  const rubberLine = (x, event) => {
+    const w = x.status === "live" ? -1 : x.score[0] > x.score[1] ? 0 : x.score[1] > x.score[0] ? 1 : -1;
+    const games = x.games.map((g) => `<span><i class="${g[0] > g[1] ? "w" : ""}">${g[0]}</i><i class="${g[1] > g[0] ? "w" : ""}">${g[1]}</i></span>`).join("");
+    return `<li class="mc-rub${x.status === "live" ? " is-live" : ""}" data-match="${esc(event)}|${esc(x.code)}" tabindex="0" role="button"><span class="mc-label">${esc(x.kind || "")}${x.status === "live" ? " · Live" : ""}</span>` +
+      `<span class="mc-main">${x.sides.map((sd, i) => `<span class="mc-p${w === i ? " won" : ""}"><span class="nm">${esc(sd.name)}</span></span>`).join("")}</span>` +
+      `<span class="mc-sets">${x.score.map((v, i) => `<b class="${w === i ? "won" : ""}">${v}</b>`).join("")}</span><span class="mc-games">${games}</span></li>`;
+  };
+
   function card(m, event) {
+    if (m.team) {   // a team tie: the two countries and the tie score, then its matches
+      const live = m.status === "live", won = live ? null : m.score[0] > m.score[1] ? 0 : 1;
+      const row = (i) => `<tr class="${won === i ? "lv-won" : ""}"><th scope="row">${flag(m.sides[i].nat)}<span class="lv-name">${esc(m.sides[i].name)}</span></th><td class="lv-sets">${m.score[i]}</td></tr>`;
+      return `<article class="lv-card lv-team${live ? " is-live" : ""}"><p class="lv-meta"><span>${live ? '<span class="lv-dot"></span>Live' : "Final"}</span><span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
+        <table class="lv-table"><caption class="sr-only">${esc(m.sides.map((x) => x.name).join(" v "))}</caption><tbody>${row(0)}${row(1)}</tbody></table>
+        <ol class="mc-rub-list">${(m.rubbers || []).map((x) => rubberLine(x, event)).join("")}</ol></article>`;
+    }
     const live = m.status === "live";
     const won = live ? null : m.score[0] > m.score[1] ? 0 : 1;
     const row = (i) => {
@@ -51,6 +67,19 @@
         const cur = live && k === gs.length - 1;
         return `<span class="${cur ? "cur" : ""}"><i class="${!cur && g[0] > g[1] ? "w" : ""}">${g[0]}</i><i class="${!cur && g[1] > g[0] ? "w" : ""}">${g[1]}</i></span>`;
       }).join("");
+      if (m.team) {   // its matches, in the list under the row (lined up with the row's order of countries)
+        const wrap = r.nextElementSibling;
+        if (wrap && wrap.classList.contains("mc-rubs-wrap")) {
+          const rubs = (m.rubbers || []).map((x) => (flip ? { ...x, sides: [x.sides[1], x.sides[0]], score: [x.score[1], x.score[0]], games: x.games.map((g) => [g[1], g[0]]) } : x));
+          const list = wrap.querySelector(".mc-rub-list"), sum = wrap.querySelector("summary");
+          if (list && rubs.length) {
+            list.innerHTML = rubs.map((x) => rubberLine(x, id)).join("");
+            if (sum) sum.textContent = `${rubs.length} match${rubs.length === 1 ? "" : "es"}, point by point`;
+            if (live) wrap.querySelector("details").open = true;
+          }
+        }
+        continue;
+      }
       if (m.code && !r.dataset.match) { r.dataset.match = `${id}|${m.code}`; r.tabIndex = 0; r.setAttribute("role", "button"); }
       else if (m.code) r.dataset.match = `${id}|${m.code}`;
     }

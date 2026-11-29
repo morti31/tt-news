@@ -10,7 +10,7 @@ Built from data/schedule.json (WTT's order of play and the session times) and da
 (players, seeds, scores and the times of played matches).
 """
 import json, os, re, html, datetime as dt
-import components
+import components, teams
 
 e = html.escape
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -141,8 +141,45 @@ def rows(ev, schedule):
         out.append({"when": m["when"], "table": "", "code": None, "event": d["event"], "round": d["round"],
                     "players": [{**people.get(p["name"].lower(), {}), **p} for p in m["players"]], "key": k,
                     "sets": sets, "games": games, "winner": m.get("winner")})
-    out += _team_ties(ev, wtt, {r["key"] for r in out if r["key"]} | set(drawn))
+    tdata = teams.load(wtt)
+    if tdata:
+        out = _with_team_file(out, tdata, ev, venue)
+    else:
+        out += _team_ties(ev, wtt, {r["key"] for r in out if r["key"]} | set(drawn))
     return sorted(out, key=lambda r: r["when"]), sessions
+
+
+def _with_team_file(out, td, ev, venue):
+    """Team events with data/teams/<id>.json: each tie row gets the countries, the tie score and the matches inside
+    it (each opening point by point); ties no longer on WTT's order of play are added from the file."""
+    ties = {t["code"]: t for t in td.get("ties", [])}
+    tm = td.get("teams", {})
+    side = lambda nat: {"name": tm.get(nat, {}).get("name") or teams.team_name(nat), "nat": nat,
+                        **({"seed": tm[nat]["seed"]} if tm.get(nat, {}).get("seed") else {})}
+    seen = set()
+    for r in out:
+        t = ties.get((r.get("code") or "").ljust(42, "-"))
+        if not t:
+            continue
+        seen.add(t["code"])
+        r.update(players=[side(n) for n in t["sides"]], key=key_of([side(n)["name"] for n in t["sides"]]),
+                 sets=t["score"] if t["winner"] is not None or t["rubbers"] else None, games=[], winner=t["winner"],
+                 rubbers=t["rubbers"], team=True, round=(t["group"] or t["round"] or r["round"]).lower() if t.get("group") else r["round"])
+    for code, t in ties.items():
+        if code in seen or not t.get("when"):
+            continue
+        out.append({"when": t["when"], "table": venue or "", "code": code, "event": r_event(t, ev), "round": (t["group"] or t["round"] or "").lower(),
+                    "players": [side(n) for n in t["sides"]], "key": key_of([side(n)["name"] for n in t["sides"]]),
+                    "sets": t["score"], "games": [], "winner": t["winner"], "rubbers": t["rubbers"], "team": True})
+    for r in out:   # team rows that WTT has not filled in yet still read as teams
+        if "TEAM" in (r.get("code") or "") and not r.get("team"):
+            r["team"] = True
+    return out
+
+
+def r_event(t, ev):
+    c = t["code"]
+    return {"X": "Mixed teams", "M": "Men's teams", "W": "Women's teams"}.get(c[3], "Teams")
 
 
 TEAM_KINDS = {"WT": "Women's team", "MT": "Men's team", "XT": "Mixed team"}
@@ -238,10 +275,36 @@ def _row(r, wtt):
     if r["code"] and r["key"]:
         attrs += f' data-match="{e(str(wtt))}|{e(r["code"])}" tabindex="0" role="button"'
     status = "Result" if played else f"{t:%H:%M}"
-    return f'''<li class="mc-row{" done" if played else ""}" data-g="{_gender(r["event"])}"{attrs}>
+    if r.get("team"):   # a team tie: no point by point of its own; its matches open one by one below it
+        attrs = f' data-key="{e(r["key"])}"' if r["key"] else ""
+        attrs += f' data-tie="{e(str(wtt))}|{e(r["code"])}"' if r.get("code") else ""
+    row = f'''<li class="mc-row{" done" if played else ""}{" mc-team" if r.get("team") else ""}" data-g="{_gender(r["event"])}"{attrs}>
 <span class="mc-time"><time datetime="{e(r["when"])}" data-lt="hm">{status}</time></span>
 <span class="mc-main"><span class="mc-label">{e(label)}</span>{names}</span>
 <span class="mc-sets">{sets}</span><span class="mc-games">{games}</span></li>'''
+    if r.get("team"):
+        row += rubbers_html(r, wtt)
+    return row
+
+
+def rubbers_html(r, wtt):
+    """The matches inside a team tie, under its row: each one opens point by point. Filled in again live by /live.js."""
+    rubs = r.get("rubbers") or []
+    items = "".join(_rubber(x, wtt) for x in rubs)
+    n = len(rubs)
+    summary = f"{n} match{'es' if n != 1 else ''}, point by point" if n else "Matches appear here as they are played"
+    return (f'<li class="mc-rubs-wrap" data-g="{_gender(r["event"])}" data-tie-of="{e(r.get("code") or "")}"><details class="mc-rubs"{" open" if n and not r.get("winner") in (0, 1) else ""}>'
+            f'<summary>{e(summary)}</summary><ol class="mc-rub-list">{items}</ol></details></li>')
+
+
+def _rubber(x, wtt):
+    w = x.get("winner")
+    side = lambda i: f'<span class="mc-p{" won" if w == i else ""}"><span class="nm">{e(x["sides"][i]["name"])}</span></span>'
+    games = "".join(f'<span><i class="{"w" if g[0] > g[1] else ""}">{g[0]}</i><i class="{"w" if g[1] > g[0] else ""}">{g[1]}</i></span>' for g in x.get("games") or [])
+    sc = "".join(f'<b class="{"won" if w == i else ""}">{x["score"][i]}</b>' for i in (0, 1))
+    return (f'<li class="mc-rub" data-match="{e(str(wtt))}|{e(x["code"])}" tabindex="0" role="button">'
+            f'<span class="mc-label">{e(x.get("kind") or "")}</span><span class="mc-main">{side(0)}{side(1)}</span>'
+            f'<span class="mc-sets">{sc}</span><span class="mc-games">{games}</span></li>')
 
 
 def section(ev, schedule, today_iso=None):

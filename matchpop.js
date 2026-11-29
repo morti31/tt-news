@@ -96,7 +96,8 @@
       ${scoreboard(m)}
       ${games.length ? `<div class="mp-tabs" role="group" aria-label="Game">${tabs}</div>
       <div class="mp-game"><div class="mp-key"><span class="s0"><span class="mp-chip"></span>${esc(names[0])} won ${won[0]} points (${srv[0]} on serve)</span><span class="s1"><span class="mp-chip"></span>${esc(names[1])} won ${won[1]} points (${srv[1]} on serve)</span></div>
-        ${pts.length ? pointList(m, pts, g === games.length - 1) : '<p class="mp-wait">Points for this game were played before the match was opened here. The full record appears when the match finishes.</p>'}</div>` : '<p class="mp-wait">Point-by-point appears here once the first rally is played.</p>'}
+        ${pts.length ? pointList(m, pts, g === games.length - 1) : '<p class="mp-wait">Points for this game were played before the match was opened here. The full record appears when the match finishes.</p>'}</div>` : live ? '<p class="mp-wait">Point-by-point appears here once the first rally is played.</p>' : '<p class="mp-wait">There is no point-by-point record for this match. World Table Tennis does not publish one for every match inside a team tie, and Eleven saves its own only from 30 November 2026.</p>'}
+      ${!live && m.partial && games.length ? '<p class="mp-wait">Only part of this match was recorded point by point.</p>' : ""}
       <p class="mp-foot">${live ? "Updates every few seconds. Live point by point builds up from the first time a match is opened. " : ""}Data from World Table Tennis.${current.hub ? ` <a href="${esc(current.hub)}">Event page</a>` : ""}</p>`;
   }
 

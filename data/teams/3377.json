@@ -1,0 +1,3402 @@
+{
+ "event": "3377",
+ "updated": "2026-11-29T18:37:00Z",
+ "format": "rubbers",
+ "teams": {
+  "TPE": {
+   "name": "Taiwan"
+  },
+  "CHN": {
+   "name": "China"
+  },
+  "JPN": {
+   "name": "Japan"
+  },
+  "FRA": {
+   "name": "France"
+  },
+  "IND": {
+   "name": "India"
+  },
+  "USA": {
+   "name": "United States"
+  },
+  "BRA": {
+   "name": "Brazil"
+  },
+  "TUR": {
+   "name": "Türkiye"
+  },
+  "HKG": {
+   "name": "Hong Kong"
+  },
+  "KOR": {
+   "name": "South Korea"
+  },
+  "IRI": {
+   "name": "Iran"
+  },
+  "EGY": {
+   "name": "Egypt"
+  },
+  "AUS": {
+   "name": "Australia"
+  },
+  "ITA": {
+   "name": "Italy"
+  },
+  "POL": {
+   "name": "Poland"
+  },
+  "ROU": {
+   "name": "Romania"
+  }
+ },
+ "ties": [
+  {
+   "code": "TTEMTEAM-----------U198FNL00060000--------",
+   "when": "2026-11-21T09:45:00Z",
+   "round": "round of 16",
+   "group": null,
+   "sides": [
+    "POL",
+    "TUR"
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U198FNL00060001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Samuel Michna",
+       "nat": "POL"
+      },
+      {
+       "name": "Kenan Kahraman",
+       "nat": "TUR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00060002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Patryk Zyworonek",
+       "nat": "POL"
+      },
+      {
+       "name": "Berk Oztoprak",
+       "nat": "TUR"
+      }
+     ],
+     "games": [
+      [
+       13,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00060003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Jan Mrugala",
+       "nat": "POL"
+      },
+      {
+       "name": "Muhammet Atakul",
+       "nat": "TUR"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00060004--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Samuel Michna",
+       "nat": "POL"
+      },
+      {
+       "name": "Berk Oztoprak",
+       "nat": "TUR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00060005--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Patryk Zyworonek",
+       "nat": "POL"
+      },
+      {
+       "name": "Kenan Kahraman",
+       "nat": "TUR"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U198FNL00070000--------",
+   "when": "2026-11-21T09:45:00Z",
+   "round": "round of 16",
+   "group": null,
+   "sides": [
+    "KOR",
+    "BRA"
+   ],
+   "score": [
+    1,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U198FNL00070001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Kim Daehwan",
+       "nat": "KOR"
+      },
+      {
+       "name": "Hamilton Yamane",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00070002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Lee Hyeonho",
+       "nat": "KOR"
+      },
+      {
+       "name": "Davi Fujii",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00070003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Oh Yujin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Felipe Okano",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00070004--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Kim Daehwan",
+       "nat": "KOR"
+      },
+      {
+       "name": "Davi Fujii",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       13,
+       15
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U198FNL00020000--------",
+   "when": "2026-11-21T09:45:00Z",
+   "round": "round of 16",
+   "group": null,
+   "sides": [
+    "ROU",
+    "KOR"
+   ],
+   "score": [
+    0,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U198FNL00020001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Bianca Mei-Rosu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Kim Minseo",
+       "nat": "KOR"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00020002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Alesia Sferlea",
+       "nat": "ROU"
+      },
+      {
+       "name": "Heo Yerim",
+       "nat": "KOR"
+      }
+     ],
+     "games": [
+      [
+       2,
+       11
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00020003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Patricia Stoica",
+       "nat": "ROU"
+      },
+      {
+       "name": "Jeong Yein",
+       "nat": "KOR"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U198FNL00060000--------",
+   "when": "2026-11-21T09:45:00Z",
+   "round": "round of 16",
+   "group": null,
+   "sides": [
+    "AUS",
+    "USA"
+   ],
+   "score": [
+    1,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U198FNL00060001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Constantina Psihogios",
+       "nat": "AUS"
+      },
+      {
+       "name": "Satya Aspathi",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00060002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Daisy Xie",
+       "nat": "AUS"
+      },
+      {
+       "name": "Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00060003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Lin Zhu",
+       "nat": "AUS"
+      },
+      {
+       "name": "Lilian Ma",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00060004--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Constantina Psihogios",
+       "nat": "AUS"
+      },
+      {
+       "name": "Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U198FNL00030000--------",
+   "when": "2026-11-21T11:30:00Z",
+   "round": "round of 16",
+   "group": null,
+   "sides": [
+    "EGY",
+    "IND"
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U198FNL00030001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Hana Goda",
+       "nat": "EGY"
+      },
+      {
+       "name": "Divyanshi Bhowmick",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00030002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yara Elbadawy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Syndrela Das",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00030003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Habiba Elbasoumy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Ananya Muralidharan",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00030004--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Hana Goda",
+       "nat": "EGY"
+      },
+      {
+       "name": "Syndrela Das",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00030005--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yara Elbadawy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Divyanshi Bhowmick",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       3,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U198FNL00030000--------",
+   "when": "2026-11-21T11:30:00Z",
+   "round": "round of 16",
+   "group": null,
+   "sides": [
+    "AUS",
+    "FRA"
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U198FNL00030001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Aditya Sareen",
+       "nat": "AUS"
+      },
+      {
+       "name": "Nathan Lam",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00030002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chulong Nie",
+       "nat": "AUS"
+      },
+      {
+       "name": "Nathan Pilard",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00030003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Won Bae",
+       "nat": "AUS"
+      },
+      {
+       "name": "Antoine Noirault",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00030004--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Aditya Sareen",
+       "nat": "AUS"
+      },
+      {
+       "name": "Nathan Pilard",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00030005--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chulong Nie",
+       "nat": "AUS"
+      },
+      {
+       "name": "Nathan Lam",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U198FNL00020000--------",
+   "when": "2026-11-21T11:30:00Z",
+   "round": "round of 16",
+   "group": null,
+   "sides": [
+    "IRI",
+    "ITA"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U198FNL00020001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Benyamin Faraji",
+       "nat": "IRI"
+      },
+      {
+       "name": "Francesco Trevisan",
+       "nat": "ITA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00020002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Mohammad Habibi",
+       "nat": "IRI"
+      },
+      {
+       "name": "Danilo Faso",
+       "nat": "ITA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U198FNL00020003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Arshia Lorestani",
+       "nat": "IRI"
+      },
+      {
+       "name": "Giulio Campagna",
+       "nat": "ITA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U198FNL00070000--------",
+   "when": "2026-11-21T11:30:00Z",
+   "round": "round of 16",
+   "group": null,
+   "sides": [
+    "TUR",
+    "HKG"
+   ],
+   "score": [
+    0,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U198FNL00070001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Busra Demir",
+       "nat": "TUR"
+      },
+      {
+       "name": "Mak Ming Shum",
+       "nat": "HKG"
+      }
+     ],
+     "games": [
+      [
+       2,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00070002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Aybuke Simsek",
+       "nat": "TUR"
+      },
+      {
+       "name": "Su Tsz Tung",
+       "nat": "HKG"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U198FNL00070003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Nil Basaran",
+       "nat": "TUR"
+      },
+      {
+       "name": "Yuen Sum Lok",
+       "nat": "HKG"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U19QFNL00010000--------",
+   "when": "2026-11-22T06:00:00Z",
+   "round": "quarter-final",
+   "group": null,
+   "sides": [
+    "KOR",
+    "CHN"
+   ],
+   "score": [
+    1,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U19QFNL00010001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Heo Yerim",
+       "nat": "KOR"
+      },
+      {
+       "name": "Li Yihui",
+       "nat": "CHN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00010002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Jeong Yein",
+       "nat": "KOR"
+      },
+      {
+       "name": "Jiang Yiyi",
+       "nat": "CHN"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Kim Minseo",
+       "nat": "KOR"
+      },
+      {
+       "name": "Yao Ruixuan",
+       "nat": "CHN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00010004--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Heo Yerim",
+       "nat": "KOR"
+      },
+      {
+       "name": "Jiang Yiyi",
+       "nat": "CHN"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U19QFNL00020000--------",
+   "when": "2026-11-22T06:00:00Z",
+   "round": "quarter-final",
+   "group": null,
+   "sides": [
+    "FRA",
+    "JPN"
+   ],
+   "score": [
+    1,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U19QFNL00020001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Nathan Pilard",
+       "nat": "FRA"
+      },
+      {
+       "name": "Yuta Ito",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19QFNL00020002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Nathan Lam",
+       "nat": "FRA"
+      },
+      {
+       "name": "Shunto Iwaida",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U19QFNL00020003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Antoine Noirault",
+       "nat": "FRA"
+      },
+      {
+       "name": "Kohaku Nakano",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U19QFNL00020004--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Nathan Pilard",
+       "nat": "FRA"
+      },
+      {
+       "name": "Shunto Iwaida",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U19QFNL00020000--------",
+   "when": "2026-11-22T06:00:00Z",
+   "round": "quarter-final",
+   "group": null,
+   "sides": [
+    "FRA",
+    "IND"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U19QFNL00020001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Leana Hochart",
+       "nat": "FRA"
+      },
+      {
+       "name": "Divyanshi Bhowmick",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00020002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Nina Guo Zheng",
+       "nat": "FRA"
+      },
+      {
+       "name": "Syndrela Das",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00020003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Alexia Nodin",
+       "nat": "FRA"
+      },
+      {
+       "name": "Hansini Mathan",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U19QFNL00010000--------",
+   "when": "2026-11-22T06:00:00Z",
+   "round": "quarter-final",
+   "group": null,
+   "sides": [
+    "CHN",
+    "IRI"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U19QFNL00010001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Wen Ruibo",
+       "nat": "CHN"
+      },
+      {
+       "name": "Mohammad Habibi",
+       "nat": "IRI"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19QFNL00010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Li Hechen",
+       "nat": "CHN"
+      },
+      {
+       "name": "Benyamin Faraji",
+       "nat": "IRI"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19QFNL00010003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Zhou Guanhong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Arshia Lorestani",
+       "nat": "IRI"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U19QFNL00030000--------",
+   "when": "2026-11-22T08:00:00Z",
+   "round": "quarter-final",
+   "group": null,
+   "sides": [
+    "TPE",
+    "USA"
+   ],
+   "score": [
+    1,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U19QFNL00030001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Wu Ying Syuan",
+       "nat": "TPE"
+      },
+      {
+       "name": "Lilian Ma",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00030002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Chen Chi-Yun",
+       "nat": "TPE"
+      },
+      {
+       "name": "Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00030003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Lu Yu-En",
+       "nat": "TPE"
+      },
+      {
+       "name": "Satya Aspathi",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00030004--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Wu Ying Syuan",
+       "nat": "TPE"
+      },
+      {
+       "name": "Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U19QFNL00040000--------",
+   "when": "2026-11-22T08:00:00Z",
+   "round": "quarter-final",
+   "group": null,
+   "sides": [
+    "TPE",
+    "BRA"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U19QFNL00040001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Hung Che-Yen",
+       "nat": "TPE"
+      },
+      {
+       "name": "Davi Fujii",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19QFNL00040002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Yang Hao-Jen",
+       "nat": "TPE"
+      },
+      {
+       "name": "Hamilton Yamane",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19QFNL00040003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Cheng Min-Hsiu",
+       "nat": "TPE"
+      },
+      {
+       "name": "Caio Silva",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U19QFNL00030000--------",
+   "when": "2026-11-22T08:00:00Z",
+   "round": "quarter-final",
+   "group": null,
+   "sides": [
+    "TUR",
+    "IND"
+   ],
+   "score": [
+    0,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U19QFNL00030001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Kenan Kahraman",
+       "nat": "TUR"
+      },
+      {
+       "name": "Priyanuj Bhattacharyya",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U19QFNL00030002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Berk Oztoprak",
+       "nat": "TUR"
+      },
+      {
+       "name": "Abhinandh Pradhivadhi",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U19QFNL00030003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Muhammet Atakul",
+       "nat": "TUR"
+      },
+      {
+       "name": "Balamurugan Rajasekaran",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U19QFNL00040000--------",
+   "when": "2026-11-22T08:00:00Z",
+   "round": "quarter-final",
+   "group": null,
+   "sides": [
+    "HKG",
+    "JPN"
+   ],
+   "score": [
+    0,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U19QFNL00040001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Su Tsz Tung",
+       "nat": "HKG"
+      },
+      {
+       "name": "Mao Takamori",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00040002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Mak Ming Shum",
+       "nat": "HKG"
+      },
+      {
+       "name": "Yuna Ojio",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       3,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U19QFNL00040003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yuen Sum Lok",
+       "nat": "HKG"
+      },
+      {
+       "name": "Misuzu Takeya",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       13,
+       15
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U19SFNL00010000--------",
+   "when": "2026-11-22T15:30:00Z",
+   "round": "semi-final",
+   "group": null,
+   "sides": [
+    "CHN",
+    "JPN"
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U19SFNL00010001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Wen Ruibo",
+       "nat": "CHN"
+      },
+      {
+       "name": "Kohaku Nakano",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19SFNL00010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Li Hechen",
+       "nat": "CHN"
+      },
+      {
+       "name": "Shunto Iwaida",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U19SFNL00010003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Zhou Guanhong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Yuta Ito",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U19SFNL00010004--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Wen Ruibo",
+       "nat": "CHN"
+      },
+      {
+       "name": "Shunto Iwaida",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19SFNL00010005--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Li Hechen",
+       "nat": "CHN"
+      },
+      {
+       "name": "Kohaku Nakano",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U19SFNL00010000--------",
+   "when": "2026-11-22T15:30:00Z",
+   "round": "semi-final",
+   "group": null,
+   "sides": [
+    "CHN",
+    "FRA"
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U19SFNL00010001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Jiang Yiyi",
+       "nat": "CHN"
+      },
+      {
+       "name": "Leana Hochart",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19SFNL00010002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Li Yihui",
+       "nat": "CHN"
+      },
+      {
+       "name": "Nina Guo Zheng",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U19SFNL00010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yao Ruixuan",
+       "nat": "CHN"
+      },
+      {
+       "name": "Jade Huynh",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19SFNL00010004--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Jiang Yiyi",
+       "nat": "CHN"
+      },
+      {
+       "name": "Nina Guo Zheng",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U19SFNL00020000--------",
+   "when": "2026-11-22T15:30:00Z",
+   "round": "semi-final",
+   "group": null,
+   "sides": [
+    "TPE",
+    "IND"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U19SFNL00020001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Hung Che-Yen",
+       "nat": "TPE"
+      },
+      {
+       "name": "Priyanuj Bhattacharyya",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19SFNL00020002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Lin Chin-Ting",
+       "nat": "TPE"
+      },
+      {
+       "name": "Abhinandh Pradhivadhi",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       15,
+       13
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19SFNL00020003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Yang Hao-Jen",
+       "nat": "TPE"
+      },
+      {
+       "name": "Balamurugan Rajasekaran",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       13,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U19SFNL00020000--------",
+   "when": "2026-11-22T15:30:00Z",
+   "round": "semi-final",
+   "group": null,
+   "sides": [
+    "JPN",
+    "USA"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U19SFNL00020001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Mao Takamori",
+       "nat": "JPN"
+      },
+      {
+       "name": "Lilian Ma",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19SFNL00020002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yuna Ojio",
+       "nat": "JPN"
+      },
+      {
+       "name": "Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19SFNL00020003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Misuzu Takeya",
+       "nat": "JPN"
+      },
+      {
+       "name": "Hildy Chen",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEMTEAM-----------U19FNL-00010000--------",
+   "when": "2026-11-23T15:00:00Z",
+   "round": "final",
+   "group": null,
+   "sides": [
+    "TPE",
+    "CHN"
+   ],
+   "score": [
+    1,
+    3
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEMTEAM-----------U19FNL-00010001--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Hung Che-Yen",
+       "nat": "TPE"
+      },
+      {
+       "name": "Li Hechen",
+       "nat": "CHN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEMTEAM-----------U19FNL-00010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Lin Chin-Ting",
+       "nat": "TPE"
+      },
+      {
+       "name": "Wen Ruibo",
+       "nat": "CHN"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U19FNL-00010003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Yang Hao-Jen",
+       "nat": "TPE"
+      },
+      {
+       "name": "Yu Haiyang",
+       "nat": "CHN"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEMTEAM-----------U19FNL-00010004--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Hung Che-Yen",
+       "nat": "TPE"
+      },
+      {
+       "name": "Wen Ruibo",
+       "nat": "CHN"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEWTEAM-----------U19FNL-00010000--------",
+   "when": "2026-11-23T15:00:00Z",
+   "round": "final",
+   "group": null,
+   "sides": [
+    "CHN",
+    "JPN"
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEWTEAM-----------U19FNL-00010001--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Jiang Yiyi",
+       "nat": "CHN"
+      },
+      {
+       "name": "Yuna Ojio",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19FNL-00010002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yao Ruixuan",
+       "nat": "CHN"
+      },
+      {
+       "name": "Mao Takamori",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEWTEAM-----------U19FNL-00010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Li Yihui",
+       "nat": "CHN"
+      },
+      {
+       "name": "Misuzu Takeya",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEWTEAM-----------U19FNL-00010004--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Jiang Yiyi",
+       "nat": "CHN"
+      },
+      {
+       "name": "Mao Takamori",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  }
+ ],
+ "groups": []
+}

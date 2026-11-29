@@ -1052,6 +1052,25 @@ html.mp-open { overflow: hidden; }
 .mc-sets { display: grid; align-self: end; text-align: center; font-weight: 800; font-size: 15px; line-height: 1.5; font-variant-numeric: tabular-nums; }
 .mc-row.done .mc-sets b:not(.won) { color: var(--muted); font-weight: 600; }
 .mc-row.is-live .mc-sets b { color: var(--live); }
+/* Team ties: the matches inside a tie, under its row; each opens point by point */
+.mc-rubs-wrap { border-bottom: 1px solid var(--rule); padding: 0 10px 6px 76px; }
+.mc-rubs > summary { cursor: pointer; font-size: 12px; font-weight: 700; color: var(--muted); padding: 2px 0 6px; list-style-position: inside; }
+.mc-rubs[open] > summary { color: var(--ink); }
+.mc-rub-list { list-style: none; margin: 0; padding: 0; }
+.mc-rub { display: grid; grid-template-columns: minmax(0, 1fr) 26px 120px; grid-template-areas: "label label label" "main sets games"; align-items: center; gap: 0 10px; padding: 5px 6px; border-top: 1px dashed var(--rule); cursor: pointer; }
+.mc-rub:hover { background: rgba(127,127,127,.07); }
+.mc-rub:focus-visible { outline: 2px solid var(--ball); outline-offset: -2px; }
+.mc-rub .mc-label { grid-area: label; margin: 0; }
+.mc-rub .mc-main { grid-area: main; }
+.mc-rub .mc-sets { grid-area: sets; font-size: 14px; }
+.mc-rub .mc-games { grid-area: games; font-size: 12px; }
+.mc-rub .mc-p { font-size: 13px; }
+.mc-rub .mc-p:not(.won) { color: var(--muted); }
+.mc-rub .mc-sets b:not(.won) { color: var(--muted); font-weight: 600; }
+.mc-rub.is-live .mc-label { color: var(--live); }
+.lv-team .mc-rub-list { margin-top: 8px; }
+.lv-team .mc-rub { grid-template-columns: minmax(0, 1fr) 22px 96px; }
+@media (max-width: 600px) { .mc-rubs-wrap { padding-left: 10px; } .mc-rub, .lv-team .mc-rub { grid-template-columns: minmax(0, 1fr) 22px; grid-template-areas: "label label" "main sets" "games games"; } .mc-rub .mc-games { justify-content: flex-start; gap: 12px; margin-top: 2px; } }
 .mc-games { display: flex; gap: 6px; align-self: end; }
 .mc-games span { display: grid; text-align: center; min-width: 18px; font-size: 12px; line-height: 1.75; color: var(--muted); font-variant-numeric: tabular-nums; }
 .mc-games i { font-style: normal; }

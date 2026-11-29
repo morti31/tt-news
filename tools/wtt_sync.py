@@ -11,7 +11,7 @@ Nothing is written if WTT can't be reached.
 import json, os, re, sys, urllib.request, datetime as dt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import fetch_draw, rankings, names
+import fetch_draw, rankings, names, teams
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 CMS = "https://wtt-website-api-vm-frontdoor-hhaec5epbhdyfugz.a01.azurefd.net/liveeventsapi/api/cms"
@@ -58,6 +58,8 @@ def person(comp):
     """'AN Jaehyun' + KOR -> 'An Jaehyun'; 'LEBRUN Felix' + FRA -> 'Félix Lebrun'."""
     if not comp:
         return None
+    if teams.is_team(comp):   # a national team: its country's name, not the federation's ("Japan", not "Japan Table Tennis Association 2")
+        return teams.team_name(comp.get("Organization") or comp.get("Organisation"), (comp.get("Description") or {}).get("TeamName"))
     d = comp.get("Description") or {}
     orgs = str(comp.get("Organization", "")).split("/")
     out = []
@@ -296,6 +298,13 @@ def main():
                 sched["fixtures"] = sorted(new, key=lambda f: f["start"])
                 changed = True
             print(f"{ev['id']}: {len(fx)} matches from WTT (UTC{offset:+g})")
+        if any("TEAM" in (f.get("code") or "") for f in fx) or (teams.load(ev["wtt_id"]) and today <= end + dt.timedelta(days=1)):
+            try:   # team events: every tie with the matches inside it, and the group tables (data/teams/<id>.json)
+                td = teams.build(ev["wtt_id"], get)
+                if td and teams.save(ev["wtt_id"], td):
+                    print(f"{ev['id']}: {len(td['ties'])} team ties, {len(td['groups'])} groups")
+            except Exception as err:
+                print(f"{ev['id']}: team ties unavailable ({err})")
         if ev.get("draw"):
             try:
                 draws = fetch_draw.fetch_all(ev["draw"], offset if fx else ev.get("utc_offset", 0), ev.get("age"))   # singles, doubles, mixed and teams

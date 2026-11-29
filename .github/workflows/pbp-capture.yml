@@ -1,0 +1,23 @@
+name: Point by point capture
+# Saves every point of the matches inside team ties while they are played (tools/pbp_capture.py), because WTT keeps
+# only the last few actions of those matches. Pulse starts it every 10 minutes while a team event is on; it stops
+# itself when nothing has been live for 40 minutes. One run at a time.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pbp-capture
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture
+        run: |
+          git config user.name "Tom Mortimer"
+          git config user.email "tommorti@gmail.com"
+          python3 -m pip install -q brotli 2>/dev/null || true
+          python3 tools/pbp_capture.py

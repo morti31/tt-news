@@ -89,7 +89,39 @@ function finish(t) {
   return secs > 0 ? { end: new Date(Date.parse(st) + secs * 1000).toISOString() } : {};
 }
 
-function match(card, ranks = {}, venue = false) {
+// Team ties (Mixed Team World Cup, World Team Championships): the countries' names, the tie score (games for a
+// first-to-eight format, matches otherwise) and every match inside the tie, each with its own code for point by
+// point. td is the event's data/teams/<id>.json (tools/teams.py), for names, the format and the kind of each match.
+const gameOver = (g) => Math.max(g[0], g[1]) >= 11 && Math.abs(g[0] - g[1]) >= 2;
+function teamMatch(card, td) {
+  const tie = ((card.teamParentData || {}).extended_info || {}).matches;
+  if (!Array.isArray(tie) || !tie.length) return null;
+  const comps = card.competitiors || [], orgs = comps.map((c) => String(c.competitiorOrg || "").toUpperCase());
+  const known = {};
+  for (const t of (td && td.ties) || []) for (const r of t.rubbers || []) known[String(r.code).replace(/-+$/, "")] = r.kind;
+  const byGames = td ? td.format === "games" : /mixed team/i.test(String(card.subEventDescription || ""));
+  const rubbers = [], tot = [0, 0], won = [0, 0];
+  for (const x of tie) {
+    const mr = x.match_result;
+    if (!mr || !mr.competitiors || mr.competitiors.length !== 2) continue;
+    const ro = mr.competitiors.map((c) => String(c.competitiorOrg || ((c.players || [])[0] || {}).playerOrgCode || "").toUpperCase());
+    const liveR = mr.resultStatus !== "OFFICIAL";
+    let gs = pairs(liveR ? mr.gameScores : mr.resultsGameScores || mr.gameScores).filter(([a, b]) => a || b);
+    if (!gs.length) continue;
+    let sides = mr.competitiors.map((c, i) => ({ name: (c.players || []).map((p) => playerName(p.playerName, p.playerOrgCode || ro[i])).join(" / "), nat: ro[i] }));
+    if (ro[0] === orgs[1] || ro[1] === orgs[0]) { sides = sides.reverse(); gs = gs.map((g) => [g[1], g[0]]); }
+    const sc = [gs.filter((g) => gameOver(g) && g[0] > g[1]).length, gs.filter((g) => gameOver(g) && g[1] > g[0]).length];
+    const n = ((mr.competitiors[0] || {}).players || []).length;
+    rubbers.push({ code: fullCode(mr.documentCode), kind: known[String(mr.documentCode).replace(/-+$/, "")] || (n === 2 ? "Doubles" : "Singles"),
+                   sides, games: gs, score: sc, status: liveR ? "live" : "final" });
+    tot[0] += sc[0]; tot[1] += sc[1];
+    if (!liveR && sc[0] !== sc[1]) won[sc[0] > sc[1] ? 0 : 1]++;
+  }
+  const teamName = (i) => ((td && td.teams && td.teams[orgs[i]]) || {}).name || String(comps[i].competitiorName || orgs[i]).replace(/\s+\d+$/, "");
+  return { sides: orgs.map((o, i) => ({ name: teamName(i), nat: o })), score: byGames ? tot : won, games: [], rubbers, team: true };
+}
+
+function match(card, ranks = {}, venue = false, td = null) {
   if (!card || !card.competitiors) return null;
   const comps = card.competitiors;
   const live = card.resultStatus !== "OFFICIAL";
@@ -114,7 +146,12 @@ function match(card, ranks = {}, venue = false) {
     server: server >= 0 ? server : null,
     start: utc(card.matchDateTime && card.matchDateTime.startDateUTC),
     ...(live ? {} : finish(card.matchDateTime)),
+    ...(teamMatch(card, td) || {}),
   };
+}
+
+async function teamData(env, origin, eventId) {
+  try { return await assetJson(env, origin, `/data/teams/${eventId}.json`, 300000); } catch (e) { return null; }
 }
 
 async function cached(url, ctx, ttl) {
@@ -149,10 +186,11 @@ async function live(eventId, ctx, env, origin, all = false) {
   ]);
   let dbg = null;
   const one = await oneTable(eventId, env, origin);
+  const td = await teamData(env, origin, eventId);
   // Eleven's age rule: no under-15, -13 or -11 matches (World Youth Championships and other youth events)
   const young = (m) => /-U1[135]/.test(String(m.code || ""));
-  const liveNow = (now || []).map((x) => match(x.match_card, ranks, one)).filter((m) => m && !young(m));
-  const results = (done || []).map((x) => match(x.match_card, ranks, one)).filter((m) => m && !young(m));
+  const liveNow = (now || []).map((x) => match(x.match_card, ranks, one, td)).filter((m) => m && !young(m));
+  const results = (done || []).map((x) => match(x.match_card, ranks, one, td)).filter((m) => m && !young(m));
   // WTT's result list can lag behind: matches on the order of play that started a while ago and are in neither
   // list are read from their own match card, so every page shows the same score
   try {
@@ -167,10 +205,10 @@ async function live(eventId, ctx, env, origin, all = false) {
       if (!code) return null;
       try {
         const card = await cached(`${WTT}/GetMatchCardDetails/${eventId}/${encodeURIComponent(code)}?no_cache=true&require_full_msg=true&require_play_by_play_full=true`, ctx, 20);
-        const m = match(card, ranks, one);
+        const m = match(card, ranks, one, td);
         if (!m || !m.sides.length || (m.score[0] === 0 && m.score[1] === 0 && !m.games.some(([a, b]) => a || b))) return null;
         const need = Math.ceil((Number((card.matchConfig || {}).bestOfXGames) || 5) / 2);
-        if (m.status === "live" && Math.max(...m.score) >= need) { m.status = "final"; m.games = m.games.filter(([a, b]) => a || b); }
+        if (m.status === "live" && !m.team && Math.max(...m.score) >= need) { m.status = "final"; m.games = m.games.filter(([a, b]) => a || b); }
         return m;
       } catch (e) { return null; }
     }));
@@ -209,6 +247,11 @@ async function matchDetail(eventId, code, ctx, env, origin) {
     acts = [...seen.values()].sort((a, b) => a._n - b._n);
     ctx.waitUntil(cache.put(key, new Response(JSON.stringify(acts), { headers: { "Cache-Control": "max-age=7200" } })));
   }
+  // Team ties at ITTF events: WTT keeps only the last few actions, so use Eleven's own capture (tools/pbp_capture.py)
+  if (!msgs.length || !acts.length || acts.length < 20) {
+    const cap = await captured(eventId, code, env, origin, ctx);
+    if (cap && Array.isArray(cap.actions) && cap.actions.length > acts.length) acts = cap.actions;
+  }
   const games = [], won = [0, 0];
   for (const a of acts) {
     const g = /^G(\d+)$/.exec(a.Period || "");
@@ -227,7 +270,19 @@ async function matchDetail(eventId, code, ctx, env, origin) {
       games[n].push({ k: "to", by: side(a.TimeoutRequestedBy), h, a: aw });
     }
   }
-  return { ...m, best, points: m.status === "live" ? games : games.filter((g) => g.length), partial: m.status === "live" && !msgs.length };
+  const firstPt = (games[0] || []).find((p) => p.k === "p");
+  const gaps = !firstPt || firstPt.h + firstPt.a !== 1;   // the record doesn't start at the first point
+  return { ...m, best, points: m.status === "live" ? games : games.filter((g) => g.length), partial: (m.status === "live" && !msgs.length) || (games.some((g) => g.length) && gaps) };
+}
+
+// Eleven's saved point by point for a match inside a team tie: the deployed copy, else the newest on GitHub
+async function captured(eventId, code, env, origin, ctx) {
+  const file = `/data/pbp/${eventId}/${String(code).replace(/-+$/, "")}.json`;
+  try {
+    const r = await env.ASSETS.fetch(new Request(origin + file));
+    if (r.ok) { const d = await r.json(); if (d && d.final) return d; }
+  } catch (e) {}
+  try { return await cached(`https://raw.githubusercontent.com/morti31/tt-news/main${file}`, ctx, 30); } catch (e) { return null; }
 }
 
 // ---- WTT's YouTube streams: what's live now, or the latest finished stream to watch back

@@ -9,6 +9,7 @@ import explainers
 import components
 import match_centre
 import posters
+import teams
 
 e = html.escape
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -235,6 +236,30 @@ def squads_sec(ev, st):
             f'<ul class="sq-grid">{"".join(cards)}</ul>{wait_html}</section>')
 
 
+def groups_sec(ev):
+    """Group tables for a team event, from data/teams/<WTT id>.json (tools/teams.py): two points for a win, one for a
+    defeat. "qualify" on the event page marks how many from each group go through."""
+    td = teams.load(ev.get("wtt_id"))
+    if not td or not td.get("groups"):
+        return ""
+    q = ev.get("qualify") or 0
+    games = td.get("format") == "games"
+    out = []
+    for g in td["groups"]:
+        rows = "".join(
+            f'<tr{" class=q" if q and i < q else ""}><td class="pos">{i + 1}</td><th scope="row">{components.flag(r["nat"])}{e(r["name"])}</th>'
+            f'<td>{r["p"]}</td><td>{r["w"]}</td><td>{r["l"]}</td><td>{r["gf"]}-{r["ga"]}</td><td class="pts">{r["pts"]}</td></tr>'
+            for i, r in enumerate(g["rows"]))
+        out.append(f'<div class="cl-comp"><table class="cl-table"><caption>{e(g["name"])}</caption><thead><tr><th scope="col" class="pos">#</th>'
+                   f'<th scope="col">Team</th><th scope="col" title="Played">P</th><th scope="col" title="Won">W</th><th scope="col" title="Lost">L</th>'
+                   f'<th scope="col" title="{"Games won and lost" if games else "Matches won and lost"}">{"Games" if games else "Matches"}</th>'
+                   f'<th scope="col" title="Points">Pts</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    qnote = f" The top {q} in each group, shaded, go through." if q else ""
+    return (f'<section class="hub-sec" id="groups"><h2 class="section-title">Groups</h2><div class="cl-tables">{"".join(out)}</div>'
+            f'<p class="small">Two points for a win and one for a defeat.{qnote} Teams level on points are ordered by the result between them, '
+            f'then by {"game" if games else "match"} difference; the ITTF\'s full tie-break rules decide the final places. Updated every 30 minutes from World Table Tennis.</p></section>')
+
+
 def hub(ev, items, schedule, today, news):
     """items: list of (story_or_article dict, url, published, author name), newest first."""
     st = status(ev, today)
@@ -308,8 +333,9 @@ def hub(ev, items, schedule, today, news):
     news_sec = f'<section class="hub-sec" id="news"><h2 class="section-title">News</h2><ul class="archive hub-news">{stories}</ul></section>' if items else ""
     fixtures = "" if mc else _fixtures(ev, schedule)
     squads = squads_sec(ev, st)
-    empty = "" if (mc or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
-    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures),
+    groups = groups_sec(ev)
+    empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
+    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
     facts = "".join(f"<dt>{k}</dt><dd>{e(v)}</dd>" for k, v in (("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
                                                                    ("Level", ev.get("level") or TIER_NAMES.get(ev["tier"], ""))) if v)
@@ -317,8 +343,8 @@ def hub(ev, items, schedule, today, news):
     # the long sections (draw, schedule, highlights, news) run full width below it, so there is no
     # empty column on the right.
     # Squads sit high before play starts (the reader's first question) and after the matches once it has
-    order = [x for x in ((champ_sec, story_sec, live_sec, mc, results, squads, draw, fixtures, watch, news_sec) if st != "next" else
-                         (squads, champ_sec, story_sec, live_sec, mc, results, draw, fixtures, watch, news_sec)) if x]
+    order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, results, squads, draw, fixtures, watch, news_sec) if st != "next" else
+                         (squads, champ_sec, story_sec, live_sec, mc, groups, results, draw, fixtures, watch, news_sec)) if x]
     top = [x for x in (champ_sec, story_sec, live_sec, mc, results) if x] or order[:1]
     top_html = empty + "".join(top)
     below_html = "".join(x for x in order if x not in top)

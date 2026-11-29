@@ -61,7 +61,8 @@ def player(c):
     org = c.get("Organization") or ""
     ath = ((c.get("Composition") or {}).get("Athlete")) or []
     if c.get("Type") == "T" and len(ath) > 2 or not ath:
-        name = TEAMS.get(org, org)
+        import teams
+        name = teams.team_name(org, TEAMS.get(org, org))
     else:
         name = " / ".join(one(a["Description"], a["Description"].get("Organization") or org) for a in ath[:2])
     p = {"name": name, "nat": org}
