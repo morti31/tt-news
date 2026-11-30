@@ -215,7 +215,7 @@
         if (vids.length >= 2) return drawWatch(pickFour(vids), onHub);
       } catch (e) { /* use the saved file */ }
     }
-    // 2. The newest highlights WTT has posted, from data/wtt-highlights.json (saved every 30 minutes by GitHub, since YouTube
+    // 2. The newest highlights WTT and the ITTF have posted, from data/wtt-highlights.json (saved every 30 minutes by GitHub, since YouTube
     //    sometimes answers the worker with nothing). The newest clip's hashtag ("WTTMuscat 2026") names the latest tournament.
     try {
       const f = await fetch("data/wtt-highlights.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : {}));
@@ -224,7 +224,9 @@
       const vids = tag ? all.filter((v) => v.tag === tag) : [];
       if (vids.length >= 2) {
         const key = tag.toLowerCase().replace(/\s/g, "");
-        const hub = started.find((h) => key.includes(String(h.city).toLowerCase().replace(/\s/g, "")) && key.includes(String(h.year)));
+        // WTT's hashtags name the host city ("WTTMuscat 2026"); the ITTF's round-ups name the event ("ITTF Mixed Team World Cup 2026")
+        const squash = (x) => String(x).toLowerCase().replace(/\s/g, "");
+        const hub = started.find((h) => key.includes(String(h.year)) && (key.includes(squash(h.city)) || key.includes(squash(h.name))));
         return drawWatch(pickFour(vids), hub || null);
       }
     } catch (e) { /* use the hand-picked list */ }

@@ -340,18 +340,29 @@ async function stream(ctx, q) {
   return { status: "none" };
 }
 
-// ---- WTT's match highlights from the channel's Videos tab, e.g. "Chen Yi vs Peng Yu-Han | WS R32 | #WTTMontpellier 2026"
+// ---- Match highlights from WTT's and the ITTF's Videos tabs, e.g. "Chen Yi vs Peng Yu-Han | WS R32 | #WTTMontpellier 2026"
 const EVENTS = { MS: ["M", "men's singles"], WS: ["W", "women's singles"], MD: ["M", "men's doubles"], WD: ["W", "women's doubles"], XD: ["X", "mixed doubles"] };
 const ROUNDS = { F: "final", Final: "final", SF: "semi-final", QF: "quarter-final", R16: "last 16", R32: "last 32", R64: "last 64" };
 
 async function highlights(ctx, q) {
   const words = String(q || "").toLowerCase().split(/[\s,]+/).filter(Boolean);
   const out = [];
-  const list = streamList(await page(`${CHANNEL}/videos`, ctx, 1800));
+  const lists = await Promise.all([[CHANNEL, "World Table Tennis"], [ITTF_CHANNEL, "ITTF"]].map(async ([c, name]) => {
+    try { return streamList(await page(`${c}/videos`, ctx, 1800)).map((v) => ({ ...v, channel: name })); } catch (e) { return []; }
+  }));
+  const list = lists.flat();
   for (const v of list) {
-    const parts = v.title.split("|").map((x) => x.trim());
-    if (parts.length < 3 || !/ vs /i.test(parts[0]) || /^(LIVE|FULL MATCH)/i.test(v.title)) continue;
     if (words.length && !words.every((w) => v.title.toLowerCase().includes(w))) continue;
+    const parts = v.title.split("|").map((x) => x.trim());
+    if (v.channel === "ITTF") {
+      // the ITTF's session round-ups: "Highlights | Day 1 | Session 2 | ITTF Mixed Team World Cup 2026"
+      if (parts.length < 3 || parts[0].toLowerCase() !== "highlights" || !/\b20\d\d\b/.test(parts[parts.length - 1])) continue;
+      const event = parts[parts.length - 1].replace(/^ITTF\s+/, "").replace(/\s*\b20\d\d\b.*$/, "");
+      const middle = parts.slice(1, -1).filter(Boolean).map((x) => x.charAt(0).toLowerCase() + x.slice(1)).join(", ");
+      out.push({ id: v.id, title: `${event} ${middle} highlights`, gender: "X", channel: "ITTF" });
+      continue;
+    }
+    if (parts.length < 3 || !/ vs /i.test(parts[0]) || /^(LIVE|FULL MATCH)/i.test(v.title)) continue;
     const [code, ...rest] = parts[1].split(/\s+/);
     const ev = EVENTS[code];
     if (!ev) continue;

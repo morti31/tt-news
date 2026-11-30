@@ -1,13 +1,17 @@
-"""WTT's match highlights for the home page's Watch section: data/wtt-highlights.json.
+"""WTT's and the ITTF's official highlights for the home page's Watch section: data/wtt-highlights.json.
 
 The Cloudflare worker (/api/highlights) reads WTT's YouTube channel live, but YouTube sometimes answers the worker with a
 page that lists no videos, and then Watch fell back to the hand-picked clips in news.json, weeks old. GitHub's runners
 do get the channel, so this script (run every 30 minutes by .github/workflows/highlights-sync.yml, started by Pulse)
 saves the channel's newest match highlights as a static file the page can always read.
 
-Titles look like "Chen Yi vs Peng Yu-Han | WS R32 | #WTTMontpellier 2026". Each saved clip:
-{"id", "title" ("Chen Yi v Peng Yu-Han, women's singles last 32"), "gender" (M, W or X), "tag" ("WTTMontpellier 2026"),
- "date" (YYYY-MM-DD, only for clips in the channel's RSS feed, else null)}, newest first.
+WTT's titles look like "Chen Yi vs Peng Yu-Han | WS R32 | #WTTMontpellier 2026". The ITTF (@ITTFWorld) posts session
+round-ups for the events it runs itself (Mixed Team World Cup, World Championships), titled "Highlights | Day 1 |
+Session 2 | ITTF Mixed Team World Cup 2026". Each saved clip:
+{"id", "title" ("Chen Yi v Peng Yu-Han, women's singles last 32"), "gender" (M, W or X), "tag" ("WTTMontpellier 2026",
+ "ITTF Mixed Team World Cup 2026"), "channel" ("World Table Tennis" or "ITTF"),
+ "date" (YYYY-MM-DD, only for clips in the channel's RSS feed, else null)}, newest first across both channels.
+A channel that can't be read keeps its clips from the previous file, so one channel failing never drops the other's.
 The file is left alone when YouTube lists nothing, so a bad fetch never wipes it. Exit code 1 if nothing could be read at all.
 """
 import json, os, re, sys, datetime as dt, urllib.request
@@ -15,8 +19,10 @@ import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "wtt-highlights.json")
-CHANNEL = "https://www.youtube.com/@WTTGlobal"
-CHANNEL_ID = "UC9ckyA_A3MfXUa0ttxMoIZw"
+CHANNELS = [  # (name shown under the video, channel page, channel id for the RSS feed)
+    ("World Table Tennis", "https://www.youtube.com/@WTTGlobal", "UC9ckyA_A3MfXUa0ttxMoIZw"),
+    ("ITTF", "https://www.youtube.com/@ITTFWorld", "UC2ySPiV4DZp58qQ4KES2o1g"),
+]
 HEAD = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36",
         "Accept-Language": "en-GB,en;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"}
 EVENTS = {"MS": ("M", "men's singles"), "WS": ("W", "women's singles"), "MD": ("M", "men's doubles"),
@@ -29,9 +35,9 @@ def get(url):
         return r.read().decode("utf-8", "ignore")
 
 
-def tab_videos():
+def tab_videos(channel):
     html = ""
-    for u in (CHANNEL + "/videos", CHANNEL + "/videos?hl=en&gl=GB"):
+    for u in (channel + "/videos", channel + "/videos?hl=en&gl=GB"):
         try:
             html = get(u)
         except Exception as e:
@@ -52,9 +58,9 @@ def tab_videos():
     return out
 
 
-def rss_videos():
+def rss_videos(channel_id):
     try:
-        root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"))
+        root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"))
     except Exception as e:
         print("rss fetch failed:", e)
         return []
@@ -80,28 +86,70 @@ def parse(v):
     return {"id": v["id"], "title": title.strip(), "gender": gender, "tag": tag, "date": v.get("date")}
 
 
-def main():
-    tab, rss = tab_videos(), rss_videos()
+def parse_ittf(v):
+    """"Highlights | Day 1 | Session 2 | ITTF Mixed Team World Cup 2026" -> a session round-up clip."""
+    parts = [x.strip() for x in v["title"].split("|")]
+    if len(parts) < 3 or parts[0].lower() != "highlights":
+        return None
+    tag = parts[-1]
+    if not re.search(r"\b20\d\d\b", tag):   # the event's name and year close the title; anything else is not a round-up
+        return None
+    event = re.sub(r"\s*\b20\d\d\b.*$", "", re.sub(r"^ITTF\s+", "", tag)).strip()
+    middle = ", ".join(x[:1].lower() + x[1:] for x in parts[1:-1] if x)
+    return {"id": v["id"], "title": f"{event} {middle} highlights", "gender": "X", "tag": tag, "date": v.get("date")}
+
+
+def read_channel(name, channel, channel_id):
+    """The channel's match highlights, newest first, each with a sort date (its own, or the nearest newer dated clip's)."""
+    parser = parse_ittf if name == "ITTF" else parse
+    tab, rss = tab_videos(channel), rss_videos(channel_id)
     dates = {v["id"]: v["date"] for v in rss}
-    seen, vids = set(), []
+    seen, rows = set(), []
     for v in tab + rss:           # the tab is newest first and longer; the feed adds exact dates and covers a tab that failed
         if v["id"] in seen:
             continue
         seen.add(v["id"])
         v["date"] = v["date"] or dates.get(v["id"])
-        p = parse(v)
+        rows.append(v)
+    # the tab lists newest first, so an undated clip is no newer than the dated clip above it and no older than the one below
+    last = ""
+    for v in rows:
+        last = v["date"] or last
+        v["sort"] = last
+    nxt = ""
+    for v in reversed(rows):
+        nxt = v["date"] or nxt
+        v["sort"] = v["sort"] or nxt
+    vids = []
+    for v in rows:
+        p = parser(v)
         if p:
+            p["channel"], p["sort"] = name, v["sort"]
             vids.append(p)
-    print(f"tab {len(tab)} videos, feed {len(rss)}, {len(vids)} match highlights")
-    if not vids:
-        print("nothing read: leaving the file as it is")
-        return 1 if not os.path.exists(OUT) else 0
-    out = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "channel": "World Table Tennis", "videos": vids[:60]}
+    print(f"{name}: tab {len(tab)} videos, feed {len(rss)}, {len(vids)} highlights")
+    return vids
+
+
+def main():
     old = {}
     try:
         old = json.load(open(OUT))
     except Exception:
         pass
+    vids = []
+    for name, channel, channel_id in CHANNELS:
+        got = read_channel(name, channel, channel_id)
+        if not got:   # unreadable (or nothing posted): keep what the file already had for this channel
+            got = [dict(v, channel=name, sort=v.get("date") or "") for v in old.get("videos", []) if v.get("channel", CHANNELS[0][0]) == name]
+            print(f"{name}: nothing read, keeping {len(got)} saved clips")
+        vids += got
+    if not vids:
+        print("nothing read: leaving the file as it is")
+        return 1 if not os.path.exists(OUT) else 0
+    vids.sort(key=lambda v: v["sort"], reverse=True)   # stable: ties keep WTT ahead of the ITTF
+    for v in vids:
+        del v["sort"]
+    out = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "channel": "World Table Tennis and ITTF", "videos": vids[:60]}
     if old.get("videos") == out["videos"]:
         print("no change")
         return 0
