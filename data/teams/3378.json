@@ -1,8 +1,48 @@
 {
  "event": "3378",
- "updated": "2026-11-30T11:46:00Z",
+ "updated": "2026-11-30T12:46:00Z",
  "format": "games",
  "teams": {
+  "FRA": {
+   "name": "France",
+   "seed": 6,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
+   "group": "Group 1"
+  },
+  "EGY": {
+   "name": "Egypt",
+   "seed": 7,
+   "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
+  },
   "RUS": {
    "name": "Russia",
    "seed": 12,
@@ -33,16 +73,6 @@
    "seed": 20,
    "group": "Group 2"
   },
-  "EGY": {
-   "name": "Egypt",
-   "seed": 7,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
   "CHN": {
    "name": "China",
    "seed": 1,
@@ -51,36 +81,6 @@
   "HKG": {
    "name": "Hong Kong",
    "seed": 8,
-   "group": "Group 1"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
-   "group": "Group 1"
-  },
-  "FRA": {
-   "name": "France",
-   "seed": 6,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
    "group": "Group 1"
   },
   "AUS": {
@@ -3994,6 +3994,118 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100140000--------",
+   "when": "2026-11-30T11:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "FRA",
+    "GBR"
+   ],
+   "score": [
+    8,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100140001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Tin-Tin Ho / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100140002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Félix Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100140003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Jia Nan Yuan",
+       "nat": "FRA"
+      },
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
@@ -4009,6 +4121,16 @@
      "pts": 6,
      "gf": 24,
      "ga": 3
+    },
+    {
+     "nat": "FRA",
+     "name": "France",
+     "p": 3,
+     "w": 3,
+     "l": 0,
+     "pts": 6,
+     "gf": 24,
+     "ga": 5
     },
     {
      "nat": "KOR",
@@ -4029,16 +4151,6 @@
      "pts": 5,
      "gf": 17,
      "ga": 16
-    },
-    {
-     "nat": "FRA",
-     "name": "France",
-     "p": 2,
-     "w": 2,
-     "l": 0,
-     "pts": 4,
-     "gf": 16,
-     "ga": 5
     },
     {
      "nat": "CRO",
@@ -4063,12 +4175,12 @@
     {
      "nat": "GBR",
      "name": "Great Britain",
-     "p": 2,
+     "p": 3,
      "w": 1,
-     "l": 1,
-     "pts": 3,
+     "l": 2,
+     "pts": 4,
      "gf": 9,
-     "ga": 12
+     "ga": 20
     },
     {
      "nat": "BRA",
