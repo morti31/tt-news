@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:18:00Z",
+  "updated": "2026-11-30T17:48:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -942,46 +942,6 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200060000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Egypt v Australia, mixed teams, group 2",
-      "start": "2026-11-29T09:30:00Z",
-      "end": "2026-11-29T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200060000--------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0200080000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Germany v Poland, mixed teams, group 2",
-      "start": "2026-11-29T09:30:00Z",
-      "end": "2026-11-29T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200080000--------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0100090000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Brazil v Great Britain, mixed teams, group 1",
-      "start": "2026-11-29T09:30:00Z",
-      "end": "2026-11-29T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100090000--------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0200070000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Taiwan v United States, mixed teams, group 2",
-      "start": "2026-11-29T09:30:00Z",
-      "end": "2026-11-29T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200070000--------",
-      "detail": "Table 1"
-    },
-    {
       "id": "wtt-3378-ttexteamgp0200100000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Japan v Romania, mixed teams, group 2",
@@ -1020,46 +980,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100100000--------",
       "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttemdoublesrnd2000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Jakub Dyjas / Samuel Kulczycki v Satoshi Aida / Panagiotis Gionis, men's doubles, qualifying round 2",
-      "start": "2026-11-29T16:35:00Z",
-      "end": "2026-11-29T17:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------RND2000300----------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3269-ttemdoublesrnd2000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Samuel Michna / Jan Mrugala v Hwang Jinha / Ma Yeongmin, men's doubles, qualifying round 2",
-      "start": "2026-11-29T16:35:00Z",
-      "end": "2026-11-29T17:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------RND2000200----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttemdoublesrnd2000100",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Mykhailo Lovha / Samuel Arpas v Ondrej Kveton / Jiri Martinko, men's doubles, qualifying round 2",
-      "start": "2026-11-29T16:35:00Z",
-      "end": "2026-11-29T17:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------RND2000100----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttemdoublesrnd2000400",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Choi Jiwook / Jang Hanjae v Lee Seungsoo / Kwon Hyuk, men's doubles, qualifying round 2",
-      "start": "2026-11-29T16:35:00Z",
-      "end": "2026-11-29T17:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------RND2000400----------",
-      "detail": "Table 4"
     },
     {
       "id": "wtt-3269-ttewsinglesqer000300",
@@ -1798,6 +1718,26 @@
       "detail": "Table 1"
     },
     {
+      "id": "wtt-3269-ttewsinglesr32000900",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Giorgia Piccolin v Asuka Sasao, women's singles, last 32",
+      "start": "2026-11-30T16:40:00Z",
+      "end": "2026-11-30T17:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------R32-000900----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3269-ttewsinglesr32001000",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Choi Haeeun v Zauresh Akasheva, women's singles, last 32",
+      "start": "2026-11-30T16:40:00Z",
+      "end": "2026-11-30T17:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------R32-001000----------",
+      "detail": "Table 2"
+    },
+    {
       "id": "wtt-3269-ttewsinglesr32001300",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Xiaoxin Yang v Lee Daeun, women's singles, last 32",
@@ -1818,24 +1758,14 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3269-ttewsinglesr32001000",
+      "id": "wtt-3269-ttewsinglesr32001500",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Choi Haeeun v Zauresh Akasheva, women's singles, last 32",
-      "start": "2026-11-30T16:40:00Z",
-      "end": "2026-11-30T17:15:00Z",
+      "name": "WTT Feeder Gdansk: Debora Vivarelli v Gaia Monfardini, women's singles, last 32",
+      "start": "2026-11-30T17:15:00Z",
+      "end": "2026-11-30T17:50:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-001000----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesr32000900",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Giorgia Piccolin v Asuka Sasao, women's singles, last 32",
-      "start": "2026-11-30T16:40:00Z",
-      "end": "2026-11-30T17:15:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-000900----------",
-      "detail": "Table 4"
+      "code": "TTEWSINGLES-----------R32-001500----------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttewsinglesr32000700",
@@ -1866,16 +1796,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEWSINGLES-----------R32-000500----------",
       "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesr32001500",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Debora Vivarelli v Gaia Monfardini, women's singles, last 32",
-      "start": "2026-11-30T17:15:00Z",
-      "end": "2026-11-30T17:50:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-001500----------",
-      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttemsinglesr32001000",
