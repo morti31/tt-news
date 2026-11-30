@@ -9,6 +9,7 @@ Eleven writes like the Guardian's sport desk: clear, confident, plainly told, wi
 - When a fact is in doubt, say once that it is, then move on. Don't attribute every following sentence.
 - Quotes: "said" for news, in the past tense. Name where translated quotes come from the first time ("she told Sina Sports"). Give foreign-language quotes in English only, marked "(translated from French)" or similar; never print the original words as well. Reported speech needs attribution once per paragraph, no more.
 - Never write "Eleven understands", "Eleven has learned" or similar unless we have our own sourcing.
+- **Unconfirmed announcements.** Never write about what Eleven has or has not seen ("Eleven has not yet seen the club's own post"). When a report rests on a source we could not check against the club, league or federation, say what is known about the announcement itself: "No official announcement has been made as of yet" where the club, league or federation has said nothing, or "The club has not yet confirmed the move" where only third-party reports exist. Say who reported it (once), then move on.
 
 ## News stories
 
