@@ -1,8 +1,48 @@
 {
  "event": "3378",
- "updated": "2026-11-30T03:43:00Z",
+ "updated": "2026-11-30T05:14:00Z",
  "format": "games",
  "teams": {
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
+   "group": "Group 2"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "EGY": {
+   "name": "Egypt",
+   "seed": 7,
+   "group": "Group 2"
+  },
+  "BRA": {
+   "name": "Brazil",
+   "seed": 11,
+   "group": "Group 1"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
+   "group": "Group 1"
+  },
+  "FRA": {
+   "name": "France",
+   "seed": 6,
+   "group": "Group 1"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
   "SWE": {
    "name": "Sweden",
    "seed": 14,
@@ -42,46 +82,6 @@
    "name": "Great Britain",
    "seed": 19,
    "group": "Group 1"
-  },
-  "BRA": {
-   "name": "Brazil",
-   "seed": 11,
-   "group": "Group 1"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
-   "group": "Group 2"
-  },
-  "FRA": {
-   "name": "France",
-   "seed": 6,
-   "group": "Group 1"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "EGY": {
-   "name": "Egypt",
-   "seed": 7,
-   "group": "Group 2"
   },
   "RUS": {
    "name": "Russia",
@@ -2917,6 +2917,238 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200120000--------",
+   "when": "2026-11-30T04:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "JPN",
+    "EGY"
+   ],
+   "score": [
+    8,
+    1
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200120001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Shunsuke Togami",
+       "nat": "JPN"
+      },
+      {
+       "name": "Yousra Helmy / Badr Mostafa",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       11,
+       1
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200120002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Sora Matsushima",
+       "nat": "JPN"
+      },
+      {
+       "name": "Shady Magdy",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200120003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Hina Hayata",
+       "nat": "JPN"
+      },
+      {
+       "name": "Hend Fathy",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100110000--------",
+   "when": "2026-11-30T04:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "BRA",
+    "CRO"
+   ],
+   "score": [
+    1,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100110001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Laura Watanabe / Leonardo Iizuka",
+       "nat": "BRA"
+      },
+      {
+       "name": "Hana Arapovic / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       4,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100110002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Guilherme Teodoro",
+       "nat": "BRA"
+      },
+      {
+       "name": "Tomislav Pucar",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100110003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Beatriz Kanashiro",
+       "nat": "BRA"
+      },
+      {
+       "name": "Lea Rakovac",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       2,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    }
+   ]
   }
  ],
  "groups": [
@@ -2954,6 +3186,16 @@
      "ga": 8
     },
     {
+     "nat": "CRO",
+     "name": "Croatia",
+     "p": 3,
+     "w": 1,
+     "l": 2,
+     "pts": 4,
+     "gf": 16,
+     "ga": 17
+    },
+    {
      "nat": "SWE",
      "name": "Sweden",
      "p": 2,
@@ -2974,6 +3216,16 @@
      "ga": 12
     },
     {
+     "nat": "BRA",
+     "name": "Brazil",
+     "p": 3,
+     "w": 0,
+     "l": 3,
+     "pts": 3,
+     "gf": 6,
+     "ga": 24
+    },
+    {
      "nat": "FRA",
      "name": "France",
      "p": 1,
@@ -2982,26 +3234,6 @@
      "pts": 2,
      "gf": 8,
      "ga": 1
-    },
-    {
-     "nat": "CRO",
-     "name": "Croatia",
-     "p": 2,
-     "w": 0,
-     "l": 2,
-     "pts": 2,
-     "gf": 8,
-     "ga": 16
-    },
-    {
-     "nat": "BRA",
-     "name": "Brazil",
-     "p": 2,
-     "w": 0,
-     "l": 2,
-     "pts": 2,
-     "gf": 5,
-     "ga": 16
     },
     {
      "nat": "SGP",
@@ -3029,6 +3261,16 @@
    "name": "Group 2",
    "rows": [
     {
+     "nat": "JPN",
+     "name": "Japan",
+     "p": 3,
+     "w": 3,
+     "l": 0,
+     "pts": 6,
+     "gf": 24,
+     "ga": 6
+    },
+    {
      "nat": "GER",
      "name": "Germany",
      "p": 3,
@@ -3047,16 +3289,6 @@
      "pts": 4,
      "gf": 16,
      "ga": 2
-    },
-    {
-     "nat": "JPN",
-     "name": "Japan",
-     "p": 2,
-     "w": 2,
-     "l": 0,
-     "pts": 4,
-     "gf": 16,
-     "ga": 5
     },
     {
      "nat": "POL",
@@ -3101,12 +3333,12 @@
     {
      "nat": "EGY",
      "name": "Egypt",
-     "p": 2,
+     "p": 3,
      "w": 0,
-     "l": 2,
-     "pts": 2,
-     "gf": 6,
-     "ga": 16
+     "l": 3,
+     "pts": 3,
+     "gf": 7,
+     "ga": 24
     },
     {
      "nat": "SVK",
