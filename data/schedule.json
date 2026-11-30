@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:19:00Z",
+  "updated": "2026-11-30T19:49:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -982,46 +982,6 @@
       "detail": "Table 1"
     },
     {
-      "id": "wtt-3269-ttemsinglesqer000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Diego Lillo v Tiago Abiodun, men's singles, qualification",
-      "start": "2026-11-29T18:20:00Z",
-      "end": "2026-11-29T18:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------QER-000300----------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesqer000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Fumiya Igarashi v William Bergenblock, men's singles, qualification",
-      "start": "2026-11-29T18:20:00Z",
-      "end": "2026-11-29T18:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------QER-000200----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesqer000100",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Miguel Pantoja v Romain Brard, men's singles, qualification",
-      "start": "2026-11-29T18:20:00Z",
-      "end": "2026-11-29T18:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------QER-000100----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesqer000700",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Steffen Mengel v Lee Seongmin, men's singles, qualification",
-      "start": "2026-11-29T18:20:00Z",
-      "end": "2026-11-29T18:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------QER-000700----------",
-      "detail": "Table 4"
-    },
-    {
       "id": "wtt-3269-ttemsinglesqer000600",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Mihai Bobocica v Niagol Stoyanov, men's singles, qualification",
@@ -1758,26 +1718,6 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3269-ttemsinglesr32001400",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Steffen Mengel v Matteo Mutti, men's singles, last 32",
-      "start": "2026-11-30T18:25:00Z",
-      "end": "2026-11-30T19:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------R32-001400----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesr32001200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Mateusz Sakowicz v Deni Kozul, men's singles, last 32",
-      "start": "2026-11-30T18:25:00Z",
-      "end": "2026-11-30T19:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------R32-001200----------",
-      "detail": "Table 3"
-    },
-    {
       "id": "wtt-3269-ttemsinglesr32000100",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Csaba Andras v Lilian Bardet, men's singles, last 32",
@@ -1796,6 +1736,26 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEMSINGLES-----------R32-000200----------",
       "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3269-ttemsinglesr32001400",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Steffen Mengel v Matteo Mutti, men's singles, last 32",
+      "start": "2026-11-30T18:25:00Z",
+      "end": "2026-11-30T19:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------R32-001400----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3269-ttemsinglesr32001200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Mateusz Sakowicz v Deni Kozul, men's singles, last 32",
+      "start": "2026-11-30T18:25:00Z",
+      "end": "2026-11-30T19:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------R32-001200----------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttexdoublesqfnl000100",
@@ -2014,31 +1974,14 @@
       "detail": "Table 4"
     },
     {
-      "id": "wtt-3269-ttemdoublesqfnl000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Miguel Pantoja / Norbert Tauler v Choi Jiwook / Jang Hanjae, men's doubles, quarterfinal",
-      "start": "2026-12-01T09:35:00Z",
-      "end": "2026-12-01T10:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------QFNL000300----------"
-    },
-    {
       "id": "wtt-3269-ttemdoublesqfnl000100",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Léo de Nodrest / Lilian Bardet v Mykhailo Lovha / Samuel Arpas, men's doubles, quarterfinal",
       "start": "2026-12-01T09:35:00Z",
       "end": "2026-12-01T10:10:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------QFNL000100----------"
-    },
-    {
-      "id": "wtt-3269-ttemdoublesqfnl000400",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Lee Seungsoo / Kwon Hyuk v Rafael De Las Heras / Diego Lillo, men's doubles, quarterfinal",
-      "start": "2026-12-01T09:35:00Z",
-      "end": "2026-12-01T10:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------QFNL000400----------"
+      "code": "TTEMDOUBLES-----------QFNL000100----------",
+      "detail": "Table 1"
     },
     {
       "id": "wtt-3269-ttemdoublesqfnl000200",
@@ -2047,7 +1990,28 @@
       "start": "2026-12-01T09:35:00Z",
       "end": "2026-12-01T10:10:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------QFNL000200----------"
+      "code": "TTEMDOUBLES-----------QFNL000200----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3269-ttemdoublesqfnl000400",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Lee Seungsoo / Kwon Hyuk v Rafael De Las Heras / Diego Lillo, men's doubles, quarterfinal",
+      "start": "2026-12-01T09:35:00Z",
+      "end": "2026-12-01T10:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------QFNL000400----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3269-ttemdoublesqfnl000300",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Miguel Pantoja / Norbert Tauler v Choi Jiwook / Jang Hanjae, men's doubles, quarterfinal",
+      "start": "2026-12-01T09:35:00Z",
+      "end": "2026-12-01T10:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------QFNL000300----------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttewsingles8fnl000400",
@@ -2130,6 +2094,46 @@
       "detail": "Table 4"
     },
     {
+      "id": "wtt-3269-ttemsingles8fnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Lilian Bardet v Tiago Abiodun, men's singles, last 16",
+      "start": "2026-12-01T11:20:00Z",
+      "end": "2026-12-01T11:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000500",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Sathiyan Gnanasekaran v Gustavo Gomez, men's singles, last 16",
+      "start": "2026-12-01T11:20:00Z",
+      "end": "2026-12-01T11:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000500----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000600",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Alexis Kouraichi v Deni Kozul, men's singles, last 16",
+      "start": "2026-12-01T11:20:00Z",
+      "end": "2026-12-01T11:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000600----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000700",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Samuel Kulczycki v Steffen Mengel, men's singles, last 16",
+      "start": "2026-12-01T11:20:00Z",
+      "end": "2026-12-01T11:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000700----------",
+      "detail": "Table 4"
+    },
+    {
       "id": "wtt-3378-ttexteamgp0100210000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: China v Great Britain, mixed teams, group 1",
@@ -2168,6 +2172,46 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0200050000--------",
       "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Kay Stumper v Kwon Hyuk, men's singles, last 16",
+      "start": "2026-12-01T11:55:00Z",
+      "end": "2026-12-01T12:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000200----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000400",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Luka Mladenovic v Choi Jiwook, men's singles, last 16",
+      "start": "2026-12-01T11:55:00Z",
+      "end": "2026-12-01T12:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000400----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000300",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Marcos Freitas v Cedric Meissner, men's singles, last 16",
+      "start": "2026-12-01T11:55:00Z",
+      "end": "2026-12-01T12:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000300----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000800",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Jakub Dyjas v Léo de Nodrest, men's singles, last 16",
+      "start": "2026-12-01T11:55:00Z",
+      "end": "2026-12-01T12:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000800----------",
+      "detail": "Table 1"
     },
     {
       "id": "wtt-3269-ttexdoublessfnl000100",

@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T19:19:00Z",
+ "updated": "2026-11-30T19:49:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -450,7 +450,9 @@
          "nat": "FRA"
         }
        ],
-       "when": "2026-11-30T18:25:00Z"
+       "when": "2026-11-30T18:25:00Z",
+       "score": "1-3 (11:13,11:5,8:11,5:11,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -463,7 +465,9 @@
          "nat": "POR"
         }
        ],
-       "when": "2026-11-30T18:25:00Z"
+       "when": "2026-11-30T18:25:00Z",
+       "score": "2-3 (5:11,11:9,3:11,11:7,9:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -689,9 +693,16 @@
      "matches": [
       {
        "players": [
-        null,
-        null
-       ]
+        {
+         "name": "Lilian Bardet",
+         "nat": "FRA"
+        },
+        {
+         "name": "Tiago Abiodun",
+         "nat": "POR"
+        }
+       ],
+       "when": "2026-12-01T11:20:00Z"
       },
       {
        "players": [
@@ -704,7 +715,8 @@
          "nat": "KOR",
          "seed": 7
         }
-       ]
+       ],
+       "when": "2026-12-01T11:55:00Z"
       },
       {
        "players": [
@@ -717,7 +729,8 @@
          "name": "Cedric Meissner",
          "nat": "GER"
         }
-       ]
+       ],
+       "when": "2026-12-01T11:55:00Z"
       },
       {
        "players": [
@@ -729,7 +742,8 @@
          "name": "Choi Jiwook",
          "nat": "KOR"
         }
-       ]
+       ],
+       "when": "2026-12-01T11:55:00Z"
       },
       {
        "players": [
@@ -742,7 +756,8 @@
          "name": "Gustavo Gomez",
          "nat": "CHI"
         }
-       ]
+       ],
+       "when": "2026-12-01T11:20:00Z"
       },
       {
        "players": [
@@ -755,7 +770,8 @@
          "nat": "SLO",
          "seed": 3
         }
-       ]
+       ],
+       "when": "2026-12-01T11:20:00Z"
       },
       {
        "players": [
@@ -767,7 +783,8 @@
          "name": "Steffen Mengel",
          "nat": "GER"
         }
-       ]
+       ],
+       "when": "2026-12-01T11:20:00Z"
       },
       {
        "players": [
@@ -780,7 +797,8 @@
          "nat": "FRA",
          "seed": 2
         }
-       ]
+       ],
+       "when": "2026-12-01T11:55:00Z"
       }
      ]
     },
