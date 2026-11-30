@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T17:48:00Z",
+ "updated": "2026-11-30T18:19:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -84,7 +84,9 @@
          "nat": "KOR"
         }
        ],
-       "when": "2026-11-30T17:15:00Z"
+       "when": "2026-11-30T17:15:00Z",
+       "score": "3-1 (6:11,11:7,11:7,13:11,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -112,7 +114,9 @@
          "nat": "POL"
         }
        ],
-       "when": "2026-11-30T17:15:00Z"
+       "when": "2026-11-30T17:15:00Z",
+       "score": "2-3 (12:10,11:6,11:13,7:11,4:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -126,7 +130,9 @@
          "seed": 7
         }
        ],
-       "when": "2026-11-30T17:15:00Z"
+       "when": "2026-11-30T17:15:00Z",
+       "score": "3-2 (11:5,11:4,10:12,10:12,11:7)",
+       "winner": 0
       },
       {
        "players": [
@@ -268,7 +274,8 @@
          "name": "Lee Seungeun",
          "nat": "KOR"
         }
-       ]
+       ],
+       "when": "2026-12-01T10:45:00Z"
       },
       {
        "players": [
@@ -280,22 +287,35 @@
          "name": "Alexandra Chiriacova",
          "nat": "MDA"
         }
-       ]
+       ],
+       "when": "2026-12-01T10:45:00Z"
       },
       {
        "players": [
-        null,
+        {
+         "name": "Kim Seongjin",
+         "nat": "KOR",
+         "seed": 4
+        },
         {
          "name": "Paulina Krzysiek",
          "nat": "POL"
         }
-       ]
+       ],
+       "when": "2026-12-01T10:45:00Z"
       },
       {
        "players": [
-        null,
-        null
-       ]
+        {
+         "name": "Aleksandra Michalak",
+         "nat": "POL"
+        },
+        {
+         "name": "Zhu Chengzhu",
+         "nat": "HKG"
+        }
+       ],
+       "when": "2026-12-01T10:10:00Z"
       },
       {
        "players": [
@@ -308,7 +328,8 @@
          "name": "Zauresh Akasheva",
          "nat": "KAZ"
         }
-       ]
+       ],
+       "when": "2026-12-01T10:10:00Z"
       },
       {
        "players": [
@@ -320,7 +341,8 @@
          "name": "Camille Lutz",
          "nat": "FRA"
         }
-       ]
+       ],
+       "when": "2026-12-01T10:10:00Z"
       },
       {
        "players": [
@@ -332,7 +354,8 @@
          "name": "Yuan Ito",
          "nat": "JPN"
         }
-       ]
+       ],
+       "when": "2026-12-01T10:45:00Z"
       },
       {
        "players": [
@@ -344,7 +367,8 @@
          "name": "Rin Mende",
          "nat": "JPN"
         }
-       ]
+       ],
+       "when": "2026-12-01T10:10:00Z"
       }
      ]
     },
@@ -628,7 +652,9 @@
          "nat": "POL"
         }
        ],
-       "when": "2026-11-30T17:50:00Z"
+       "when": "2026-11-30T17:50:00Z",
+       "score": "0-3 (10:12,6:11,6:11,0:0,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -718,7 +744,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Jakub Dyjas",
+         "nat": "POL"
+        },
         {
          "name": "Léo de Nodrest",
          "nat": "FRA",
