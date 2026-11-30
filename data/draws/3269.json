@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T10:46:00Z",
+ "updated": "2026-11-30T11:16:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -37,7 +37,9 @@
          "nat": "KOR"
         }
        ],
-       "when": "2026-11-30T10:45:00Z"
+       "when": "2026-11-30T10:45:00Z",
+       "score": "1-3 (11:13,13:11,4:11,7:11,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -176,7 +178,9 @@
          "seed": 3
         }
        ],
-       "when": "2026-11-30T10:45:00Z"
+       "when": "2026-11-30T10:45:00Z",
+       "score": "3-2 (11:8,8:11,3:11,12:10,11:8)",
+       "winner": 0
       },
       {
        "players": [
@@ -203,7 +207,9 @@
          "nat": "FRA"
         }
        ],
-       "when": "2026-11-30T10:10:00Z"
+       "when": "2026-11-30T10:10:00Z",
+       "score": "3-2 (5:11,11:8,5:11,12:10,11:9)",
+       "winner": 0
       },
       {
        "players": [
@@ -246,7 +252,10 @@
          "nat": "TPE",
          "seed": 1
         },
-        null
+        {
+         "name": "Lee Seungeun",
+         "nat": "KOR"
+        }
        ]
       },
       {
@@ -282,13 +291,19 @@
          "name": "Josephina Neumann",
          "nat": "GER"
         },
-        null
+        {
+         "name": "Camille Lutz",
+         "nat": "FRA"
+        }
        ]
       },
       {
        "players": [
         null,
-        null
+        {
+         "name": "Yuan Ito",
+         "nat": "JPN"
+        }
        ]
       },
       {
@@ -460,7 +475,9 @@
          "nat": "LUX"
         }
        ],
-       "when": "2026-11-30T11:20:00Z"
+       "when": "2026-11-30T11:20:00Z",
+       "score": "1-3 (9:11,7:11,11:9,5:11,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -609,7 +626,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Luka Mladenovic",
+         "nat": "LUX"
+        },
         null
        ]
       },
