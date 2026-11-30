@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T16:18:00Z",
+ "updated": "2026-11-30T16:48:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -1010,7 +1010,9 @@
          "seed": 8
         }
        ],
-       "when": "2026-11-30T16:05:00Z"
+       "when": "2026-11-30T16:05:00Z",
+       "score": "3-0 (11:7,11:5,12:10,0:0,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -1071,7 +1073,9 @@
          "nat": "POL"
         }
        ],
-       "when": "2026-11-30T16:05:00Z"
+       "when": "2026-11-30T16:05:00Z",
+       "score": "3-2 (9:11,11:7,7:11,11:8,11:9)",
+       "winner": 0
       },
       {
        "players": [
@@ -1085,7 +1089,9 @@
          "seed": 3
         }
        ],
-       "when": "2026-11-30T16:05:00Z"
+       "when": "2026-11-30T16:05:00Z",
+       "score": "3-2 (6:11,11:5,13:15,11:6,11:6)",
+       "winner": 0
       },
       {
        "players": [
@@ -1098,7 +1104,9 @@
          "nat": "HUN"
         }
        ],
-       "when": "2026-11-30T16:05:00Z"
+       "when": "2026-11-30T16:05:00Z",
+       "score": "3-0 (11:9,11:6,11:2,0:0,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -1124,7 +1132,11 @@
      "matches": [
       {
        "players": [
-        null,
+        {
+         "name": "Léo de Nodrest / Lilian Bardet",
+         "nat": "FRA",
+         "seed": 1
+        },
         {
          "name": "Mykhailo Lovha / Samuel Arpas",
          "nat": "SVK"
@@ -1149,14 +1161,23 @@
       },
       {
        "players": [
-        null,
-        null
+        {
+         "name": "Miguel Pantoja / Norbert Tauler",
+         "nat": "ESP"
+        },
+        {
+         "name": "Choi Jiwook / Jang Hanjae",
+         "nat": "KOR"
+        }
        ],
        "when": "2026-12-01T09:35:00Z"
       },
       {
        "players": [
-        null,
+        {
+         "name": "Lee Seungsoo / Kwon Hyuk",
+         "nat": "KOR"
+        },
         {
          "name": "Rafael De Las Heras / Diego Lillo",
          "nat": "ESP",
