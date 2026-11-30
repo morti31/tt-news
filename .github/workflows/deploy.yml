@@ -53,3 +53,11 @@ jobs:
       - name: Deploy to Cloudflare
         if: steps.skip.outputs.skip != 'true'
         run: npx --yes wrangler@4 deploy
+      - name: Check www redirects to the main address
+        if: steps.skip.outputs.skip != 'true'
+        continue-on-error: true
+        run: |
+          sleep 20
+          for u in https://www.eleventabletennis.com/guide/legal-serve-rules https://www.eleventabletennis.com/players/tang-yiren; do
+            curl -s -o /dev/null -w "%{http_code} %{redirect_url}  <- $u\n" "$u"
+          done
