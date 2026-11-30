@@ -945,6 +945,12 @@ html.mp-open { overflow: hidden; }
 .mp-in { position: relative; padding: 18px 20px 14px; }
 .mp-x { position: absolute; top: 8px; right: 10px; width: 36px; height: 36px; border: 0; background: none; font-size: 28px; line-height: 1; color: inherit; cursor: pointer; border-radius: 50%; }
 .mp-x:hover { background: var(--rule, #e3e6ea); }
+.mp-back { display: block; margin: 0 40px 10px 0; padding: 4px 0; border: 0; background: none; color: var(--ball, #f37021); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.mp-hint { margin: 14px 0 4px; font-size: 12px; font-weight: 700; color: var(--muted, #626a76); }
+.mp-rubs { margin-top: 0; }
+.mp-rubs .mc-rub { grid-template-columns: minmax(0, 1fr) 26px 110px; padding: 8px 4px; }
+.mp-rubs .mc-p { font-size: 14px; }
+@media (max-width: 600px) { .mp-rubs .mc-rub { grid-template-columns: minmax(0, 1fr) 22px; } }
 .mp-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; margin: 0 40px 12px 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #626a76); }
 .mp-meta span:last-child { font-weight: 600; letter-spacing: .02em; text-transform: none; font-size: 13px; }
 .mp-board { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }

@@ -31,6 +31,7 @@
     dlg.querySelector(".mp-x").addEventListener("click", () => close());
     dlg.addEventListener("click", (e) => {
       if (e.target === dlg) return close();           // the backdrop
+      if (e.target.closest(".mp-back")) return history.back();   // a match opened from a tie: back to the tie
       const t = e.target.closest("[data-game]");
       if (t) { chosen = Number(t.dataset.game); draw(); }
     });
@@ -81,10 +82,30 @@
     return `<ol class="mp-pts">${rows.reverse().join("")}</ol>`;   // newest first
   }
 
+  // A team tie (Mixed Team World Cup, World Team Championships): the countries and the tie score, then every match inside it
+  // as on the event page's match centre. Tap a match to open it point by point; Back returns to the tie.
+  function teamView(m, live) {
+    const won = live ? null : m.score[0] > m.score[1] ? 0 : m.score[1] > m.score[0] ? 1 : null;
+    const row = (i) => { const s = m.sides[i] || {}; return `<tr class="mp-side s${i}${won === i ? " won" : ""}"><th scope="row">${flag(s.nat)}<span class="mp-name">${esc(s.name)}</span></th><td class="sets">${m.score[i]}</td></tr>`; };
+    const rub = (x) => {
+      const w = x.status === "live" ? -1 : x.score[0] > x.score[1] ? 0 : x.score[1] > x.score[0] ? 1 : -1;
+      const games = x.games.map((g) => `<span><i class="${g[0] > g[1] ? "w" : ""}">${g[0]}</i><i class="${g[1] > g[0] ? "w" : ""}">${g[1]}</i></span>`).join("");
+      return `<li class="mc-rub${x.status === "live" ? " is-live" : ""}" data-match="${esc(current.event)}|${esc(x.code)}" tabindex="0" role="button"><span class="mc-label">${esc(x.kind || "")}${x.status === "live" ? " · Live" : ""}</span>` +
+        `<span class="mc-main">${x.sides.map((sd, i) => `<span class="mc-p${w === i ? " won" : ""}"><span class="nm">${esc(sd.name)}</span></span>`).join("")}</span>` +
+        `<span class="mc-sets">${x.score.map((v, i) => `<b class="${w === i ? "won" : ""}">${v}</b>`).join("")}</span><span class="mc-games">${games}</span></li>`;
+    };
+    const rubs = m.rubbers || [];
+    return `<p class="mp-meta">${live ? '<span class="live-dot"></span>Live' : "Final"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
+      <table class="mp-board"><caption class="sr-only">${esc(m.sides.map((s) => s.name).join(" v "))}</caption><tbody>${row(0)}${row(1)}</tbody></table>
+      ${rubs.length ? `<p class="mp-hint">${rubs.length} match${rubs.length === 1 ? "" : "es"}, point by point. Tap a match to open it.</p><ol class="mc-rub-list mp-rubs">${rubs.map(rub).join("")}</ol>` : '<p class="mp-wait">Matches appear here as they are played.</p>'}
+      <p class="mp-foot">${live ? "Updates every few seconds. " : ""}Data from World Table Tennis.${current.hub ? ` <a href="${esc(current.hub)}">Event page</a>` : ""}</p>`;
+  }
+
   function draw() {
     const m = data, body = dlg.querySelector(".mp-body");
     if (!m) return;
     const live = m.status === "live";
+    if (m.team) { body.innerHTML = teamView(m, live); return; }
     const games = m.points || [];
     const g = chosen !== null && games[chosen] ? chosen : games.length - 1;
     const tabs = games.map((_, i) => `<button type="button" data-game="${i}" aria-pressed="${i === g}">G${i + 1}<span>${(m.games[i] || []).join("-")}</span></button>`).join("");
@@ -92,7 +113,7 @@
     const won = pts.filter((x) => x.k === "p").reduce((t, x) => (t[x.w]++, t), [0, 0]);
     const srv = pts.filter((x) => x.k === "p" && x.s === x.w).reduce((t, x) => (t[x.w]++, t), [0, 0]);
     const names = m.sides.map(surname);
-    body.innerHTML = `<p class="mp-meta">${live ? `<span class="live-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Final"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
+    body.innerHTML = `${current.back ? '<button type="button" class="mp-back">‹ Back to the tie</button>' : ""}<p class="mp-meta">${live ? `<span class="live-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Final"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
       ${scoreboard(m)}
       ${games.length ? `<div class="mp-tabs" role="group" aria-label="Game">${tabs}</div>
       <div class="mp-game"><div class="mp-key"><span class="s0"><span class="mp-chip"></span>${esc(names[0])} won ${won[0]} points (${srv[0]} on serve)</span><span class="s1"><span class="mp-chip"></span>${esc(names[1])} won ${won[1]} points (${srv[1]} on serve)</span></div>
@@ -116,9 +137,9 @@
     }
   }
 
-  function open(event, code, hub, push = true) {
+  function open(event, code, hub, push = true, back = false) {
     shell();
-    current = { event, code, hub }; chosen = null; data = null;
+    current = { event, code, hub, back }; chosen = null; data = null;
     dlg.querySelector(".mp-body").innerHTML = '<p class="mp-wait">Loading the match…</p>';
     if (!dlg.open) dlg.showModal();
     document.documentElement.classList.add("mp-open");
@@ -144,7 +165,8 @@
     const [event, code] = a.dataset.match.split("|");
     if (!event || !code) return;
     e.preventDefault();
-    open(event, code, a.dataset.hub || (a.getAttribute("href") || "").split("#")[0] || "");
+    const inTie = !!(dlg && dlg.open && dlg.contains(a));   // a match tapped inside a tie's pop-up
+    open(event, code, a.dataset.hub || (a.getAttribute("href") || "").split("#")[0] || (inTie && current ? current.hub : ""), true, inTie);
   });
   document.addEventListener("keydown", (e) => {
     const a = e.target.closest && e.target.closest("[data-match]");
