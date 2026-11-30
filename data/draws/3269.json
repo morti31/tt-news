@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T09:45:00Z",
+ "updated": "2026-11-30T10:16:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -156,7 +156,9 @@
          "nat": "GER"
         }
        ],
-       "when": "2026-11-30T10:10:00Z"
+       "when": "2026-11-30T10:10:00Z",
+       "score": "0-3 (10:12,9:11,8:11,0:0,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -263,7 +265,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Josephina Neumann",
+         "nat": "GER"
+        },
         null
        ]
       },
@@ -1085,7 +1090,9 @@
          "seed": 7
         }
        ],
-       "when": "2026-11-30T09:35:00Z"
+       "when": "2026-11-30T09:35:00Z",
+       "score": "0-3 (8:11,9:11,5:11,0:0,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -1099,7 +1106,9 @@
          "nat": "KAZ"
         }
        ],
-       "when": "2026-11-30T09:35:00Z"
+       "when": "2026-11-30T09:35:00Z",
+       "score": "3-1 (8:11,11:7,11:9,11:4,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -1128,7 +1137,9 @@
          "nat": "KOR"
         }
        ],
-       "when": "2026-11-30T09:35:00Z"
+       "when": "2026-11-30T09:35:00Z",
+       "score": "2-3 (14:12,6:11,11:7,6:11,3:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -1189,12 +1200,20 @@
          "name": "Stepan Brhel / Pauline Chasselin",
          "nat": "CZE/FRA"
         },
-        null
+        {
+         "name": "Vladislav Ursu / Alexandra Chiriacova",
+         "nat": "MDA",
+         "seed": 7
+        }
        ]
       },
       {
        "players": [
-        null,
+        {
+         "name": "Yiu Kwan To / Zhu Chengzhu",
+         "nat": "HKG",
+         "seed": 3
+        },
         {
          "name": "Sathiyan Gnanasekaran / Sreeja Akula",
          "nat": "IND"
@@ -1203,7 +1222,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Jang Hanjae / Kim Seongjin",
+         "nat": "KOR"
+        },
         {
          "name": "Niagol Stoyanov / Giorgia Piccolin",
          "nat": "ITA",
