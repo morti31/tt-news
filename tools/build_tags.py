@@ -146,7 +146,7 @@ def build(page, site, tg, items, R, hubs):
 <section class="hub-sec"><h2 class="section-title">{n} {"story" if n == 1 else "stories"}</h2><ul class="archive">{lis}</ul></section>
 </main>'''
         title = f'{t["name"]}: table tennis news, results and reports | Eleven'
-        desc = f'Every Eleven story on {t["name"]}: {n} {"report" if n == 1 else "reports"} and previews, newest first.'
+        desc = f'{t["name"]}: the latest table tennis news, results and previews from Eleven, with {n} {"story" if n == 1 else "stories"} so far, newest first.'
         robots = None if n >= 2 else "noindex,follow"
         open(os.path.join(ROOT, "tag", slug + ".html"), "w", encoding="utf-8").write(page(title, desc, f"{site}/tag/{slug}.html", body, robots=robots))
         built.append((slug, n))

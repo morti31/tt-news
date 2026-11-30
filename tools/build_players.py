@@ -800,8 +800,12 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         title = (f'{p["name"]}: world ranking No. {rk["rank"]}, results and profile | Eleven' if rk
                  else f'{p["name"]}: world ranking, results and profile | Eleven')
         who_line = f'{p["name"]} ({p.get("nat")}{f", age {a_}" if a_ else ""})'
-        desc = (f'{who_line} is world No. {rk["rank"]} in table tennis' if rk else f'{who_line}: table tennis world ranking')
-        desc += ', with recent results, season-by-season record, titles, head to heads and news.'
+        # Meta description: who they are in a sentence, then what the page offers (about 150 characters)
+        sing = {"M": "men's", "W": "women's", "F": "women's"}.get(p.get("gender") or "", "")
+        lead = f'{p["name"]} is {f"{'an' if str(a_).startswith(('8', '11', '18')) else 'a'} {a_}-year-old" if a_ else "a"} table tennis player from {country.replace("Chinese Taipei", "Taiwan")}' if country else f'{p["name"]} is a table tennis player'
+        if rk:
+            lead += f', ranked world No. {rk["rank"]}{f" in {sing} singles" if sing else ""}'
+        desc = lead + ". Results, titles, head-to-heads and news on Eleven."
         person = {"@context": "https://schema.org", "@type": "ProfilePage", "url": f"{site}/players/{p['slug']}.html",
                   "mainEntity": {k: v for k, v in {"@type": "Person", "name": p["name"], "birthDate": born or None,
                                                    "nationality": p.get("nat") or None, "jobTitle": "Table tennis player",

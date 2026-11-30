@@ -116,6 +116,27 @@ def event_organiser(ev):
     return None
 
 
+def event_summary(ev):
+    """One-sentence description of an event page, for the meta description and the structured data."""
+    place = ", ".join(x for x in (ev.get("city"), ev.get("country")) if x and x != "To be announced")
+    when = build_events.dates(ev)
+    td = build_events.teams.load(ev.get("wtt_id")) if ev.get("wtt_id") else None
+    n = len((td or {}).get("teams") or {})
+    title = f'{ev["name"]} {ev["year"]}'
+    if n:
+        who = f'{n} national teams of men and women' if "mixed" in (ev.get("series", "") + ev["name"]).lower() else f'{n} national teams'
+        past = (ev.get("end") or ev.get("start") or "9") < dt.date.today().isoformat()
+        return f'{who} {"played" if past else "play"} the {title}{" in " + place if place else ""}, {when}. Results, group tables and schedule.'
+    ev_s = ev.get("events") or "table tennis"
+    return f'{title}{" in " + place if place else ""}, {when}: {ev_s[0].lower() + ev_s[1:] if ev_s[:1].isupper() and not ev_s.startswith(("Men", "Women")) else ev_s}. Results, draw, schedule and news.'
+
+
+def event_performers(ev):
+    """The teams at a team event, as schema.org performers."""
+    td = build_events.teams.load(ev.get("wtt_id")) if ev.get("wtt_id") else None
+    return [{"@type": "SportsTeam", "name": t["name"]} for t in sorted(((td or {}).get("teams") or {}).values(), key=lambda t: t["name"])]
+
+
 def event_ld(ev, poster):
     """SportsEvent structured data for a tournament page."""
     if not ev.get("start"):
@@ -124,7 +145,10 @@ def event_ld(ev, poster):
     ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": f'{ev["name"]} {ev["year"]}', "sport": "Table tennis",
           "startDate": ev["start"], "endDate": ev.get("end") or ev["start"], "eventStatus": "https://schema.org/EventScheduled",
           "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "url": f'{SITE}/events/{ev["id"]}.html',
-          "description": f'{ev.get("series") or ev["name"]}: {ev.get("events") or "table tennis"}.'}
+          "description": event_summary(ev)}
+    perf = event_performers(ev)
+    if perf:
+        ld["performer"] = perf
     if known:
         ld["location"] = {"@type": "Place", "name": ev.get("venue") or ev["city"],
                           "address": {"@type": "PostalAddress", "addressLocality": ev["city"], "addressCountry": ev["country"]}}
@@ -985,7 +1009,7 @@ def main():
         title = "News | Eleven" if n == 1 else f"News, page {n} | Eleven"
         out = "index.html" if n == 1 else f"page-{n}.html"
         open(os.path.join(ROOT, "news", out), "w", encoding="utf-8").write(
-            page(title, "Every table tennis news story published on Eleven.", f"{SITE}{page_url(n)}", archive, extra_head=links, news_cur=True))
+            page(title, "Every table tennis story on Eleven, newest first: tournament reports, previews and reviews, club game results, quick updates and analysis.", f"{SITE}{page_url(n)}", archive, extra_head=links, news_cur=True))
 
     index = {a.get("story_id", a["slug"]): {"slug": a["slug"], "url": f"/news/{a['slug']}.html", "published": a.get("published"),
                                             **({"video": a["videos"][0]["id"]} if a.get("videos") else {})} for a in arts}
@@ -1161,7 +1185,7 @@ def build_hubs(arts):
         items.sort(key=lambda x: x[2], reverse=True)
         body = build_events.hub(ev, items, schedule, today, NEWS)
         place = ev.get("venue") or ev["city"]
-        desc = f'{ev["name"]} {ev["year"]}, {build_events.dates(ev)}, {place}: results, draw, schedule and news.'
+        desc = event_summary(ev)
         poster = build_events.poster(ev)
         open(os.path.join(ROOT, "events", ev["id"] + ".html"), "w", encoding="utf-8").write(
             page(f'{ev["name"]} {ev["year"]}: results, draw and schedule | Eleven', desc, f'{SITE}/events/{ev["id"]}.html', body,
@@ -1169,7 +1193,7 @@ def build_hubs(arts):
         if ev.get("start"):
             open(os.path.join(ROOT, "events", ev["id"] + ".ics"), "w", encoding="utf-8", newline="").write(build_events.calendar(ev, schedule, SITE, stamp))
     open(os.path.join(ROOT, "events", "index.html"), "w", encoding="utf-8").write(
-        page("Tournaments | Eleven", "Table tennis tournaments: draws, results, schedules and news, plus the full calendar.", f"{SITE}/events/", build_events.index_page(EVENTS, today)))
+        page("Tournaments | Eleven", "Every major table tennis tournament: WTT events, World Championships, World Cups and continental championships, with draws, results, schedules and news.", f"{SITE}/events/", build_events.index_page(EVENTS, today)))
     json.dump(build_events.event_index(EVENTS), open(os.path.join(ROOT, "data", "event-index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return [ev["id"] for ev in EVENTS["events"]]
 
