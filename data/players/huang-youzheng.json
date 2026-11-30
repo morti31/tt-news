@@ -5,11 +5,22 @@
  "gender": "M",
  "born": "2005-06-09",
  "hand": "Left",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "TSV Bad Königshofen",
+   "league": "Tischtennis Bundesliga",
+   "from": "2027",
+   "current": true
+  }
+ ],
  "honours": [],
  "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=137238"
+  "https://www.worldtabletennis.com/playerDescription?playerId=137238",
+  "https://m.dongqiudi.com/article/6714537.html"
  ],
  "checked": "2026-11-06",
- "stub": true
+ "stub": true,
+ "notes": [
+  "Signed for TSV Bad Königshofen for the second half of the 2026-27 Tischtennis Bundesliga season, as reported on 30 November 2026, while playing for China at the Mixed Team World Cup in Chengdu."
+ ]
 }
