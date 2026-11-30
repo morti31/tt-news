@@ -1,18 +1,8 @@
 {
  "event": "3378",
- "updated": "2026-11-30T11:16:00Z",
+ "updated": "2026-11-30T11:46:00Z",
  "format": "games",
  "teams": {
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
-   "group": "Group 1"
-  },
   "RUS": {
    "name": "Russia",
    "seed": 12,
@@ -22,6 +12,16 @@
    "name": "Poland",
    "seed": 18,
    "group": "Group 2"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
   },
   "TPE": {
    "name": "Taiwan",
@@ -3449,6 +3449,296 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200110000--------",
+   "when": "2026-11-30T09:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "RUS",
+    "POL"
+   ],
+   "score": [
+    8,
+    4
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200110001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Mariia Tailakova / Nikita Artemenko",
+       "nat": "RUS"
+      },
+      {
+       "name": "Zuzanna Wielgos / Maciej Kubik",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200110002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Vladimir Sidorenko",
+       "nat": "RUS"
+      },
+      {
+       "name": "Mateusz Zalewski",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200110003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Elizabet Abraamian",
+       "nat": "RUS"
+      },
+      {
+       "name": "Natalia Bajor",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200110004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Vladimir Sidorenko / Evgeny Tikhonov",
+       "nat": "RUS"
+      },
+      {
+       "name": "Rafal Formela / Mateusz Zalewski",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100130000--------",
+   "when": "2026-11-30T09:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "KOR",
+    "SWE"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100130001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Shin Yubin / Lim Jonghoon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Christina Kallberg / Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100130002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Jang Woojin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Elias Ranefur",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100130003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Kim Nayeong",
+       "nat": "KOR"
+      },
+      {
+       "name": "Filippa Bergand",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100130004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lim Jonghoon / Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Mattias Karlsson / Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200140000--------",
    "when": "2026-11-30T09:30:00Z",
    "round": "Group 2",
@@ -3721,6 +4011,16 @@
      "ga": 3
     },
     {
+     "nat": "KOR",
+     "name": "South Korea",
+     "p": 3,
+     "w": 3,
+     "l": 0,
+     "pts": 6,
+     "gf": 24,
+     "ga": 9
+    },
+    {
      "nat": "HKG",
      "name": "Hong Kong",
      "p": 3,
@@ -3741,16 +4041,6 @@
      "ga": 5
     },
     {
-     "nat": "KOR",
-     "name": "South Korea",
-     "p": 2,
-     "w": 2,
-     "l": 0,
-     "pts": 4,
-     "gf": 16,
-     "ga": 7
-    },
-    {
      "nat": "CRO",
      "name": "Croatia",
      "p": 3,
@@ -3763,12 +4053,12 @@
     {
      "nat": "SWE",
      "name": "Sweden",
-     "p": 2,
+     "p": 3,
      "w": 1,
-     "l": 1,
-     "pts": 3,
-     "gf": 14,
-     "ga": 10
+     "l": 2,
+     "pts": 4,
+     "gf": 16,
+     "ga": 18
     },
     {
      "nat": "GBR",
@@ -3846,24 +4136,24 @@
      "ga": 7
     },
     {
-     "nat": "POL",
-     "name": "Poland",
+     "nat": "RUS",
+     "name": "Russia",
      "p": 3,
-     "w": 1,
-     "l": 2,
-     "pts": 4,
-     "gf": 14,
-     "ga": 17
+     "w": 2,
+     "l": 1,
+     "pts": 5,
+     "gf": 18,
+     "ga": 15
     },
     {
-     "nat": "AUS",
-     "name": "Australia",
-     "p": 3,
+     "nat": "POL",
+     "name": "Poland",
+     "p": 4,
      "w": 1,
-     "l": 2,
-     "pts": 4,
-     "gf": 17,
-     "ga": 21
+     "l": 3,
+     "pts": 5,
+     "gf": 18,
+     "ga": 25
     },
     {
      "nat": "USA",
@@ -3876,6 +4166,16 @@
      "ga": 23
     },
     {
+     "nat": "AUS",
+     "name": "Australia",
+     "p": 3,
+     "w": 1,
+     "l": 2,
+     "pts": 4,
+     "gf": 17,
+     "ga": 21
+    },
+    {
      "nat": "ROU",
      "name": "Romania",
      "p": 2,
@@ -3884,16 +4184,6 @@
      "pts": 3,
      "gf": 11,
      "ga": 12
-    },
-    {
-     "nat": "RUS",
-     "name": "Russia",
-     "p": 2,
-     "w": 1,
-     "l": 1,
-     "pts": 3,
-     "gf": 10,
-     "ga": 11
     },
     {
      "nat": "EGY",

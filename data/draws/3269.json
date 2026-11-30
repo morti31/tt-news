@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T11:16:00Z",
+ "updated": "2026-11-30T11:46:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -95,7 +95,9 @@
          "nat": "POL"
         }
        ],
-       "when": "2026-11-30T10:45:00Z"
+       "when": "2026-11-30T10:45:00Z",
+       "score": "0-3 (7:11,7:11,8:11,0:0,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -270,7 +272,10 @@
       {
        "players": [
         null,
-        null
+        {
+         "name": "Paulina Krzysiek",
+         "nat": "POL"
+        }
        ]
       },
       {
@@ -559,7 +564,9 @@
          "nat": "POL"
         }
        ],
-       "when": "2026-11-30T11:20:00Z"
+       "when": "2026-11-30T11:20:00Z",
+       "score": "2-3 (4:11,8:11,11:6,13:11,7:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -647,7 +654,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Samuel Kulczycki",
+         "nat": "POL"
+        },
         null
        ]
       },

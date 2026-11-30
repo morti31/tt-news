@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:16:00Z",
+  "updated": "2026-11-30T11:46:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1022,56 +1022,6 @@
       "detail": "Table 1"
     },
     {
-      "id": "wtt-3269-ttewsinglesgp15000500",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Tania Plaian v Jade Huynh, women's singles, group 15",
-      "start": "2026-11-29T10:20:00Z",
-      "end": "2026-11-29T10:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP15000500----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp15000600",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Elinor Davidov v Yuan Ito, women's singles, group 15",
-      "start": "2026-11-29T10:20:00Z",
-      "end": "2026-11-29T10:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP15000600----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp07000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Ioana Singeorzan v Silvia Coll, women's singles, group 7",
-      "start": "2026-11-29T10:20:00Z",
-      "end": "2026-11-29T10:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP07000300----------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp09000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Clea De Stoppeleire v Miriam Carnovale, women's singles, group 9",
-      "start": "2026-11-29T10:20:00Z",
-      "end": "2026-11-29T10:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP09000300----------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesgp11000500",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Choi Haeeun v Mille Stoffregen, women's singles, group 11",
-      "start": "2026-11-29T10:20:00Z",
-      "end": "2026-11-29T10:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------GP11000500----------",
-      "detail": "Table 5"
-    },
-    {
       "id": "wtt-3269-ttemsinglesgp01000500",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Joao Monteiro v Samuel Arpas, men's singles, group 1",
@@ -1808,16 +1758,6 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
-      "id": "wtt-3378-ttexteamgp0100130000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: South Korea v Sweden, mixed teams, group 1",
-      "start": "2026-11-30T09:30:00Z",
-      "end": "2026-11-30T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100130000--------",
-      "detail": "Table 3"
-    },
-    {
       "id": "wtt-3378-ttexteamgp0200110000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Russia v Poland, mixed teams, group 2",
@@ -1826,6 +1766,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0200110000--------",
       "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3378-ttexteamgp0100130000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: South Korea v Sweden, mixed teams, group 1",
+      "start": "2026-11-30T09:30:00Z",
+      "end": "2026-11-30T11:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0100130000--------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3378-ttexteamgp0200140000",
@@ -1928,6 +1878,16 @@
       "detail": "Table 3"
     },
     {
+      "id": "wtt-3269-ttewsinglesr32000600",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Pauline Chasselin v Paulina Krzysiek, women's singles, last 32",
+      "start": "2026-11-30T10:45:00Z",
+      "end": "2026-11-30T11:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------R32-000600----------",
+      "detail": "Table 2"
+    },
+    {
       "id": "wtt-3269-ttewsinglesr32001200",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Camille Lutz v Sreeja Akula, women's singles, last 32",
@@ -1958,14 +1918,14 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3269-ttewsinglesr32000600",
+      "id": "wtt-3269-ttemsinglesr32001300",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Pauline Chasselin v Paulina Krzysiek, women's singles, last 32",
-      "start": "2026-11-30T10:45:00Z",
-      "end": "2026-11-30T11:20:00Z",
+      "name": "WTT Feeder Gdansk: John Oyebode v Samuel Kulczycki, men's singles, last 32",
+      "start": "2026-11-30T11:20:00Z",
+      "end": "2026-11-30T11:55:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-000600----------",
-      "detail": "Table 2"
+      "code": "TTEMSINGLES-----------R32-001300----------",
+      "detail": "Table 1"
     },
     {
       "id": "wtt-3269-ttemsinglesr32000700",
@@ -1996,16 +1956,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEMSINGLES-----------R32-000600----------",
       "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesr32001300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: John Oyebode v Samuel Kulczycki, men's singles, last 32",
-      "start": "2026-11-30T11:20:00Z",
-      "end": "2026-11-30T11:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------R32-001300----------",
-      "detail": "Table 1"
     },
     {
       "id": "wtt-3378-ttexteamgp0200180000",
