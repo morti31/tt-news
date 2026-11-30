@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T12:46:00Z",
+ "updated": "2026-11-30T13:17:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -795,7 +795,9 @@
          "nat": "NOR/DEN"
         }
        ],
-       "when": "2026-11-30T12:30:00Z"
+       "when": "2026-11-30T12:30:00Z",
+       "score": "3-1 (12:10,8:11,11:9,11:9,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -825,7 +827,9 @@
          "nat": "POL"
         }
        ],
-       "when": "2026-11-30T12:30:00Z"
+       "when": "2026-11-30T12:30:00Z",
+       "score": "2-3 (11:9,9:11,6:11,11:7,4:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -897,7 +901,10 @@
          "name": "Ryu Hanna / Choi Nahyun",
          "nat": "KOR"
         },
-        null
+        {
+         "name": "Shuohan Men / Vivien Scholz",
+         "nat": "NED/LUX"
+        }
        ],
        "when": "2026-12-01T09:00:00Z"
       },
@@ -908,7 +915,10 @@
          "nat": "KOR",
          "seed": 3
         },
-        null
+        {
+         "name": "Aleksandra Michalak / Ilona Sztwiertnia",
+         "nat": "POL"
+        }
        ],
        "when": "2026-12-01T09:00:00Z"
       },
