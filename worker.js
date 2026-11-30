@@ -487,9 +487,18 @@ function chopMove(url) {
   return "https://" + CHOP + p.replace(/^\/rankings(\.html)?$/, "/defenders.html").replace(/^\/players\//, "/defender/") + url.search;
 }
 
+// The paths the worker handled before it ran for every request (the old run_worker_first list in wrangler.jsonc)
+const WORKER_PATHS = /^\/(api\/|tag\/|defensive(\/|$)|defenders|defender\/|calendar|reading|legends|glossary|videos|chop|search(\.html)?$|$)/;
+
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
+    // The worker now runs for every request (run_worker_first: true) so that every www address redirects. Paths that
+    // used to bypass the worker go straight to the files as before, on every host, once www has been redirected.
+    if (!WORKER_PATHS.test(url.pathname)) {
+      if (url.hostname === "www.eleventabletennis.com" || url.hostname.endsWith(".workers.dev")) return Response.redirect("https://eleventabletennis.com" + url.pathname + url.search, 301);
+      return env.ASSETS.fetch(req);
+    }
     if (url.hostname === CHOP) return chop(req, env, url);
     if (url.pathname === "/defensive" || url.pathname.startsWith("/defensive/")) return Response.redirect(chopMove(url), 301);
     if (url.pathname.startsWith("/api/")) await loadNames(env, url.origin);
