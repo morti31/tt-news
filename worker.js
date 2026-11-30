@@ -227,8 +227,27 @@ async function matchDetail(eventId, code, ctx, env, origin) {
   code = fullCode(code);
   const url = `${WTT}/GetMatchCardDetails/${eventId}/${encodeURIComponent(code)}?no_cache=true&require_full_msg=true&require_play_by_play_full=true`;
   const [card, ranks] = await Promise.all([cached(url, ctx, 5), rankMap(env, origin, ctx)]);
-  const m = match(card, ranks, await oneTable(eventId, env, origin));
+  const td = await teamData(env, origin, eventId);
+  let m = match(card, ranks, await oneTable(eventId, env, origin), td);
   if (!m) throw new Error("No such match");
+  // A whole team tie: WTT's card for the tie has no scores, no matches inside it and the federations' names, so take the
+  // tie from the live and results lists (which carry the matches), else from Eleven's teams file
+  const key = (c) => String(c || "").replace(/-+$/, "").toUpperCase();
+  const tieRow = td && (td.ties || []).find((t) => key(t.code) === key(code));
+  if (tieRow || (m.team && !(m.rubbers || []).length)) {
+    let got = null;
+    try {
+      const l = await live(eventId, ctx, env, origin, true);
+      got = l.live.concat(l.results).find((x) => key(x.code) === key(code) && x.team);
+    } catch (e) {}
+    if (!got && tieRow) {
+      const nm = (n) => ((td.teams || {})[n] || {}).name || n;
+      got = { ...m, team: true, status: tieRow.winner === null || tieRow.winner === undefined ? m.status : "final",
+              sides: tieRow.sides.map((n) => ({ name: nm(n), nat: n })), score: tieRow.score, games: [],
+              rubbers: (tieRow.rubbers || []).map((r) => ({ code: fullCode(r.code), kind: r.kind, sides: r.sides, games: r.games, score: r.score, status: "final" })) };
+    }
+    if (got) return { ...m, ...got, best: 0, points: [] };
+  }
   const comps = card.competitiors || [];
   const side = (x) => (x === "H" || x === (comps[0] || {}).competitiorId ? 0 : x === "A" || x === (comps[1] || {}).competitiorId ? 1 : null);
   const best = Number((card.matchConfig || {}).bestOfXGames) || 5, need = Math.ceil(best / 2);
