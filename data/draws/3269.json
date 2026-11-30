@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T18:49:00Z",
+ "updated": "2026-11-30T19:19:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -585,7 +585,9 @@
          "nat": "JPN"
         }
        ],
-       "when": "2026-11-30T17:50:00Z"
+       "when": "2026-11-30T17:50:00Z",
+       "score": "3-2 (8:11,8:11,11:9,11:8,12:10)",
+       "winner": 0
       },
       {
        "players": [
@@ -645,7 +647,9 @@
          "nat": "ITA"
         }
        ],
-       "when": "2026-11-30T18:25:00Z"
+       "when": "2026-11-30T18:25:00Z",
+       "score": "3-0 (11:7,12:10,11:7,0:0,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -734,7 +738,10 @@
          "nat": "IND",
          "seed": 5
         },
-        null
+        {
+         "name": "Gustavo Gomez",
+         "nat": "CHI"
+        }
        ]
       },
       {
@@ -756,7 +763,10 @@
          "name": "Samuel Kulczycki",
          "nat": "POL"
         },
-        null
+        {
+         "name": "Steffen Mengel",
+         "nat": "GER"
+        }
        ]
       },
       {

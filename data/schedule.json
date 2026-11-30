@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:49:00Z",
+  "updated": "2026-11-30T19:19:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1718,6 +1718,16 @@
       "detail": "Table 3"
     },
     {
+      "id": "wtt-3269-ttemsinglesr32001000",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Gustavo Gomez v Yuhi Sakai, men's singles, last 32",
+      "start": "2026-11-30T17:50:00Z",
+      "end": "2026-11-30T18:25:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------R32-001000----------",
+      "detail": "Table 1"
+    },
+    {
       "id": "wtt-3269-ttemsinglesr32000900",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Sathiyan Gnanasekaran v Satoshi Aida, men's singles, last 32",
@@ -1748,14 +1758,14 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3269-ttemsinglesr32001000",
+      "id": "wtt-3269-ttemsinglesr32001400",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Gustavo Gomez v Yuhi Sakai, men's singles, last 32",
-      "start": "2026-11-30T17:50:00Z",
-      "end": "2026-11-30T18:25:00Z",
+      "name": "WTT Feeder Gdansk: Steffen Mengel v Matteo Mutti, men's singles, last 32",
+      "start": "2026-11-30T18:25:00Z",
+      "end": "2026-11-30T19:00:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------R32-001000----------",
-      "detail": "Table 1"
+      "code": "TTEMSINGLES-----------R32-001400----------",
+      "detail": "Table 2"
     },
     {
       "id": "wtt-3269-ttemsinglesr32001200",
@@ -1786,16 +1796,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEMSINGLES-----------R32-000200----------",
       "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesr32001400",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Steffen Mengel v Matteo Mutti, men's singles, last 32",
-      "start": "2026-11-30T18:25:00Z",
-      "end": "2026-11-30T19:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------R32-001400----------",
-      "detail": "Table 2"
     },
     {
       "id": "wtt-3269-ttexdoublesqfnl000100",
