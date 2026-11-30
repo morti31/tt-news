@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T20:19:00Z",
+ "updated": "2026-11-30T20:50:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -1488,7 +1488,9 @@
          "nat": "IND"
         }
        ],
-       "when": "2026-11-30T19:35:00Z"
+       "when": "2026-11-30T19:35:00Z",
+       "score": "1-3 (12:10,10:12,6:11,5:11,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -1534,7 +1536,10 @@
          "nat": "MDA",
          "seed": 7
         },
-        null
+        {
+         "name": "Sathiyan Gnanasekaran / Sreeja Akula",
+         "nat": "IND"
+        }
        ],
        "when": "2026-12-01T12:30:00Z"
       },
