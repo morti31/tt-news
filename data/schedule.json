@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:45:00Z",
+  "updated": "2026-11-30T08:15:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -2738,6 +2738,42 @@
       "code": "TTEXTEAM--------------GP0200230000--------"
     },
     {
+      "id": "wtt-3269-ttewdoublesqfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Women's Doubles, Quarterfinal, Match 1",
+      "start": "2026-12-01T09:00:00Z",
+      "end": "2026-12-01T09:35:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWDOUBLES-----------QFNL000100----------"
+    },
+    {
+      "id": "wtt-3269-ttewdoublesqfnl000200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Women's Doubles, Quarterfinal, Match 2",
+      "start": "2026-12-01T09:00:00Z",
+      "end": "2026-12-01T09:35:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWDOUBLES-----------QFNL000200----------"
+    },
+    {
+      "id": "wtt-3269-ttewdoublesqfnl000300",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Women's Doubles, Quarterfinal, Match 3",
+      "start": "2026-12-01T09:00:00Z",
+      "end": "2026-12-01T09:35:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWDOUBLES-----------QFNL000300----------"
+    },
+    {
+      "id": "wtt-3269-ttewdoublesqfnl000400",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Women's Doubles, Quarterfinal, Match 4",
+      "start": "2026-12-01T09:00:00Z",
+      "end": "2026-12-01T09:35:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWDOUBLES-----------QFNL000400----------"
+    },
+    {
       "id": "mixed-team-world-cup-2026-s6",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Group stage, session 6",
@@ -2782,6 +2818,42 @@
       "code": "TTEXTEAM--------------GP0200220000--------"
     },
     {
+      "id": "wtt-3269-ttemdoublesqfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Men's Doubles, Quarterfinal, Match 1",
+      "start": "2026-12-01T09:35:00Z",
+      "end": "2026-12-01T10:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------QFNL000100----------"
+    },
+    {
+      "id": "wtt-3269-ttemdoublesqfnl000200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Men's Doubles, Quarterfinal, Match 2",
+      "start": "2026-12-01T09:35:00Z",
+      "end": "2026-12-01T10:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------QFNL000200----------"
+    },
+    {
+      "id": "wtt-3269-ttemdoublesqfnl000300",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Men's Doubles, Quarterfinal, Match 3",
+      "start": "2026-12-01T09:35:00Z",
+      "end": "2026-12-01T10:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------QFNL000300----------"
+    },
+    {
+      "id": "wtt-3269-ttemdoublesqfnl000400",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Men's Doubles, Quarterfinal, Match 4",
+      "start": "2026-12-01T09:35:00Z",
+      "end": "2026-12-01T10:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------QFNL000400----------"
+    },
+    {
       "id": "wtt-3378-ttexteamgp0100210000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: China v Great Britain, mixed teams, group 1",
@@ -2816,6 +2888,60 @@
       "end": "2026-12-01T13:30:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0200050000--------"
+    },
+    {
+      "id": "wtt-3269-ttexdoublessfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Mixed Doubles, Semifinal, Match 1",
+      "start": "2026-12-01T12:30:00Z",
+      "end": "2026-12-01T13:05:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEXDOUBLES-----------SFNL000100----------"
+    },
+    {
+      "id": "wtt-3269-ttexdoublessfnl000200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Mixed Doubles, Semifinal, Match 2",
+      "start": "2026-12-01T12:30:00Z",
+      "end": "2026-12-01T13:05:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEXDOUBLES-----------SFNL000200----------"
+    },
+    {
+      "id": "wtt-3269-ttewdoublessfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Women's Doubles, Semifinal, Match 1",
+      "start": "2026-12-01T15:30:00Z",
+      "end": "2026-12-01T16:05:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWDOUBLES-----------SFNL000100----------"
+    },
+    {
+      "id": "wtt-3269-ttewdoublessfnl000200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Women's Doubles, Semifinal, Match 2",
+      "start": "2026-12-01T15:30:00Z",
+      "end": "2026-12-01T16:05:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWDOUBLES-----------SFNL000200----------"
+    },
+    {
+      "id": "wtt-3269-ttemdoublessfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Men's Doubles, Semifinal, Match 1",
+      "start": "2026-12-01T16:05:00Z",
+      "end": "2026-12-01T16:40:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------SFNL000100----------"
+    },
+    {
+      "id": "wtt-3269-ttemdoublessfnl000200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Men's Doubles, Semifinal, Match 2",
+      "start": "2026-12-01T16:05:00Z",
+      "end": "2026-12-01T16:40:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------SFNL000200----------"
     },
     {
       "id": "mixed-team-world-cup-2026-s7",
@@ -2942,6 +3068,16 @@
       "code": "TTEXTEAM--------------GP0100300000--------"
     },
     {
+      "id": "wtt-3269-ttexdoublesfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Mixed Doubles, Final, Match 1",
+      "start": "2026-12-02T11:20:00Z",
+      "end": "2026-12-02T11:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEXDOUBLES-----------FNL-000100----------",
+      "detail": "Table 1"
+    },
+    {
       "id": "wtt-3378-ttexteamgp0200320000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Taiwan v Australia, mixed teams, group 2",
@@ -2976,6 +3112,46 @@
       "end": "2026-12-02T13:30:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0200350000--------"
+    },
+    {
+      "id": "wtt-3269-ttewdoublesfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Women's Doubles, Final, Match 1",
+      "start": "2026-12-02T15:30:00Z",
+      "end": "2026-12-02T16:05:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWDOUBLES-----------FNL-000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3269-ttemdoublesfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Men's Doubles, Final, Match 1",
+      "start": "2026-12-02T16:05:00Z",
+      "end": "2026-12-02T16:40:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------FNL-000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3269-ttewsinglesfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Women's Singles, Final, Match 1",
+      "start": "2026-12-02T16:40:00Z",
+      "end": "2026-12-02T17:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------FNL-000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3269-ttemsinglesfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Men's Singles, Final, Match 1",
+      "start": "2026-12-02T17:15:00Z",
+      "end": "2026-12-02T17:50:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------FNL-000100----------",
+      "detail": "Table 1"
     },
     {
       "id": "mixed-team-world-cup-2026-s9",
