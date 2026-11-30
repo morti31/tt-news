@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T11:46:00Z",
+ "updated": "2026-11-30T12:16:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -426,7 +426,9 @@
          "nat": "GER"
         }
        ],
-       "when": "2026-11-30T11:55:00Z"
+       "when": "2026-11-30T11:55:00Z",
+       "score": "2-3 (9:11,11:6,9:11,12:10,8:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -440,7 +442,9 @@
          "seed": 7
         }
        ],
-       "when": "2026-11-30T11:20:00Z"
+       "when": "2026-11-30T11:20:00Z",
+       "score": "1-3 (10:12,8:11,11:8,5:11,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -454,7 +458,9 @@
          "nat": "JPN"
         }
        ],
-       "when": "2026-11-30T11:55:00Z"
+       "when": "2026-11-30T11:55:00Z",
+       "score": "3-0 (11:9,11:7,11:9,0:0,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -467,7 +473,9 @@
          "nat": "POL"
         }
        ],
-       "when": "2026-11-30T11:20:00Z"
+       "when": "2026-11-30T11:20:00Z",
+       "score": "3-0 (11:8,11:4,11:7,0:0,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -621,14 +629,28 @@
       },
       {
        "players": [
-        null,
-        null
+        {
+         "name": "Kay Stumper",
+         "nat": "GER"
+        },
+        {
+         "name": "Kwon Hyuk",
+         "nat": "KOR",
+         "seed": 7
+        }
        ]
       },
       {
        "players": [
-        null,
-        null
+        {
+         "name": "Marcos Freitas",
+         "nat": "POR",
+         "seed": 4
+        },
+        {
+         "name": "Cedric Meissner",
+         "nat": "GER"
+        }
        ]
       },
       {
@@ -830,7 +852,9 @@
          "nat": "JPN"
         }
        ],
-       "when": "2026-11-30T12:30:00Z"
+       "when": "2026-11-30T12:30:00Z",
+       "score": "0-3 (8:11,6:11,5:11,0:0,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -875,7 +899,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Rin Mende / Yuan Ito",
+         "nat": "JPN"
+        },
         null
        ],
        "when": "2026-12-01T09:00:00Z"
@@ -994,8 +1021,8 @@
       {
        "players": [
         {
-         "name": "Satoshi Aida / Panagiotis Gionis",
-         "nat": "JPN/GRE"
+         "name": "Choi Jiwook / Jang Hanjae",
+         "nat": "KOR"
         },
         {
          "name": "Daniel Berzosa / Juan Perez",
