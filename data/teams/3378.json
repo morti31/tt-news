@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-11-30T05:14:00Z",
+ "updated": "2026-11-30T06:14:00Z",
  "format": "games",
  "teams": {
   "ROU": {
@@ -12,6 +12,16 @@
    "name": "United States",
    "seed": 15,
    "group": "Group 2"
+  },
+  "FRA": {
+   "name": "France",
+   "seed": 6,
+   "group": "Group 1"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
   },
   "JPN": {
    "name": "Japan",
@@ -31,16 +41,6 @@
   "CRO": {
    "name": "Croatia",
    "seed": 17,
-   "group": "Group 1"
-  },
-  "FRA": {
-   "name": "France",
-   "seed": 6,
-   "group": "Group 1"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
    "group": "Group 1"
   },
   "SWE": {
@@ -2919,6 +2919,304 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200150000--------",
+   "when": "2026-11-30T04:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "ROU",
+    "USA"
+   ],
+   "score": [
+    8,
+    4
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200150001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Eduard Ionescu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Sally Moyland / Jishan Liang",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200150002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      },
+      {
+       "name": "Kanak Jha",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200150003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Andreea Dragoman",
+       "nat": "ROU"
+      },
+      {
+       "name": "Amy Wang",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200150004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Jishan Liang / Nandan Naresh",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100050000--------",
+   "when": "2026-11-30T04:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "FRA",
+    "IND"
+   ],
+   "score": [
+    8,
+    4
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100050001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Syndrela Das / Payas Jain",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100050002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Félix Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Manush Shah",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100050003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Prithika Pavade",
+       "nat": "FRA"
+      },
+      {
+       "name": "Diya Chitale",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100050004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Simon Gauzy / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Manush Shah / Manav Thakkar",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200120000--------",
    "when": "2026-11-30T04:00:00Z",
    "round": "Group 2",
@@ -3166,6 +3464,16 @@
      "ga": 2
     },
     {
+     "nat": "FRA",
+     "name": "France",
+     "p": 2,
+     "w": 2,
+     "l": 0,
+     "pts": 4,
+     "gf": 16,
+     "ga": 5
+    },
+    {
      "nat": "KOR",
      "name": "South Korea",
      "p": 2,
@@ -3226,14 +3534,14 @@
      "ga": 24
     },
     {
-     "nat": "FRA",
-     "name": "France",
-     "p": 1,
-     "w": 1,
-     "l": 0,
+     "nat": "IND",
+     "name": "India",
+     "p": 2,
+     "w": 0,
+     "l": 2,
      "pts": 2,
-     "gf": 8,
-     "ga": 1
+     "gf": 5,
+     "ga": 16
     },
     {
      "nat": "SGP",
@@ -3244,16 +3552,6 @@
      "pts": 2,
      "gf": 3,
      "ga": 16
-    },
-    {
-     "nat": "IND",
-     "name": "India",
-     "p": 1,
-     "w": 0,
-     "l": 1,
-     "pts": 1,
-     "gf": 1,
-     "ga": 8
     }
    ]
   },
@@ -3311,6 +3609,26 @@
      "ga": 21
     },
     {
+     "nat": "USA",
+     "name": "United States",
+     "p": 3,
+     "w": 1,
+     "l": 2,
+     "pts": 4,
+     "gf": 13,
+     "ga": 23
+    },
+    {
+     "nat": "ROU",
+     "name": "Romania",
+     "p": 2,
+     "w": 1,
+     "l": 1,
+     "pts": 3,
+     "gf": 11,
+     "ga": 12
+    },
+    {
      "nat": "RUS",
      "name": "Russia",
      "p": 2,
@@ -3319,16 +3637,6 @@
      "pts": 3,
      "gf": 10,
      "ga": 11
-    },
-    {
-     "nat": "USA",
-     "name": "United States",
-     "p": 2,
-     "w": 1,
-     "l": 1,
-     "pts": 3,
-     "gf": 9,
-     "ga": 15
     },
     {
      "nat": "EGY",
@@ -3349,16 +3657,6 @@
      "pts": 2,
      "gf": 3,
      "ga": 16
-    },
-    {
-     "nat": "ROU",
-     "name": "Romania",
-     "p": 1,
-     "w": 0,
-     "l": 1,
-     "pts": 1,
-     "gf": 3,
-     "ga": 8
     }
    ]
   }
