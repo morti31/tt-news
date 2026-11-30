@@ -4,11 +4,36 @@
  "nat": "GER",
  "gender": "M",
  "born": "2005-10-25",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Hamm"
+  },
+  {
+   "club": "Cologne"
+  },
+  {
+   "club": "TSV Bad Königshofen",
+   "league": "Tischtennis Bundesliga",
+   "from": "2025",
+   "current": true
+  },
+  {
+   "club": "Borussia Düsseldorf",
+   "league": "Tischtennis Bundesliga",
+   "from": "2027"
+  }
+ ],
  "honours": [],
  "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=145799"
+  "https://www.worldtabletennis.com/playerDescription?playerId=145799",
+  "https://rp-online.de/nrw/staedte/duesseldorf/sport/andre-bertelsmeier-wechselt-vom-tsv-bad-koenigshofen-zu-borussia-duesseldorf_aid-159237583",
+  "https://www.sport1.de/news/tischtennis/2026/11/tischtennis-duesseldorf-startet-umbruch-mit-bertelsmeier"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-11-30",
+ "stub": true,
+ "birthplace": "Hamm, Germany",
+ "hand": "Right",
+ "notes": [
+  "Signed in November 2026 to join Borussia Düsseldorf from Bad Königshofen for the 2027-28 season, on a contract to June 2029."
+ ]
 }

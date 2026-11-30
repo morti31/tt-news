@@ -1,7 +1,341 @@
 {
-  "updated": "2026-11-30T08:15:00Z",
+  "updated": "2026-11-30T14:00:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "mixed-team-world-cup-2026-day2-review",
+      "category": "International",
+      "date": "2026-11-30",
+      "published": "2026-11-30T13:55:00Z",
+      "headline": "Mixed Team World Cup day two: Japan beat Germany 8-4 as France whitewash Britain and Sun wins a game 11-0",
+      "summary": "The Harimotos won both singles as Japan beat Germany 8-4 to stay unbeaten, France beat Great Britain without losing a game, and China beat Hong Kong 8-1 on day two in Chengdu.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        },
+        {
+          "name": "Sohu (Chinese): 混团世界杯：国乒连赢3场！孙颖莎狂轰11-0",
+          "url": "https://m.sohu.com/a/1108452576_801690"
+        },
+        {
+          "name": "Dongqiudi (Chinese): 第二局11-0！孙颖莎3-0完胜中国香港小将苏籽童",
+          "url": "http://m.dongqiudi.com/article/6715777.html"
+        },
+        {
+          "name": "Pin Media (Chinese): 台灣對波蘭 8:1 郭冠宏直落三、葉伊恬三局延長賽2:1勝出",
+          "url": "https://mknews.com.tw/2026/11/1026448/"
+        }
+      ],
+      "kind": "Review",
+      "day": 2,
+      "event": "mixed-team-world-cup-2026",
+      "matches": [
+        {
+          "label": "Mixed teams, Group 2",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Japan",
+              "nat": "JPN"
+            },
+            {
+              "name": "Germany",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Satsuki Odo / Shunsuke Togami"
+                },
+                {
+                  "name": "Nina Mittelham / Benedikt Duda"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  11,
+                  3
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Miwa Harimoto"
+                },
+                {
+                  "name": "Han Ying"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Tomokazu Harimoto"
+                },
+                {
+                  "name": "Dang Qiu"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  1
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Hina Hayata / Miwa Harimoto"
+                },
+                {
+                  "name": "Annett Kaufmann / Nina Mittelham"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's singles, China v Hong Kong",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Sun Yingsha",
+              "nat": "CHN"
+            },
+            {
+              "name": "Su Tsz Tung",
+              "nat": "HKG"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "games": [
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              4
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, France v Great Britain",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Félix Lebrun",
+              "nat": "FRA"
+            },
+            {
+              "name": "Tom Jarvis",
+              "nat": "GBR"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "games": [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              3
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, Japan v Germany",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Miwa Harimoto",
+              "nat": "JPN"
+            },
+            {
+              "name": "Han Ying",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "games": [
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              4
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, Russia v Poland",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Mateusz Zalewski",
+              "nat": "POL"
+            },
+            {
+              "name": "Vladimir Sidorenko",
+              "nat": "RUS"
+            }
+          ],
+          "score": [
+            2,
+            1
+          ],
+          "games": [
+            [
+              11,
+              9
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              11,
+              8
+            ]
+          ]
+        }
+      ],
+      "top": true,
+      "tags": [
+        "Miwa Harimoto",
+        "Tomokazu Harimoto",
+        "Félix Lebrun",
+        "Sun Yingsha"
+      ]
+    },
+    {
+      "id": "ttbl-andre-bertelsmeier-signs-borussia-dusseldorf-2027-28",
+      "kind": "Update",
+      "category": "Clubs",
+      "league": "bundesliga",
+      "lang": "German",
+      "date": "2026-11-30",
+      "published": "2026-11-30T10:20:00Z",
+      "headline": "Andre Bertelsmeier signs for Borussia Düsseldorf from Bad Königshofen for the 2027-28 Bundesliga season",
+      "summary": "The 21-year-old Germany international, ranked 49th in the world, is the first player signed for next season by the Bundesliga leaders, who are rebuilding under their new coach, Kilian Ort.",
+      "tags": [
+        "Andre Bertelsmeier",
+        "Borussia Düsseldorf",
+        "TSV Bad Königshofen"
+      ],
+      "body": [
+        "Andre Bertelsmeier will join Borussia Düsseldorf from TSV Bad Königshofen next summer, the Tischtennis Bundesliga leaders announced on Monday. The 21-year-old Germany international has signed a contract until 30 June 2029 and is the first player under contract at the 34-time German champions for the 2027-28 season.",
+        "Bertelsmeier rose eight places to No 49 in Monday's world ranking after winning the singles and the men's doubles at [WTT Feeder Düsseldorf II](/news/wtt-feeder-dusseldorf-ii-2026-bertelsmeier-shan-xiaona-titles.html) last week, where he also reached the mixed doubles final. He is the reigning European under-21 champion in singles and doubles. He moved to the German federation's boarding school in Düsseldorf at 14 and played for Hamm and Cologne before joining Bad Königshofen in 2025.",
+        "\"He is our first new signing and fits us perfectly in every respect, as a player and as a person. He was the player we wanted most,\" said Andreas Preuß, Düsseldorf's manager (translated from German).",
+        "Düsseldorf are starting a rebuild: [Kilian Ort will replace Danny Heister](/news/kilian-ort-borussia-dusseldorf-head-coach-danny-heister-2027.html) as head coach next summer, and none of the current squad, which includes Fan Zhendong, Dang Qiu and Anton Källberg, has a contract for next season. Bad Königshofen, 11th of 12, [have signed Xiang Peng and Huang Youzheng](/news/ttbl-2026-27-xiang-peng-huang-youzheng-sign-bad-konigshofen.html) for the rest of this season. The table is on Eleven's [Bundesliga page](/clubs/bundesliga.html)."
+      ],
+      "sources": [
+        {
+          "name": "RP Online (German)",
+          "url": "https://rp-online.de/nrw/staedte/duesseldorf/sport/andre-bertelsmeier-wechselt-vom-tsv-bad-koenigshofen-zu-borussia-duesseldorf_aid-159237583"
+        },
+        {
+          "name": "SPORT1 (German)",
+          "url": "https://www.sport1.de/news/tischtennis/2026/11/tischtennis-duesseldorf-startet-umbruch-mit-bertelsmeier"
+        },
+        {
+          "name": "ITTF world ranking, week 49",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ]
+    },
     {
       "id": "ttbl-2026-27-xiang-peng-huang-youzheng-sign-bad-konigshofen",
       "kind": "Update",
@@ -579,7 +913,6 @@
           ]
         }
       ],
-      "top": true,
       "tags": [
         "Milosz Redzimski",
         "Dang Qiu",
