@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-11-30T13:47:00Z",
+ "updated": "2026-11-30T16:18:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -1023,7 +1023,9 @@
          "nat": "SVK"
         }
        ],
-       "when": "2026-11-30T15:30:00Z"
+       "when": "2026-11-30T15:30:00Z",
+       "score": "2-3 (11:9,5:11,11:8,5:11,5:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -1037,7 +1039,9 @@
          "nat": "KOR"
         }
        ],
-       "when": "2026-11-30T15:30:00Z"
+       "when": "2026-11-30T15:30:00Z",
+       "score": "3-1 (5:11,11:7,11:5,11:6,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -1052,7 +1056,9 @@
          "seed": 5
         }
        ],
-       "when": "2026-11-30T15:30:00Z"
+       "when": "2026-11-30T15:30:00Z",
+       "score": "2-3 (11:7,11:9,8:11,7:11,10:12)",
+       "winner": 1
       },
       {
        "players": [
@@ -1107,7 +1113,9 @@
          "seed": 2
         }
        ],
-       "when": "2026-11-30T15:30:00Z"
+       "when": "2026-11-30T15:30:00Z",
+       "score": "3-1 (12:10,11:7,11:13,13:11,0:0)",
+       "winner": 0
       }
      ]
     },
@@ -1117,7 +1125,25 @@
       {
        "players": [
         null,
-        null
+        {
+         "name": "Mykhailo Lovha / Samuel Arpas",
+         "nat": "SVK"
+        }
+       ],
+       "when": "2026-12-01T09:35:00Z"
+      },
+      {
+       "players": [
+        {
+         "name": "Luka Mladenovic / Mael Van Dessel",
+         "nat": "LUX",
+         "seed": 4
+        },
+        {
+         "name": "Gustavo Gomez / Stepan Brhel",
+         "nat": "CHI/CZE",
+         "seed": 5
+        }
        ],
        "when": "2026-12-01T09:35:00Z"
       },
@@ -1131,14 +1157,11 @@
       {
        "players": [
         null,
-        null
-       ],
-       "when": "2026-12-01T09:35:00Z"
-      },
-      {
-       "players": [
-        null,
-        null
+        {
+         "name": "Rafael De Las Heras / Diego Lillo",
+         "nat": "ESP",
+         "seed": 6
+        }
        ],
        "when": "2026-12-01T09:35:00Z"
       }
