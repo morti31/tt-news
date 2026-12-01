@@ -1,8 +1,48 @@
 {
  "event": "3378",
- "updated": "2026-12-01T11:25:00Z",
+ "updated": "2026-12-01T12:56:00Z",
  "format": "games",
  "teams": {
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
+   "group": "Group 1"
+  },
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
+   "group": "Group 1"
+  },
   "RUS": {
    "name": "Russia",
    "seed": 12,
@@ -23,16 +63,6 @@
    "seed": 11,
    "group": "Group 1"
   },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
   "EGY": {
    "name": "Egypt",
    "seed": 7,
@@ -42,36 +72,6 @@
    "name": "United States",
    "seed": 15,
    "group": "Group 2"
-  },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
-   "group": "Group 1"
-  },
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
-   "group": "Group 1"
   },
   "JPN": {
    "name": "Japan",
@@ -6231,6 +6231,118 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100210000--------",
+   "when": "2026-12-01T11:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "CHN",
+    "GBR"
+   ],
+   "score": [
+    8,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100210001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Chen Yi / Huang Youzheng",
+       "nat": "CHN"
+      },
+      {
+       "name": "Charlotte Carey / Samuel Walker",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100210002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Lin Shidong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100210003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Kuai Man",
+       "nat": "CHN"
+      },
+      {
+       "name": "Tin-Tin Ho",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
@@ -6240,11 +6352,11 @@
     {
      "nat": "CHN",
      "name": "China",
-     "p": 4,
-     "w": 4,
+     "p": 5,
+     "w": 5,
      "l": 0,
-     "pts": 8,
-     "gf": 32,
+     "pts": 10,
+     "gf": 40,
      "ga": 4
     },
     {
@@ -6288,6 +6400,16 @@
      "ga": 20
     },
     {
+     "nat": "GBR",
+     "name": "Great Britain",
+     "p": 5,
+     "w": 1,
+     "l": 4,
+     "pts": 6,
+     "gf": 10,
+     "ga": 36
+    },
+    {
      "nat": "SWE",
      "name": "Sweden",
      "p": 4,
@@ -6316,16 +6438,6 @@
      "pts": 5,
      "gf": 14,
      "ga": 25
-    },
-    {
-     "nat": "GBR",
-     "name": "Great Britain",
-     "p": 4,
-     "w": 1,
-     "l": 3,
-     "pts": 5,
-     "gf": 10,
-     "ga": 28
     },
     {
      "nat": "BRA",
