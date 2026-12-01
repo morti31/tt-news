@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-12-01T13:26:00Z",
+ "updated": "2026-12-01T13:56:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -1679,7 +1679,9 @@
          "nat": "IND"
         }
        ],
-       "when": "2026-12-01T12:30:00Z"
+       "when": "2026-12-01T12:30:00Z",
+       "score": "3-2 (7:11,11:6,9:11,11:8,11:5)",
+       "winner": 0
       },
       {
        "players": [
@@ -1704,7 +1706,11 @@
      "matches": [
       {
        "players": [
-        null,
+        {
+         "name": "Vladislav Ursu / Alexandra Chiriacova",
+         "nat": "MDA",
+         "seed": 7
+        },
         {
          "name": "Jang Hanjae / Kim Seongjin",
          "nat": "KOR"
