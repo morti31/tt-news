@@ -1,71 +1,11 @@
 {
  "event": "3378",
- "updated": "2026-11-30T15:17:00Z",
+ "updated": "2026-12-01T03:52:00Z",
  "format": "games",
  "teams": {
-  "EGY": {
-   "name": "Egypt",
-   "seed": 7,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
-   "group": "Group 1"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "FRA": {
-   "name": "France",
-   "seed": 6,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
-   "group": "Group 2"
-  },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
-   "group": "Group 1"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
+  "USA": {
+   "name": "United States",
+   "seed": 15,
    "group": "Group 2"
   },
   "SVK": {
@@ -73,9 +13,34 @@
    "seed": 20,
    "group": "Group 2"
   },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
+  },
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
+   "group": "Group 2"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
    "group": "Group 1"
   },
   "HKG": {
@@ -83,20 +48,55 @@
    "seed": 8,
    "group": "Group 1"
   },
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
-   "group": "Group 2"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
+  "IND": {
+   "name": "India",
+   "seed": 10,
    "group": "Group 1"
   },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
    "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
+  "EGY": {
+   "name": "Egypt",
+   "seed": 7,
+   "group": "Group 2"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "FRA": {
+   "name": "France",
+   "seed": 6,
+   "group": "Group 1"
   },
   "BRA": {
    "name": "Brazil",
@@ -4574,6 +4574,151 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200190000--------",
+   "when": "2026-12-01T02:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "USA",
+    "SVK"
+   ],
+   "score": [
+    3,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200190001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Sally Moyland / Jishan Liang",
+       "nat": "USA"
+      },
+      {
+       "name": "Tatiana Kukulkova / Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200190002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Kanak Jha",
+       "nat": "USA"
+      },
+      {
+       "name": "Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200190003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Lily Zhang",
+       "nat": "USA"
+      },
+      {
+       "name": "Ema Labosova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       14,
+       12
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200190004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Nandan Naresh / Jishan Liang",
+       "nat": "USA"
+      },
+      {
+       "name": "Lubomir Pistej / Jakub Zelinka",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   }
  ],
  "groups": [
@@ -4746,6 +4891,26 @@
      "ga": 25
     },
     {
+     "nat": "SVK",
+     "name": "Slovakia",
+     "p": 4,
+     "w": 1,
+     "l": 3,
+     "pts": 5,
+     "gf": 13,
+     "ga": 27
+    },
+    {
+     "nat": "USA",
+     "name": "United States",
+     "p": 4,
+     "w": 1,
+     "l": 3,
+     "pts": 5,
+     "gf": 16,
+     "ga": 31
+    },
+    {
      "nat": "AUS",
      "name": "Australia",
      "p": 3,
@@ -4756,16 +4921,6 @@
      "ga": 21
     },
     {
-     "nat": "USA",
-     "name": "United States",
-     "p": 3,
-     "w": 1,
-     "l": 2,
-     "pts": 4,
-     "gf": 13,
-     "ga": 23
-    },
-    {
      "nat": "EGY",
      "name": "Egypt",
      "p": 4,
@@ -4774,16 +4929,6 @@
      "pts": 4,
      "gf": 12,
      "ga": 32
-    },
-    {
-     "nat": "SVK",
-     "name": "Slovakia",
-     "p": 3,
-     "w": 0,
-     "l": 3,
-     "pts": 3,
-     "gf": 5,
-     "ga": 24
     }
    ]
   }
