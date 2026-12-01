@@ -1,28 +1,8 @@
 {
  "event": "3378",
- "updated": "2026-12-01T12:56:00Z",
+ "updated": "2026-12-01T13:26:00Z",
  "format": "games",
  "teams": {
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
   "KOR": {
    "name": "South Korea",
    "seed": 3,
@@ -33,6 +13,16 @@
    "seed": 10,
    "group": "Group 1"
   },
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
   "HKG": {
    "name": "Hong Kong",
    "seed": 8,
@@ -41,6 +31,16 @@
   "SGP": {
    "name": "Singapore",
    "seed": 16,
+   "group": "Group 1"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
    "group": "Group 1"
   },
   "RUS": {
@@ -6233,6 +6233,263 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200050000--------",
+   "when": "2026-12-01T11:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "TPE",
+    "ROU"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200050001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Peng Yu-han / Feng Yi-hsin",
+       "nat": "TPE"
+      },
+      {
+       "name": "Bernadette Szőcs / Eduard Ionescu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200050002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Kuo Guan-Hong",
+       "nat": "TPE"
+      },
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200050003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yeh Yi-Tian",
+       "nat": "TPE"
+      },
+      {
+       "name": "Andreea Dragoman",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200050004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Hsu Hsien-Chia / Kuo Guan-Hong",
+       "nat": "TPE"
+      },
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100220000--------",
+   "when": "2026-12-01T11:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "HKG",
+    "SGP"
+   ],
+   "score": [
+    8,
+    1
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100220001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Wong Chun Ting",
+       "nat": "HKG"
+      },
+      {
+       "name": "Ming Ying Loy / Koen Pang",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100220002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100220003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Su Tsz Tung",
+       "nat": "HKG"
+      },
+      {
+       "name": "Zeng Jian",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0100210000--------",
    "when": "2026-12-01T11:30:00Z",
    "round": "Group 1",
@@ -6360,6 +6617,16 @@
      "ga": 4
     },
     {
+     "nat": "HKG",
+     "name": "Hong Kong",
+     "p": 5,
+     "w": 4,
+     "l": 1,
+     "pts": 9,
+     "gf": 33,
+     "ga": 21
+    },
+    {
      "nat": "FRA",
      "name": "France",
      "p": 4,
@@ -6380,16 +6647,6 @@
      "ga": 17
     },
     {
-     "nat": "HKG",
-     "name": "Hong Kong",
-     "p": 4,
-     "w": 3,
-     "l": 1,
-     "pts": 7,
-     "gf": 25,
-     "ga": 20
-    },
-    {
      "nat": "CRO",
      "name": "Croatia",
      "p": 4,
@@ -6398,6 +6655,16 @@
      "pts": 6,
      "gf": 24,
      "ga": 20
+    },
+    {
+     "nat": "SGP",
+     "name": "Singapore",
+     "p": 5,
+     "w": 1,
+     "l": 4,
+     "pts": 6,
+     "gf": 15,
+     "ga": 33
     },
     {
      "nat": "GBR",
@@ -6430,16 +6697,6 @@
      "ga": 27
     },
     {
-     "nat": "SGP",
-     "name": "Singapore",
-     "p": 4,
-     "w": 1,
-     "l": 3,
-     "pts": 5,
-     "gf": 14,
-     "ga": 25
-    },
-    {
      "nat": "BRA",
      "name": "Brazil",
      "p": 4,
@@ -6465,6 +6722,16 @@
      "ga": 10
     },
     {
+     "nat": "TPE",
+     "name": "Taiwan",
+     "p": 5,
+     "w": 4,
+     "l": 1,
+     "pts": 9,
+     "gf": 39,
+     "ga": 14
+    },
+    {
      "nat": "GER",
      "name": "Germany",
      "p": 5,
@@ -6483,16 +6750,6 @@
      "pts": 9,
      "gf": 34,
      "ga": 24
-    },
-    {
-     "nat": "TPE",
-     "name": "Taiwan",
-     "p": 4,
-     "w": 3,
-     "l": 1,
-     "pts": 7,
-     "gf": 31,
-     "ga": 12
     },
     {
      "nat": "POL",
@@ -6517,12 +6774,12 @@
     {
      "nat": "ROU",
      "name": "Romania",
-     "p": 4,
+     "p": 5,
      "w": 2,
-     "l": 2,
-     "pts": 6,
-     "gf": 22,
-     "ga": 25
+     "l": 3,
+     "pts": 7,
+     "gf": 24,
+     "ga": 33
     },
     {
      "nat": "AUS",
