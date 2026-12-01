@@ -1,8 +1,38 @@
 {
  "event": "3378",
- "updated": "2026-12-01T10:55:00Z",
+ "updated": "2026-12-01T11:25:00Z",
  "format": "games",
  "teams": {
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
+   "group": "Group 2"
+  },
+  "FRA": {
+   "name": "France",
+   "seed": 6,
+   "group": "Group 1"
+  },
+  "BRA": {
+   "name": "Brazil",
+   "seed": 11,
+   "group": "Group 1"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
   "EGY": {
    "name": "Egypt",
    "seed": 7,
@@ -43,26 +73,6 @@
    "seed": 16,
    "group": "Group 1"
   },
-  "FRA": {
-   "name": "France",
-   "seed": 6,
-   "group": "Group 1"
-  },
-  "BRA": {
-   "name": "Brazil",
-   "seed": 11,
-   "group": "Group 1"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
-   "group": "Group 2"
-  },
   "JPN": {
    "name": "Japan",
    "seed": 2,
@@ -92,16 +102,6 @@
    "name": "Germany",
    "seed": 4,
    "group": "Group 2"
-  },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
   }
  },
  "ties": [
@@ -5723,6 +5723,288 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200250000--------",
+   "when": "2026-12-01T09:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "RUS",
+    "AUS"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200250001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Maria Panfilova / Evgeny Tikhonov",
+       "nat": "RUS"
+      },
+      {
+       "name": "Yangzi Liu / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200250002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Vladimir Sidorenko",
+       "nat": "RUS"
+      },
+      {
+       "name": "Aditya Sareen",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200250003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Elizabet Abraamian",
+       "nat": "RUS"
+      },
+      {
+       "name": "Constantina Psihogios",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200250004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Nikita Artemenko / Evgeny Tikhonov",
+       "nat": "RUS"
+      },
+      {
+       "name": "Finn Luu / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100200000--------",
+   "when": "2026-12-01T09:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "FRA",
+    "BRA"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100200001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Giulia Takahashi / Guilherme Teodoro",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100200002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Flavien Coton",
+       "nat": "FRA"
+      },
+      {
+       "name": "Leonardo Iizuka",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100200003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Nina Guo Zheng",
+       "nat": "FRA"
+      },
+      {
+       "name": "Laura Watanabe",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100200004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Simon Gauzy / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Guilherme Teodoro / Felipe Arado",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200220000--------",
    "when": "2026-12-01T09:30:00Z",
    "round": "Group 2",
@@ -5966,6 +6248,16 @@
      "ga": 4
     },
     {
+     "nat": "FRA",
+     "name": "France",
+     "p": 4,
+     "w": 4,
+     "l": 0,
+     "pts": 8,
+     "gf": 32,
+     "ga": 7
+    },
+    {
      "nat": "KOR",
      "name": "South Korea",
      "p": 4,
@@ -5984,16 +6276,6 @@
      "pts": 7,
      "gf": 25,
      "ga": 20
-    },
-    {
-     "nat": "FRA",
-     "name": "France",
-     "p": 3,
-     "w": 3,
-     "l": 0,
-     "pts": 6,
-     "gf": 24,
-     "ga": 5
     },
     {
      "nat": "CRO",
@@ -6048,12 +6330,12 @@
     {
      "nat": "BRA",
      "name": "Brazil",
-     "p": 3,
+     "p": 4,
      "w": 0,
-     "l": 3,
-     "pts": 3,
-     "gf": 6,
-     "ga": 24
+     "l": 4,
+     "pts": 4,
+     "gf": 8,
+     "ga": 32
     }
    ]
   },
@@ -6081,6 +6363,16 @@
      "ga": 18
     },
     {
+     "nat": "RUS",
+     "name": "Russia",
+     "p": 5,
+     "w": 4,
+     "l": 1,
+     "pts": 9,
+     "gf": 34,
+     "ga": 24
+    },
+    {
      "nat": "TPE",
      "name": "Taiwan",
      "p": 4,
@@ -6089,16 +6381,6 @@
      "pts": 7,
      "gf": 31,
      "ga": 12
-    },
-    {
-     "nat": "RUS",
-     "name": "Russia",
-     "p": 4,
-     "w": 3,
-     "l": 1,
-     "pts": 7,
-     "gf": 26,
-     "ga": 22
     },
     {
      "nat": "POL",
@@ -6131,6 +6413,16 @@
      "ga": 25
     },
     {
+     "nat": "AUS",
+     "name": "Australia",
+     "p": 5,
+     "w": 1,
+     "l": 4,
+     "pts": 6,
+     "gf": 23,
+     "ga": 37
+    },
+    {
      "nat": "SVK",
      "name": "Slovakia",
      "p": 5,
@@ -6139,16 +6431,6 @@
      "pts": 6,
      "gf": 13,
      "ga": 35
-    },
-    {
-     "nat": "AUS",
-     "name": "Australia",
-     "p": 4,
-     "w": 1,
-     "l": 3,
-     "pts": 5,
-     "gf": 21,
-     "ga": 29
     },
     {
      "nat": "EGY",
