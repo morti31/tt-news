@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:23:00Z",
+  "updated": "2026-12-01T07:54:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1914,16 +1914,6 @@
       "detail": "Table 2"
     },
     {
-      "id": "wtt-3269-ttemdoublesqfnl000400",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Lee Seungsoo / Kwon Hyuk v Rafael De Las Heras / Diego Lillo, men's doubles, quarterfinal",
-      "start": "2026-12-01T09:35:00Z",
-      "end": "2026-12-01T10:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMDOUBLES-----------QFNL000400----------",
-      "detail": "Table 4"
-    },
-    {
       "id": "wtt-3269-ttemdoublesqfnl000300",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Miguel Pantoja / Norbert Tauler v Choi Jiwook / Jang Hanjae, men's doubles, quarterfinal",
@@ -1932,6 +1922,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEMDOUBLES-----------QFNL000300----------",
       "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3269-ttemdoublesqfnl000400",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Lee Seungsoo / Kwon Hyuk v Rafael De Las Heras / Diego Lillo, men's doubles, quarterfinal",
+      "start": "2026-12-01T09:35:00Z",
+      "end": "2026-12-01T10:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMDOUBLES-----------QFNL000400----------",
+      "detail": "Table 4"
     },
     {
       "id": "wtt-3269-ttewsingles8fnl000400",
@@ -2094,16 +2094,6 @@
       "detail": "Table 4"
     },
     {
-      "id": "wtt-3269-ttemsingles8fnl000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Kay Stumper v Kwon Hyuk, men's singles, last 16",
-      "start": "2026-12-01T11:55:00Z",
-      "end": "2026-12-01T12:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------8FNL000200----------",
-      "detail": "Table 4"
-    },
-    {
       "id": "wtt-3269-ttemsingles8fnl000400",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Luka Mladenovic v Choi Jiwook, men's singles, last 16",
@@ -2122,6 +2112,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEMSINGLES-----------8FNL000300----------",
       "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Kay Stumper v Kwon Hyuk, men's singles, last 16",
+      "start": "2026-12-01T11:55:00Z",
+      "end": "2026-12-01T12:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000200----------",
+      "detail": "Table 4"
     },
     {
       "id": "wtt-3269-ttemsingles8fnl000800",
