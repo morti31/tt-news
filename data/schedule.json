@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:25:00Z",
+  "updated": "2026-12-01T10:55:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1038,46 +1038,6 @@
       "detail": "Table 1"
     },
     {
-      "id": "wtt-3269-ttexdoubles8fnl000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Yiu Kwan To / Zhu Chengzhu v Sanzhar Zhubanov / Zauresh Akasheva, mixed doubles, last 16",
-      "start": "2026-11-30T09:35:00Z",
-      "end": "2026-11-30T10:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEXDOUBLES-----------8FNL000300----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttexdoubles8fnl000500",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Ma Yeongmin / Kim Eunseo v Jang Hanjae / Kim Seongjin, mixed doubles, last 16",
-      "start": "2026-11-30T09:35:00Z",
-      "end": "2026-11-30T10:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEXDOUBLES-----------8FNL000500----------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttexdoubles8fnl000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Mykhailo Lovha / Nikoleta Puchovanova v Vladislav Ursu / Alexandra Chiriacova, mixed doubles, last 16",
-      "start": "2026-11-30T09:35:00Z",
-      "end": "2026-11-30T10:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEXDOUBLES-----------8FNL000200----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttexdoubles8fnl000700",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Lee Seongmin / Ryu Hanna v Patryk Zyworonek / Aleksandra Michalak, mixed doubles, last 16",
-      "start": "2026-11-30T09:35:00Z",
-      "end": "2026-11-30T10:10:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEXDOUBLES-----------8FNL000700----------",
-      "detail": "Table 3"
-    },
-    {
       "id": "wtt-3269-ttewsinglesr32001400",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Yuan Ito v Claire Picard, women's singles, last 32",
@@ -1774,6 +1734,16 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
+      "id": "wtt-3378-ttexteamgp0200220000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Egypt v United States, mixed teams, group 2",
+      "start": "2026-12-01T09:30:00Z",
+      "end": "2026-12-01T11:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0200220000--------",
+      "detail": "Table 4"
+    },
+    {
       "id": "wtt-3378-ttexteamgp0100200000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: France v Brazil, mixed teams, group 1",
@@ -1782,16 +1752,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100200000--------",
       "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0200210000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Japan v Slovakia, mixed teams, group 2",
-      "start": "2026-12-01T09:30:00Z",
-      "end": "2026-12-01T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200210000--------",
-      "detail": "Table 2"
     },
     {
       "id": "wtt-3378-ttexteamgp0200250000",
@@ -1804,14 +1764,14 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200220000",
+      "id": "wtt-3378-ttexteamgp0200210000",
       "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Egypt v United States, mixed teams, group 2",
+      "name": "Mixed Team World Cup: Japan v Slovakia, mixed teams, group 2",
       "start": "2026-12-01T09:30:00Z",
       "end": "2026-12-01T11:30:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200220000--------",
-      "detail": "Table 4"
+      "code": "TTEXTEAM--------------GP0200210000--------",
+      "detail": "Table 2"
     },
     {
       "id": "wtt-3269-ttemdoublesqfnl000200",
@@ -1864,14 +1824,14 @@
       "detail": "Table 2"
     },
     {
-      "id": "wtt-3269-ttewsingles8fnl000500",
+      "id": "wtt-3269-ttewsingles8fnl000800",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Giorgia Piccolin v Zauresh Akasheva, women's singles, last 16",
+      "name": "WTT Feeder Gdansk: Gaia Monfardini v Rin Mende, women's singles, last 16",
       "start": "2026-12-01T10:10:00Z",
       "end": "2026-12-01T10:45:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------8FNL000500----------",
-      "detail": "Table 1"
+      "code": "TTEWSINGLES-----------8FNL000800----------",
+      "detail": "Table 4"
     },
     {
       "id": "wtt-3269-ttewsingles8fnl000600",
@@ -1884,14 +1844,14 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3269-ttewsingles8fnl000800",
+      "id": "wtt-3269-ttewsingles8fnl000500",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Gaia Monfardini v Rin Mende, women's singles, last 16",
+      "name": "WTT Feeder Gdansk: Giorgia Piccolin v Zauresh Akasheva, women's singles, last 16",
       "start": "2026-12-01T10:10:00Z",
       "end": "2026-12-01T10:45:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------8FNL000800----------",
-      "detail": "Table 4"
+      "code": "TTEWSINGLES-----------8FNL000500----------",
+      "detail": "Table 1"
     },
     {
       "id": "wtt-3269-ttewsingles8fnl000300",
@@ -1984,6 +1944,16 @@
       "detail": "Table 1"
     },
     {
+      "id": "wtt-3378-ttexteamgp0200050000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Taiwan v Romania, mixed teams, group 2",
+      "start": "2026-12-01T11:30:00Z",
+      "end": "2026-12-01T13:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0200050000--------",
+      "detail": "Table 4"
+    },
+    {
       "id": "wtt-3378-ttexteamgp0100220000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Hong Kong v Singapore, mixed teams, group 1",
@@ -2002,16 +1972,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100230000--------",
       "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0200050000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Taiwan v Romania, mixed teams, group 2",
-      "start": "2026-12-01T11:30:00Z",
-      "end": "2026-12-01T13:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200050000--------",
-      "detail": "Table 4"
     },
     {
       "id": "wtt-3269-ttemsingles8fnl000400",

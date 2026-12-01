@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-12-01T10:25:00Z",
+ "updated": "2026-12-01T10:55:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -315,7 +315,9 @@
          "nat": "HKG"
         }
        ],
-       "when": "2026-12-01T10:10:00Z"
+       "when": "2026-12-01T10:10:00Z",
+       "score": "1-3 (8:11,3:11,11:7,9:11,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -342,7 +344,9 @@
          "nat": "FRA"
         }
        ],
-       "when": "2026-12-01T10:10:00Z"
+       "when": "2026-12-01T10:10:00Z",
+       "score": "0-3 (9:11,7:11,4:11,0:0,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -368,7 +372,9 @@
          "nat": "JPN"
         }
        ],
-       "when": "2026-12-01T10:10:00Z"
+       "when": "2026-12-01T10:10:00Z",
+       "score": "3-0 (11:8,11:9,15:13,0:0,0:0)",
+       "winner": 0
       }
      ]
     },
@@ -384,19 +390,28 @@
       {
        "players": [
         null,
-        null
+        {
+         "name": "Zhu Chengzhu",
+         "nat": "HKG"
+        }
        ]
       },
       {
        "players": [
         null,
-        null
+        {
+         "name": "Camille Lutz",
+         "nat": "FRA"
+        }
        ]
       },
       {
        "players": [
         null,
-        null
+        {
+         "name": "Gaia Monfardini",
+         "nat": "ITA"
+        }
        ]
       }
      ]
