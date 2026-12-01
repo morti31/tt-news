@@ -1,8 +1,48 @@
 {
  "event": "3378",
- "updated": "2026-12-01T04:22:00Z",
+ "updated": "2026-12-01T05:23:00Z",
  "format": "games",
  "teams": {
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
+   "group": "Group 1"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
   "TPE": {
    "name": "Taiwan",
    "seed": 5,
@@ -42,46 +82,6 @@
    "name": "Slovakia",
    "seed": 20,
    "group": "Group 2"
-  },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
-   "group": "Group 1"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
   },
   "EGY": {
    "name": "Egypt",
@@ -5195,6 +5195,122 @@
      "winner": 1
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100190000--------",
+   "when": "2026-12-01T04:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "SGP",
+    "GBR"
+   ],
+   "score": [
+    8,
+    1
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100190001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ming Ying Loy / Koen Pang",
+       "nat": "SGP"
+      },
+      {
+       "name": "Anna Hursey / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100190002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Izaac Quek",
+       "nat": "SGP"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100190003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Zeng Jian",
+       "nat": "SGP"
+      },
+      {
+       "name": "Tin-Tin Ho",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
@@ -5262,6 +5378,26 @@
      "ga": 26
     },
     {
+     "nat": "SGP",
+     "name": "Singapore",
+     "p": 4,
+     "w": 1,
+     "l": 3,
+     "pts": 5,
+     "gf": 14,
+     "ga": 25
+    },
+    {
+     "nat": "GBR",
+     "name": "Great Britain",
+     "p": 4,
+     "w": 1,
+     "l": 3,
+     "pts": 5,
+     "gf": 10,
+     "ga": 28
+    },
+    {
      "nat": "IND",
      "name": "India",
      "p": 3,
@@ -5272,28 +5408,8 @@
      "ga": 19
     },
     {
-     "nat": "GBR",
-     "name": "Great Britain",
-     "p": 3,
-     "w": 1,
-     "l": 2,
-     "pts": 4,
-     "gf": 9,
-     "ga": 20
-    },
-    {
      "nat": "BRA",
      "name": "Brazil",
-     "p": 3,
-     "w": 0,
-     "l": 3,
-     "pts": 3,
-     "gf": 6,
-     "ga": 24
-    },
-    {
-     "nat": "SGP",
-     "name": "Singapore",
      "p": 3,
      "w": 0,
      "l": 3,

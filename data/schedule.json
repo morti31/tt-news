@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:53:00Z",
+  "updated": "2026-12-01T05:23:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1766,6 +1766,16 @@
       "detail": "Table 4"
     },
     {
+      "id": "wtt-3378-ttexteamgp0100190000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Singapore v Great Britain, mixed teams, group 1",
+      "start": "2026-12-01T04:00:00Z",
+      "end": "2026-12-01T06:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0100190000--------",
+      "detail": "Table 3"
+    },
+    {
       "id": "wtt-3378-ttexteamgp0100180000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Hong Kong v India, mixed teams, group 1",
@@ -1784,16 +1794,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0200230000--------",
       "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0100190000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Singapore v Great Britain, mixed teams, group 1",
-      "start": "2026-12-01T04:00:00Z",
-      "end": "2026-12-01T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100190000--------",
-      "detail": "Table 3"
     },
     {
       "id": "wtt-3378-ttexteamgp0100170000",
