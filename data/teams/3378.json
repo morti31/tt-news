@@ -1,17 +1,17 @@
 {
  "event": "3378",
- "updated": "2026-12-01T05:23:00Z",
+ "updated": "2026-12-01T05:53:00Z",
  "format": "games",
  "teams": {
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
-   "group": "Group 1"
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
   },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
   },
   "HKG": {
    "name": "Hong Kong",
@@ -23,16 +23,6 @@
    "seed": 10,
    "group": "Group 1"
   },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
   "CHN": {
    "name": "China",
    "seed": 1,
@@ -41,6 +31,16 @@
   "KOR": {
    "name": "South Korea",
    "seed": 3,
+   "group": "Group 1"
+  },
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
    "group": "Group 1"
   },
   "TPE": {
@@ -5197,6 +5197,151 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200230000--------",
+   "when": "2026-12-01T04:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "GER",
+    "ROU"
+   ],
+   "score": [
+    8,
+    3
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200230001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Nina Mittelham / Benedikt Duda",
+       "nat": "GER"
+      },
+      {
+       "name": "Bernadette Szőcs / Ovidiu Ionescu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200230002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Patrick Franziska",
+       "nat": "GER"
+      },
+      {
+       "name": "Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200230003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Sabine Winter",
+       "nat": "GER"
+      },
+      {
+       "name": "Elizabeta Samara",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200230004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Dang Qiu / Benedikt Duda",
+       "nat": "GER"
+      },
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0100190000--------",
    "when": "2026-12-01T04:00:00Z",
    "round": "Group 1",
@@ -5423,6 +5568,16 @@
    "name": "Group 2",
    "rows": [
     {
+     "nat": "GER",
+     "name": "Germany",
+     "p": 5,
+     "w": 4,
+     "l": 1,
+     "pts": 9,
+     "gf": 36,
+     "ga": 18
+    },
+    {
      "nat": "JPN",
      "name": "Japan",
      "p": 4,
@@ -5441,16 +5596,6 @@
      "pts": 7,
      "gf": 31,
      "ga": 12
-    },
-    {
-     "nat": "GER",
-     "name": "Germany",
-     "p": 4,
-     "w": 3,
-     "l": 1,
-     "pts": 7,
-     "gf": 28,
-     "ga": 15
     },
     {
      "nat": "RUS",
@@ -5475,12 +5620,12 @@
     {
      "nat": "ROU",
      "name": "Romania",
-     "p": 3,
+     "p": 4,
      "w": 2,
-     "l": 1,
-     "pts": 5,
-     "gf": 19,
-     "ga": 17
+     "l": 2,
+     "pts": 6,
+     "gf": 22,
+     "ga": 25
     },
     {
      "nat": "AUS",
