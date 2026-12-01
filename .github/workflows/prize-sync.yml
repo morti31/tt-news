@@ -1,0 +1,29 @@
+name: Prize sync
+# Prize money and ranking points per event from WTT's website data, once a day (tools/prize_sync.py).
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prize-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch prize money and points
+        run: |
+          python3 -m pip install -q brotli 2>/dev/null || true
+          python3 tools/prize_sync.py
+      - name: Commit changes
+        run: |
+          git config user.name "Tom Mortimer"
+          git config user.email "tommorti@gmail.com"
+          git add data/prizes.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "Prize sync $(date -u +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep 10; done
+          exit 1
