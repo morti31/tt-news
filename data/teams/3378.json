@@ -1,18 +1,8 @@
 {
  "event": "3378",
- "updated": "2026-12-01T05:53:00Z",
+ "updated": "2026-12-01T06:23:00Z",
  "format": "games",
  "teams": {
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
   "HKG": {
    "name": "Hong Kong",
    "seed": 8,
@@ -32,6 +22,16 @@
    "name": "South Korea",
    "seed": 3,
    "group": "Group 1"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
   },
   "SGP": {
    "name": "Singapore",
@@ -5197,6 +5197,271 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0100180000--------",
+   "when": "2026-12-01T04:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "HKG",
+    "IND"
+   ],
+   "score": [
+    8,
+    4
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100180001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Wong Chun Ting",
+       "nat": "HKG"
+      },
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100180002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Payas Jain",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       11,
+       0
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100180003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Su Tsz Tung",
+       "nat": "HKG"
+      },
+      {
+       "name": "Syndrela Das",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100180004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lam Siu Hang / Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Manush Shah / Manav Thakkar",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       13,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100170000--------",
+   "when": "2026-12-01T04:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "CHN",
+    "KOR"
+   ],
+   "score": [
+    8,
+    1
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100170001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Sun Yingsha / Wang Chuqin",
+       "nat": "CHN"
+      },
+      {
+       "name": "Kim Nayeong / Park Ganghyeon",
+       "nat": "KOR"
+      }
+     ],
+     "games": [
+      [
+       14,
+       12
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100170002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Lin Shidong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Oh Junsung",
+       "nat": "KOR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100170003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Wang Manyu",
+       "nat": "CHN"
+      },
+      {
+       "name": "Shin Yubin",
+       "nat": "KOR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200230000--------",
    "when": "2026-12-01T04:00:00Z",
    "round": "Group 2",
@@ -5465,12 +5730,32 @@
     {
      "nat": "CHN",
      "name": "China",
-     "p": 3,
-     "w": 3,
+     "p": 4,
+     "w": 4,
      "l": 0,
-     "pts": 6,
-     "gf": 24,
-     "ga": 3
+     "pts": 8,
+     "gf": 32,
+     "ga": 4
+    },
+    {
+     "nat": "KOR",
+     "name": "South Korea",
+     "p": 4,
+     "w": 3,
+     "l": 1,
+     "pts": 7,
+     "gf": 25,
+     "ga": 17
+    },
+    {
+     "nat": "HKG",
+     "name": "Hong Kong",
+     "p": 4,
+     "w": 3,
+     "l": 1,
+     "pts": 7,
+     "gf": 25,
+     "ga": 20
     },
     {
      "nat": "FRA",
@@ -5483,16 +5768,6 @@
      "ga": 5
     },
     {
-     "nat": "KOR",
-     "name": "South Korea",
-     "p": 3,
-     "w": 3,
-     "l": 0,
-     "pts": 6,
-     "gf": 24,
-     "ga": 9
-    },
-    {
      "nat": "CRO",
      "name": "Croatia",
      "p": 4,
@@ -5503,16 +5778,6 @@
      "ga": 20
     },
     {
-     "nat": "HKG",
-     "name": "Hong Kong",
-     "p": 3,
-     "w": 2,
-     "l": 1,
-     "pts": 5,
-     "gf": 17,
-     "ga": 16
-    },
-    {
      "nat": "SWE",
      "name": "Sweden",
      "p": 4,
@@ -5521,6 +5786,16 @@
      "pts": 5,
      "gf": 19,
      "ga": 26
+    },
+    {
+     "nat": "IND",
+     "name": "India",
+     "p": 4,
+     "w": 1,
+     "l": 3,
+     "pts": 5,
+     "gf": 17,
+     "ga": 27
     },
     {
      "nat": "SGP",
@@ -5541,16 +5816,6 @@
      "pts": 5,
      "gf": 10,
      "ga": 28
-    },
-    {
-     "nat": "IND",
-     "name": "India",
-     "p": 3,
-     "w": 1,
-     "l": 2,
-     "pts": 4,
-     "gf": 13,
-     "ga": 19
     },
     {
      "nat": "BRA",
