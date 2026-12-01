@@ -562,6 +562,14 @@ def chart(c):
     return f'<figure class="chart"><figcaption>{e(c.get("title", ""))}</figcaption><ul>{bars}</ul>{note}{src}</figure>'
 
 
+FEATURE_SECTIONS = (   # Analysis page sections, in order; an article's "section" field picks one (FEATURES.md)
+    ("previews", "Previews", "Form guides and players to watch before the big events."),
+    ("talking-points", "Talking points", "What we learned from each big event, straight after it ends."),
+    ("lookbacks", "Lookbacks", "The history behind the events on the calendar: past finals, champions and great matches."),
+    ("season", "Season", "Reviews of the year, Eleven's awards and what to look for in the season ahead."),
+    ("data", "Data", "Original numbers: rankings, workloads, ages and money, counted by Eleven."),
+    ("long-reads", "Long reads", "Features on the people, places and systems that shape the sport."),
+    ("opinion", "Opinion", "Arguments about the game, clearly labelled as opinion."))
 LABEL = {"Features": "Analysis", "Feature": "Analysis"}   # shown to readers; data keeps the old keys
 
 
@@ -1033,13 +1041,18 @@ def main():
     hubs = build_hubs(arts)
     feats = [a for a in arts if a.get("category") == "Features"]
     fdata = [{"slug": a["slug"], "url": f"/news/{a['slug']}.html", "title": a["title"], "top_title": a.get("top_title") or a["title"], "standfirst": a.get("standfirst", ""), "kind": LABEL.get(a.get("kind", "Feature"), a.get("kind", "Feature")),
-              "published": a.get("published", a["date"]), "cover": feature_cover(a), "author": author_of(a)["name"]} for a in feats]
+              "published": a.get("published", a["date"]), "cover": feature_cover(a), "author": author_of(a)["name"],
+              "section": a.get("section") or ("opinion" if a.get("kind") == "Opinion" else "long-reads")} for a in feats]
     json.dump(fdata, open(os.path.join(ROOT, "data", "features.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.makedirs(os.path.join(ROOT, "features"), exist_ok=True)
-    cards = "".join(f'''<li class="ev-card"><a href="{f["url"]}">{f'<img src="{f["cover"]}" alt="" loading="lazy" width="1600" height="900">' if f["cover"] else ""}
-<span class="ev-group" style="--tier:#f37021">{e(f["kind"])}</span><h3>{e(f["title"])}</h3><p>{e(f["standfirst"])}</p></a></li>''' for f in fdata)
-    fbody = f"""<main class="wrap"><section class="sched-head"><div><h1>Analysis</h1><p class="lede">Long reads, opinion and original data on table tennis around the world.</p></div></section>
-<ul class="ev-cards">{cards or '<li class="empty">The first analysis pieces are on their way.</li>'}</ul></main>"""
+    card = lambda f: f'''<li class="ev-card"><a href="{f["url"]}">{f'<img src="{f["cover"]}" alt="" loading="lazy" width="1600" height="900">' if f["cover"] else ""}
+<span class="ev-group" style="--tier:#f37021">{e(f["kind"])}</span><h3>{e(f["title"])}</h3><p>{e(f["standfirst"])}</p></a></li>'''
+    groups = [(k, n, d, [f for f in fdata if f["section"] == k]) for k, n, d in FEATURE_SECTIONS]
+    groups = [g for g in groups if g[3]]
+    jump = "".join(f'<a href="#{k}">{n}</a>' for k, n, d, fs in groups)
+    secs = "".join(f'<section class="an-sec" id="{k}"><h2 class="section-title">{n}</h2><p class="small an-desc">{d}</p><ul class="ev-cards">{"".join(card(f) for f in fs)}</ul></section>' for k, n, d, fs in groups)
+    fbody = f"""<main class="wrap"><section class="sched-head"><div><h1>Analysis</h1><p class="lede">Previews, lookbacks, data and long reads on table tennis around the world.</p></div></section>
+{f'<nav class="hub-jump an-jump" aria-label="Sections">{jump}</nav>' if len(groups) > 1 else ""}{secs or '<p class="empty">The first analysis pieces are on their way.</p>'}</main>"""
     open(os.path.join(ROOT, "features", "index.html"), "w", encoding="utf-8").write(
         page("Analysis: table tennis long reads, opinion and data | Eleven", "Long reads on table tennis: analysis, opinion and original data from Eleven.", f"{SITE}/features/", fbody))
 

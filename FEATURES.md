@@ -66,7 +66,7 @@ Follow STYLE.md (Guardian style) throughout; its Features section is the model. 
 
 ```json
 {
-  "slug": "...", "category": "Features", "kind": "Analysis | Opinion",
+  "slug": "...", "category": "Features", "section": "previews | talking-points | lookbacks | season | data | long-reads | opinion", "kind": "Analysis | Opinion",
   "date": "YYYY-MM-DD", "published": "YYYY-MM-DDTHH:MM:00Z",
   "title": "...", "top_title": "... (only with a news hook)", "seo_title": "...", "description": "...", "standfirst": "...",
   "body": ["paragraph", "paragraph with an [internal link](/rankings.html)", "..."],
@@ -90,7 +90,53 @@ git fetch origin probe && git show origin/probe:1.body
 
 Paths are under `https://wtt-website-api-vm-frontdoor-hhaec5epbhdyfugz.a01.azurefd.net/liveeventsapi/api/cms/` (for example `GetEventSchedule/<id>` has players' birth dates; `GetOfficialResult?EventId=<id>&include_match_card=true&take=100` has every result). The ranking is in `data/rankings.json`.
 
+## Analysis sections
+
+Every piece sets `"section"`, which places it on the Analysis page (`/features/`):
+- `previews`: form guides and ones to watch, published two to five days before a Grand Smash, WTT Champions, WTT Finals, World Cup or World Championships. Build them on Eleven's own data (WTT race and world ranking points, results this season, head-to-heads from the site) and name men and women in equal number.
+- `talking-points`: four to six things we learned, published within two days of a Grand Smash, Champions, Finals, World Cup or Worlds ending, with the numbers behind each.
+- `lookbacks`: history timed to an event on the calendar (past finals, champions, memorable matches at the event or venue), published in the week or two before it.
+- `season`: the year in numbers, Eleven's players and match of the year, the season ahead.
+- `data`: original-number pieces (workloads, ages, money, rankings).
+- `long-reads`: everything else; `opinion`: opinion pieces (`"kind": "Opinion"`).
+These calendar pieces take priority over the general list on their dates: when a date-pinned item below is due, run it that day. Talking points and previews count as the day's feature. After each event, add the next year's equivalents for the same event to the list if they are not there.
+
 ## Up next
+
+Date-pinned calendar pieces (run on or near the date given):
+- [Both] (previews) WTT Finals Hong Kong 2026: men's ones to watch, form guide on race points, results and head-to-heads (publish 5 December)
+- [Both] (previews) WTT Finals Hong Kong 2026: women's and mixed doubles ones to watch (publish 6 December)
+- [Both] (lookbacks) Five WTT Finals matches worth rewatching (publish 7 December; link today's season-finale history feature)
+- [Both] (talking-points) WTT Finals Hong Kong 2026: what we learned (publish 14 or 15 December)
+- [Expert] (talking-points) Tactics room: one WTT Finals final broken down rally by rally from Eleven's point-by-point data (publish 16 December)
+- [Both] (season) 2026 in numbers: titles by country, the biggest ranking climbers, who played the most matches (publish 18 December)
+- [Both] (season) The rise of 2026: the young players who broke into the world top 50 (publish 20 December)
+- [Both] (season) Eleven's players of the year, breakthrough players and match of the year, men and women (publish 28 December)
+- [Both] (season) Ten storylines for 2027 (publish 2 January 2027)
+- [New] (season) Under-19s to watch in 2027 (publish 5 January 2027)
+- [Both] (lookbacks) The WTT Champions series since 2021: who has won it and who keeps missing out (publish about 15 January 2027, before Champions Shanghai)
+- [Both] (previews) WTT Champions Shanghai: ones to watch (publish about 17 January 2027)
+- [Both] (talking-points) WTT Champions Shanghai: what we learned (after it ends)
+- [Both] (lookbacks) Every Singapore Smash champion, the upsets, and how the Grand Smash tier came about (publish about 13 February 2027)
+- [Both] (previews) Singapore Smash: ones to watch and form guide (publish about 16 February 2027)
+- [Both] (talking-points) Singapore Smash: what we learned (after it ends)
+- [Both] (previews) WTT Champions Chongqing: ones to watch (publish about 7 March 2027)
+- [Both] (talking-points) WTT Champions Chongqing: what we learned (after it ends)
+- [Both] (lookbacks) The World Cup since 1980, and France hosting it in the Lebrun era (publish about 24 March 2027)
+- [Both] (previews) World Cup Montpellier: ones to watch (publish about 27 March 2027)
+- [Both] (talking-points) World Cup Montpellier: what we learned (after it ends)
+- [Both] (lookbacks) World Championships series, part one: the trophies, from the St Bride Vase and the Corbillon Cup to the Iran Cup (publish about 1 May 2027)
+- [Both] (lookbacks) World Championships series, part two: the greatest Worlds finals (publish about 8 May 2027)
+- [Expert] (lookbacks) World Championships series, part three: the countries that won world titles outside China, with Eleven's count by decade (publish about 15 May 2027)
+- [Both] (previews) World Championships Astana: ones to watch and form guide, men and women (publish about 19 May 2027)
+- [Both] (talking-points) World Championships Astana: what we learned (after it ends)
+
+Recurring formats (use when no calendar piece is due, and after events):
+- [Expert] (talking-points) Tactics room: one big match broken down from the point-by-point data, after any Grand Smash or Champions final worth it
+- [Both] (previews) Head-to-head: the deep record of one rivalry, when the two are drawn to meet or meet in a final
+- [Both] (lookbacks) On this day: short lookbacks on the anniversary of a famous final (check `data/events.json` and history for anniversaries in the coming week)
+
+General list:
 
 0. [Both] Marty Supreme, one year on: what the film did for table tennis (date-pinned: publish 25 December 2026, a year after the film's US release; requested by Tom). Feature on the film's effect on the sport: participation, club and coaching enquiries, equipment sales, search interest, social media and press coverage, how the sport's bodies and players responded, and how the film's 1950s setting and real-life inspiration compare with the sport's history. Back every claim with a source (federation and club figures, retailer statements, press reports, Google Trends); where there is no data on an effect, say so and don't infer one. Verify the release date and all film facts before writing.
 1. [Both] Fan Zhendong: the career, the decline of a dominant era and what comes next (feature: the 2021 Olympic and 2020 World Cup titles, his record of major titles, the shift in Chinese selection and in his recent results from WTT data, how the men's game has changed around him; history of Chinese men's dominance from Rong Guotuan in 1959; verify every title and ranking against the ITTF and WTT records)
