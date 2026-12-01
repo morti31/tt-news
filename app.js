@@ -164,11 +164,16 @@
       try {
         const d = await fetch(`/api/live?event=${encodeURIComponent(onHub.wtt)}`, { cache: "no-store" }).then((r) => r.json());
         const scoreCard = (m) => {
-          const live = m.status === "live", g = m.games[m.games.length - 1] || [0, 0];
+          const live = m.status === "live";
+          // A team tie has no games of its own: show the point score of the match being played inside it
+          const lr = live && m.team ? (m.rubbers || []).filter((x) => x.status === "live").pop() : null;
+          const g = lr ? (lr.games[lr.games.length - 1] || [0, 0]) : (m.games[m.games.length - 1] || [0, 0]);
+          const sur = (n) => String(n || "").split(" / ").map((x) => x.trim().split(" ").pop()).join(" / ");
+          const cur = lr ? `<span class="now">${esc(lr.kind)} · game ${lr.games.length}: ${esc(sur(lr.sides[0].name))} v ${esc(sur(lr.sides[1].name))}</span>` : "";
           const won = live ? -1 : (m.score[0] > m.score[1] ? 0 : 1);
           const wr = (s) => (s && s.rank ? `<span class="wr" title="World No ${s.rank}">${s.rank}</span>` : "");
           const side = (i) => `<span class="row${won === i ? " won" : ""}"><span>${flagOf(m.sides[i].nat)}${esc(m.sides[i].name)}${wr(m.sides[i])}</span><b>${m.score[i]}${live ? `<i class="pts">${g[i]}</i>` : ""}</b></span>`;
-          return `<a class="score-card${live ? " is-live" : ""}" href="${esc(onHub.url)}#live" data-match="${esc(onHub.wtt)}|${esc(m.code)}"><span class="ev">${live ? '<span class="live-dot"></span>Live · ' : "Final · "}${esc(m.label)}</span>${side(0)}${side(1)}</a>`;
+          return `<a class="score-card${live ? " is-live" : ""}" href="${esc(onHub.url)}#live" data-match="${esc(onHub.wtt)}|${esc(m.code)}"><span class="ev">${live ? '<span class="live-dot"></span>Live · ' : "Final · "}${esc(m.label)}</span>${side(0)}${side(1)}${cur}</a>`;
         };
         // Live matches, then the next two fixtures beside the last two results, then (from the
         // quarter-finals) every semi-final and final, filled in as players go through
