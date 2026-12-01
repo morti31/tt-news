@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:28:00Z",
+  "updated": "2026-12-01T17:58:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -958,46 +958,6 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200110000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Russia v Poland, mixed teams, group 2",
-      "start": "2026-11-30T09:30:00Z",
-      "end": "2026-11-30T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200110000--------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0100130000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: South Korea v Sweden, mixed teams, group 1",
-      "start": "2026-11-30T09:30:00Z",
-      "end": "2026-11-30T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100130000--------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0200140000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Taiwan v Slovakia, mixed teams, group 2",
-      "start": "2026-11-30T09:30:00Z",
-      "end": "2026-11-30T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200140000--------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0100120000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: China v Hong Kong, mixed teams, group 1",
-      "start": "2026-11-30T09:30:00Z",
-      "end": "2026-11-30T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100120000--------",
-      "detail": "Table 1"
-    },
-    {
       "id": "wtt-3378-ttexteamgp0200180000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Egypt v Romania, mixed teams, group 2",
@@ -1036,46 +996,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100140000--------",
       "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesr32000900",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Giorgia Piccolin v Asuka Sasao, women's singles, last 32",
-      "start": "2026-11-30T16:40:00Z",
-      "end": "2026-11-30T17:15:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-000900----------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesr32001000",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Choi Haeeun v Zauresh Akasheva, women's singles, last 32",
-      "start": "2026-11-30T16:40:00Z",
-      "end": "2026-11-30T17:15:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-001000----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesr32001300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Xiaoxin Yang v Lee Daeun, women's singles, last 32",
-      "start": "2026-11-30T16:40:00Z",
-      "end": "2026-11-30T17:15:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-001300----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesr32000400",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Alexandra Chiriacova v Tsai Yun-En, women's singles, last 32",
-      "start": "2026-11-30T16:40:00Z",
-      "end": "2026-11-30T17:15:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-000400----------",
-      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttewsinglesr32000700",
@@ -1734,16 +1654,6 @@
       "detail": "Table 1"
     },
     {
-      "id": "wtt-3269-ttewsinglesqfnl000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Giorgia Piccolin v Camille Lutz, women's singles, quarterfinal",
-      "start": "2026-12-01T17:15:00Z",
-      "end": "2026-12-01T17:50:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------QFNL000300----------",
-      "detail": "Table 1"
-    },
-    {
       "id": "wtt-3269-ttewsinglesqfnl000400",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Lee Daeun v Gaia Monfardini, women's singles, quarterfinal",
@@ -1752,6 +1662,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEWSINGLES-----------QFNL000400----------",
       "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3269-ttewsinglesqfnl000300",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Giorgia Piccolin v Camille Lutz, women's singles, quarterfinal",
+      "start": "2026-12-01T17:15:00Z",
+      "end": "2026-12-01T17:50:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------QFNL000300----------",
+      "detail": "Table 1"
     },
     {
       "id": "wtt-3269-ttemsinglesqfnl000200",
@@ -1942,7 +1862,7 @@
     {
       "id": "wtt-3269-ttewsinglessfnl000200",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Women's Singles, Semifinal, Match 2",
+      "name": "WTT Feeder Gdansk: Camille Lutz v Lee Daeun, women's singles, semifinal",
       "start": "2026-12-02T09:35:00Z",
       "end": "2026-12-02T10:10:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
