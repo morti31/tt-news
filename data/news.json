@@ -1,7 +1,458 @@
 {
-  "updated": "2026-12-01T12:20:00Z",
+  "updated": "2026-12-01T16:45:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "mixed-team-world-cup-2026-day4-preview",
+      "category": "International",
+      "kind": "Preview",
+      "day": 4,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-02",
+      "published": "2026-12-01T16:40:00Z",
+      "headline": "Mixed Team World Cup day four preview: China meet France and Japan face Taiwan as the leaders are tested",
+      "summary": "China play France and Japan meet Taiwan on Wednesday, two ties that could settle the semi-final places in both groups of the Mixed Team World Cup.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026 (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        }
+      ]
+    },
+    {
+      "id": "mixed-team-world-cup-2026-day3-review",
+      "category": "International",
+      "kind": "Review",
+      "day": 3,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-01",
+      "published": "2026-12-01T16:30:00Z",
+      "headline": "Mixed Team World Cup day three: China beat South Korea 8-1 as Russia edge Taiwan 8-7 in the last game",
+      "summary": "China beat South Korea 8-1 and Great Britain 8-0 to stay perfect, while Russia beat Taiwan 8-7 to leave three teams level behind Japan in Group 2 on day three in Chengdu.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        },
+        {
+          "name": "Sina (Chinese): China beat South Korea 8-1, Sun and Wang say their play is smoother",
+          "url": "https://www.sina.cn/news/detail/5371454964630123.html"
+        },
+        {
+          "name": "Sina (Chinese): China 8 South Korea 1, mixed doubles from 2-7 down",
+          "url": "https://k.sina.com.cn/article_3090496625_mb8353c71033029j9e.html"
+        },
+        {
+          "name": "Sohu / Cover News (Chinese): China sweep Britain as players talk about their 'firsts'",
+          "url": "https://m.sohu.com/a/1109018456_120952561"
+        },
+        {
+          "name": "Lianhe Zaobao (Chinese): Singapore beat Britain for first win, then lose to Hong Kong",
+          "url": "https://www.zaobao.com.sg/news/sports/story20261201-10089915"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Mixed teams, Group 1",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "China",
+              "nat": "CHN"
+            },
+            {
+              "name": "South Korea",
+              "nat": "KOR"
+            }
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Sun Yingsha / Wang Chuqin"
+                },
+                {
+                  "name": "Kim Nayeong / Park Ganghyeon"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  14,
+                  12
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lin Shidong"
+                },
+                {
+                  "name": "Oh Junsung"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Manyu"
+                },
+                {
+                  "name": "Shin Yubin"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, Group 2",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Russia",
+              "nat": "RUS"
+            },
+            {
+              "name": "Taiwan",
+              "nat": "TPE"
+            }
+          ],
+          "score": [
+            8,
+            7
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Maria Panfilova / Evgeny Tikhonov"
+                },
+                {
+                  "name": "Peng Yu-han / Feng Yi-Hsin"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  11,
+                  9
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  5,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Vladimir Sidorenko"
+                },
+                {
+                  "name": "Kuo Guan-Hong"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Elizabet Abraamian"
+                },
+                {
+                  "name": "Yeh Yi-Tian"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  2,
+                  11
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Vladimir Sidorenko / Denis Ivonin"
+                },
+                {
+                  "name": "Hsu Hsien-Chia / Kuo Guan-Hong"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  13,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Elizabet Abraamian / Vlada Voronina"
+                },
+                {
+                  "name": "Huang Yu-Jie / Yeh Yi-Tian"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's singles, China v South Korea",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Wang Manyu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Shin Yubin",
+              "nat": "KOR"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "games": [
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              5
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, Germany v Romania",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Darius Movileanu",
+              "nat": "ROU"
+            },
+            {
+              "name": "Patrick Franziska",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            2,
+            1
+          ],
+          "games": [
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              8,
+              11
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, Russia v Taiwan",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Elizabet Abraamian",
+              "nat": "RUS"
+            },
+            {
+              "name": "Yeh Yi-Tian",
+              "nat": "TPE"
+            }
+          ],
+          "score": [
+            2,
+            1
+          ],
+          "games": [
+            [
+              2,
+              11
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              5
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, Russia v Taiwan",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Vladimir Sidorenko",
+              "nat": "RUS"
+            },
+            {
+              "name": "Kuo Guan-Hong",
+              "nat": "TPE"
+            }
+          ],
+          "score": [
+            2,
+            1
+          ],
+          "games": [
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              9,
+              11
+            ]
+          ]
+        }
+      ],
+      "top": true,
+      "tags": [
+        "Wang Manyu",
+        "Sun Yingsha",
+        "Wang Chuqin",
+        "Darius Movileanu"
+      ]
+    },
     {
       "id": "asian-para-games-2026-tien-shiau-wen-doping-medals-stripped",
       "category": "International",
@@ -354,7 +805,6 @@
           ]
         }
       ],
-      "top": true,
       "tags": [
         "Miwa Harimoto",
         "Tomokazu Harimoto",
