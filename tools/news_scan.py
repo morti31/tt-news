@@ -46,6 +46,12 @@ GN = [
     ("fr", "tennis de table Lebrun when:3d", "hl=fr&gl=FR&ceid=FR:fr"),
     ("es", "tenis de mesa when:2d", "hl=es&gl=ES&ceid=ES:es"),
     ("pt", "tênis de mesa Calderano when:3d", "hl=pt-BR&gl=BR&ceid=BR:pt-419"),
+    ("sv", "bordtennis when:3d", "hl=sv&gl=SE&ceid=SE:sv"),
+    ("sv", "bordtennis Möregård OR Falck OR Källberg when:5d", "hl=sv&gl=SE&ceid=SE:sv"),
+    ("ru", "настольный теннис when:2d", "hl=ru&gl=RU&ceid=RU:ru"),
+    ("ru", "настольный теннис ФНТР OR ITTF OR WTT when:3d", "hl=ru&gl=RU&ceid=RU:ru"),
+    ("ar", "تنس الطاولة when:3d", "hl=ar&gl=EG&ceid=EG:ar"),
+    ("ro", "tenis de masă when:3d", "hl=ro&gl=RO&ceid=RO:ro"),
     # The Chop (defensive.eleventabletennis.com): choppers and defenders, a week back (see UPDATE.md, "The Chop")
     ("chop-en", "table tennis chopper OR \"defensive player\" OR \"defensive style\" when:7d", "hl=en-GB&gl=GB&ceid=GB:en"),
     ("chop-en", "\"Hitomi Sato\" OR \"Honoka Hashimoto\" OR \"Han Ying\" table tennis when:7d", "hl=en-GB&gl=GB&ceid=GB:en"),
