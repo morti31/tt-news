@@ -541,9 +541,9 @@ def index_page(data, today):
             x = c["event"]
             if re.fullmatch(r"(?i)(men's|women's) singles", x):
                 return "Men" if x.lower().startswith("men") else "Women"
-            return x.replace(" Singles", "").replace(" singles", "").replace("Mixed team", "Winners")
-        return ('<span class="ev-win">' + "".join(
-            f'<span><b>{e(lab(c))}</b> {components.flag(c["champion"].get("nat", ""))}{e(c["champion"]["name"])}</span>' for c in pick) + "</span>")
+            return x.replace(" Singles", "").replace(" singles", "").replace("Mixed team", "").strip()
+        return ('<span class="ev-win"><span class="ev-win-h">Winners</span><span class="ev-win-l">' + "".join(
+            f'<span>{"<b>" + e(lab(c)) + "</b>" if lab(c) else ""}{components.flag(c["champion"].get("nat", ""))}{e(c["champion"]["name"])}</span>' for c in pick) + "</span></span>")
 
     def row(ev):
         n = poster_tiers.stars(ev)
