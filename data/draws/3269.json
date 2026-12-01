@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-12-01T11:25:00Z",
+ "updated": "2026-12-01T11:55:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -275,7 +275,9 @@
          "nat": "KOR"
         }
        ],
-       "when": "2026-12-01T10:45:00Z"
+       "when": "2026-12-01T10:45:00Z",
+       "score": "1-3 (7:11,10:12,17:15,8:11,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -366,6 +368,7 @@
         }
        ],
        "when": "2026-12-01T10:45:00Z",
+       "score": "3-2 (9:11,11:9,11:3,10:12,12:10)",
        "winner": 0
       },
       {
@@ -390,12 +393,16 @@
      "matches": [
       {
        "players": [
-        null,
+        {
+         "name": "Lee Seungeun",
+         "nat": "KOR"
+        },
         {
          "name": "Alexandra Chiriacova",
          "nat": "MDA"
         }
-       ]
+       ],
+       "when": "2026-12-01T16:40:00Z"
       },
       {
        "players": [
@@ -408,7 +415,8 @@
          "name": "Zhu Chengzhu",
          "nat": "HKG"
         }
-       ]
+       ],
+       "when": "2026-12-01T16:40:00Z"
       },
       {
        "players": [
@@ -421,16 +429,21 @@
          "name": "Camille Lutz",
          "nat": "FRA"
         }
-       ]
+       ],
+       "when": "2026-12-01T17:15:00Z"
       },
       {
        "players": [
-        null,
+        {
+         "name": "Lee Daeun",
+         "nat": "KOR"
+        },
         {
          "name": "Gaia Monfardini",
          "nat": "ITA"
         }
-       ]
+       ],
+       "when": "2026-12-01T17:15:00Z"
       }
      ]
     },
@@ -804,7 +817,9 @@
          "seed": 3
         }
        ],
-       "when": "2026-12-01T11:20:00Z"
+       "when": "2026-12-01T11:20:00Z",
+       "score": "3-1 (11:7,12:14,11:9,11:8,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -853,7 +868,10 @@
       {
        "players": [
         null,
-        null
+        {
+         "name": "Alexis Kouraichi",
+         "nat": "FRA"
+        }
        ]
       },
       {

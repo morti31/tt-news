@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:25:00Z",
+  "updated": "2026-12-01T11:55:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1038,46 +1038,6 @@
       "detail": "Table 1"
     },
     {
-      "id": "wtt-3269-ttewsinglesr32000600",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Pauline Chasselin v Paulina Krzysiek, women's singles, last 32",
-      "start": "2026-11-30T10:45:00Z",
-      "end": "2026-11-30T11:20:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-000600----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesr32001200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Camille Lutz v Sreeja Akula, women's singles, last 32",
-      "start": "2026-11-30T10:45:00Z",
-      "end": "2026-11-30T11:20:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-001200----------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesr32000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Katarzyna Rajkowska v Lee Seungeun, women's singles, last 32",
-      "start": "2026-11-30T10:45:00Z",
-      "end": "2026-11-30T11:20:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-000200----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttewsinglesr32000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Natalia Bogdanowicz v Sarah De Nutte, women's singles, last 32",
-      "start": "2026-11-30T10:45:00Z",
-      "end": "2026-11-30T11:20:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------R32-000300----------",
-      "detail": "Table 3"
-    },
-    {
       "id": "wtt-3269-ttemsinglesr32000600",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Cedric Meissner v Michal Gawlas, men's singles, last 32",
@@ -1814,6 +1774,26 @@
       "detail": "Table 3"
     },
     {
+      "id": "wtt-3269-ttewsingles8fnl000700",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Lee Daeun v Yuan Ito, women's singles, last 16",
+      "start": "2026-12-01T10:45:00Z",
+      "end": "2026-12-01T11:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------8FNL000700----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3269-ttewsingles8fnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Chien Tung-Chuan v Lee Seungeun, women's singles, last 16",
+      "start": "2026-12-01T10:45:00Z",
+      "end": "2026-12-01T11:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------8FNL000100----------",
+      "detail": "Table 2"
+    },
+    {
       "id": "wtt-3269-ttewsingles8fnl000300",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Kim Seongjin v Paulina Krzysiek, women's singles, last 16",
@@ -1834,24 +1814,14 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3269-ttewsingles8fnl000100",
+      "id": "wtt-3269-ttemsingles8fnl000600",
       "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Chien Tung-Chuan v Lee Seungeun, women's singles, last 16",
-      "start": "2026-12-01T10:45:00Z",
-      "end": "2026-12-01T11:20:00Z",
+      "name": "WTT Feeder Gdansk: Alexis Kouraichi v Deni Kozul, men's singles, last 16",
+      "start": "2026-12-01T11:20:00Z",
+      "end": "2026-12-01T11:55:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------8FNL000100----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttewsingles8fnl000700",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Lee Daeun v Yuan Ito, women's singles, last 16",
-      "start": "2026-12-01T10:45:00Z",
-      "end": "2026-12-01T11:20:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWSINGLES-----------8FNL000700----------",
-      "detail": "Table 4"
+      "code": "TTEMSINGLES-----------8FNL000600----------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3269-ttemsingles8fnl000100",
@@ -1874,16 +1844,6 @@
       "detail": "Table 2"
     },
     {
-      "id": "wtt-3269-ttemsingles8fnl000600",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Alexis Kouraichi v Deni Kozul, men's singles, last 16",
-      "start": "2026-12-01T11:20:00Z",
-      "end": "2026-12-01T11:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------8FNL000600----------",
-      "detail": "Table 3"
-    },
-    {
       "id": "wtt-3269-ttemsingles8fnl000700",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Samuel Kulczycki v Steffen Mengel, men's singles, last 16",
@@ -1894,16 +1854,6 @@
       "detail": "Table 4"
     },
     {
-      "id": "wtt-3378-ttexteamgp0100230000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: South Korea v India, mixed teams, group 1",
-      "start": "2026-12-01T11:30:00Z",
-      "end": "2026-12-01T13:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100230000--------",
-      "detail": "Table 3"
-    },
-    {
       "id": "wtt-3378-ttexteamgp0100210000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: China v Great Britain, mixed teams, group 1",
@@ -1912,6 +1862,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100210000--------",
       "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3378-ttexteamgp0100230000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: South Korea v India, mixed teams, group 1",
+      "start": "2026-12-01T11:30:00Z",
+      "end": "2026-12-01T13:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0100230000--------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3378-ttexteamgp0200050000",
@@ -1994,22 +1954,24 @@
       "detail": "Table 2"
     },
     {
-      "id": "wtt-3269-ttewdoublessfnl000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Natalia Bogdanowicz / Katarzyna Rajkowska v Rin Mende / Yuan Ito, women's doubles, semifinal",
-      "start": "2026-12-01T15:30:00Z",
-      "end": "2026-12-01T16:05:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWDOUBLES-----------SFNL000200----------"
-    },
-    {
       "id": "wtt-3269-ttewdoublessfnl000100",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Ryu Hanna / Choi Nahyun v Aleksandra Michalak / Ilona Sztwiertnia, women's doubles, semifinal",
       "start": "2026-12-01T15:30:00Z",
       "end": "2026-12-01T16:05:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEWDOUBLES-----------SFNL000100----------"
+      "code": "TTEWDOUBLES-----------SFNL000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3269-ttewdoublessfnl000200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Natalia Bogdanowicz / Katarzyna Rajkowska v Rin Mende / Yuan Ito, women's doubles, semifinal",
+      "start": "2026-12-01T15:30:00Z",
+      "end": "2026-12-01T16:05:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWDOUBLES-----------SFNL000200----------",
+      "detail": "Table 2"
     },
     {
       "id": "wtt-3269-ttemdoublessfnl000100",
@@ -2028,6 +1990,46 @@
       "end": "2026-12-01T16:40:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEMDOUBLES-----------SFNL000200----------"
+    },
+    {
+      "id": "wtt-3269-ttewsinglesqfnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Lee Seungeun v Alexandra Chiriacova, women's singles, quarterfinal",
+      "start": "2026-12-01T16:40:00Z",
+      "end": "2026-12-01T17:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------QFNL000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3269-ttewsinglesqfnl000200",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Kim Seongjin v Zhu Chengzhu, women's singles, quarterfinal",
+      "start": "2026-12-01T16:40:00Z",
+      "end": "2026-12-01T17:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------QFNL000200----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3269-ttewsinglesqfnl000300",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Giorgia Piccolin v Camille Lutz, women's singles, quarterfinal",
+      "start": "2026-12-01T17:15:00Z",
+      "end": "2026-12-01T17:50:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------QFNL000300----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3269-ttewsinglesqfnl000400",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Lee Daeun v Gaia Monfardini, women's singles, quarterfinal",
+      "start": "2026-12-01T17:15:00Z",
+      "end": "2026-12-01T17:50:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEWSINGLES-----------QFNL000400----------",
+      "detail": "Table 2"
     },
     {
       "id": "mixed-team-world-cup-2026-s7",
