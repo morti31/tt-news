@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:55:00Z",
+  "updated": "2026-12-01T12:25:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -950,46 +950,6 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200150000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Romania v United States, mixed teams, group 2",
-      "start": "2026-11-30T04:00:00Z",
-      "end": "2026-11-30T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200150000--------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0100050000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: France v India, mixed teams, group 1",
-      "start": "2026-11-30T04:00:00Z",
-      "end": "2026-11-30T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100050000--------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0200120000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Japan v Egypt, mixed teams, group 2",
-      "start": "2026-11-30T04:00:00Z",
-      "end": "2026-11-30T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200120000--------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0100110000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Brazil v Croatia, mixed teams, group 1",
-      "start": "2026-11-30T04:00:00Z",
-      "end": "2026-11-30T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100110000--------",
-      "detail": "Table 4"
-    },
-    {
       "id": "mixed-team-world-cup-2026-s4",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Group stage, session 4",
@@ -1036,46 +996,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100120000--------",
       "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesr32000600",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Cedric Meissner v Michal Gawlas, men's singles, last 32",
-      "start": "2026-11-30T11:20:00Z",
-      "end": "2026-11-30T11:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------R32-000600----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesr32000400",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Mizuki Oikawa v Kwon Hyuk, men's singles, last 32",
-      "start": "2026-11-30T11:20:00Z",
-      "end": "2026-11-30T11:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------R32-000400----------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesr32001300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: John Oyebode v Samuel Kulczycki, men's singles, last 32",
-      "start": "2026-11-30T11:20:00Z",
-      "end": "2026-11-30T11:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------R32-001300----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttemsinglesr32000700",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Panagiotis Gionis v Luka Mladenovic, men's singles, last 32",
-      "start": "2026-11-30T11:20:00Z",
-      "end": "2026-11-30T11:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------R32-000700----------",
-      "detail": "Table 3"
     },
     {
       "id": "wtt-3378-ttexteamgp0200180000",
@@ -1814,26 +1734,6 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3269-ttemsingles8fnl000600",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Alexis Kouraichi v Deni Kozul, men's singles, last 16",
-      "start": "2026-12-01T11:20:00Z",
-      "end": "2026-12-01T11:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------8FNL000600----------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3269-ttemsingles8fnl000100",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Lilian Bardet v Tiago Abiodun, men's singles, last 16",
-      "start": "2026-12-01T11:20:00Z",
-      "end": "2026-12-01T11:55:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------8FNL000100----------",
-      "detail": "Table 1"
-    },
-    {
       "id": "wtt-3269-ttemsingles8fnl000500",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Sathiyan Gnanasekaran v Gustavo Gomez, men's singles, last 16",
@@ -1851,6 +1751,36 @@
       "end": "2026-12-01T11:55:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
       "code": "TTEMSINGLES-----------8FNL000700----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000100",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Lilian Bardet v Tiago Abiodun, men's singles, last 16",
+      "start": "2026-12-01T11:20:00Z",
+      "end": "2026-12-01T11:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3269-ttemsingles8fnl000600",
+      "event_id": "wtt-feeder-gdansk-2026",
+      "name": "WTT Feeder Gdansk: Alexis Kouraichi v Deni Kozul, men's singles, last 16",
+      "start": "2026-12-01T11:20:00Z",
+      "end": "2026-12-01T11:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
+      "code": "TTEMSINGLES-----------8FNL000600----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3378-ttexteamgp0200050000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Taiwan v Romania, mixed teams, group 2",
+      "start": "2026-12-01T11:30:00Z",
+      "end": "2026-12-01T13:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0200050000--------",
       "detail": "Table 4"
     },
     {
@@ -1872,16 +1802,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100230000--------",
       "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0200050000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Taiwan v Romania, mixed teams, group 2",
-      "start": "2026-12-01T11:30:00Z",
-      "end": "2026-12-01T13:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200050000--------",
-      "detail": "Table 4"
     },
     {
       "id": "wtt-3378-ttexteamgp0100220000",

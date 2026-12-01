@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-12-01T11:55:00Z",
+ "updated": "2026-12-01T12:25:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -748,7 +748,9 @@
          "nat": "POR"
         }
        ],
-       "when": "2026-12-01T11:20:00Z"
+       "when": "2026-12-01T11:20:00Z",
+       "score": "3-2 (11:9,9:11,8:11,11:9,11:6)",
+       "winner": 0
       },
       {
        "players": [
@@ -803,7 +805,9 @@
          "nat": "CHI"
         }
        ],
-       "when": "2026-12-01T11:20:00Z"
+       "when": "2026-12-01T11:20:00Z",
+       "score": "2-3 (9:11,11:3,11:9,3:11,9:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -832,7 +836,9 @@
          "nat": "GER"
         }
        ],
-       "when": "2026-12-01T11:20:00Z"
+       "when": "2026-12-01T11:20:00Z",
+       "score": "2-3 (8:11,7:11,11:8,11:7,7:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -855,7 +861,10 @@
      "matches": [
       {
        "players": [
-        null,
+        {
+         "name": "Lilian Bardet",
+         "nat": "FRA"
+        },
         null
        ]
       },
@@ -867,7 +876,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Gustavo Gomez",
+         "nat": "CHI"
+        },
         {
          "name": "Alexis Kouraichi",
          "nat": "FRA"
@@ -876,7 +888,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Steffen Mengel",
+         "nat": "GER"
+        },
         null
        ]
       }
