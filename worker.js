@@ -363,6 +363,9 @@ async function stream(ctx, q) {
 const EVENTS = { MS: ["M", "men's singles"], WS: ["W", "women's singles"], MD: ["M", "men's doubles"], WD: ["W", "women's doubles"], XD: ["X", "mixed doubles"] };
 const ROUNDS = { F: "final", Final: "final", SF: "semi-final", QF: "quarter-final", R16: "last 16", R32: "last 32", R64: "last 64" };
 
+// Countries as Eleven names them, from the ITTF's federation names in its video titles
+const ittfTeam = (t) => ({ "Korea Republic": "South Korea", "Chinese Taipei": "Taiwan", "Hong Kong, China": "Hong Kong", "Hong Kong China": "Hong Kong", "USA": "United States" })[t.trim()] || t.trim();
+
 async function highlights(ctx, q) {
   const words = String(q || "").toLowerCase().split(/[\s,]+/).filter(Boolean);
   const out = [];
@@ -374,6 +377,13 @@ async function highlights(ctx, q) {
     if (words.length && !words.every((w) => v.title.toLowerCase().includes(w))) continue;
     const parts = v.title.split("|").map((x) => x.trim());
     if (v.channel === "ITTF") {
+      // the ITTF's tie highlights: "Korea Republic vs Great Britain at the ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom"
+      const tie = v.title.match(/^(.+?) vs (.+?) at the ITTF (.+?\b20\d\d)\b/i);
+      if (tie && !/^LIVE/i.test(v.title)) {
+        const event = tie[3].replace(/^(.*?(?:Cup|Championships|Finals|Games))(?:\s+[A-Z][\w-]*)*\s+(20\d\d)$/, "$1");
+        out.push({ id: v.id, title: `${ittfTeam(tie[1])} v ${ittfTeam(tie[2])}, ${event}`, gender: "X", channel: "ITTF" });
+        continue;
+      }
       // the ITTF's session round-ups: "Highlights | Day 1 | Session 2 | ITTF Mixed Team World Cup 2026"
       if (parts.length < 3 || parts[0].toLowerCase() !== "highlights" || !/\b20\d\d\b/.test(parts[parts.length - 1])) continue;
       const event = parts[parts.length - 1].replace(/^ITTF\s+/, "").replace(/\s*\b20\d\d\b.*$/, "");

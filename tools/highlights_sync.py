@@ -86,8 +86,20 @@ def parse(v):
     return {"id": v["id"], "title": title.strip(), "gender": gender, "tag": tag, "date": v.get("date")}
 
 
+ITTF_TEAMS = {"Korea Republic": "South Korea", "Chinese Taipei": "Taiwan", "Hong Kong, China": "Hong Kong",
+              "Hong Kong China": "Hong Kong", "USA": "United States"}
+
+
 def parse_ittf(v):
-    """"Highlights | Day 1 | Session 2 | ITTF Mixed Team World Cup 2026" -> a session round-up clip."""
+    """"Highlights | Day 1 | Session 2 | ITTF Mixed Team World Cup 2026" -> a session round-up clip;
+    "Korea Republic vs Great Britain at the ITTF Mixed Team World Cup Chengdu 2026 Presented by ..." -> a tie's highlights,
+    tagged "ITTF Mixed Team World Cup 2026" like the round-ups (the host city is dropped)."""
+    tie = re.match(r"^(.+?) vs (.+?) at the (ITTF .+?\b(20\d\d))\b", v["title"], re.I)
+    if tie and not re.match(r"LIVE", v["title"], re.I):
+        name = re.sub(r"^(ITTF .*?(?:Cup|Championships|Finals|Games))(?:\s+[A-Z][\w-]*)*\s+20\d\d$", r"\1", tie.group(3))
+        a, b = (ITTF_TEAMS.get(x.strip(), x.strip()) for x in tie.group(1, 2))
+        return {"id": v["id"], "title": f"{a} v {b}, {re.sub(r'^ITTF ', '', name)}", "gender": "X",
+                "tag": f"{name} {tie.group(4)}", "date": v.get("date")}
     parts = [x.strip() for x in v["title"].split("|")]
     if len(parts) < 3 or parts[0].lower() != "highlights":
         return None
