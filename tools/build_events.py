@@ -278,7 +278,8 @@ def prize_sec(ev, all_events=None):
                 and (x.get("start") or "") <= (ev.get("start") or "9")]
         if pool:
             src = max(pool, key=lambda x: x.get("start") or "")
-            rounds = [{**r, "prize": None} for r in P[str(src["wtt_id"])]["rounds"]]
+            same_fund = bool(total) and P[str(src["wtt_id"])].get("total") == total   # same fund: WTT's split carries over
+            rounds = [{**r, "prize": r.get("prize") if same_fund else None} for r in P[str(src["wtt_id"])]["rounds"]]
             borrowed = src
     if not rounds:
         key = "World Cup" if series in ("ITTF World Cup",) else "Continental" if ev.get("group") == "Continental" and "Championships" in ev.get("name", "") and "Team" not in ev.get("name", "") else None
@@ -306,6 +307,8 @@ def prize_sec(ev, all_events=None):
     mnotes, rnotes = [], []
     if show_prize and not borrowed:
         mnotes.append("Prize money per player, as published by World Table Tennis for this event. Doubles prizes are per pair.")
+    elif show_prize and isinstance(borrowed, dict):
+        mnotes.append(f"WTT has not yet published the split for this event. The fund is the same as at {e(borrowed['name'])} {e(borrowed['year'])}, so the split shown is that event's, per player (doubles per pair).")
     elif not total:
         mnotes.append("The prize fund has not been published.")
     if rounds and not borrowed:
@@ -320,8 +323,16 @@ def prize_sec(ev, all_events=None):
                  f'<p class="small">{" ".join(mnotes)}</p></section>') if (total or show_prize) else ""
     rank_sec = (f'<section class="hub-sec" id="rankings"><h2 class="section-title">Ranking Points</h2>{tables("points")}'
                 f'<p class="small">{" ".join(rnotes)} See how <a href="/guide/how-table-tennis-world-rankings-work.html">the world rankings work</a>.</p></section>') if (rounds or team) else ""
-    top = next((r["points"] for r in rounds if r.get("points") is not None and r.get("place") in ("Champion", "Winner")), None)
-    heads = {"prize": f"{money(total)} total" if total else "", "points": (f"{top} for the winner" + (" (as at " + borrowed["name"] + " " + str(borrowed["year"]) + ")" if isinstance(borrowed, dict) else "")) if top else ("Shared among team players" if team else "")}
+    def mini(col):
+        grp = next((rs for n, rs in by.items() if "ingles" in n), None) or next(iter(by.values()), [])
+        rows = [r for r in grp if r.get(col) is not None][:6]
+        if not rows:
+            return ""
+        cell = (lambda r: money(r["prize"])) if col == "prize" else (lambda r: str(r["points"]))
+        return '<span class="pz-mini">' + "".join(f'<span><i>{e(place(r["place"]))}</i><b>{e(cell(r))}</b></span>' for r in rows) + "</span>"
+    note = lambda: (" (as at " + e(borrowed["name"]) + " " + str(borrowed["year"]) + ")") if isinstance(borrowed, dict) else ""
+    heads = {"prize": (f"<b>{e(money(total))}</b> total" if total else "") + (mini("prize") if show_prize else "") + (f'<em class="small">{note().strip()}</em>' if show_prize and isinstance(borrowed, dict) else ""),
+             "points": mini("points") + (f'<em class="small">{note().strip()}</em>' if note() and mini("points") else "") or ("Shared among team players" if team else "")}
     return money_sec, rank_sec, heads
 
 
@@ -468,7 +479,7 @@ def hub(ev, items, schedule, today, news):
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
     jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("rankings", "Ranking Points", rankings),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
-    facts = "".join(f"<dt>{k}</dt><dd>{e(v)}</dd>" for k, v in (("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
+    facts = "".join(f"<dt>{k}</dt><dd>{v if k in ('Prize money', 'Ranking points') else e(v)}</dd>" for k, v in (("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
                                                                    ("Level", ev.get("level") or TIER_NAMES.get(ev["tier"], "")),
                                                                    ("Prize money", pheads.get("prize", "")), ("Ranking points", pheads.get("points", ""))) if v)
     # The sidebar sits beside the first sections only (live scores and results, or whatever comes first);
