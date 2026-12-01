@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-12-01T09:55:00Z",
+ "updated": "2026-12-01T10:25:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -1262,7 +1262,9 @@
          "nat": "SVK"
         }
        ],
-       "when": "2026-12-01T09:35:00Z"
+       "when": "2026-12-01T09:35:00Z",
+       "score": "3-2 (11:8,12:14,7:11,11:4,11:8)",
+       "winner": 0
       },
       {
        "players": [
@@ -1277,7 +1279,9 @@
          "seed": 5
         }
        ],
-       "when": "2026-12-01T09:35:00Z"
+       "when": "2026-12-01T09:35:00Z",
+       "score": "2-3 (11:9,6:11,11:9,10:12,5:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -1290,7 +1294,9 @@
          "nat": "KOR"
         }
        ],
-       "when": "2026-12-01T09:35:00Z"
+       "when": "2026-12-01T09:35:00Z",
+       "score": "2-3 (5:11,11:9,8:11,11:5,4:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -1304,7 +1310,9 @@
          "seed": 6
         }
        ],
-       "when": "2026-12-01T09:35:00Z"
+       "when": "2026-12-01T09:35:00Z",
+       "score": "1-3 (11:7,8:11,5:11,8:11,0:0)",
+       "winner": 1
       }
      ]
     },
@@ -1313,15 +1321,30 @@
      "matches": [
       {
        "players": [
-        null,
-        null
+        {
+         "name": "Léo de Nodrest / Lilian Bardet",
+         "nat": "FRA",
+         "seed": 1
+        },
+        {
+         "name": "Gustavo Gomez / Stepan Brhel",
+         "nat": "CHI/CZE",
+         "seed": 5
+        }
        ],
        "when": "2026-12-01T16:05:00Z"
       },
       {
        "players": [
-        null,
-        null
+        {
+         "name": "Choi Jiwook / Jang Hanjae",
+         "nat": "KOR"
+        },
+        {
+         "name": "Rafael De Las Heras / Diego Lillo",
+         "nat": "ESP",
+         "seed": 6
+        }
        ],
        "when": "2026-12-01T16:05:00Z"
       }
