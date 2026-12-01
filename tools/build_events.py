@@ -4,7 +4,7 @@ Called from build_site.py. Input: data/events.json (hub events and poster detail
 (fixtures), data/news.json and data/articles/*.json (stories and articles with "event": "<hub id>").
 Output: events/<id>.html, events/<id>.ics, events/index.html, data/event-index.json.
 """
-import json, os, datetime as dt, html
+import json, os, re, datetime as dt, html
 import explainers
 import components
 import match_centre
@@ -236,6 +236,89 @@ def squads_sec(ev, st):
             f'<ul class="sq-grid">{"".join(cards)}</ul>{wait_html}</section>')
 
 
+# ---- Prize money and ranking points (data/prizes.json from tools/prize_sync.py, WTT's own breakdowns)
+# Singles ranking points for events WTT's breakdown files don't cover, read from the ITTF ranking's own entries in
+# data/ranking-breakdown.json (2026 results at these events): World Cup Macao 2026, Asian and European Championships 2026.
+OTHER_POINTS = {
+    "World Cup": [("Champion", 1500), ("Finalist", 1050), ("Semifinals", 680), ("Quarterfinals", 450), ("Round of 16", 300)],
+    "Continental": [("Champion", 500), ("Finalist", 350), ("Semifinals", 175), ("Quarterfinals", 90), ("Round of 16", 45)],
+}
+PLACES = {"Champion": "Winner", "Finalist": "Runner-up", "Semifinals": "Semi-finals", "Quarterfinals": "Quarter-finals"}
+
+
+_PZ = {}
+
+
+def _prizes():
+    if "p" not in _PZ:
+        try:
+            _PZ["p"] = json.load(open(os.path.join(ROOT, "data", "prizes.json"), encoding="utf-8")).get("events") or {}
+        except Exception:
+            _PZ["p"] = {}
+    return _PZ["p"]
+
+
+def _all_events():
+    if "e" not in _PZ:
+        _PZ["e"] = json.load(open(os.path.join(ROOT, "data", "events.json"), encoding="utf-8"))["events"]
+    return _PZ["e"]
+
+
+def prize_sec(ev, all_events=None):
+    """Prize money and ranking points by round. WTT events use WTT's published breakdown for the event; where WTT has
+    published only a total, the round-by-round points come from the latest event of the same series that has one."""
+    P = _prizes()
+    rec = P.get(str(ev.get("wtt_id") or "")) or {}
+    total, cur = rec.get("total") or ev.get("prize_total"), rec.get("currency") or ev.get("prize_currency") or "US$"
+    rounds, borrowed = rec.get("rounds") or [], None
+    series = ev.get("series") or ""
+    if not rounds and (series.startswith("WTT") or "Smash" in ev.get("name", "")):
+        # same series, nearest earlier event with a published breakdown: points only (prize splits vary with the fund)
+        pool = [x for x in (all_events or []) if x.get("series") == series and x.get("id") != ev.get("id") and (P.get(str(x.get("wtt_id") or "")) or {}).get("rounds")
+                and (x.get("start") or "") <= (ev.get("start") or "9")]
+        if pool:
+            src = max(pool, key=lambda x: x.get("start") or "")
+            rounds = [{**r, "prize": None} for r in P[str(src["wtt_id"])]["rounds"]]
+            borrowed = src
+    if not rounds:
+        key = "World Cup" if series in ("ITTF World Cup",) else "Continental" if ev.get("group") == "Continental" and "Championships" in ev.get("name", "") and "Team" not in ev.get("name", "") else None
+        if key and (ev.get("start") or "") >= "2026":
+            rounds = [{"event": "Singles", "place": p, "prize": None, "points": n} for p, n in OTHER_POINTS[key]]
+            borrowed = "ittf"
+    team = bool(teams.load(ev.get("wtt_id"))) or "Team" in ev.get("name", "") or "team" in (ev.get("events") or "").lower()
+    if not (total or rounds or team):
+        return ""
+    money = lambda n: f"{cur}{n:,}" if n is not None else "–"
+    parts = []
+    if total:
+        parts.append(f'<p class="pz-total"><b>{money(total)}</b> total prize fund{", the same for men and women" if series.startswith("WTT") or "Smash" in ev.get("name", "") else ""}.</p>')
+    by = {}
+    for r in rounds:
+        by.setdefault(r.get("event") or "Singles", []).append(r)
+    show_prize = any(r.get("prize") is not None for r in rounds)
+    place = lambda x: PLACES.get(x) or re.sub(r"^Group #(\d)$", lambda m: f"{m.group(1)}{'rd' if m.group(1) == '3' else 'th'} in group", x)
+    for name, rs in by.items():
+        rows = "".join(f'<tr><th scope="row">{e(place(r["place"]))}</th>' + (f'<td>{money(r.get("prize"))}</td>' if show_prize else "")
+                       + f'<td>{r["points"] if r.get("points") is not None else "–"}</td></tr>' for r in rs)
+        parts.append(f'<div class="cl-comp"><table class="cl-table pz-table"><caption>{e(name)}</caption><thead><tr><th scope="col">Reached</th>'
+                     + ('<th scope="col">Prize, each</th>' if show_prize else "") + f'<th scope="col">Ranking points</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    notes = []
+    if rounds and not borrowed:
+        notes.append("Prize money and points per player or pair, as published by World Table Tennis for this event. Doubles prizes are per pair.")
+    elif isinstance(borrowed, dict):
+        notes.append(f"WTT has not yet published the breakdown for this event, so the ranking points shown are those at {e(borrowed['name'])} {e(borrowed['year'])}, the latest {e(series)} with a published breakdown.")
+    elif borrowed == "ittf":
+        notes.append("Singles ranking points as awarded in the ITTF world ranking for 2026 events of this kind. Prize money per round has not been published.")
+    if team:
+        notes.append("At team events, ranking points are shared among each team's players under the ITTF's ranking regulations, so they differ from player to player.")
+    if not total and not team:
+        notes.append("The prize fund has not been published.")
+    tables = f'<div class="cl-tables">{"".join(p for p in parts if p.startswith("<div"))}</div>' if by else ""
+    lead = "".join(p for p in parts if p.startswith("<p"))
+    return (f'<section class="hub-sec" id="prizes"><h2 class="section-title">Prize money and ranking points</h2>{lead}{tables}'
+            f'<p class="small">{" ".join(notes)} See how <a href="/guide/how-table-tennis-world-rankings-work.html">the world rankings work</a>.</p></section>')
+
+
 def rules_sec(ev):
     """Short "How it works" panel for team events (any event with a teams file), so every team tournament page explains its format."""
     td = teams.load(ev.get("wtt_id"))
@@ -375,8 +458,9 @@ def hub(ev, items, schedule, today, news):
     squads = squads_sec(ev, st)
     groups = groups_sec(ev)
     rules = rules_sec(ev)
+    prizes = prize_sec(ev, _all_events())
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
-    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures),
+    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prizes", "Prizes", prizes),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
     facts = "".join(f"<dt>{k}</dt><dd>{e(v)}</dd>" for k, v in (("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
                                                                    ("Level", ev.get("level") or TIER_NAMES.get(ev["tier"], ""))) if v)
@@ -384,8 +468,8 @@ def hub(ev, items, schedule, today, news):
     # the long sections (draw, schedule, highlights, news) run full width below it, so there is no
     # empty column on the right.
     # Squads sit high before play starts (the reader's first question) and after the matches once it has
-    order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, rules, results, squads, draw, fixtures, watch, news_sec) if st != "next" else
-                         (squads, champ_sec, story_sec, live_sec, mc, groups, rules, results, draw, fixtures, watch, news_sec)) if x]
+    order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, rules, results, squads, draw, fixtures, prizes, watch, news_sec) if st != "next" else
+                         (squads, champ_sec, story_sec, live_sec, mc, groups, rules, results, draw, fixtures, prizes, watch, news_sec)) if x]
     top = [x for x in (champ_sec, story_sec, live_sec, mc, results) if x] or order[:1]
     top_html = empty + "".join(top)
     below_html = "".join(x for x in order if x not in top)
@@ -443,6 +527,24 @@ def index_page(data, today):
     def label(ev):
         return ev["series"] if ev.get("series") else ev["group"]
 
+    def winners(ev):
+        """Past events: the singles champions (men's and women's side by side), else the team or mixed-team winner."""
+        ch = components.champions(ev.get("draw")) or ev.get("champions") or []
+        sing = lambda c: re.search(r"(?i)(men's|women's|boys'|girls') singles", c.get("event") or "")
+        pick = [c for c in ch if sing(c)]
+        if not pick:
+            pick = [c for c in ch if "team" in (c.get("event") or "").lower()][:2] or ch[:1]
+        if not pick:
+            return ""
+        pick.sort(key=lambda c: (not re.search(r"(?i)\b(men|boys)", c["event"]), c["event"]))   # men's first, as on the event pages
+        def lab(c):
+            x = c["event"]
+            if re.fullmatch(r"(?i)(men's|women's) singles", x):
+                return "Men" if x.lower().startswith("men") else "Women"
+            return x.replace(" Singles", "").replace(" singles", "").replace("Mixed team", "Winners")
+        return ('<span class="ev-win">' + "".join(
+            f'<span><b>{e(lab(c))}</b> {components.flag(c["champion"].get("nat", ""))}{e(c["champion"]["name"])}</span>' for c in pick) + "</span>")
+
     def row(ev):
         n = poster_tiers.stars(ev)
         size = "major" if ev["group"] == "Majors" else "big" if n >= 4 else "small"
@@ -450,7 +552,7 @@ def index_page(data, today):
         return f"""<li class="evl-row ev-{size} ev-item" {attrs(ev)}><a href="/events/{ev["id"]}.html">
 {f'<img src="{img}" alt="" loading="lazy" width="1600" height="900">' if img else '<span class="ev-noimg"></span>'}
 <span class="ev-txt"><span class="ev-kicker">{'<b class="ev-major">Major</b>' if size == "major" else ""}{e(label(ev))}</span>
-<span class="ev-name">{e(ev["name"])}</span><span class="ev-city">{e(ev["city"])}</span></span>
+<span class="ev-name">{e(ev["name"])}</span><span class="ev-city">{e(ev["city"])}</span>{winners(ev) if status(ev, today) == "past" else ""}</span>
 <span class="ev-when">{stars(ev)}<span class="ev-dates">{e(short(ev))}</span></span></a></li>"""
 
     def months(evs, newest_first=False):
