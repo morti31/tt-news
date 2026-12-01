@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-01T13:26:00Z",
+ "updated": "2026-12-01T15:27:00Z",
  "format": "games",
  "teams": {
   "KOR": {
@@ -6233,6 +6233,180 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0100230000--------",
+   "when": "2026-12-01T11:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "KOR",
+    "IND"
+   ],
+   "score": [
+    8,
+    5
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100230001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Shin Yubin / Lim Jonghoon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Diya Chitale / Payas Jain",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100230002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Lee Eunhye",
+       "nat": "KOR"
+      },
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100230003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Jang Woojin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Manav Thakkar",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100230004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lee Eunhye / Kim Nayeong",
+       "nat": "KOR"
+      },
+      {
+       "name": "Yashaswini Ghorpade / Syndrela Das",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100230005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lim Jonghoon / Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Manav Thakkar / Manush Shah",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200050000--------",
    "when": "2026-12-01T11:30:00Z",
    "round": "Group 2",
@@ -6627,6 +6801,16 @@
      "ga": 21
     },
     {
+     "nat": "KOR",
+     "name": "South Korea",
+     "p": 5,
+     "w": 4,
+     "l": 1,
+     "pts": 9,
+     "gf": 33,
+     "ga": 22
+    },
+    {
      "nat": "FRA",
      "name": "France",
      "p": 4,
@@ -6637,16 +6821,6 @@
      "ga": 7
     },
     {
-     "nat": "KOR",
-     "name": "South Korea",
-     "p": 4,
-     "w": 3,
-     "l": 1,
-     "pts": 7,
-     "gf": 25,
-     "ga": 17
-    },
-    {
      "nat": "CRO",
      "name": "Croatia",
      "p": 4,
@@ -6655,6 +6829,16 @@
      "pts": 6,
      "gf": 24,
      "ga": 20
+    },
+    {
+     "nat": "IND",
+     "name": "India",
+     "p": 5,
+     "w": 1,
+     "l": 4,
+     "pts": 6,
+     "gf": 22,
+     "ga": 35
     },
     {
      "nat": "SGP",
@@ -6685,16 +6869,6 @@
      "pts": 5,
      "gf": 19,
      "ga": 26
-    },
-    {
-     "nat": "IND",
-     "name": "India",
-     "p": 4,
-     "w": 1,
-     "l": 3,
-     "pts": 5,
-     "gf": 17,
-     "ga": 27
     },
     {
      "nat": "BRA",
