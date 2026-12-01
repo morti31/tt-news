@@ -287,36 +287,42 @@ def prize_sec(ev, all_events=None):
             borrowed = "ittf"
     team = bool(teams.load(ev.get("wtt_id"))) or "Team" in ev.get("name", "") or "team" in (ev.get("events") or "").lower()
     if not (total or rounds or team):
-        return ""
+        return "", "", {}
     money = lambda n: f"{cur}{n:,}" if n is not None else "–"
-    parts = []
-    if total:
-        parts.append(f'<p class="pz-total"><b>{money(total)}</b> total prize fund{", the same for men and women" if series.startswith("WTT") or "Smash" in ev.get("name", "") else ""}.</p>')
+    same = series.startswith("WTT") or "Smash" in ev.get("name", "")
+    lead = f'<p class="pz-total"><b>{money(total)}</b> total prize fund{", the same for men and women" if same else ""}.</p>' if total else ""
     by = {}
     for r in rounds:
         by.setdefault(r.get("event") or "Singles", []).append(r)
     show_prize = any(r.get("prize") is not None for r in rounds)
     place = lambda x: PLACES.get(x) or re.sub(r"^Group #(\d)$", lambda m: f"{m.group(1)}{'rd' if m.group(1) == '3' else 'th'} in group", x)
-    for name, rs in by.items():
-        rows = "".join(f'<tr><th scope="row">{e(place(r["place"]))}</th>' + (f'<td>{money(r.get("prize"))}</td>' if show_prize else "")
-                       + f'<td>{r["points"] if r.get("points") is not None else "–"}</td></tr>' for r in rs)
-        parts.append(f'<div class="cl-comp"><table class="cl-table pz-table"><caption>{e(name)}</caption><thead><tr><th scope="col">Reached</th>'
-                     + ('<th scope="col">Prize, each</th>' if show_prize else "") + f'<th scope="col">Ranking points</th></tr></thead><tbody>{rows}</tbody></table></div>')
-    notes = []
+    def tables(col):
+        out = []
+        for name, rs in by.items():
+            rows = "".join(f'<tr><th scope="row">{e(place(r["place"]))}</th><td>{money(r.get("prize")) if col == "prize" else (r["points"] if r.get("points") is not None else "–")}</td></tr>' for r in rs)
+            out.append(f'<div class="cl-comp"><table class="cl-table pz-table"><caption>{e(name)}</caption><thead><tr><th scope="col">Reached</th>'
+                       f'<th scope="col">{"Prize, each" if col == "prize" else "Ranking points"}</th></tr></thead><tbody>{rows}</tbody></table></div>')
+        return f'<div class="cl-tables">{"".join(out)}</div>' if out else ""
+    mnotes, rnotes = [], []
+    if show_prize and not borrowed:
+        mnotes.append("Prize money per player, as published by World Table Tennis for this event. Doubles prizes are per pair.")
+    elif not total:
+        mnotes.append("The prize fund has not been published.")
     if rounds and not borrowed:
-        notes.append("Prize money and points per player or pair, as published by World Table Tennis for this event. Doubles prizes are per pair.")
+        rnotes.append("Ranking points per player or pair, as published by World Table Tennis for this event.")
     elif isinstance(borrowed, dict):
-        notes.append(f"WTT has not yet published the breakdown for this event, so the ranking points shown are those at {e(borrowed['name'])} {e(borrowed['year'])}, the latest {e(series)} with a published breakdown.")
+        rnotes.append(f"WTT has not yet published the breakdown for this event, so the ranking points shown are those at {e(borrowed['name'])} {e(borrowed['year'])}, the latest {e(series)} with a published breakdown.")
     elif borrowed == "ittf":
-        notes.append("Singles ranking points as awarded in the ITTF world ranking for 2026 events of this kind. Prize money per round has not been published.")
+        rnotes.append("Singles ranking points as awarded in the ITTF world ranking for 2026 events of this kind.")
     if team:
-        notes.append("At team events, ranking points are shared among each team's players under the ITTF's ranking regulations, so they differ from player to player.")
-    if not total and not team:
-        notes.append("The prize fund has not been published.")
-    tables = f'<div class="cl-tables">{"".join(p for p in parts if p.startswith("<div"))}</div>' if by else ""
-    lead = "".join(p for p in parts if p.startswith("<p"))
-    return (f'<section class="hub-sec" id="prizes"><h2 class="section-title">Prize money and ranking points</h2>{lead}{tables}'
-            f'<p class="small">{" ".join(notes)} See how <a href="/guide/how-table-tennis-world-rankings-work.html">the world rankings work</a>.</p></section>')
+        rnotes.append("At team events, ranking points are shared among each team's players under the ITTF's ranking regulations, so they differ from player to player.")
+    money_sec = (f'<section class="hub-sec" id="prize-money"><h2 class="section-title">Prize money</h2>{lead}{tables("prize") if show_prize else ""}'
+                 f'<p class="small">{" ".join(mnotes)}</p></section>') if (total or show_prize) else ""
+    rank_sec = (f'<section class="hub-sec" id="rankings"><h2 class="section-title">Ranking Points</h2>{tables("points")}'
+                f'<p class="small">{" ".join(rnotes)} See how <a href="/guide/how-table-tennis-world-rankings-work.html">the world rankings work</a>.</p></section>') if (rounds or team) else ""
+    top = next((r["points"] for r in rounds if r.get("points") is not None and r.get("place") in ("Champion", "Winner")), None)
+    heads = {"prize": f"{money(total)} total" if total else "", "points": (f"{top} for the winner" + (" (as at " + borrowed["name"] + " " + str(borrowed["year"]) + ")" if isinstance(borrowed, dict) else "")) if top else ("Shared among team players" if team else "")}
+    return money_sec, rank_sec, heads
 
 
 def rules_sec(ev):
@@ -458,18 +464,19 @@ def hub(ev, items, schedule, today, news):
     squads = squads_sec(ev, st)
     groups = groups_sec(ev)
     rules = rules_sec(ev)
-    prizes = prize_sec(ev, _all_events())
+    prizes, rankings, pheads = prize_sec(ev, _all_events())
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
-    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prizes", "Prizes", prizes),
+    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("rankings", "Ranking Points", rankings),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
     facts = "".join(f"<dt>{k}</dt><dd>{e(v)}</dd>" for k, v in (("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
-                                                                   ("Level", ev.get("level") or TIER_NAMES.get(ev["tier"], ""))) if v)
+                                                                   ("Level", ev.get("level") or TIER_NAMES.get(ev["tier"], "")),
+                                                                   ("Prize money", pheads.get("prize", "")), ("Ranking points", pheads.get("points", ""))) if v)
     # The sidebar sits beside the first sections only (live scores and results, or whatever comes first);
     # the long sections (draw, schedule, highlights, news) run full width below it, so there is no
     # empty column on the right.
     # Squads sit high before play starts (the reader's first question) and after the matches once it has
-    order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, rules, results, squads, draw, fixtures, prizes, watch, news_sec) if st != "next" else
-                         (squads, champ_sec, story_sec, live_sec, mc, groups, rules, results, draw, fixtures, prizes, watch, news_sec)) if x]
+    order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, rules, results, squads, draw, fixtures, prizes, rankings, watch, news_sec) if st != "next" else
+                         (squads, champ_sec, story_sec, live_sec, mc, groups, rules, results, draw, fixtures, prizes, rankings, watch, news_sec)) if x]
     top = [x for x in (champ_sec, story_sec, live_sec, mc, results) if x] or order[:1]
     top_html = empty + "".join(top)
     below_html = "".join(x for x in order if x not in top)
