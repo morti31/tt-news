@@ -1,8 +1,28 @@
 {
  "event": "3378",
- "updated": "2026-12-02T13:05:00Z",
+ "updated": "2026-12-02T13:36:00Z",
  "format": "games",
  "teams": {
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
+   "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
   "TPE": {
    "name": "Taiwan",
    "seed": 5,
@@ -21,26 +41,6 @@
   "POL": {
    "name": "Poland",
    "seed": 18,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
-   "group": "Group 2"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
    "group": "Group 2"
   },
   "CRO": {
@@ -8516,6 +8516,147 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200330000--------",
+   "when": "2026-12-02T11:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "ROU",
+    "SVK"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200330001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Eduard Ionescu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Tatiana Kukulkova / Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200330002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Andreea Dragoman",
+       "nat": "ROU"
+      },
+      {
+       "name": "Ema Labosova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200330003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Ovidiu Ionescu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200330004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Elizabeta Samara",
+       "nat": "ROU"
+      },
+      {
+       "name": "Dominika Wiltschkova / Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200320000--------",
    "when": "2026-12-02T11:30:00Z",
    "round": "Group 2",
@@ -8954,12 +9095,22 @@
     {
      "nat": "ROU",
      "name": "Romania",
-     "p": 6,
-     "w": 3,
+     "p": 7,
+     "w": 4,
      "l": 3,
+     "pts": 11,
+     "gf": 40,
+     "ga": 39
+    },
+    {
+     "nat": "SVK",
+     "name": "Slovakia",
+     "p": 7,
+     "w": 2,
+     "l": 5,
      "pts": 9,
-     "gf": 32,
-     "ga": 37
+     "gf": 23,
+     "ga": 49
     },
     {
      "nat": "POL",
@@ -8980,16 +9131,6 @@
      "pts": 8,
      "gf": 25,
      "ga": 40
-    },
-    {
-     "nat": "SVK",
-     "name": "Slovakia",
-     "p": 6,
-     "w": 2,
-     "l": 4,
-     "pts": 8,
-     "gf": 21,
-     "ga": 41
     },
     {
      "nat": "AUS",
