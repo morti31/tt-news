@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-02T21:29:29Z",
+ "updated": "2026-12-02T21:59:37Z",
  "channel": "World Table Tennis and ITTF",
  "videos": [
+  {
+   "id": "Jutc_lV4NBs",
+   "title": "De Nodrest/Bardet v De Las Heras/Lillo, men's doubles final",
+   "gender": "M",
+   "tag": "WTT",
+   "date": "2026-12-02",
+   "channel": "World Table Tennis"
+  },
   {
    "id": "is-fcIFoFyI",
    "title": "Ryu/Choi v Mende/Ito, women's doubles final",
    "gender": "W",
    "tag": "WTT",
-   "date": null,
+   "date": "2026-12-02",
    "channel": "World Table Tennis"
   },
   {
@@ -49,38 +57,6 @@
    "tag": "WTT",
    "date": "2026-12-02",
    "channel": "World Table Tennis"
-  },
-  {
-   "id": "yn8J3HdtvVQ",
-   "title": "Mixed Team World Cup Chengdu day 2, session 1 highlights",
-   "gender": "X",
-   "tag": "ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom",
-   "date": null,
-   "channel": "ITTF"
-  },
-  {
-   "id": "fu4pzTR4U0o",
-   "title": "Mixed Team World Cup Chengdu day 2, session 2 highlights",
-   "gender": "X",
-   "tag": "ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom",
-   "date": null,
-   "channel": "ITTF"
-  },
-  {
-   "id": "RX3DrIRzDJY",
-   "title": "Mixed Team World Cup Chengdu day 1, session 2 highlights",
-   "gender": "X",
-   "tag": "ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom",
-   "date": null,
-   "channel": "ITTF"
-  },
-  {
-   "id": "EpNtKe0_FJE",
-   "title": "Mixed Team World Cup Chengdu day 1, session 1 highlights",
-   "gender": "X",
-   "tag": "ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom",
-   "date": null,
-   "channel": "ITTF"
   },
   {
    "id": "bCNemgvOfks",
@@ -209,6 +185,38 @@
    "tag": "WTTMuscat 2026",
    "date": null,
    "channel": "World Table Tennis"
+  },
+  {
+   "id": "yn8J3HdtvVQ",
+   "title": "Mixed Team World Cup Chengdu day 2, session 1 highlights",
+   "gender": "X",
+   "tag": "ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom",
+   "date": null,
+   "channel": "ITTF"
+  },
+  {
+   "id": "fu4pzTR4U0o",
+   "title": "Mixed Team World Cup Chengdu day 2, session 2 highlights",
+   "gender": "X",
+   "tag": "ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom",
+   "date": null,
+   "channel": "ITTF"
+  },
+  {
+   "id": "RX3DrIRzDJY",
+   "title": "Mixed Team World Cup Chengdu day 1, session 2 highlights",
+   "gender": "X",
+   "tag": "ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom",
+   "date": null,
+   "channel": "ITTF"
+  },
+  {
+   "id": "EpNtKe0_FJE",
+   "title": "Mixed Team World Cup Chengdu day 1, session 1 highlights",
+   "gender": "X",
+   "tag": "ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom",
+   "date": null,
+   "channel": "ITTF"
   }
  ]
 }
