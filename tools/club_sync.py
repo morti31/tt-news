@@ -135,7 +135,10 @@ def ttbl():
     return {"season": f'{season["startYear"]}-{str(season["endYear"])[2:]}', "source": {"name": "TTBL", "url": f"{TTBL}/bundesliga/table"},
             "table": {"columns": ["p", "w", "l", "games", "pts"], "groups": [{"name": None, "rows": rows}],
                       "note": "Two points for a win. Places 1 to 4 go through to the play-offs."},
-            "matches": matches}
+            "matches": matches,
+            "_squad": {"note": "Players in KTTP's 2026 season ranking, by club, with their ranking place.",
+                       "teams": [{"team": club, "players": [{"name": r["team"], "nat": "KOR", "rec": f"No. {r['pos']}"} for r in rows if r["club"] == club]}
+                                 for club in sorted({r["club"] for r in rows})]}}
 
 
 # ---------------------------------------------------------------- women's Bundesliga (DTTB click-TT)
@@ -602,6 +605,15 @@ def main(which):
             bad += 1
             continue
         d["matches"].sort(key=lambda m: m["when"])
+        sq = d.pop("_squad", None)
+        if sq:   # the club page's Squads section reads data/clubs/squads/<id>.json
+            os.makedirs(os.path.join(OUT, "squads"), exist_ok=True)
+            sp = os.path.join(OUT, "squads", f"{k}.json")
+            old_sq = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
+            new_sq = {"id": k, "auto": True, "updated": old_sq.get("updated"), "source": d["source"], **sq}
+            if {**old_sq, "updated": None} != {**new_sq, "updated": None}:
+                new_sq["updated"] = dt.datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:00Z")
+                json.dump(new_sq, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         path = os.path.join(OUT, f"{k}.json")
         old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
         new = {"id": k, "auto": True, "updated": old.get("updated"), **d}
