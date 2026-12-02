@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-12-02T16:07:00Z",
+ "updated": "2026-12-02T17:07:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -1540,7 +1540,9 @@
          "seed": 6
         }
        ],
-       "when": "2026-12-02T16:05:00Z"
+       "when": "2026-12-02T16:05:00Z",
+       "score": "3-1 (6:11,11:7,11:4,11:6,0:0)",
+       "winner": 0
       }
      ]
     }
