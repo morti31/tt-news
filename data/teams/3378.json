@@ -1,8 +1,38 @@
 {
  "event": "3378",
- "updated": "2026-12-02T11:35:00Z",
+ "updated": "2026-12-02T12:05:00Z",
  "format": "games",
  "teams": {
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
+  },
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
+   "group": "Group 2"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
   "CRO": {
    "name": "Croatia",
    "seed": 17,
@@ -21,16 +51,6 @@
   "FRA": {
    "name": "France",
    "seed": 6,
-   "group": "Group 1"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
    "group": "Group 1"
   },
   "HKG": {
@@ -53,16 +73,6 @@
    "seed": 20,
    "group": "Group 2"
   },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
-  },
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
-   "group": "Group 2"
-  },
   "RUS": {
    "name": "Russia",
    "seed": 12,
@@ -71,16 +81,6 @@
   "USA": {
    "name": "United States",
    "seed": 15,
-   "group": "Group 2"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
    "group": "Group 2"
   },
   "KOR": {
@@ -7882,6 +7882,180 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0100290000--------",
+   "when": "2026-12-02T09:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "IND",
+    "SWE"
+   ],
+   "score": [
+    8,
+    5
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100290001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      },
+      {
+       "name": "Filippa Bergand / Elias Ranefur",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100290002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Payas Jain",
+       "nat": "IND"
+      },
+      {
+       "name": "Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100290003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      },
+      {
+       "name": "Christina Kallberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       13,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100290004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Manush Shah / Manav Thakkar",
+       "nat": "IND"
+      },
+      {
+       "name": "Mattias Karlsson / Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       16,
+       14
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100290005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade / Syndrela Das",
+       "nat": "IND"
+      },
+      {
+       "name": "Christina Kallberg / Nomin Baasan",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0100270000--------",
    "when": "2026-12-02T09:30:00Z",
    "round": "Group 1",
@@ -8209,14 +8383,24 @@
      "ga": 28
     },
     {
+     "nat": "IND",
+     "name": "India",
+     "p": 6,
+     "w": 2,
+     "l": 4,
+     "pts": 8,
+     "gf": 30,
+     "ga": 40
+    },
+    {
      "nat": "SWE",
      "name": "Sweden",
-     "p": 5,
+     "p": 6,
      "w": 2,
-     "l": 3,
-     "pts": 7,
-     "gf": 27,
-     "ga": 27
+     "l": 4,
+     "pts": 8,
+     "gf": 32,
+     "ga": 35
     },
     {
      "nat": "CRO",
@@ -8237,16 +8421,6 @@
      "pts": 7,
      "gf": 21,
      "ga": 41
-    },
-    {
-     "nat": "IND",
-     "name": "India",
-     "p": 5,
-     "w": 1,
-     "l": 4,
-     "pts": 6,
-     "gf": 22,
-     "ga": 35
     },
     {
      "nat": "GBR",
