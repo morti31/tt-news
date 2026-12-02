@@ -534,7 +534,7 @@ def kttp(gender):
             stem = squash(cname).replace("본선", "")
             sib = next((n for _, n in _KTTP["comps"] if n != cname and squash(n).startswith(stem) and re.search(r"(?i)(?:시리즈|series)\s*\d", n)), None)
             lab = kcomp(sib).replace(" (group stage)", "") if sib else lab
-        label[cid] = lab
+        label[cid] = lab.replace(" (group stage)", "")
     matches = []
     for cid, cname in _KTTP["comps"]:
         for r in kttp_schedule(cid, item):
@@ -550,7 +550,10 @@ def kttp(gender):
                 score = None
             m = {"when": when, "home": kwho(r["p1"], r["t1"]), "away": kwho(r["p2"], r["t2"]), "score": score if (done or live) else None,
                  "status": "finished" if done and score else "live" if live else "scheduled",
-                 "round": f"{label[cid]}, {kround(r['round']).lower() if kround(r['round']).startswith(('Final', 'Semi', 'Quarter', 'Round')) and not kround(r['round']).startswith('Round ' + r['round']) else kround(r['round'])}"}
+                 "round": (f"{label[cid]} group stage, {kround(r['round'])}" if re.fullmatch(r"\d+|[A-Z\d]+조", r["round"].strip())
+                           else f"{label[cid]}, {kround(r['round']).lower()}")}
+            if m["status"] == "scheduled" and when < (dt.datetime.now(UTC) - dt.timedelta(days=2)).strftime("%Y-%m-%dT%H:%M"):
+                continue   # long past with no result: not played (a withdrawal), so not a fixture
             if not r["time"]:
                 m["date_only"] = True
             if got and got[2]:
