@@ -1,16 +1,16 @@
 {
  "event": "3378",
- "updated": "2026-12-02T12:35:00Z",
+ "updated": "2026-12-02T13:05:00Z",
  "format": "games",
  "teams": {
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
    "group": "Group 2"
   },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
    "group": "Group 2"
   },
   "JPN": {
@@ -23,14 +23,24 @@
    "seed": 18,
    "group": "Group 2"
   },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
    "group": "Group 2"
   },
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
    "group": "Group 2"
   },
   "CRO": {
@@ -72,16 +82,6 @@
    "name": "Brazil",
    "seed": 11,
    "group": "Group 1"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
-   "group": "Group 2"
   },
   "KOR": {
    "name": "South Korea",
@@ -8514,6 +8514,292 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200320000--------",
+   "when": "2026-12-02T11:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "TPE",
+    "AUS"
+   ],
+   "score": [
+    8,
+    3
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200320001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Peng Yu-han / Feng Yi-hsin",
+       "nat": "TPE"
+      },
+      {
+       "name": "Jiamuwa Wu / Hwan Bae",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200320002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Kuo Guan-Hong",
+       "nat": "TPE"
+      },
+      {
+       "name": "Finn Luu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200320003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yeh Yi-Tian",
+       "nat": "TPE"
+      },
+      {
+       "name": "Yangzi Liu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200320004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Kuo Guan-Hong / Hsu Hsien-Chia",
+       "nat": "TPE"
+      },
+      {
+       "name": "Hwan Bae / Aditya Sareen",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200340000--------",
+   "when": "2026-12-02T11:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "JPN",
+    "POL"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200340001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Hina Hayata / Tomokazu Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Zuzanna Wielgos / Maciej Kubik",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200340002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Miwa Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Katarzyna Wegrzyn",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200340003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Sora Matsushima",
+       "nat": "JPN"
+      },
+      {
+       "name": "Milosz Redzimski",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200340004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Miwa Harimoto / Satsuki Odo",
+       "nat": "JPN"
+      },
+      {
+       "name": "Anna Brzyska / Zuzanna Wielgos",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
@@ -8628,12 +8914,22 @@
     {
      "nat": "JPN",
      "name": "Japan",
-     "p": 6,
-     "w": 6,
+     "p": 7,
+     "w": 7,
      "l": 0,
+     "pts": 14,
+     "gf": 56,
+     "ga": 12
+    },
+    {
+     "nat": "TPE",
+     "name": "Taiwan",
+     "p": 7,
+     "w": 5,
+     "l": 2,
      "pts": 12,
-     "gf": 48,
-     "ga": 10
+     "gf": 47,
+     "ga": 25
     },
     {
      "nat": "GER",
@@ -8656,16 +8952,6 @@
      "ga": 25
     },
     {
-     "nat": "TPE",
-     "name": "Taiwan",
-     "p": 6,
-     "w": 4,
-     "l": 2,
-     "pts": 10,
-     "gf": 39,
-     "ga": 22
-    },
-    {
      "nat": "ROU",
      "name": "Romania",
      "p": 6,
@@ -8678,12 +8964,12 @@
     {
      "nat": "POL",
      "name": "Poland",
-     "p": 6,
+     "p": 7,
      "w": 2,
-     "l": 4,
-     "pts": 8,
-     "gf": 32,
-     "ga": 37
+     "l": 5,
+     "pts": 9,
+     "gf": 34,
+     "ga": 45
     },
     {
      "nat": "USA",
@@ -8708,12 +8994,12 @@
     {
      "nat": "AUS",
      "name": "Australia",
-     "p": 6,
+     "p": 7,
      "w": 1,
-     "l": 5,
-     "pts": 7,
-     "gf": 27,
-     "ga": 45
+     "l": 6,
+     "pts": 8,
+     "gf": 30,
+     "ga": 53
     },
     {
      "nat": "EGY",

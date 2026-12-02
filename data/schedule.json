@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:35:00Z",
+  "updated": "2026-12-02T13:05:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1054,46 +1054,6 @@
       "detail": "Table 1"
     },
     {
-      "id": "wtt-3269-ttemsingles8fnl000800",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Jakub Dyjas v Léo de Nodrest, men's singles, last 16",
-      "start": "2026-12-01T11:55:00Z",
-      "end": "2026-12-01T12:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------8FNL000800----------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3269-ttemsingles8fnl000200",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Kay Stumper v Kwon Hyuk, men's singles, last 16",
-      "start": "2026-12-01T11:55:00Z",
-      "end": "2026-12-01T12:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------8FNL000200----------",
-      "detail": "Table 4"
-    },
-    {
-      "id": "wtt-3269-ttemsingles8fnl000400",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Luka Mladenovic v Choi Jiwook, men's singles, last 16",
-      "start": "2026-12-01T11:55:00Z",
-      "end": "2026-12-01T12:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------8FNL000400----------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3269-ttemsingles8fnl000300",
-      "event_id": "wtt-feeder-gdansk-2026",
-      "name": "WTT Feeder Gdansk: Marcos Freitas v Cedric Meissner, men's singles, last 16",
-      "start": "2026-12-01T11:55:00Z",
-      "end": "2026-12-01T12:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269",
-      "code": "TTEMSINGLES-----------8FNL000300----------",
-      "detail": "Table 3"
-    },
-    {
       "id": "wtt-3269-ttexdoublessfnl000100",
       "event_id": "wtt-feeder-gdansk-2026",
       "name": "WTT Feeder Gdansk: Vladislav Ursu / Alexandra Chiriacova v Sathiyan Gnanasekaran / Sreeja Akula, mixed doubles, semifinal",
@@ -1420,14 +1380,14 @@
       "detail": "Table 1"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200330000",
+      "id": "wtt-3378-ttexteamgp0200320000",
       "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Romania v Slovakia, mixed teams, group 2",
+      "name": "Mixed Team World Cup: Taiwan v Australia, mixed teams, group 2",
       "start": "2026-12-02T11:30:00Z",
       "end": "2026-12-02T13:30:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200330000--------",
-      "detail": "Table 3"
+      "code": "TTEXTEAM--------------GP0200320000--------",
+      "detail": "Table 1"
     },
     {
       "id": "wtt-3378-ttexteamgp0200340000",
@@ -1440,14 +1400,14 @@
       "detail": "Table 2"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200320000",
+      "id": "wtt-3378-ttexteamgp0200330000",
       "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Taiwan v Australia, mixed teams, group 2",
+      "name": "Mixed Team World Cup: Romania v Slovakia, mixed teams, group 2",
       "start": "2026-12-02T11:30:00Z",
       "end": "2026-12-02T13:30:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200320000--------",
-      "detail": "Table 1"
+      "code": "TTEXTEAM--------------GP0200330000--------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3378-ttexteamgp0200350000",
