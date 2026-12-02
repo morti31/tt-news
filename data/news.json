@@ -1,7 +1,446 @@
 {
-  "updated": "2026-12-02T08:11:00Z",
+  "updated": "2026-12-02T16:19:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "mixed-team-world-cup-2026-day5-preview",
+      "category": "International",
+      "kind": "Preview",
+      "day": 5,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-03",
+      "published": "2026-12-02T16:15:00Z",
+      "headline": "Mixed Team World Cup day five preview: Hong Kong face South Korea and France, and Germany meet Russia",
+      "summary": "Hong Kong play South Korea and France on Thursday in a Group 1 race for second place behind China, while Germany meet Russia in Group 2.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        }
+      ]
+    },
+    {
+      "id": "mixed-team-world-cup-2026-day4-review",
+      "category": "International",
+      "kind": "Review",
+      "day": 4,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-02",
+      "published": "2026-12-02T16:10:00Z",
+      "headline": "Mixed Team World Cup day four: China see off France 8-2 as Japan seal a semi-final place",
+      "summary": "China beat France 8-2 to stay unbeaten in Group 1 and Japan made sure of the semi-finals with wins over Taiwan and Poland on day four in Chengdu.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        },
+        {
+          "name": "Sina (Chinese): Wang Chuqin on the format and Lebrun's lucky ball after China beat France",
+          "url": "https://k.sina.com.cn/article_7879995911_1d5af32070680383au.html"
+        },
+        {
+          "name": "Sina (Chinese): Wang Chuqin v Félix Lebrun, game by game",
+          "url": "https://k.sina.com.cn/article_7879923918_1d5ae18ce02001lqis.html"
+        },
+        {
+          "name": "Sina (Chinese): China 8 France 2, Kuai Man and Wang Manyu's women's doubles",
+          "url": "https://www.sina.cn/news/detail/5371795051906788.html"
+        },
+        {
+          "name": "Daily Sports (Japanese): Japan reach the semi-finals with a seventh straight win",
+          "url": "https://www.daily.co.jp/general/2026/12/02/0021097553.shtml"
+        },
+        {
+          "name": "Liberty Times (Chinese): Taiwan beat Australia 8-3 after 8-0 defeat by Japan",
+          "url": "https://sports.ltn.com.tw/news/breakingnews/5661236"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Mixed teams, Group 1",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "China",
+              "nat": "CHN"
+            },
+            {
+              "name": "France",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Kuai Man / Lin Shidong"
+                },
+                {
+                  "name": "Charlotte Lutz / Alexis Lebrun"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  9
+                ],
+                [
+                  6,
+                  11
+                ],
+                [
+                  13,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Sun Yingsha"
+                },
+                {
+                  "name": "Prithika Pavade"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  1
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  3
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Chuqin"
+                },
+                {
+                  "name": "Félix Lebrun"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Kuai Man / Wang Manyu"
+                },
+                {
+                  "name": "Jia Nan Yuan / Prithika Pavade"
+                }
+              ],
+              "score": [
+                1,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, Group 2",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Japan",
+              "nat": "JPN"
+            },
+            {
+              "name": "Poland",
+              "nat": "POL"
+            }
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Hina Hayata / Tomokazu Harimoto"
+                },
+                {
+                  "name": "Zuzanna Wielgos / Maciej Kubik"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  6,
+                  11
+                ],
+                [
+                  11,
+                  2
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Miwa Harimoto"
+                },
+                {
+                  "name": "Katarzyna Wegrzyn"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  12,
+                  10
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Sora Matsushima"
+                },
+                {
+                  "name": "Milosz Redzimski"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  9
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Miwa Harimoto / Satsuki Odo"
+                },
+                {
+                  "name": "Anna Brzyska / Zuzanna Wielgos"
+                }
+              ],
+              "score": [
+                1,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's singles, China v France",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Sun Yingsha",
+              "nat": "CHN"
+            },
+            {
+              "name": "Prithika Pavade",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "games": [
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              3
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, China v France",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Wang Chuqin",
+              "nat": "CHN"
+            },
+            {
+              "name": "Félix Lebrun",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            2,
+            1
+          ],
+          "games": [
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              9,
+              11
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, Croatia v Great Britain",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Anna Hursey",
+              "nat": "WAL"
+            },
+            {
+              "name": "Lea Rakovac",
+              "nat": "CRO"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "games": [
+            [
+              11,
+              9
+            ],
+            [
+              20,
+              18
+            ],
+            [
+              14,
+              12
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, Japan v Poland",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Sora Matsushima",
+              "nat": "JPN"
+            },
+            {
+              "name": "Milosz Redzimski",
+              "nat": "POL"
+            }
+          ],
+          "score": [
+            2,
+            1
+          ],
+          "games": [
+            [
+              11,
+              9
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              11,
+              9
+            ]
+          ]
+        }
+      ],
+      "tags": [
+        "Wang Chuqin",
+        "Félix Lebrun",
+        "Miwa Harimoto",
+        "Anna Hursey"
+      ],
+      "top": true
+    },
     {
       "id": "ttbl-2026-27-lee-seungsoo-signs-ochsenhausen",
       "kind": "Update",
@@ -507,7 +946,6 @@
           ]
         }
       ],
-      "top": true,
       "tags": [
         "Wang Manyu",
         "Sun Yingsha",
