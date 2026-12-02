@@ -119,6 +119,26 @@ def when_html(m, with_day=True):
     return f'<span class="cl-when"><time datetime="{e(m["when"])}" data-lt="{fmt}">{txt}</time></span>'
 
 
+_PROFILES = {}
+
+
+def pname(name, who=True):
+    """A player's name, linked to their profile when they have one. Names with a club in brackets are left unlinked: two players share them."""
+    import unicodedata
+    if not _PROFILES:
+        try:
+            raw = json.load(open(os.path.join(ROOT, "data", "profiles.json"), encoding="utf-8"))
+        except Exception:
+            raw = {}
+        k = lambda n: " ".join(sorted(re.findall(r"[a-z]+", unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower())))
+        _PROFILES.update({k(n): u for n, u in raw.items()})
+        _PROFILES["_k"] = k
+    if not who or "(" in name:
+        return e(name)
+    url = _PROFILES.get(_PROFILES["_k"](name))
+    return f'<a href="{e(url)}">{e(name)}</a>' if url else e(name)
+
+
 def table_html(d, label):
     """One competition's table (or its groups)."""
     tab = (d or {}).get("table") or {}
@@ -138,7 +158,7 @@ def table_html(d, label):
                 else:
                     v = r.get(c, "")
                 cells.append(f'<td{" class=pts" if c == "pts" else ""}>{e(str(v))}</td>')
-            rows.append(f'<tr{" class=q" if r.get("q") else ""}><td class="pos">{r["pos"]}</td><th scope="row">{e(r["team"])}</th>{"".join(cells)}</tr>')
+            rows.append(f'<tr{" class=q" if r.get("q") else ""}><td class="pos">{r["pos"]}</td><th scope="row">{pname(r["team"], tab.get("who") == "Player")}</th>{"".join(cells)}</tr>')
         cap = f'<caption>{e(g["name"])}</caption>' if g.get("name") else f'<caption class="sr-only">{e(label)} table</caption>'
         out.append(f'<table class="cl-table">{cap}<thead><tr><th scope="col" class="pos">#</th><th scope="col">{e(tab.get("who") or "Team")}</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>')
     note = f'<p class="cl-note">{e(tab["note"])}</p>' if tab.get("note") else ""
@@ -152,7 +172,7 @@ def match_row(m, tag=None, league=None, with_day=False):
         return f'<li class="cl-m ev">{when_html(m, with_day)}<span class="cl-ev">{e(m["label"])}</span></li>'
     sc = m.get("score") or [None, None]
     win = (0 if sc[0] > sc[1] else 1) if played and not live and sc[0] != sc[1] else None
-    side = lambda i, name: f'<span class="cl-t{" won" if win == i else ""}">{e(name)}</span>'
+    side = lambda i, name: f'<span class="cl-t{" won" if win == i else ""}">{pname(name, bool(m.get("singles")))}</span>'
     mid = (f'<b class="cl-sc{" live" if live else ""}">{sc[0]}<i>-</i>{sc[1]}</b>' if played else '<b class="cl-sc v">v</b>')
     meta = " · ".join(x for x in (tag, league, m.get("round") if m.get("when") else None, m.get("venue")) if x)
     live_at = f' data-when="{e(m["when"])}" data-home="{e(m["home"])}"' if m.get("when") and m.get("status") != "finished" and not m.get("date_only") else ""   # clublive.js fills in live scores

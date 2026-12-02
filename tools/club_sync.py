@@ -550,7 +550,7 @@ def kttp(gender):
             score = [got[0].get(k1, 0), got[0].get(k2, 0)] if got else None
             if got and not done and not live:
                 score = None
-            m = {"when": when, "home": kwho(r["p1"], r["t1"]), "away": kwho(r["p2"], r["t2"]), "score": score if (done or live) else None,
+            m = {"singles": True, "when": when, "home": kwho(r["p1"], r["t1"]), "away": kwho(r["p2"], r["t2"]), "score": score if (done or live) else None,
                  "status": "finished" if done and score else "live" if live else "scheduled",
                  "round": (f"{label[cid]} group stage, {kround(r['round'])}" if re.fullmatch(r"\d+|[A-Z\d]+조|동일팀.*", r["round"].strip())
                            else f"{label[cid]}, {kround(r['round']).lower()}")}
