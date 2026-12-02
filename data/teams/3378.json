@@ -1,8 +1,18 @@
 {
  "event": "3378",
- "updated": "2026-12-02T11:04:00Z",
+ "updated": "2026-12-02T11:35:00Z",
  "format": "games",
  "teams": {
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
   "CHN": {
    "name": "China",
    "seed": 1,
@@ -13,6 +23,16 @@
    "seed": 6,
    "group": "Group 1"
   },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
   "HKG": {
    "name": "Hong Kong",
    "seed": 8,
@@ -21,16 +41,6 @@
   "BRA": {
    "name": "Brazil",
    "seed": 11,
-   "group": "Group 1"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
    "group": "Group 1"
   },
   "ROU": {
@@ -72,16 +82,6 @@
    "name": "Poland",
    "seed": 18,
    "group": "Group 2"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
-   "group": "Group 1"
   },
   "KOR": {
    "name": "South Korea",
@@ -7882,6 +7882,147 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0100270000--------",
+   "when": "2026-12-02T09:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "CHN",
+    "FRA"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100270001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kuai Man / Lin Shidong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       13,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100270002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Sun Yingsha",
+       "nat": "CHN"
+      },
+      {
+       "name": "Prithika Pavade",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100270003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Wang Chuqin",
+       "nat": "CHN"
+      },
+      {
+       "name": "Félix Lebrun",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100270004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Kuai Man / Wang Manyu",
+       "nat": "CHN"
+      },
+      {
+       "name": "Jia Nan Yuan / Prithika Pavade",
+       "nat": "FRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0100280000--------",
    "when": "2026-12-02T09:30:00Z",
    "round": "Group 1",
@@ -8028,6 +8169,26 @@
    "name": "Group 1",
    "rows": [
     {
+     "nat": "CHN",
+     "name": "China",
+     "p": 6,
+     "w": 6,
+     "l": 0,
+     "pts": 12,
+     "gf": 48,
+     "ga": 6
+    },
+    {
+     "nat": "FRA",
+     "name": "France",
+     "p": 6,
+     "w": 5,
+     "l": 1,
+     "pts": 11,
+     "gf": 42,
+     "ga": 17
+    },
+    {
      "nat": "HKG",
      "name": "Hong Kong",
      "p": 6,
@@ -8046,26 +8207,6 @@
      "pts": 11,
      "gf": 41,
      "ga": 28
-    },
-    {
-     "nat": "CHN",
-     "name": "China",
-     "p": 5,
-     "w": 5,
-     "l": 0,
-     "pts": 10,
-     "gf": 40,
-     "ga": 4
-    },
-    {
-     "nat": "FRA",
-     "name": "France",
-     "p": 5,
-     "w": 5,
-     "l": 0,
-     "pts": 10,
-     "gf": 40,
-     "ga": 9
     },
     {
      "nat": "SWE",
