@@ -1,91 +1,16 @@
 {
  "event": "3378",
- "updated": "2026-12-02T06:33:00Z",
+ "updated": "2026-12-02T11:04:00Z",
  "format": "games",
  "teams": {
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
+  "CHN": {
+   "name": "China",
+   "seed": 1,
    "group": "Group 1"
-  },
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
-   "group": "Group 1"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
-   "group": "Group 2"
-  },
-  "EGY": {
-   "name": "Egypt",
-   "seed": 7,
-   "group": "Group 2"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
-   "group": "Group 2"
-  },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
-   "group": "Group 2"
   },
   "FRA": {
    "name": "France",
    "seed": 6,
-   "group": "Group 1"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
-  },
-  "BRA": {
-   "name": "Brazil",
-   "seed": 11,
-   "group": "Group 1"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
-   "group": "Group 1"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
-   "group": "Group 2"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
    "group": "Group 1"
   },
   "HKG": {
@@ -93,14 +18,89 @@
    "seed": 8,
    "group": "Group 1"
   },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
+  "BRA": {
+   "name": "Brazil",
+   "seed": 11,
+   "group": "Group 1"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
    "group": "Group 1"
   },
   "GBR": {
    "name": "Great Britain",
    "seed": 19,
+   "group": "Group 1"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
+  },
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
+   "group": "Group 2"
+  },
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
+   "group": "Group 2"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
+  },
+  "EGY": {
+   "name": "Egypt",
+   "seed": 7,
+   "group": "Group 2"
+  },
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
    "group": "Group 1"
   }
  },
@@ -7880,12 +7880,163 @@
      "winner": 1
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100280000--------",
+   "when": "2026-12-02T09:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "HKG",
+    "BRA"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100280001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Wong Chun Ting",
+       "nat": "HKG"
+      },
+      {
+       "name": "Laura Watanabe / Felipe Arado",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100280002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Doo Hoi Kem",
+       "nat": "HKG"
+      },
+      {
+       "name": "Giulia Takahashi",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100280003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Leonardo Iizuka",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100280004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Su Tsz Tung / Doo Hoi Kem",
+       "nat": "HKG"
+      },
+      {
+       "name": "Victoria Strassburger / Giulia Takahashi",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
   {
    "name": "Group 1",
    "rows": [
+    {
+     "nat": "HKG",
+     "name": "Hong Kong",
+     "p": 6,
+     "w": 5,
+     "l": 1,
+     "pts": 11,
+     "gf": 41,
+     "ga": 23
+    },
     {
      "nat": "KOR",
      "name": "South Korea",
@@ -7915,16 +8066,6 @@
      "pts": 10,
      "gf": 40,
      "ga": 9
-    },
-    {
-     "nat": "HKG",
-     "name": "Hong Kong",
-     "p": 5,
-     "w": 4,
-     "l": 1,
-     "pts": 9,
-     "gf": 33,
-     "ga": 21
     },
     {
      "nat": "SWE",
@@ -7979,12 +8120,12 @@
     {
      "nat": "BRA",
      "name": "Brazil",
-     "p": 5,
+     "p": 6,
      "w": 0,
-     "l": 5,
-     "pts": 5,
-     "gf": 9,
-     "ga": 40
+     "l": 6,
+     "pts": 6,
+     "gf": 11,
+     "ga": 48
     }
    ]
   },
