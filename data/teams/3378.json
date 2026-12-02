@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-02T13:36:00Z",
+ "updated": "2026-12-02T14:36:00Z",
  "format": "games",
  "teams": {
   "RUS": {
@@ -8516,6 +8516,180 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200350000--------",
+   "when": "2026-12-02T11:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "RUS",
+    "USA"
+   ],
+   "score": [
+    8,
+    5
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200350001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Mariia Tailakova / Nikita Artemenko",
+       "nat": "RUS"
+      },
+      {
+       "name": "Amy Wang / Jishan Liang",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200350002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Elizabet Abraamian",
+       "nat": "RUS"
+      },
+      {
+       "name": "Lily Zhang",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200350003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Vladimir Sidorenko",
+       "nat": "RUS"
+      },
+      {
+       "name": "Kanak Jha",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200350004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Elizabet Abraamian / Vlada Voronina",
+       "nat": "RUS"
+      },
+      {
+       "name": "Lily Zhang / Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200350005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Vladimir Sidorenko / Evgeny Tikhonov",
+       "nat": "RUS"
+      },
+      {
+       "name": "Jishan Liang / Nandan Naresh",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200330000--------",
    "when": "2026-12-02T11:30:00Z",
    "round": "Group 2",
@@ -9063,6 +9237,16 @@
      "ga": 12
     },
     {
+     "nat": "RUS",
+     "name": "Russia",
+     "p": 7,
+     "w": 6,
+     "l": 1,
+     "pts": 13,
+     "gf": 50,
+     "ga": 30
+    },
+    {
      "nat": "TPE",
      "name": "Taiwan",
      "p": 7,
@@ -9083,16 +9267,6 @@
      "ga": 19
     },
     {
-     "nat": "RUS",
-     "name": "Russia",
-     "p": 6,
-     "w": 5,
-     "l": 1,
-     "pts": 11,
-     "gf": 42,
-     "ga": 25
-    },
-    {
      "nat": "ROU",
      "name": "Romania",
      "p": 7,
@@ -9101,16 +9275,6 @@
      "pts": 11,
      "gf": 40,
      "ga": 39
-    },
-    {
-     "nat": "SVK",
-     "name": "Slovakia",
-     "p": 7,
-     "w": 2,
-     "l": 5,
-     "pts": 9,
-     "gf": 23,
-     "ga": 49
     },
     {
      "nat": "POL",
@@ -9125,12 +9289,22 @@
     {
      "nat": "USA",
      "name": "United States",
-     "p": 6,
+     "p": 7,
      "w": 2,
-     "l": 4,
-     "pts": 8,
-     "gf": 25,
-     "ga": 40
+     "l": 5,
+     "pts": 9,
+     "gf": 30,
+     "ga": 48
+    },
+    {
+     "nat": "SVK",
+     "name": "Slovakia",
+     "p": 7,
+     "w": 2,
+     "l": 5,
+     "pts": 9,
+     "gf": 23,
+     "ga": 49
     },
     {
      "nat": "AUS",
