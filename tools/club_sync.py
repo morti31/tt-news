@@ -578,7 +578,7 @@ SOURCES = {"bcl-men": lambda: bcl("bcl-men"), "bcl-women": lambda: bcl("bcl-wome
 def kttp_due(k):
     """KTTP fetches about 40 pages, so run it once a day (03:00 UTC) unless matches are on within two days."""
     now = dt.datetime.now(UTC)
-    if now.hour == 3 or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+    if now.hour == 3:
         return True
     try:
         ms = json.load(open(os.path.join(OUT, f"{k}.json"), encoding="utf-8")).get("matches") or []
@@ -605,6 +605,12 @@ def main(which):
             bad += 1
             continue
         d["matches"].sort(key=lambda m: m["when"])
+        path = os.path.join(OUT, f"{k}.json")
+        if k.startswith("kttp") and os.path.exists(path):   # a page that half-loaded must not wipe the season: keep the last good matches
+            prev = json.load(open(path, encoding="utf-8")).get("matches") or []
+            if len(d["matches"]) < 0.8 * len(prev):
+                print(f"{k}: only {len(d['matches'])} matches parsed against {len(prev)} kept, keeping the old matches")
+                d["matches"] = prev
         sq = d.pop("_squad", None)
         if sq:   # the club page's Squads section reads data/clubs/squads/<id>.json
             os.makedirs(os.path.join(OUT, "squads"), exist_ok=True)
