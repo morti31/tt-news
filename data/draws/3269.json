@@ -2,7 +2,7 @@
  "event": "WTT Feeder Gdansk",
  "wtt_event_id": "3269",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3269&selectedTab=Draws",
- "updated": "2026-12-02T09:34:00Z",
+ "updated": "2026-12-02T10:34:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -485,7 +485,9 @@
          "nat": "KOR"
         }
        ],
-       "when": "2026-12-02T09:35:00Z"
+       "when": "2026-12-02T09:35:00Z",
+       "score": "1-3 (6:11,13:11,3:11,7:11,0:0)",
+       "winner": 1
       }
      ]
     },
@@ -498,7 +500,10 @@
          "name": "Lee Seungeun",
          "nat": "KOR"
         },
-        null
+        {
+         "name": "Lee Daeun",
+         "nat": "KOR"
+        }
        ],
        "when": "2026-12-02T16:40:00Z"
       }
@@ -972,7 +977,9 @@
          "nat": "LUX"
         }
        ],
-       "when": "2026-12-02T10:10:00Z"
+       "when": "2026-12-02T10:10:00Z",
+       "score": "3-0 (11:1,11:7,11:5,0:0,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -994,7 +1001,10 @@
      "matches": [
       {
        "players": [
-        null,
+        {
+         "name": "Kay Stumper",
+         "nat": "GER"
+        },
         null
        ],
        "when": "2026-12-02T17:15:00Z"
