@@ -275,7 +275,7 @@ def knockouts_html(comps):
                     f'<b class="cl-sc">{m["score"][0]}<i>-</i>{m["score"][1]}</b><span class="cl-t{" won" if m["score"][1] > m["score"][0] else ""}">{pname(m["away"])}</span></span></li>'
                     for m in r["matches"]) + "</ul>" for r in ev["rounds"])
             third = f'<p class="cl-note">Semi-finalists: {", ".join(pname(x) for x in ev["third"])}.</p>' if ev.get("third") else ""
-            out.append(f'<details class="cl-all"><summary>{e(ev["name"])}: {e(tag.lower())}'s singles draw</summary>{rs}{third}</details>')
+            out.append(f'<details class="cl-all"><summary>{e(ev["name"])}: {e(tag.lower())} singles draw</summary>{rs}{third}</details>')
     return f'<section class="hub-sec" id="knockouts"><h2 class="section-title">Knockout draws</h2>{"".join(out)}</section>' if out else ""
 
 
