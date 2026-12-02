@@ -146,9 +146,9 @@ The Club game section (menu label "Club game", still at `/clubs/`; a page per le
 - News: club stories appear on their league page when the headline or summary names the league. Add `"league": "<slug>"` (`bundesliga`, `super-league`, `t-league`, `pro-a`, `champions-league`, `mltt`, `utt`, `british-league`, `kttp`) to any club story that doesn't, and write club news as before (category Clubs, equal weight to men's and women's leagues).
 
 
-## Club player statistics
+## Sources never to use
 
-The China Super League's individual statistics (men; no women's table is published) come from tabletennis.media, a source to use for the CSL going forward: `tools/csl_stats.py` writes `data/clubs/stats/cttsl-men.json` daily from https://tabletennis.media/tournaments/<year>-chinese-super-league/ (run in the club sync's 05:00 UTC step). They show on /clubs/super-league.html (Player statistics) and in each player's Club tab. Any other league's player stats can go in `data/clubs/stats/<competition id>.json` in the same shape and will show the same way. The page also lists tie-by-tie rubbers, but they don't add up to its own individual table, so Eleven doesn't publish them.
+tabletennis.media (Table Tennis Media). Tom ruled it out on 2 December 2026: never use it as a source for anything on Eleven, never link or credit it, and remove anything found that came from it.
 
 ## Club squads
 

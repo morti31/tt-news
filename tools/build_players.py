@@ -327,7 +327,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                         "r": {"k": "S", "s": sc, "g": ",".join(m.get("games") or []), "w": 0 if sc[0] > sc[1] else 1},
                         "side": sd, "opp": [names_[1 - sd]], "opp_ids": [ids_[1 - sd]], "partner": []})
 
-    # Individual club statistics (data/clubs/stats, e.g. the China Super League from tabletennis.media)
+    # Individual club statistics (data/clubs/stats/<competition id>.json, when a source is approved)
     cstats = {}
     for lg in build_clubs.LEAGUES:
         for cid, tag, title in lg["comps"]:

@@ -27,7 +27,7 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
         run: |
-          if [ "$EVENT" = "workflow_dispatch" ] || [ "$(date -u +%H)" = "05" ]; then python3 tools/squad_sync.py; python3 tools/csl_stats.py || echo "CSL stats failed, keeping the last file"; else echo "Squads sync once a day"; fi
+          if [ "$EVENT" = "workflow_dispatch" ] || [ "$(date -u +%H)" = "05" ]; then python3 tools/squad_sync.py; else echo "Squads sync once a day"; fi
       - name: Commit changes
         run: |
           git config user.name "Tom Mortimer"
