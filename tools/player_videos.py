@@ -27,7 +27,18 @@ def words(s):
 
 
 def names():
-    prof = json.load(open(os.path.join(ROOT, "data", "profiles.json"), encoding="utf-8"))
+    """Every player with a profile: the bio files in data/players (one per profiled player) and the rankings."""
+    import glob
+    prof = []
+    for f in glob.glob(os.path.join(ROOT, "data", "players", "*.json")):
+        try:
+            n = json.load(open(f, encoding="utf-8")).get("name")
+        except Exception:
+            continue
+        if isinstance(n, str):
+            prof.append(n)
+    r = json.load(open(os.path.join(ROOT, "data", "rankings.json"), encoding="utf-8"))
+    prof += [x["name"] for g in ("men", "women") for x in r.get(g, [])]
     out = {}
     for n in prof:
         w = words(n)
