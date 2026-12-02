@@ -306,15 +306,23 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                 for pl in t.get("players", []):
                     squad_of.setdefault(people.key(pl["name"]), []).append((lg, tag, t["team"], cid, pl.get("nat")))
 
-    # Korea Pro League: its matches are singles between players, so they go in the Club matches table like Bundesliga rubbers
+    # Singles played between named players in club leagues, from the clubs' own data: the Korea Pro League (every match is singles)
+    # and any competition with a data/clubs/singles file (the China Super League)
     pid_by_key = {}
     for pid_, p_ in profiles.items():
         pid_by_key.setdefault(people.key(p_["name"]), []).append(pid_)
     kttp_by_pid = {}
+    lg_of = {cid: lg for lg in build_clubs.LEAGUES for cid, _, _ in lg["comps"]}
+    feeds = []
     for cid in ("kttp-men", "kttp-women"):
-        for m in (build_clubs.load(cid) or {}).get("matches") or []:
-            if not m.get("singles") or m.get("score") is None or m.get("status") != "finished":
-                continue
+        feeds.append((cid, [m for m in (build_clubs.load(cid) or {}).get("matches") or [] if m.get("singles") and m.get("score") is not None and m.get("status") == "finished"],
+                      "/clubs/kttp.html", lambda m: m.get("round") or ""))
+    for cid in lg_of:
+        sg = build_clubs.load_singles(cid)
+        if sg and cid not in ("kttp-men", "kttp-women"):
+            feeds.append((cid, sg["matches"], f'/clubs/{lg_of[cid]["slug"]}.html', lambda m: ""))
+    for cid, matches_, url_, sub_ in feeds:
+        for m in matches_:
             names_ = (m["home"], m["away"])
             ids_ = [(pid_by_key.get(people.key(n)) or [None, None]) for n in names_]
             ids_ = [x[0] if len(x) == 1 else None for x in ids_]
@@ -322,12 +330,12 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             for sd in (0, 1):
                 if ids_[sd]:
                     kttp_by_pid.setdefault(ids_[sd], []).append({
-                        "league": "Korea Pro League",
-                        "tie": {"d": m["when"], "url": "/clubs/kttp.html", "home": names_[0], "away": names_[1], "s": sc, "sub": m.get("round") or ""},
+                        "league": lg_of[cid]["name"],
+                        "tie": {"d": m["when"], "url": url_, "home": names_[0], "away": names_[1], "s": sc, "sub": sub_(m)},
                         "r": {"k": "S", "s": sc, "g": ",".join(m.get("games") or []), "w": 0 if sc[0] > sc[1] else 1},
                         "side": sd, "opp": [names_[1 - sd]], "opp_ids": [ids_[1 - sd]], "partner": []})
 
-    # Individual club statistics (data/clubs/stats/<competition id>.json, when a source is approved)
+    # Individual club statistics, worked out from each competition's singles results
     cstats = {}
     for lg in build_clubs.LEAGUES:
         for cid, tag, title in lg["comps"]:
@@ -821,8 +829,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                         f'<p class="small">Singles ranking at the end of each month since {months_[0]:%B %Y}.</p></section>')
         elif mpts:
             rank_sec = (f'<section class="hub-sec" id="ranking-chart"><h2 class="section-title">World ranking</h2><p>No. {mpts[-1][1]} in singles at the end of {dt.date(int(mpts[-1][0][:4]), int(mpts[-1][0][5:7]), 1):%B %Y}'
-                        f'{f", best of the period No. {min(r for _, r in pts)}" if min(r for _, r in pts) != mpts[-1][1] else ""}.</p>'
-                        f'<p class="small">A month-by-month chart appears once Eleven has three months of rankings on record (from November 2026).</p></section>')
+                        f'{f", best of the period No. {min(r for _, r in pts)}" if min(r for _, r in pts) != mpts[-1][1] else ""}.</p>' + '</section>')
 
         # ---- where the ranking points come from (WTT's breakdown): the counted results first, biggest first
         bd = bdown.get(pid) or {}

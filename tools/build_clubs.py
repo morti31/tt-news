@@ -98,12 +98,27 @@ def squads_html(comps, profiles):
     return "".join(blocks)
 
 
-def load_stats(cid):
-    """Individual player statistics for a competition (data/clubs/stats/<cid>.json, e.g. tools/csl_stats.py)."""
+def load_singles(cid):
+    """Singles results for a competition (data/clubs/singles/<cid>.json): {"source", "note", "matches": [{"when", "home", "away", "score", "games"}]}."""
     try:
-        return json.load(open(os.path.join(ROOT, "data", "clubs", "stats", f"{cid}.json"), encoding="utf-8"))
+        return json.load(open(os.path.join(ROOT, "data", "clubs", "singles", f"{cid}.json"), encoding="utf-8"))
     except Exception:
         return None
+
+
+def load_stats(cid):
+    """Player statistics worked out from a competition's singles results, in the order of the table: difference, then win rate."""
+    sg = load_singles(cid)
+    if not sg or not sg.get("matches"):
+        return None
+    rec = {}
+    for m in sg["matches"]:
+        a, b = m["score"]
+        for side, won in ((m["home"], a > b), (m["away"], b > a)):
+            rec.setdefault(side, [0, 0])[0 if won else 1] += 1
+    rows = sorted(rec.items(), key=lambda kv: (-(kv[1][0] - kv[1][1]), -kv[1][0] / (kv[1][0] + kv[1][1]), -kv[1][0], kv[0]))
+    players = [{"rank": n + 1, "name": nm, "wl": [w, l], "dif": w - l, "pct": round(100 * w / (w + l))} for n, (nm, (w, l)) in enumerate(rows)]
+    return {"season": 2026, "source": sg.get("source"), "updated": None, "players": players}
 
 
 def stats_html(comps, profiles):
@@ -132,7 +147,7 @@ def stats_html(comps, profiles):
                       f'<thead><tr><th scope="col">#</th><th scope="col">Player</th><th scope="col">Club</th><th scope="col"><abbr title="Won-lost">W-L</abbr></th>'
                       f'<th scope="col"><abbr title="Difference">+/-</abbr></th><th scope="col">Win %</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
                       f'<p class="cl-note">From <a href="{e(src.get("url", "#"))}" rel="noopener">{e(src.get("name", ""))}</a>'
-                      f'{f", checked {uk(upd).day} {uk(upd):%B %Y}" if upd else ""}. Players are ordered as the source ranks them.</p></div>')
+                      f'{f", checked {uk(upd).day} {uk(upd):%B %Y}" if upd else ""}. Singles matches only, as recorded on the source, ordered by wins minus losses then win rate. Some matches may be missing from the source.</p></div>')
     return "".join(blocks)
 
 
@@ -282,6 +297,37 @@ def status_of(lg):
     return "Season complete"
 
 
+def singles_html(comps, profiles):
+    """Every singles result, newest day first, in a folded list per competition (leagues with a singles file)."""
+    import unicodedata
+    def key(n):
+        n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower()
+        return " ".join(sorted(re.findall(r"[a-z]+", n)))
+    by_key = {key(n): (n, u) for n, u in profiles.items()}
+    def link(n):
+        hit = by_key.get(key(n))
+        return f'<a href="{hit[1]}">{e(n)}</a>' if hit else e(n)
+    blocks = []
+    for cid, tag, title, _ in comps:
+        sg = load_singles(cid)
+        if not sg or not sg.get("matches"):
+            continue
+        days = {}
+        for m in sorted(sg["matches"], key=lambda m: m["when"], reverse=True):
+            days.setdefault(m["when"][:10], []).append(m)
+        out = []
+        for d, ms in days.items():
+            lis = "".join(
+                f'<li class="cl-m done"><span class="cl-pair"><span class="cl-t{" won" if m["score"][0] > m["score"][1] else ""}">{link(m["home"])}</span>'
+                f'<b class="cl-sc">{m["score"][0]}<i>-</i>{m["score"][1]}</b><span class="cl-t{" won" if m["score"][1] > m["score"][0] else ""}">{link(m["away"])}</span>'
+                + (f'<span class="cl-games">{e(", ".join(m["games"]))}</span>' if m.get("games") else "") + '</span></li>' for m in ms)
+            out.append(f'<h4 class="cl-rd">{dt.date.fromisoformat(d):%-d %B}</h4><ul class="cl-matches">{lis}</ul>')
+        src = sg.get("source") or {}
+        blocks.append(f'<details class="cl-all"><summary>{e(tag)}: all {len(sg["matches"])} singles results</summary>{"".join(out)}'
+                      f'<p class="cl-note">From <a href="{e(src.get("url", "#"))}" rel="noopener">{e(src.get("name", ""))}</a>. {e(sg.get("note", ""))}</p></details>')
+    return "".join(blocks)
+
+
 def champions_html(comps):
     """Winners of each series and the Finals, men's and women's side by side (leagues with an "events" list)."""
     evs = [(tag, d["events"]) for _, tag, _, d in comps if d and d.get("events")]
@@ -341,7 +387,7 @@ def league_page(lg, stories, now):
         profiles = {}
     squads = squads_html(comps, profiles)
     champs, knock = champions_html(comps), knockouts_html(comps)
-    pstats = stats_html(comps, profiles)
+    pstats = stats_html(comps, profiles) + singles_html(comps, profiles)
     jump = "".join(f'<a href="#{k}">{v}</a>' for k, v in (("champions", "Champions"), ("results", "Results"), ("fixtures", "Fixtures"), ("knockouts", "Knockouts"), ("tables", "Tables"), ("players", "Player stats"), ("squads", "Squads"), ("news", "News"), ("about", "About")) if (k != "news" or mine) and (k != "squads" or squads) and (k != "champions" or champs) and (k != "knockouts" or knock) and (k != "players" or pstats))
     body = f'''<main class="wrap cl-page" style="--tier:{lg["colour"]}">
 <p class="crumbs"><a href="/">Home</a> / <a href="/clubs/">Club game</a> / {e(lg["name"])}</p>
