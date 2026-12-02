@@ -1,18 +1,8 @@
 {
  "event": "3378",
- "updated": "2026-12-02T05:32:00Z",
+ "updated": "2026-12-02T06:33:00Z",
  "format": "games",
  "teams": {
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
-  },
   "KOR": {
    "name": "South Korea",
    "seed": 3,
@@ -22,6 +12,16 @@
    "name": "Singapore",
    "seed": 16,
    "group": "Group 1"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
   },
   "ROU": {
    "name": "Romania",
@@ -7327,6 +7327,184 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0100260000--------",
+   "when": "2026-12-02T04:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "KOR",
+    "SGP"
+   ],
+   "score": [
+    8,
+    6
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100260001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kim Nayeong / Park Ganghyeon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Ming Ying Loy / Koen Pang",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100260002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yoo Yerin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Lin Qian Ser",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100260003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Josh Chua",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       15,
+       13
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       1
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100260004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lee Eunhye / Kim Nayeong",
+       "nat": "KOR"
+      },
+      {
+       "name": "Chloe Lai / Zeng Jian",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       2,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100260005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lim Jonghoon / Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Clarence Chew / Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200270000--------",
    "when": "2026-12-02T04:00:00Z",
    "round": "Group 2",
@@ -7709,6 +7887,16 @@
    "name": "Group 1",
    "rows": [
     {
+     "nat": "KOR",
+     "name": "South Korea",
+     "p": 6,
+     "w": 5,
+     "l": 1,
+     "pts": 11,
+     "gf": 41,
+     "ga": 28
+    },
+    {
      "nat": "CHN",
      "name": "China",
      "p": 5,
@@ -7739,14 +7927,14 @@
      "ga": 21
     },
     {
-     "nat": "KOR",
-     "name": "South Korea",
+     "nat": "SWE",
+     "name": "Sweden",
      "p": 5,
-     "w": 4,
-     "l": 1,
-     "pts": 9,
-     "gf": 33,
-     "ga": 22
+     "w": 2,
+     "l": 3,
+     "pts": 7,
+     "gf": 27,
+     "ga": 27
     },
     {
      "nat": "CRO",
@@ -7759,14 +7947,14 @@
      "ga": 28
     },
     {
-     "nat": "SWE",
-     "name": "Sweden",
-     "p": 5,
-     "w": 2,
-     "l": 3,
+     "nat": "SGP",
+     "name": "Singapore",
+     "p": 6,
+     "w": 1,
+     "l": 5,
      "pts": 7,
-     "gf": 27,
-     "ga": 27
+     "gf": 21,
+     "ga": 41
     },
     {
      "nat": "IND",
@@ -7777,16 +7965,6 @@
      "pts": 6,
      "gf": 22,
      "ga": 35
-    },
-    {
-     "nat": "SGP",
-     "name": "Singapore",
-     "p": 5,
-     "w": 1,
-     "l": 4,
-     "pts": 6,
-     "gf": 15,
-     "ga": 33
     },
     {
      "nat": "GBR",
