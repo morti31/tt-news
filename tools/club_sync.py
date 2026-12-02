@@ -417,6 +417,8 @@ def kround(r):
     m = re.match(r"([A-Z\d]+)조", r)
     if m:
         return f"Group {m.group(1)}"
+    if "동일팀" in r:   # same-club pairings, played first in a group
+        return "Same-club match"
     return f"Round {r}" if r.isdigit() else r
 
 
@@ -550,7 +552,7 @@ def kttp(gender):
                 score = None
             m = {"when": when, "home": kwho(r["p1"], r["t1"]), "away": kwho(r["p2"], r["t2"]), "score": score if (done or live) else None,
                  "status": "finished" if done and score else "live" if live else "scheduled",
-                 "round": (f"{label[cid]} group stage, {kround(r['round'])}" if re.fullmatch(r"\d+|[A-Z\d]+조", r["round"].strip())
+                 "round": (f"{label[cid]} group stage, {kround(r['round'])}" if re.fullmatch(r"\d+|[A-Z\d]+조|동일팀.*", r["round"].strip())
                            else f"{label[cid]}, {kround(r['round']).lower()}")}
             if m["status"] == "scheduled" and when < (dt.datetime.now(UTC) - dt.timedelta(days=2)).strftime("%Y-%m-%dT%H:%M"):
                 continue   # long past with no result: not played (a withdrawal), so not a fixture
