@@ -669,6 +669,10 @@ def main(which):
             if len(d["matches"]) < 0.8 * len(prev):
                 print(f"{k}: only {len(d['matches'])} matches parsed against {len(prev)} kept, keeping the old matches")
                 d["matches"] = prev
+            pe = json.load(open(path, encoding="utf-8")).get("events") or []
+            if len(d.get("events") or []) < len(pe):   # same for the champions and draws
+                print(f"{k}: {len(d.get('events') or [])} events fetched against {len(pe)} kept, keeping the old events")
+                d["events"] = pe
         sq = d.pop("_squad", None)
         if sq:   # the club page's Squads section reads data/clubs/squads/<id>.json
             os.makedirs(os.path.join(OUT, "squads"), exist_ok=True)
