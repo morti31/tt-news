@@ -1,16 +1,16 @@
 {
  "event": "3378",
- "updated": "2026-12-02T04:58:00Z",
+ "updated": "2026-12-02T05:32:00Z",
  "format": "games",
  "teams": {
-  "EGY": {
-   "name": "Egypt",
-   "seed": 7,
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
    "group": "Group 2"
   },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
    "group": "Group 2"
   },
   "KOR": {
@@ -33,14 +33,14 @@
    "seed": 13,
    "group": "Group 2"
   },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
+  "EGY": {
+   "name": "Egypt",
+   "seed": 7,
    "group": "Group 2"
   },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
    "group": "Group 2"
   },
   "POL": {
@@ -7327,6 +7327,267 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200270000--------",
+   "when": "2026-12-02T04:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "JPN",
+    "TPE"
+   ],
+   "score": [
+    8,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200270001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Sora Matsushima",
+       "nat": "JPN"
+      },
+      {
+       "name": "Huang Yu-Jie / Hsu Hsien-Chia",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200270002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Miwa Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Wu Ying Syuan",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200270003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Tomokazu Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Hung Jing-Kai",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200290000--------",
+   "when": "2026-12-02T04:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "ROU",
+    "AUS"
+   ],
+   "score": [
+    8,
+    4
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200290001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Eduard Ionescu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Yangzi Liu / Aditya Sareen",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200290002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      },
+      {
+       "name": "Hwan Bae",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200290003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Andreea Dragoman",
+       "nat": "ROU"
+      },
+      {
+       "name": "Constantina Psihogios",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200290004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Aditya Sareen / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200280000--------",
    "when": "2026-12-02T04:00:00Z",
    "round": "Group 2",
@@ -7553,6 +7814,16 @@
    "name": "Group 2",
    "rows": [
     {
+     "nat": "JPN",
+     "name": "Japan",
+     "p": 6,
+     "w": 6,
+     "l": 0,
+     "pts": 12,
+     "gf": 48,
+     "ga": 10
+    },
+    {
      "nat": "GER",
      "name": "Germany",
      "p": 6,
@@ -7573,24 +7844,24 @@
      "ga": 25
     },
     {
-     "nat": "JPN",
-     "name": "Japan",
-     "p": 5,
-     "w": 5,
-     "l": 0,
-     "pts": 10,
-     "gf": 40,
-     "ga": 10
-    },
-    {
      "nat": "TPE",
      "name": "Taiwan",
-     "p": 5,
+     "p": 6,
      "w": 4,
-     "l": 1,
-     "pts": 9,
+     "l": 2,
+     "pts": 10,
      "gf": 39,
-     "ga": 14
+     "ga": 22
+    },
+    {
+     "nat": "ROU",
+     "name": "Romania",
+     "p": 6,
+     "w": 3,
+     "l": 3,
+     "pts": 9,
+     "gf": 32,
+     "ga": 37
     },
     {
      "nat": "POL",
@@ -7623,24 +7894,14 @@
      "ga": 41
     },
     {
-     "nat": "ROU",
-     "name": "Romania",
-     "p": 5,
-     "w": 2,
-     "l": 3,
-     "pts": 7,
-     "gf": 24,
-     "ga": 33
-    },
-    {
      "nat": "AUS",
      "name": "Australia",
-     "p": 5,
+     "p": 6,
      "w": 1,
-     "l": 4,
-     "pts": 6,
-     "gf": 23,
-     "ga": 37
+     "l": 5,
+     "pts": 7,
+     "gf": 27,
+     "ga": 45
     },
     {
      "nat": "EGY",
