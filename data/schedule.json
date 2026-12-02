@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:01:00Z",
+  "updated": "2026-12-02T01:31:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1522,14 +1522,14 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
-      "id": "wtt-3378-ttexteamgp0100240000",
+      "id": "wtt-3378-ttexteamgp0100250000",
       "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: France v Croatia, mixed teams, group 1",
+      "name": "Mixed Team World Cup: Brazil v Sweden, mixed teams, group 1",
       "start": "2026-12-02T02:00:00Z",
       "end": "2026-12-02T04:00:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100240000--------",
-      "detail": "Table 1"
+      "code": "TTEXTEAM--------------GP0100250000--------",
+      "detail": "Table 3"
     },
     {
       "id": "wtt-3378-ttexteamgp0200300000",
@@ -1542,14 +1542,14 @@
       "detail": "Table 2"
     },
     {
-      "id": "wtt-3378-ttexteamgp0100250000",
+      "id": "wtt-3378-ttexteamgp0100240000",
       "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Brazil v Sweden, mixed teams, group 1",
+      "name": "Mixed Team World Cup: France v Croatia, mixed teams, group 1",
       "start": "2026-12-02T02:00:00Z",
       "end": "2026-12-02T04:00:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100250000--------",
-      "detail": "Table 3"
+      "code": "TTEXTEAM--------------GP0100240000--------",
+      "detail": "Table 1"
     },
     {
       "id": "wtt-3378-ttexteamgp0200260000",
