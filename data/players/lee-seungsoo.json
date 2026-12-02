@@ -4,11 +4,22 @@
  "nat": "KOR",
  "gender": "M",
  "born": "2011-08-14",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "TTF Liebherr Ochsenhausen",
+   "league": "Tischtennis Bundesliga",
+   "from": "2027-01",
+   "current": true
+  }
+ ],
  "honours": [],
  "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=201164"
+  "https://www.worldtabletennis.com/playerDescription?playerId=201164",
+  "https://www.ttbl.de/news/post/ttf-verpflichten-suedkoreanisches-nachwuchstalent-lee-seungsoo"
  ],
- "checked": "2026-11-11",
- "stub": true
+ "checked": "2026-12-02",
+ "stub": true,
+ "notes": [
+  "Joined TTF Liebherr Ochsenhausen's Bundesliga squad on trial in December 2026 for the second half of the 2026-27 season, after training at the Liebherr Masters College."
+ ]
 }
