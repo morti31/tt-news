@@ -327,6 +327,14 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                         "r": {"k": "S", "s": sc, "g": ",".join(m.get("games") or []), "w": 0 if sc[0] > sc[1] else 1},
                         "side": sd, "opp": [names_[1 - sd]], "opp_ids": [ids_[1 - sd]], "partner": []})
 
+    # Individual club statistics (data/clubs/stats, e.g. the China Super League from tabletennis.media)
+    cstats = {}
+    for lg in build_clubs.LEAGUES:
+        for cid, tag, title in lg["comps"]:
+            st = build_clubs.load_stats(cid)
+            for row in (st or {}).get("players", []):
+                cstats.setdefault(people.key(row["name"]), []).append((lg, tag, st, row, len(st["players"])))
+
     # Next tournament match: published draws with a time and no score yet
     now_utc = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
     next_by_pid = {}
@@ -356,7 +364,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
     # Videos from World Table Tennis's YouTube channel (tools/player_videos.py and The Chop's archive), newest first
     vids_by_name = {}
     seen_v = set()
-    for v in load(os.path.join(ROOT, "data", "players", "videos.json"), []) + load(os.path.join(ROOT, "data", "chop", "videos.json"), []):
+    for v in load(os.path.join(ROOT, "data", "videos", "players.json"), []) + load(os.path.join(ROOT, "data", "chop", "videos.json"), []):
         if v["id"] in seen_v:
             continue
         seen_v.add(v["id"])
@@ -923,7 +931,15 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         rank_tab = rank_sec if (rank_sec or rk) else ""
         if rk and not rank_sec:
             rank_tab = f'<p>World No. {rk["rank"]} with {rk["points"]:,} points.</p>'
-        club_tab = club_list + team_sec + league_sec
+        st_rows = []
+        for lg_, tag_, st_, row_, n_ in cstats.get(people.key(p["name"]), []):
+            w_, l_ = row_["wl"]
+            src_ = st_.get("source") or {}
+            st_rows.append(f'<li><a href="/clubs/{lg_["slug"]}.html#players"><b>{e(lg_["name"])} {e(str(st_.get("season", "")))}</b></a>{" (" + e(tag_.lower()) + ")" if tag_ not in ("Mixed",) else ""}: '
+                           f'won {w_}, lost {l_} ({"+" if row_["dif"] > 0 else ""}{row_["dif"]}, {row_["pct"]}%), {row_["rank"]}{"th" if 10 <= row_["rank"] % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(row_["rank"] % 10, "th")} of {n_} in the individual standings'
+                           f'<span class="pl-sub">From <a href="{e(src_.get("url", "#"))}" rel="noopener">{e(src_.get("name", ""))}</a></span></li>')
+        stats_sec = (f'<section class="hub-sec" id="club-stats"><h2 class="section-title">Club statistics</h2><ul class="pl-list">{"".join(st_rows)}</ul></section>') if st_rows else ""
+        club_tab = club_list + stats_sec + team_sec + league_sec
         tabs = [("overview", "Overview", overview or f'<p>{e(p["name"])} has no results on record yet.</p>'), ("news", "News", news_tab),
                 ("results", "Results", results_tab), ("honours", "Honours", titles_sec), ("videos", "Videos", vid_tab), ("clubs", "Club", club_tab)]
         body = entity.page([("/", "Home"), ("/players/", "Players"), (None, p["name"])], head, tabs,

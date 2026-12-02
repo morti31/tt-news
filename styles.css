@@ -1780,3 +1780,4 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 .pl-vid .yt img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .pl-vid iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; }
 .pl-vid-t { margin: 6px 0 0; font-size: 14px; font-weight: 600; line-height: 1.3; }
+.cl-stats td:nth-child(n+4), .cl-stats th:nth-child(n+4) { text-align: right; white-space: nowrap; }

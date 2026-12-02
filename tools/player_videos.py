@@ -1,6 +1,6 @@
 """Videos for player profiles: World Table Tennis YouTube uploads whose titles name a player with a profile.
 
-Archive: data/players/videos.json, newest first ({"id", "title", "channel", "date", "players": [profile names]}),
+Archive: data/videos/players.json, newest first ({"id", "title", "channel", "date", "players": [profile names]}),
 kept to the latest 40 per player so the file stays small.
 
 Two modes (both GitHub Actions only, no API key; the repo is public, so the minutes are free):
@@ -16,7 +16,7 @@ import json, os, sys, re, time, html, unicodedata
 import chop_videos as cv
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "data", "players", "videos.json")
+OUT = os.path.join(ROOT, "data", "videos", "players.json")
 CHANNELS = [{"name": "World Table Tennis", "handle": "@WTTGlobal", "id": "UC9ckyA_A3MfXUa0ttxMoIZw"}]
 KEEP = 40
 

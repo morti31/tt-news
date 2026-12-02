@@ -146,6 +146,10 @@ The Club game section (menu label "Club game", still at `/clubs/`; a page per le
 - News: club stories appear on their league page when the headline or summary names the league. Add `"league": "<slug>"` (`bundesliga`, `super-league`, `t-league`, `pro-a`, `champions-league`, `mltt`, `utt`, `british-league`, `kttp`) to any club story that doesn't, and write club news as before (category Clubs, equal weight to men's and women's leagues).
 
 
+## Club player statistics
+
+The China Super League's individual statistics (men; no women's table is published) come from tabletennis.media, a source to use for the CSL going forward: `tools/csl_stats.py` writes `data/clubs/stats/cttsl-men.json` daily from https://tabletennis.media/tournaments/<year>-chinese-super-league/ (run in the club sync's 05:00 UTC step). They show on /clubs/super-league.html (Player statistics) and in each player's Club tab. Any other league's player stats can go in `data/clubs/stats/<competition id>.json` in the same shape and will show the same way. The page also lists tie-by-tie rubbers, but they don't add up to its own individual table, so Eleven doesn't publish them.
+
 ## Club squads
 
 - Squads for every league on the Clubs pages live in `data/clubs/squads/<competition>.json` and show in a Squads section on each league page, with players linked to their profiles.
@@ -216,7 +220,7 @@ A profile is permanent: once a player has a file, never delete it, even if they 
 
 **At a glance** (top of the Overview, built automatically): form (the last 10 singles, W/L, newest first), the next match (from published draws, else the club's next fixture) and How they play (hand, grip, and for defenders The Chop's style, its sources' description and a link to their Chop profile, from `data/chop/players.json`). Keep `data/chop/players.json` current and defenders' profiles follow.
 
-**Videos** (Overview strip and a Videos tab): World Table Tennis YouTube uploads whose titles name the player, from `data/players/videos.json` (`tools/player_videos.py`, run by `.github/workflows/chop-videos.yml` every three hours from the channel feed, with a channel search for the top 100 men and women in the first run of each month) plus The Chop's archive. Nothing to do by hand. GitHub Actions only (the repo is public, so free): no Claude usage.
+**Videos** (Overview strip and a Videos tab): World Table Tennis YouTube uploads whose titles name the player, from `data/videos/players.json` (`tools/player_videos.py`, run by `.github/workflows/chop-videos.yml` every three hours from the channel feed, with a channel search for the top 100 men and women in the first run of each month) plus The Chop's archive. Nothing to do by hand. GitHub Actions only (the repo is public, so free): no Claude usage.
 
 **Club matches** on profiles: individual rubbers from the Bundesliga and the T.League (`data/leagues`) and Korea Pro League singles (`data/clubs/kttp-*.json`), plus the player's club team results and fixtures for the whole current season.
 

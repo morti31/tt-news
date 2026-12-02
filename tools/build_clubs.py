@@ -98,6 +98,44 @@ def squads_html(comps, profiles):
     return "".join(blocks)
 
 
+def load_stats(cid):
+    """Individual player statistics for a competition (data/clubs/stats/<cid>.json, e.g. tools/csl_stats.py)."""
+    try:
+        return json.load(open(os.path.join(ROOT, "data", "clubs", "stats", f"{cid}.json"), encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def stats_html(comps, profiles):
+    """Player statistics tables: win-loss, difference and win rate, with each player's club from the squads."""
+    import unicodedata
+    def key(n):
+        n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower()
+        return " ".join(sorted(re.findall(r"[a-z]+", n)))
+    by_key = {key(n): (n, u) for n, u in profiles.items()}
+    blocks = []
+    for cid, tag, title, _ in comps:
+        st = load_stats(cid)
+        if not st or not st.get("players"):
+            continue
+        team_of = {key(p["name"]): t["team"] for t in (load_squads(cid) or {}).get("teams", []) for p in t.get("players", [])}
+        rows = []
+        for p in st["players"]:
+            hit = by_key.get(key(p["name"]))
+            nm = f'<a href="{hit[1]}">{e(p["name"])}</a>' if hit else e(p["name"])
+            w, l = p["wl"]
+            rows.append(f'<tr><td class="cl-pos">{p["rank"]}</td><td>{nm}</td><td class="cl-club">{e(team_of.get(key(p["name"]), ""))}</td>'
+                        f'<td>{w}-{l}</td><td>{"+" if p["dif"] > 0 else ""}{p["dif"]}</td><td><b>{p["pct"]}%</b></td></tr>')
+        src = st.get("source") or {}
+        upd = st.get("updated")
+        blocks.append(f'<div class="cl-comp"><h3 class="cl-comp-h"><span class="cl-tag">{e(tag)}</span>{e(title)}</h3><div class="table-scroll"><table class="cl-table cl-stats">'
+                      f'<thead><tr><th scope="col">#</th><th scope="col">Player</th><th scope="col">Club</th><th scope="col"><abbr title="Won-lost">W-L</abbr></th>'
+                      f'<th scope="col"><abbr title="Difference">+/-</abbr></th><th scope="col">Win %</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+                      f'<p class="cl-note">From <a href="{e(src.get("url", "#"))}" rel="noopener">{e(src.get("name", ""))}</a>'
+                      f'{f", checked {uk(upd).day} {uk(upd):%B %Y}" if upd else ""}. Players are ordered as the source ranks them.</p></div>')
+    return "".join(blocks)
+
+
 def load(cid):
     p = os.path.join(ROOT, "data", "clubs", f"{cid}.json")
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
@@ -303,7 +341,8 @@ def league_page(lg, stories, now):
         profiles = {}
     squads = squads_html(comps, profiles)
     champs, knock = champions_html(comps), knockouts_html(comps)
-    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v in (("champions", "Champions"), ("results", "Results"), ("fixtures", "Fixtures"), ("knockouts", "Knockouts"), ("tables", "Tables"), ("squads", "Squads"), ("news", "News"), ("about", "About")) if (k != "news" or mine) and (k != "squads" or squads) and (k != "champions" or champs) and (k != "knockouts" or knock))
+    pstats = stats_html(comps, profiles)
+    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v in (("champions", "Champions"), ("results", "Results"), ("fixtures", "Fixtures"), ("knockouts", "Knockouts"), ("tables", "Tables"), ("players", "Player stats"), ("squads", "Squads"), ("news", "News"), ("about", "About")) if (k != "news" or mine) and (k != "squads" or squads) and (k != "champions" or champs) and (k != "knockouts" or knock) and (k != "players" or pstats))
     body = f'''<main class="wrap cl-page" style="--tier:{lg["colour"]}">
 <p class="crumbs"><a href="/">Home</a> / <a href="/clubs/">Club game</a> / {e(lg["name"])}</p>
 <header class="hub-head cl-head"><div><span class="ev-group"><span class="fi fi-{lg["flag"]}" aria-hidden="true"></span> {e(lg["country"])}</span>
@@ -316,6 +355,7 @@ def league_page(lg, stories, now):
 <p class="small"><span data-tz-note>Times are UK time.</span> Times can change, so check with the clubs before travelling.</p></section></div>
 {knock}
 <section class="hub-sec" id="tables"><h2 class="section-title">{"Table" if mixed else "Tables"}</h2><div class="cl-tables{" one" if mixed else ""}">{tables}</div></section>
+{f'<section class="hub-sec" id="players"><h2 class="section-title">Player statistics</h2>{pstats}</section>' if pstats else ""}
 {f'<section class="hub-sec" id="squads"><h2 class="section-title">Squads</h2>{squads}</section>' if squads else ""}
 {f'<section class="hub-sec" id="news"><h2 class="section-title">News</h2>{news_list(mine, 12)}</section>' if mine else ""}
 <section class="hub-sec" id="about"><h2 class="section-title">About the league</h2><p class="cl-about">{e(lg["about"])}</p>
