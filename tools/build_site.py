@@ -960,6 +960,7 @@ def main():
     build_tags.BLOCKED.update(ROSTER.blocked)
     ROSTER.write_wanted()
     PROFILES.update(ROSTER.by_name())
+    components.set_links(PROFILES)
     json.dump(PROFILES, open(os.path.join(ROOT, "data", "profiles.json"), "w", encoding="utf-8"), ensure_ascii=False)   # squads, match popup, rankings widget
     write_redirects()
     import names   # one spelling per player everywhere: the worker's copy, and a warning for any story that reverses a name

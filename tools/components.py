@@ -163,6 +163,32 @@ def _uk_time(iso):
     return f"{t:%a} {t.day} {t:%b}, {t:%H:%M}"
 
 
+LINKS = {}   # people.key(name) -> profile URL, set by build_site once the roster is known; names matching two players stay plain
+
+
+def set_links(by_name):
+    import people
+    seen = {}
+    LINKS.clear()
+    for n, u in by_name.items():
+        k = people.key(n)
+        if k in seen and seen[k] != u:
+            seen[k] = None
+        else:
+            seen[k] = u
+    LINKS.update({k: u for k, u in seen.items() if u})
+
+
+def player_link(name):
+    """A player's name as a link to their profile when they have one; a doubles pair ("A / B") links each partner."""
+    import people
+    out = []
+    for part in (name or "").split(" / "):
+        u = LINKS.get(people.key(part))
+        out.append(f'<a href="{e(u)}">{e(part)}</a>' if u else e(part))
+    return " / ".join(out)
+
+
 def _bracket(ev):
     cols = []
     for rd in ev["rounds"]:
@@ -179,7 +205,7 @@ def _bracket(ev):
                     continue
                 seed = f'<span class="seed">{p["seed"]}</span>' if p.get("seed") else '<span class="seed"></span>'
                 won = " won" if m.get("winner") == i else (" lost" if m.get("winner") is not None else "")
-                rows.append(f'<div class="br-p{won}">{seed}<span class="nm">{e(p["name"])}</span><span class="nat">{flag(p["nat"])}{e(p["nat"])}</span><span class="sc">{e(scores[i].strip())}</span></div>')
+                rows.append(f'<div class="br-p{won}">{seed}<span class="nm">{player_link(p["name"])}</span><span class="nat">{flag(p["nat"])}{e(p["nat"])}</span><span class="sc">{e(scores[i].strip())}</span></div>')
             when = f'<span class="br-when"><time datetime="{m["when"]}" data-lt="dhm">{_uk_time(m["when"])}</time></span>' if m.get("when") and m.get("winner") is None else ""
             boxes.append(f'<div class="br-slot">{when}<div class="br-match">{"".join(rows)}</div></div>')
         cols.append(f'<div class="br-round"><h3>{e(rd["round"])}</h3><div class="br-matches">{"".join(boxes)}</div></div>')
