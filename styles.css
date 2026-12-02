@@ -1282,7 +1282,12 @@ html.mp-open { overflow: hidden; }
 .pl-news a { font-weight: 600; color: inherit; }
 .pl-news .meta { display: block; }
 .pl-eq { font-size: 13px; }
-.pl-rk { width: 100%; height: auto; color: #f37021; }
+.pl-rk { width: 100%; height: auto; color: #f37021; font: 11px/1 inherit; }
+.pl-rk text { fill: var(--muted); font-size: 11px; font-family: inherit; }
+.pl-rk text.n { fill: var(--ink); font-weight: 700; }
+.pl-rk .g { stroke: var(--rule); stroke-width: 1; }
+.pl-rk .g.v { stroke-dasharray: 2 4; }
+.pl-rk .b { fill: #fff; stroke: currentColor; stroke-width: 2; }
 .pl-notes p { font-size: 16px; margin: 0 0 8px; }
 .pl-summary p { font-size: 17px; line-height: 1.55; max-width: 68ch; margin: 0; }
 .pl-src { margin-top: 24px; }
