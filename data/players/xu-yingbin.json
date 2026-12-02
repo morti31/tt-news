@@ -5,11 +5,27 @@
  "gender": "M",
  "born": "2001-03-12",
  "hand": "Right",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Beijing Yidian Xindong",
+   "league": "China Super League",
+   "current": true
+  },
+  {
+   "club": "ASC Grünwettersbach",
+   "league": "Tischtennis Bundesliga",
+   "from": "2027-01",
+   "current": true
+  }
+ ],
  "honours": [],
  "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=131148"
+  "https://www.worldtabletennis.com/playerDescription?playerId=131148",
+  "https://asc-tt.de/xu-yingbin-asc-gruenwettersbach/"
  ],
- "checked": "2026-11-10",
- "stub": true
+ "checked": "2026-12-02",
+ "stub": true,
+ "notes": [
+  "Signed for ASC Grünwettersbach in the Tischtennis Bundesliga in December 2026, joining on 1 January 2027 for the second half of the 2026-27 season."
+ ]
 }
