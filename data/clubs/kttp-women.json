@@ -2590,5 +2590,158 @@
    ],
    "singles": true
   }
+ ],
+ "events": [
+  {
+   "name": "Finals",
+   "champion": "Lee Daeun (KRA)",
+   "runner_up": "Yoon Hyobin",
+   "third": [
+    "Yang Haeun",
+    "Park Gahyeon"
+   ],
+   "rounds": [
+    {
+     "name": "Round of 16",
+     "matches": [
+      {
+       "home": "Choi Hyojoo",
+       "away": "Ji Eunchae",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "home": "Lee Dahye",
+       "away": "Yang Haeun",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "home": "Shim Hyeonju",
+       "away": "Lee Seungeun",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "home": "Kim Seoyun",
+       "away": "Yoon Hyobin",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Kim Hayeong",
+       "away": "Kim Eunseo",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Park Gahyeon",
+       "away": "Lee Chaeyeon",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "home": "Lee Daeun (Mirae Asset)",
+       "away": "Heo Yerim",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Lee Seungmi",
+       "away": "Lee Daeun (KRA)",
+       "score": [
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Quarter-finals",
+     "matches": [
+      {
+       "home": "Choi Hyojoo",
+       "away": "Yang Haeun",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "home": "Shim Hyeonju",
+       "away": "Yoon Hyobin",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "home": "Kim Eunseo",
+       "away": "Park Gahyeon",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Heo Yerim",
+       "away": "Lee Daeun ()",
+       "score": [
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Semi-finals",
+     "matches": [
+      {
+       "home": "Yang Haeun",
+       "away": "Yoon Hyobin",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "home": "Park Gahyeon",
+       "away": "Lee Daeun ()",
+       "score": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Final",
+     "matches": [
+      {
+       "home": "Yoon Hyobin",
+       "away": "Lee Daeun ()",
+       "score": [
+        0,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  }
  ]
 }

@@ -235,7 +235,48 @@ def status_of(lg):
     if any(m.get("status") == "live" for d in ds for m in d.get("matches") or []):
         return "Matches in play"
     left = [m for d in ds for m in d.get("matches") or [] if m.get("score") is None and (m.get("when") or "") >= now]
-    return "Regular season" if left else "Season complete"
+    if left:
+        return "Regular season"
+    fin = [(d.get("season"), next((x for x in d.get("events") or [] if x["name"] == "Finals"), None)) for d in ds]
+    fin = [(y, x) for y, x in fin if x]
+    if fin:   # a knockout-series league: say who won the Finals
+        return f"The {fin[0][0]} season is complete. Finals won by " + " and ".join(x["champion"] for _, x in fin) + "."
+    return "Season complete"
+
+
+def champions_html(comps):
+    """Winners of each series and the Finals, men's and women's side by side (leagues with an "events" list)."""
+    evs = [(tag, d["events"]) for _, tag, _, d in comps if d and d.get("events")]
+    if not evs:
+        return ""
+    names = [x["name"] for x in evs[0][1]]
+    rows = []
+    for n in names:
+        cells = []
+        for tag, es in evs:
+            x = next((y for y in es if y["name"] == n), None)
+            cells.append(f'<td><b>{pname(x["champion"])}</b><span class="cl-ru">Runner-up {pname(x["runner_up"]) if x and x.get("runner_up") else ""}</span></td>' if x else "<td>–</td>")
+        rows.append(f'<tr><th scope="row">{e(n)}</th>{"".join(cells)}</tr>')
+    head = "".join(f'<th scope="col">{e(t)}</th>' for t, _ in evs)
+    return (f'<section class="hub-sec" id="champions"><h2 class="section-title">Champions</h2><div class="table-scroll"><table class="cl-table cl-champs"><thead><tr><th scope="col">Event</th>{head}</tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div></section>')
+
+
+def knockouts_html(comps):
+    """Every knockout draw: rounds from the first to the final, with scores."""
+    out = []
+    for _, tag, title, d in comps:
+        for ev in reversed((d or {}).get("events") or []):
+            if not ev.get("rounds"):
+                continue
+            rs = "".join(
+                f'<h4 class="cl-rd">{e(r["name"])}</h4><ul class="cl-matches">' + "".join(
+                    f'<li class="cl-m done"><span class="cl-pair"><span class="cl-t{" won" if m["score"][0] > m["score"][1] else ""}">{pname(m["home"])}</span>'
+                    f'<b class="cl-sc">{m["score"][0]}<i>-</i>{m["score"][1]}</b><span class="cl-t{" won" if m["score"][1] > m["score"][0] else ""}">{pname(m["away"])}</span></span></li>'
+                    for m in r["matches"]) + "</ul>" for r in ev["rounds"])
+            third = f'<p class="cl-note">Semi-finalists: {", ".join(pname(x) for x in ev["third"])}.</p>' if ev.get("third") else ""
+            out.append(f'<details class="cl-all"><summary>{e(ev["name"])}: {e(tag.lower())}'s singles draw</summary>{rs}{third}</details>')
+    return f'<section class="hub-sec" id="knockouts"><h2 class="section-title">Knockout draws</h2>{"".join(out)}</section>' if out else ""
 
 
 def league_page(lg, stories, now):
@@ -261,16 +302,19 @@ def league_page(lg, stories, now):
     except Exception:
         profiles = {}
     squads = squads_html(comps, profiles)
-    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v in (("results", "Results"), ("fixtures", "Fixtures"), ("tables", "Tables"), ("squads", "Squads"), ("news", "News"), ("about", "About")) if (k != "news" or mine) and (k != "squads" or squads))
+    champs, knock = champions_html(comps), knockouts_html(comps)
+    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v in (("champions", "Champions"), ("results", "Results"), ("fixtures", "Fixtures"), ("knockouts", "Knockouts"), ("tables", "Tables"), ("squads", "Squads"), ("news", "News"), ("about", "About")) if (k != "news" or mine) and (k != "squads" or squads) and (k != "champions" or champs) and (k != "knockouts" or knock))
     body = f'''<main class="wrap cl-page" style="--tier:{lg["colour"]}">
 <p class="crumbs"><a href="/">Home</a> / <a href="/clubs/">Club game</a> / {e(lg["name"])}</p>
 <header class="hub-head cl-head"><div><span class="ev-group"><span class="fi fi-{lg["flag"]}" aria-hidden="true"></span> {e(lg["country"])}</span>
 <h1>{e(lg["name"])} {e(season)}</h1><p class="cl-status">{e(status_of(lg))}</p></div></header>
 <nav class="hub-jump" aria-label="On this page">{jump}</nav>
 {explainers.combined(explainers.pick(["league:champions-league"], n=1) if lg["slug"] == "champions-league" else explainers.pick(["league:" + lg["slug"], "league"], n=2), explainers.analysis(tags=[lg["slug"]], words=[lg["name"]] + lg.get("aliases", []), keys=["league:" + lg["slug"]], n=1), "top")}
+{champs}
 <div class="cl-hub-top"><section class="hub-sec" id="results"><h2 class="section-title">Results</h2>{grouped(res, mixed) or '<p class="cl-none">No results yet this season.</p>'}{more}</section>
 <section class="hub-sec" id="fixtures"><h2 class="section-title">Fixtures</h2>{grouped(fix, mixed) or '<p class="cl-none">No fixtures published at the moment.</p>'}
 <p class="small"><span data-tz-note>Times are UK time.</span> Times can change, so check with the clubs before travelling.</p></section></div>
+{knock}
 <section class="hub-sec" id="tables"><h2 class="section-title">{"Table" if mixed else "Tables"}</h2><div class="cl-tables{" one" if mixed else ""}">{tables}</div></section>
 {f'<section class="hub-sec" id="squads"><h2 class="section-title">Squads</h2>{squads}</section>' if squads else ""}
 {f'<section class="hub-sec" id="news"><h2 class="section-title">News</h2>{news_list(mine, 12)}</section>' if mine else ""}

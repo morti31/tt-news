@@ -135,7 +135,7 @@ def ttbl():
     return {"season": f'{season["startYear"]}-{str(season["endYear"])[2:]}', "source": {"name": "TTBL", "url": f"{TTBL}/bundesliga/table"},
             "table": {"columns": ["p", "w", "l", "games", "pts"], "groups": [{"name": None, "rows": rows}],
                       "note": "Two points for a win. Places 1 to 4 go through to the play-offs."},
-            "matches": matches,
+            "matches": matches, "events": kttp_events(gender, _KTTP["comps"], label),
             "_squad": {"note": "Players in KTTP's 2026 season ranking, by club, with their ranking place.",
                        "teams": [{"team": club, "players": [{"name": r["team"], "nat": "KOR", "rec": f"No. {r['pos']}"} for r in rows if r["club"] == club]}
                                  for club in sorted({r["club"] for r in rows})]}}
@@ -508,6 +508,64 @@ def kttp_ranking(item):
             continue
         rows.append({"pos": pos, "team": kwho(c[0], c[1]), "club": KTTP_TEAMS.get(c[1], c[1]), "pts": int(c[2])})
     return rows
+
+
+# KTTP knockout draws: each competition's bracket page (page.php?hid=tournament2) names the winner, runner-up and
+# semi-finalists and holds the whole draw as a JS array. Ids are fixed per draw; new ones are found by scanning on.
+KTTP_DRAWS = {27: (89, 90), 31: (91, 92), 33: (93, 94), 34: (95, 96), 35: (106, 107)}   # competition -> (men's, women's singles draw)
+KTTP_PAGE = "https://www.kttp.kr/bbs/page.php?hid=tournament2&bo_table=tournament&competition_id={c}&tournament_id={t}"
+
+
+def _kwho_s(raw):
+    m = re.match(r"\s*([가-힣]{2,4})\s*(?:\(([^)]*)\))?", raw or "")
+    return kwho(m.group(1), (m.group(2) or "").strip()) if m else (raw or "").strip()
+
+
+def kttp_draw(cid, tid):
+    page = get(KTTP_PAGE.format(c=cid, t=tid))
+    if "tournamentData" not in page:
+        return None
+    one = lambda cls: [_kwho_s(x) for x in re.findall(cls + r'">[^<]*</span>\s*<span>([^<]*)', page)[:1]]
+    third = []
+    for x in re.findall(r'class="winner_3rd[^"]*"[^>]*>([^<]*)', page):
+        n = _kwho_s(x)
+        if n not in third:
+            third.append(n)
+    data = re.search(r"win\.tournamentData = (\[.*?\])\s*;", page, re.S)
+    rounds = []
+    if data:
+        try:
+            arr = json.loads(data.group(1).replace("&nbsp;", ""))
+        except ValueError:
+            arr = []
+        for ri, games in enumerate(arr[:-1]):
+            n = len(games)
+            title = {1: "Final", 2: "Semi-finals", 4: "Quarter-finals"}.get(n, f"Round of {2 * n}")
+            ms = []
+            for g in games:
+                if len(g) != 2 or not all((x.get("name") or "").strip() for x in g):
+                    continue
+                a, b = g
+                sa, sb = [int(str(x.get("score") or 0) or 0) for x in (a, b)]
+                if sa == sb == 0:
+                    continue
+                ms.append({"home": _kwho_s(a["name"]), "away": _kwho_s(b["name"]), "score": [sa, sb]})
+            if ms:
+                rounds.append({"name": title, "matches": ms})
+    return {"champion": one("winner_status_txt")[0] if one("winner_status_txt") else None,
+            "runner_up": (one("winner_status_2_txt") or [None])[0], "third": third, "rounds": rounds}
+
+
+def kttp_events(gender, comps, label):
+    out = []
+    for cid, cname in comps:
+        pair = KTTP_DRAWS.get(int(cid))
+        if not pair:
+            continue
+        d = kttp_draw(cid, pair[0 if gender == "m" else 1])
+        if d and d["champion"]:
+            out.append({"name": label[cid], "champion": d["champion"], "runner_up": d["runner_up"], "third": d["third"], "rounds": d["rounds"]})
+    return out
 
 
 _KTTP = {}
