@@ -415,7 +415,9 @@ def kround(r):
     if "결승" in r:
         return "Final"
     m = re.match(r"([A-Z\d]+)조", r)
-    return f"Group {m.group(1)}" if m else r
+    if m:
+        return f"Group {m.group(1)}"
+    return f"Round {r}" if r.isdigit() else r
 
 
 def _ktext(x):
@@ -444,6 +446,9 @@ def kttp_schedule(cid, item):
         rounds = re.findall(r'td_round">\s*([^<]*?)\s*<', tr)
         st = re.search(r"t_table_no'>([^<]*)<", tr)
         venue = re.search(r'td_place[^>]*>.*?<p[^>]*>\s*([^<]*?)\s*<', tr, re.S)
+        kind = re.sub(r"\s+", "", rounds[0]) if rounds else ""
+        if kind not in ("남자단식", "여자단식"):   # the site's filter lets some doubles and team rows through
+            continue
         out.append({"date": date, "time": time_, "status": st.group(1).strip() if st else "", "kind": rounds[0] if rounds else "", "round": rounds[1] if len(rounds) > 1 else "",
                     "p1": p1.group(1), "p2": p2.group(1), "t1": logos[0] if logos else "", "t2": logos[1] if len(logos) > 1 else "", "venue": venue.group(1) if venue else ""})
     return out
@@ -521,6 +526,15 @@ def kttp(gender):
         _KTTP["comps"] = [(cid, html.unescape(n)) for cid, n in comps if n.startswith(year)]
         _KTTP["res"] = kttp_results([n for _, n in _KTTP["comps"]])
     year, kst = _KTTP["year"], ZoneInfo("Asia/Seoul")
+    squash = lambda x: re.sub(r"\s+", "", x)
+    label = {}
+    for cid, cname in _KTTP["comps"]:
+        lab = kcomp(cname)
+        if lab.startswith("2") or not lab.startswith(("Series", "Finals")):   # "KTTP 총재배 프로탁구리그 본선": the main draw of the numbered series it shares a name with
+            stem = squash(cname).replace("본선", "")
+            sib = next((n for _, n in _KTTP["comps"] if n != cname and squash(n).startswith(stem) and re.search(r"(?i)(?:시리즈|series)\s*\d", n)), None)
+            lab = kcomp(sib).replace(" (group stage)", "") if sib else lab
+        label[cid] = lab
     matches = []
     for cid, cname in _KTTP["comps"]:
         for r in kttp_schedule(cid, item):
@@ -536,7 +550,7 @@ def kttp(gender):
                 score = None
             m = {"when": when, "home": kwho(r["p1"], r["t1"]), "away": kwho(r["p2"], r["t2"]), "score": score if (done or live) else None,
                  "status": "finished" if done and score else "live" if live else "scheduled",
-                 "round": f"{kcomp(cname)}, {kround(r['round']).lower() if kround(r['round']).startswith(('Final', 'Semi', 'Quarter', 'Round')) else kround(r['round'])}"}
+                 "round": f"{label[cid]}, {kround(r['round']).lower() if kround(r['round']).startswith(('Final', 'Semi', 'Quarter', 'Round')) and not kround(r['round']).startswith('Round ' + r['round']) else kround(r['round'])}"}
             if not r["time"]:
                 m["date_only"] = True
             if got and got[2]:
@@ -556,7 +570,7 @@ SOURCES = {"bcl-men": lambda: bcl("bcl-men"), "bcl-women": lambda: bcl("bcl-wome
 def kttp_due(k):
     """KTTP fetches about 40 pages, so run it once a day (03:00 UTC) unless matches are on within two days."""
     now = dt.datetime.now(UTC)
-    if now.hour == 3:
+    if now.hour == 3 or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         return True
     try:
         ms = json.load(open(os.path.join(OUT, f"{k}.json"), encoding="utf-8")).get("matches") or []
