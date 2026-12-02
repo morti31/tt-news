@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:32:00Z",
+  "updated": "2026-12-02T04:02:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1522,6 +1522,16 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
+      "id": "wtt-3378-ttexteamgp0200300000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Poland v Slovakia, mixed teams, group 2",
+      "start": "2026-12-02T02:00:00Z",
+      "end": "2026-12-02T04:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0200300000--------",
+      "detail": "Table 2"
+    },
+    {
       "id": "wtt-3378-ttexteamgp0100240000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: France v Croatia, mixed teams, group 1",
@@ -1542,16 +1552,6 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200300000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Poland v Slovakia, mixed teams, group 2",
-      "start": "2026-12-02T02:00:00Z",
-      "end": "2026-12-02T04:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200300000--------",
-      "detail": "Table 2"
-    },
-    {
       "id": "wtt-3378-ttexteamgp0200260000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Germany v United States, mixed teams, group 2",
@@ -1559,6 +1559,26 @@
       "end": "2026-12-02T04:00:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0200260000--------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3378-ttexteamgp0200280000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Egypt v Russia, mixed teams, group 2",
+      "start": "2026-12-02T04:00:00Z",
+      "end": "2026-12-02T06:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0200280000--------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3378-ttexteamgp0200290000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Romania v Australia, mixed teams, group 2",
+      "start": "2026-12-02T04:00:00Z",
+      "end": "2026-12-02T06:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0200290000--------",
       "detail": "Table 4"
     },
     {
@@ -1580,26 +1600,6 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100260000--------",
       "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0200280000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Egypt v Russia, mixed teams, group 2",
-      "start": "2026-12-02T04:00:00Z",
-      "end": "2026-12-02T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200280000--------",
-      "detail": "Table 3"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0200290000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Romania v Australia, mixed teams, group 2",
-      "start": "2026-12-02T04:00:00Z",
-      "end": "2026-12-02T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200290000--------",
-      "detail": "Table 4"
     },
     {
       "id": "wtt-3269-ttewsinglessfnl000100",

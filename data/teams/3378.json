@@ -1,8 +1,38 @@
 {
  "event": "3378",
- "updated": "2026-12-02T03:32:00Z",
+ "updated": "2026-12-02T04:02:00Z",
  "format": "games",
  "teams": {
+  "EGY": {
+   "name": "Egypt",
+   "seed": 7,
+   "group": "Group 2"
+  },
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
+   "group": "Group 2"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
   "FRA": {
    "name": "France",
    "seed": 6,
@@ -22,16 +52,6 @@
    "name": "Sweden",
    "seed": 14,
    "group": "Group 1"
-  },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
-   "group": "Group 2"
-  },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
-   "group": "Group 2"
   },
   "GER": {
    "name": "Germany",
@@ -62,26 +82,6 @@
    "name": "Singapore",
    "seed": 16,
    "group": "Group 1"
-  },
-  "EGY": {
-   "name": "Egypt",
-   "seed": 7,
-   "group": "Group 2"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
-   "group": "Group 2"
   },
   "IND": {
    "name": "India",
@@ -6776,6 +6776,147 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0100240000--------",
+   "when": "2026-12-02T02:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "FRA",
+    "CRO"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100240001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Dora Cosic / Andrej Gacina",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       16,
+       14
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100240002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Félix Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100240003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Prithika Pavade",
+       "nat": "FRA"
+      },
+      {
+       "name": "Hana Arapovic",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       12,
+       14
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100240004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Alexis Lebrun / Simon Gauzy",
+       "nat": "FRA"
+      },
+      {
+       "name": "Tomislav Pucar / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0100250000--------",
    "when": "2026-12-02T02:00:00Z",
    "round": "Group 1",
@@ -7023,6 +7164,16 @@
      "ga": 4
     },
     {
+     "nat": "FRA",
+     "name": "France",
+     "p": 5,
+     "w": 5,
+     "l": 0,
+     "pts": 10,
+     "gf": 40,
+     "ga": 9
+    },
+    {
      "nat": "HKG",
      "name": "Hong Kong",
      "p": 5,
@@ -7043,14 +7194,14 @@
      "ga": 22
     },
     {
-     "nat": "FRA",
-     "name": "France",
-     "p": 4,
-     "w": 4,
-     "l": 0,
-     "pts": 8,
-     "gf": 32,
-     "ga": 7
+     "nat": "CRO",
+     "name": "Croatia",
+     "p": 5,
+     "w": 2,
+     "l": 3,
+     "pts": 7,
+     "gf": 26,
+     "ga": 28
     },
     {
      "nat": "SWE",
@@ -7061,16 +7212,6 @@
      "pts": 7,
      "gf": 27,
      "ga": 27
-    },
-    {
-     "nat": "CRO",
-     "name": "Croatia",
-     "p": 4,
-     "w": 2,
-     "l": 2,
-     "pts": 6,
-     "gf": 24,
-     "ga": 20
     },
     {
      "nat": "IND",
