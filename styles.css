@@ -1786,3 +1786,14 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 .pl-vid iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; }
 .pl-vid-t { margin: 6px 0 0; font-size: 14px; font-weight: 600; line-height: 1.3; }
 .cl-stats td:nth-child(n+4), .cl-stats th:nth-child(n+4) { text-align: right; white-space: nowrap; }
+
+/* Head-to-head grid beside league and group tables */
+.hh-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.cl-table.hh th, .cl-table.hh td { padding: 6px 3px; font-size: 13px; }
+.cl-table.hh tbody th { white-space: nowrap; max-width: 150px; overflow: hidden; text-overflow: ellipsis; }
+.cl-table.hh td b { display: block; min-width: 30px; margin: 1px auto; padding: 3px 2px; border-radius: 4px; font-weight: 700; font-size: 12px; }
+.cl-table.hh td b.w { background: #3f9a4b; color: #fff; }
+.cl-table.hh td b.l { background: var(--rule); color: var(--muted); }
+.cl-table.hh td b.d { background: #e8c25a; color: #222; }
+.cl-table.hh .hh-x { background: var(--ink, #111); }
+.cl-table.hh .hh-x, .cl-table.hh .hh-n { min-width: 30px; }

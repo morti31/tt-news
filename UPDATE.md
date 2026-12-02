@@ -308,3 +308,7 @@ Moved to UPDATE-REFERENCE.md (same heading). Read it there only when this run to
 
 Moved to UPDATE-REFERENCE.md (same heading). Read it there only when this run touches the subject.
 
+
+## Head-to-head grids
+
+Every team table from 2026 on gets a head-to-head grid beside it (build_clubs.grid_html): club leagues where the fixtures on record cover more than half the pairings (so every team plays every other; Champions League women's Stage 2 and the Korea Pro League player table are left out), and team-event groups (build_events.h2h_grids, on event pages and in preview/review standings). Cells show tie scores from the row team's side, green for a win, grey for a defeat. The ordinary table stays, because points and game/match difference decide places. Tom asked for this on 2 December 2026.

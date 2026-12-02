@@ -192,6 +192,59 @@ def pname(name, who=True):
     return f'<a href="{e(url)}">{e(name)}</a>' if url else e(name)
 
 
+def grid_html(teams, meets, caption):
+    """Head-to-head grid beside a table: one row and column per team in table order, each cell the row team's result(s)
+    against the column team, green for a win, grey for a defeat. `teams` is [(key, name html)], `meets` is
+    [(home key, away key, home score, away score)]. Played and unplayed meetings both count towards the shape."""
+    n = len(teams)
+    if n < 3:
+        return ""
+    ix = {k: i for i, (k, _) in enumerate(teams)}
+    cell = {}
+    for a, b, x, y in meets:
+        if a in ix and b in ix and x is not None:
+            cell.setdefault((a, b), []).append((x, y))
+            cell.setdefault((b, a), []).append((y, x))
+    def td(a, b):
+        if a == b:
+            return '<td class="hh-x" aria-hidden="true"></td>'
+        rs = cell.get((a, b)) or []
+        if not rs:
+            return '<td class="hh-n"><span class="sr-only">Not played</span></td>'
+        bits = "".join(f'<b class="{"w" if x > y else "l" if x < y else "d"}">{x}-{y}</b>' for x, y in rs)
+        return f'<td>{bits}</td>'
+    head = "".join(f'<th scope="col" title="{e(re.sub("<[^>]+>", "", nm))}">{i + 1}</th>' for i, (_, nm) in enumerate(teams))
+    rows = "".join(f'<tr><td class="pos">{i + 1}</td><th scope="row">{nm}</th>{"".join(td(k, k2) for k2, _ in teams)}</tr>' for i, (k, nm) in enumerate(teams))
+    return (f'<div class="hh-wrap"><table class="cl-table hh"><caption>{e(caption)}</caption><thead><tr><th scope="col" class="pos">#</th>'
+            f'<th scope="col">Team</th>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
+
+
+def round_robin(names, matches):
+    """True when the matches on record (played or scheduled) cover more than half the pairings in a group: a league where
+    every team meets every other, though not every fixture is published yet."""
+    n = len(names)
+    pairs = {frozenset((m["home"], m["away"])) for m in matches if m.get("home") in names and m.get("away") in names and m["home"] != m["away"]}
+    return n >= 3 and len(pairs) * 2 > n * (n - 1) // 2
+
+
+def grids_html(d):
+    """Head-to-head grids for a competition's team tables, 2026 seasons on (player tables such as the Korea Pro League have none)."""
+    tab = (d or {}).get("table") or {}
+    if tab.get("who") == "Player" or "2026" not in str(d.get("season") or ""):
+        return ""
+    ms = [m for m in d.get("matches") or [] if not m.get("label") and not m.get("singles")]
+    out = []
+    for g in tab.get("groups") or []:
+        names = [r["team"] for r in g.get("rows") or []]
+        if not names or not round_robin(set(names), ms):
+            continue
+        meets = [(m["home"], m["away"], *(m["score"] if m.get("score") is not None and m.get("status") != "live" else (None, None))) for m in ms]
+        out.append(grid_html([(n, e(n)) for n in names], meets, f'{g.get("name") or "Table"}: head to head'))
+    if not out:
+        return ""
+    return "".join(out) + '<p class="cl-note">Each row reads across: that team\'s result against the team numbered above, green for a win, grey for a defeat. Numbers follow the table order, and a blank cell means no result yet. Where teams meet twice, both scores show.</p>'
+
+
 def table_html(d, label):
     """One competition's table (or its groups)."""
     tab = (d or {}).get("table") or {}
@@ -379,7 +432,7 @@ def league_page(lg, stories, now):
     res, fix = merged(lg, "results", 12, now), merged(lg, "fixtures", 12, now)
     older = merged(lg, "results", 2000, now)[12:]
     more = (f'<details class="cl-all"><summary>All {len(older) + len(res)} results this season</summary>{grouped(older, mixed)}</details>') if older else ""
-    tables = "".join(f'<div class="cl-comp"><h3 class="cl-comp-h"><span class="cl-tag">{e(tag)}</span>{e(title)}</h3>{table_html(d, f"{tag} {title}")}</div>' for cid, tag, title, d in comps)
+    tables = "".join(f'<div class="cl-comp"><h3 class="cl-comp-h"><span class="cl-tag">{e(tag)}</span>{e(title)}</h3>{table_html(d, f"{tag} {title}")}{grids_html(d)}</div>' for cid, tag, title, d in comps)
     mine = stories_for(lg, stories)
     try:
         profiles = json.load(open(os.path.join(ROOT, "data", "profiles.json"), encoding="utf-8"))

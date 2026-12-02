@@ -372,6 +372,18 @@ def group_tables(groups, games, q=0):
     return f'<div class="cl-tables">{"".join(out)}</div>'
 
 
+def h2h_grids(groups, ties, start):
+    """Head-to-head grids beside the group tables (events from 2026): each group is a round robin."""
+    if (start or "") < "2026":
+        return ""
+    import build_clubs
+    meets = [(t["sides"][0], t["sides"][1], *(t["score"] if t.get("winner") is not None else (None, None))) for t in ties if t.get("group")]
+    out = "".join(build_clubs.grid_html([(r["nat"], components.flag(r["nat"]) + e(r["name"])) for r in g["rows"]], meets, f'{g["name"]}: head to head')
+                  for g in groups)
+    return (f'<div class="cl-tables">{"".join(f"<div class=cl-comp>{x}</div>" for x in re.findall(r"<div class=.hh-wrap.>.*?</table></div>", out, re.S))}</div>'
+            '<p class="small">Each row reads across: that team\'s score against the team numbered above, green for a win, grey for a defeat. A blank cell means the tie is still to come.</p>') if out else ""
+
+
 def standings_block(wid, until):
     """Body marker {{groups:<WTT id>:<UTC time>}} in a preview or review: the group tables as they stood at that time."""
     td = teams.load(wid)
@@ -383,7 +395,9 @@ def standings_block(wid, until):
     gl = teams.tables(td["teams"], {t["code"]: t for t in td["ties"]}, until)
     note = (f'<p class="small">Two points for a win and one for a defeat.{f" The top {q} in each group, shaded, go through." if q else ""} '
             f'Level teams are ordered by the result between them, then by {"game" if games else "match"} difference.</p>')
-    return f'<div class="body-standings">{group_tables(gl, games, q)}{note}</div>'
+    ev_ = next((x for x in load()["events"] if x.get("wtt_id") == str(wid)), {})
+    ties_ = [t for t in td["ties"] if (t.get("when") or "") < until]
+    return f'<div class="body-standings">{group_tables(gl, games, q)}{note}{h2h_grids(gl, ties_, ev_.get("start"))}</div>'
 
 
 def groups_sec(ev):
@@ -397,7 +411,8 @@ def groups_sec(ev):
     qnote = f" The top {q} in each group, shaded, go through." if q else ""
     return (f'<section class="hub-sec" id="groups"><h2 class="section-title">Groups</h2>{group_tables(td["groups"], games, q)}'
             f'<p class="small">Two points for a win and one for a defeat.{qnote} Teams level on points are ordered by the result between them, '
-            f'then by {"game" if games else "match"} difference; the ITTF\'s full tie-break rules decide the final places. Updated every 30 minutes from World Table Tennis.</p></section>')
+            f'then by {"game" if games else "match"} difference; the ITTF\'s full tie-break rules decide the final places. Updated every 30 minutes from World Table Tennis.</p>'
+            f'{h2h_grids(td["groups"], td["ties"], ev.get("start"))}</section>')
 
 
 def hub(ev, items, schedule, today, news):
