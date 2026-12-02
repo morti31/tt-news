@@ -1,61 +1,16 @@
 {
  "event": "3378",
- "updated": "2026-12-01T15:27:00Z",
+ "updated": "2026-12-02T03:32:00Z",
  "format": "games",
  "teams": {
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
-   "group": "Group 1"
-  },
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
-   "group": "Group 1"
-  },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
-   "group": "Group 2"
-  },
   "FRA": {
    "name": "France",
    "seed": 6,
+   "group": "Group 1"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
    "group": "Group 1"
   },
   "BRA": {
@@ -63,9 +18,24 @@
    "seed": 11,
    "group": "Group 1"
   },
-  "EGY": {
-   "name": "Egypt",
-   "seed": 7,
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
    "group": "Group 2"
   },
   "USA": {
@@ -78,30 +48,60 @@
    "seed": 2,
    "group": "Group 2"
   },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
    "group": "Group 2"
   },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
    "group": "Group 1"
   },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
-   "group": "Group 2"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
    "group": "Group 1"
   },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
+  "EGY": {
+   "name": "Egypt",
+   "seed": 7,
    "group": "Group 2"
+  },
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
+   "group": "Group 2"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
+   "group": "Group 1"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
   }
  },
  "ties": [
@@ -6774,6 +6774,238 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100250000--------",
+   "when": "2026-12-02T02:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "BRA",
+    "SWE"
+   ],
+   "score": [
+    1,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100250001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Laura Watanabe / Felipe Arado",
+       "nat": "BRA"
+      },
+      {
+       "name": "Filippa Bergand / Elias Ranefur",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100250002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Guilherme Teodoro",
+       "nat": "BRA"
+      },
+      {
+       "name": "Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       4,
+       11
+      ],
+      [
+       1,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100250003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Giulia Takahashi",
+       "nat": "BRA"
+      },
+      {
+       "name": "Christina Kallberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200260000--------",
+   "when": "2026-12-02T02:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "GER",
+    "USA"
+   ],
+   "score": [
+    8,
+    1
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200260001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Nina Mittelham / Benedikt Duda",
+       "nat": "GER"
+      },
+      {
+       "name": "Jessica Reyes Lai / Nandan Naresh",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200260002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Annett Kaufmann",
+       "nat": "GER"
+      },
+      {
+       "name": "Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200260003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Dang Qiu",
+       "nat": "GER"
+      },
+      {
+       "name": "Andrew Cao",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
@@ -6821,6 +7053,16 @@
      "ga": 7
     },
     {
+     "nat": "SWE",
+     "name": "Sweden",
+     "p": 5,
+     "w": 2,
+     "l": 3,
+     "pts": 7,
+     "gf": 27,
+     "ga": 27
+    },
+    {
      "nat": "CRO",
      "name": "Croatia",
      "p": 4,
@@ -6861,30 +7103,30 @@
      "ga": 36
     },
     {
-     "nat": "SWE",
-     "name": "Sweden",
-     "p": 4,
-     "w": 1,
-     "l": 3,
-     "pts": 5,
-     "gf": 19,
-     "ga": 26
-    },
-    {
      "nat": "BRA",
      "name": "Brazil",
-     "p": 4,
+     "p": 5,
      "w": 0,
-     "l": 4,
-     "pts": 4,
-     "gf": 8,
-     "ga": 32
+     "l": 5,
+     "pts": 5,
+     "gf": 9,
+     "ga": 40
     }
    ]
   },
   {
    "name": "Group 2",
    "rows": [
+    {
+     "nat": "GER",
+     "name": "Germany",
+     "p": 6,
+     "w": 5,
+     "l": 1,
+     "pts": 11,
+     "gf": 44,
+     "ga": 19
+    },
     {
      "nat": "JPN",
      "name": "Japan",
@@ -6894,26 +7136,6 @@
      "pts": 10,
      "gf": 40,
      "ga": 10
-    },
-    {
-     "nat": "TPE",
-     "name": "Taiwan",
-     "p": 5,
-     "w": 4,
-     "l": 1,
-     "pts": 9,
-     "gf": 39,
-     "ga": 14
-    },
-    {
-     "nat": "GER",
-     "name": "Germany",
-     "p": 5,
-     "w": 4,
-     "l": 1,
-     "pts": 9,
-     "gf": 36,
-     "ga": 18
     },
     {
      "nat": "RUS",
@@ -6926,6 +7148,26 @@
      "ga": 24
     },
     {
+     "nat": "TPE",
+     "name": "Taiwan",
+     "p": 5,
+     "w": 4,
+     "l": 1,
+     "pts": 9,
+     "gf": 39,
+     "ga": 14
+    },
+    {
+     "nat": "USA",
+     "name": "United States",
+     "p": 6,
+     "w": 2,
+     "l": 4,
+     "pts": 8,
+     "gf": 25,
+     "ga": 40
+    },
+    {
      "nat": "POL",
      "name": "Poland",
      "p": 5,
@@ -6934,16 +7176,6 @@
      "pts": 7,
      "gf": 26,
      "ga": 29
-    },
-    {
-     "nat": "USA",
-     "name": "United States",
-     "p": 5,
-     "w": 2,
-     "l": 3,
-     "pts": 7,
-     "gf": 24,
-     "ga": 32
     },
     {
      "nat": "ROU",
