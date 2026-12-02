@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-02T04:32:00Z",
+ "updated": "2026-12-02T04:58:00Z",
  "format": "games",
  "teams": {
   "EGY": {
@@ -13,6 +13,16 @@
    "seed": 12,
    "group": "Group 2"
   },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
+   "group": "Group 1"
+  },
   "ROU": {
    "name": "Romania",
    "seed": 9,
@@ -23,15 +33,15 @@
    "seed": 13,
    "group": "Group 2"
   },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
   },
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
-   "group": "Group 1"
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
   },
   "POL": {
    "name": "Poland",
@@ -71,16 +81,6 @@
   "USA": {
    "name": "United States",
    "seed": 15,
-   "group": "Group 2"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
    "group": "Group 2"
   },
   "IND": {
@@ -7325,6 +7325,122 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200280000--------",
+   "when": "2026-12-02T04:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "EGY",
+    "RUS"
+   ],
+   "score": [
+    1,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200280001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Alaa Yehia / Omar Bedair",
+       "nat": "EGY"
+      },
+      {
+       "name": "Mariia Tailakova / Nikita Artemenko",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200280002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Hend Fathy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Vlada Voronina",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200280003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Shady Magdy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Evgeny Tikhonov",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   }
  ],
  "groups": [
@@ -7447,6 +7563,16 @@
      "ga": 19
     },
     {
+     "nat": "RUS",
+     "name": "Russia",
+     "p": 6,
+     "w": 5,
+     "l": 1,
+     "pts": 11,
+     "gf": 42,
+     "ga": 25
+    },
+    {
      "nat": "JPN",
      "name": "Japan",
      "p": 5,
@@ -7455,16 +7581,6 @@
      "pts": 10,
      "gf": 40,
      "ga": 10
-    },
-    {
-     "nat": "RUS",
-     "name": "Russia",
-     "p": 5,
-     "w": 4,
-     "l": 1,
-     "pts": 9,
-     "gf": 34,
-     "ga": 24
     },
     {
      "nat": "TPE",
@@ -7529,12 +7645,12 @@
     {
      "nat": "EGY",
      "name": "Egypt",
-     "p": 5,
+     "p": 6,
      "w": 0,
-     "l": 5,
-     "pts": 5,
-     "gf": 13,
-     "ga": 40
+     "l": 6,
+     "pts": 6,
+     "gf": 14,
+     "ga": 48
     }
    ]
   }

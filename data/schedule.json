@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T04:32:00Z",
+  "updated": "2026-12-02T04:59:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1572,16 +1572,6 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200290000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Romania v Australia, mixed teams, group 2",
-      "start": "2026-12-02T04:00:00Z",
-      "end": "2026-12-02T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200290000--------",
-      "detail": "Table 4"
-    },
-    {
       "id": "wtt-3378-ttexteamgp0100260000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: South Korea v Singapore, mixed teams, group 1",
@@ -1590,6 +1580,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100260000--------",
       "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3378-ttexteamgp0200290000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Romania v Australia, mixed teams, group 2",
+      "start": "2026-12-02T04:00:00Z",
+      "end": "2026-12-02T06:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0200290000--------",
+      "detail": "Table 4"
     },
     {
       "id": "wtt-3378-ttexteamgp0200270000",
