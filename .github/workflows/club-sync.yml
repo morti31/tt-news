@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "23 * * * *"
   workflow_dispatch:
+    inputs:
+      only:
+        description: "Leagues to refresh, space separated (blank: the usual set), e.g. kttp-men kttp-women"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -15,7 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Sync club leagues
-        run: python3 tools/club_sync.py
+        env:
+          ONLY: ${{ github.event.inputs.only }}
+        run: python3 tools/club_sync.py $ONLY
       - name: Sync club squads (once a day, in the 05:00 UTC run, or when run by hand)
         env:
           EVENT: ${{ github.event_name }}
