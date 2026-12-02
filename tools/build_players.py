@@ -306,6 +306,65 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                 for pl in t.get("players", []):
                     squad_of.setdefault(people.key(pl["name"]), []).append((lg, tag, t["team"], cid, pl.get("nat")))
 
+    # Korea Pro League: its matches are singles between players, so they go in the Club matches table like Bundesliga rubbers
+    pid_by_key = {}
+    for pid_, p_ in profiles.items():
+        pid_by_key.setdefault(people.key(p_["name"]), []).append(pid_)
+    kttp_by_pid = {}
+    for cid in ("kttp-men", "kttp-women"):
+        for m in (build_clubs.load(cid) or {}).get("matches") or []:
+            if not m.get("singles") or m.get("score") is None or m.get("status") != "finished":
+                continue
+            names_ = (m["home"], m["away"])
+            ids_ = [(pid_by_key.get(people.key(n)) or [None, None]) for n in names_]
+            ids_ = [x[0] if len(x) == 1 else None for x in ids_]
+            sc = m["score"]
+            for sd in (0, 1):
+                if ids_[sd]:
+                    kttp_by_pid.setdefault(ids_[sd], []).append({
+                        "league": "Korea Pro League",
+                        "tie": {"d": m["when"], "url": "/clubs/kttp.html", "home": names_[0], "away": names_[1], "s": sc, "sub": m.get("round") or ""},
+                        "r": {"k": "S", "s": sc, "g": ",".join(m.get("games") or []), "w": 0 if sc[0] > sc[1] else 1},
+                        "side": sd, "opp": [names_[1 - sd]], "opp_ids": [ids_[1 - sd]], "partner": []})
+
+    # Next tournament match: published draws with a time and no score yet
+    now_utc = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
+    next_by_pid = {}
+    for f in glob.glob(os.path.join(ROOT, "data", "draws", "*.json")):
+        d_ = load(f, {})
+        evname = d_.get("event")
+        evname = clean_event(evname.get("name", "") if isinstance(evname, dict) else str(evname or ""))
+        eid_ = os.path.basename(f)[:-5]
+        for ev_ in (d_.get("events") or {}).values():
+            for rd_ in ev_.get("rounds", []):
+                for m in rd_.get("matches", []):
+                    w_ = m.get("when") or ""
+                    pl_ = m.get("players") or []
+                    if m.get("score") or not w_ or w_[:16] < now_utc or len(pl_) != 2:
+                        continue
+                    for i, x in enumerate(pl_):
+                        hit = pid_by_key.get(people.key((x or {}).get("name"))) or []
+                        if len(hit) == 1:
+                            o = pl_[1 - i] or {}
+                            next_by_pid.setdefault(hit[0], []).append({"when": w_, "event": evname, "eid": eid_, "what": f'{ev_.get("name", "")}, {rd_.get("round", "")}'.strip(", "),
+                                                                       "v": o.get("name") or "TBC", "vnat": o.get("nat")})
+
+    # Defensive styles researched for The Chop (data/chop/players.json): label, the sources' own description, a link
+    CHOP_STYLE = {"chopper": "Classical chopper", "modern": "Modern defender", "allround": "Defensive all-rounder"}
+    chop_by_pid = {str(c.get("ittf_id")): c for c in load(os.path.join(ROOT, "data", "chop", "players.json"), []) if c.get("ittf_id")}
+
+    # Videos from World Table Tennis's YouTube channel (tools/player_videos.py and The Chop's archive), newest first
+    vids_by_name = {}
+    seen_v = set()
+    for v in load(os.path.join(ROOT, "data", "players", "videos.json"), []) + load(os.path.join(ROOT, "data", "chop", "videos.json"), []):
+        if v["id"] in seen_v:
+            continue
+        seen_v.add(v["id"])
+        for n in v.get("players", []):
+            vids_by_name.setdefault(n, []).append(v)
+    for v_ in vids_by_name.values():
+        v_.sort(key=lambda v: v["date"], reverse=True)
+
     for pid, p in profiles.items():
         ms = sorted(db.by_player.get(pid, []), key=lambda m: m.get("d") or "", reverse=True)
 
@@ -450,7 +509,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                      f'Youth events can carry world ranking points; they are not counted in the senior records above.</p></section>') if yms else ""
 
         # ---- club matches, from the leagues' own results
-        club = db.club_by_player.get(pid, [])
+        club = sorted(db.club_by_player.get(pid, []) + kttp_by_pid.get(pid, []), key=lambda c: c["tie"].get("d") or "", reverse=True)
         league_sec = ""
         if club:
             def crow(c):
@@ -463,7 +522,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                 with_ = f' <span class="pl-with">with {" / ".join(e(_title(x)) for x in c["partner"])}</span>' if c["partner"] else ""
                 tie_sc = f'{t["s"][sd]}-{t["s"][1 - sd]}'
                 return (f'<tr class="{"pl-w" if won_ else "pl-l"}"><td class="pl-date">{e(short_date(t["d"])) if t.get("d") else ""}</td>'
-                        f'<td><a href="{e(t["url"])}" rel="noopener">{e(c["league"])}</a><span class="pl-sub">{e(mine)} {e(tie_sc)} {e(theirs)}</span></td>'
+                        f'<td><a href="{e(t["url"])}" rel="noopener">{e(c["league"])}</a><span class="pl-sub">{e(t["sub"]) if "sub" in t else f"{e(mine)} {e(tie_sc)} {e(theirs)}"}</span></td>'
                         f'<td>{opp}{with_}</td><td class="pl-res"><b>{"W" if won_ else "L"}</b> {r["s"][sd]}-{r["s"][1 - sd]}<span class="pl-sub">{e(games)}</span></td></tr>')
             recs = {}
             for c in club:
@@ -474,10 +533,10 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             league_sec = (f'<section class="hub-sec" id="club-matches"><h2 class="section-title">Club matches</h2>'
                         f'<p class="small">{e(rec_txt)}, all seasons on record.</p><div class="table-scroll"><table class="pl-table pl-matches"><thead><tr>'
                         f'<th scope="col">Date</th><th scope="col">League</th><th scope="col">Opponent</th><th scope="col">Result</th></tr></thead><tbody>{"".join(crow(c) for c in club[:20])}</tbody></table></div>'
-                        f'<p class="small">Official results from the leagues: the Tischtennis Bundesliga and the T.League.</p></section>')
+                        f'<p class="small">Official results from the leagues: {e(" and ".join(sorted({c["league"].replace("Bundesliga", "the Tischtennis Bundesliga").replace("T.League", "the T.League").replace("Korea Pro League", "the Korea Pro League") for c in club})))}.</p></section>')
 
         # ---- the player's clubs this season: team results and fixtures from the Clubs pages' data (who played is not recorded there)
-        team_sec = ""
+        team_sec, club_next = "", None
         if teams_:
             now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M")
             since_iso = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=120)).strftime("%Y-%m-%dT%H:%M")
@@ -489,12 +548,12 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                     seen_m.add((cid_, m["when"], m["home"]))
                     row = (m["when"], lg_, tag_, team_, m)
                     if m.get("score") is not None and m.get("status") != "live":
-                        if m["when"] >= since_iso:
-                            res.append(row)
+                        res.append(row)
                     elif m["when"] >= now_iso[:10]:
                         fix.append(row)
             res.sort(key=lambda r: r[0], reverse=True)
             fix.sort(key=lambda r: r[0])
+            club_next = fix[0] if fix else None
 
             def trow(r):
                 when, lg_, tag_, team_, m = r
@@ -518,6 +577,64 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                             f'<th scope="col">Match</th><th scope="col">Result</th></tr></thead><tbody>{"".join(rows_)}</tbody></table></div>'
                             f'<p class="small">Team results for the clubs {e(p["name"])} is registered with this season, from the leagues and the ETTU. '
                             f'They show how the team did, whether or not {e(p["name"])} played.</p></section>')
+
+        # ---- at a glance: form, next match, how they play
+        form_ms = sorted([m for m in singles + team_s if m.get("d")], key=lambda m: m["d"], reverse=True)[:10]
+
+        def form_li(m):
+            sd = side_of(m)
+            w_ = won(m)
+            opp_ = " / ".join(db.name(x, profiles) for x in m["p"][1 - sd])
+            sc_ = f'{m["s"][sd]}-{m["s"][1 - sd]}' if m.get("s") else ""
+            evn = clean_event((db.events.get(m["e"]) or {}).get("name") or "")
+            tip = f'{"Won" if w_ else "Lost"} {sc_} v {opp_}, {evn}, {short_date(m["d"])}'
+            return f'<li class="pl-f {"w" if w_ else "l"}" title="{e(tip)}"><span class="sr-only">{e(tip)}</span><b aria-hidden="true">{"W" if w_ else "L"}</b></li>'
+        form_html = ""
+        if form_ms:
+            fw = sum(won(m) for m in form_ms)
+            form_html = (f'<div class="pl-gl-item"><h3>Form</h3><ol class="pl-form" aria-label="Last {len(form_ms)} singles, newest first">{"".join(form_li(m) for m in form_ms)}</ol>'
+                         f'<p class="pl-gl-sub">{fw} won from the last {len(form_ms)} singles, newest first</p></div>')
+        nx = sorted(next_by_pid.get(pid, []), key=lambda x: x["when"])
+        next_html = ""
+        if nx:
+            x = nx[0]
+            h_ = hub_by_wtt.get(x["eid"])
+            evl = f'<a href="/events/{h_["id"]}.html">{e(x["event"])}</a>' if h_ else e(x["event"])
+            next_html = (f'<div class="pl-gl-item"><h3>Next match</h3><p class="pl-gl-big">v {components.flag(x.get("vnat"))}{e(x["v"])}</p>'
+                         f'<p class="pl-gl-sub">{evl}, {e(x["what"])} · <time datetime="{e(x["when"])}" data-lt="dhm">{e(build_clubs.uk(x["when"]).strftime("%a %-d %b, %H:%M"))}</time></p></div>')
+        elif club_next:
+            when, lg_, tag_, team_, m = club_next
+            opp = m["away"] if m["home"] == team_ else m["home"]
+            next_html = (f'<div class="pl-gl-item"><h3>Next club match</h3><p class="pl-gl-big">{e(team_)} {"v" if m["home"] == team_ else "at"} {e(opp)}</p>'
+                         f'<p class="pl-gl-sub"><a href="/clubs/{lg_["slug"]}.html">{e(lg_["name"])}</a> · {e(short_date(when))}</p></div>')
+        wg = (w.get("grip") or "").strip().lower().replace(" ", "")
+        grip_ = grip or ("Shakehand" if wg.startswith("shake") else None)   # WTT's penhold entries are unreliable; shakehand only
+        ch_ = chop_by_pid.get(str(pid))
+        style_ = CHOP_STYLE.get((ch_ or {}).get("style")) or p.get("style")
+        chips = [x for x in (f"{hand}-handed" if hand else None, f"{grip_} grip" if grip_ else None, style_) if x]
+        play_html = ""
+        if chips:
+            quote = ""
+            if ch_ and ch_.get("wording"):
+                wd = ch_["wording"][0]
+                quote = f'<p class="pl-gl-q">“{e(wd["text"])}”<span>{e(wd.get("source", ""))}</span></p>'
+            chop_lk = (f'<p class="pl-gl-sub"><a href="https://defensive.eleventabletennis.com/defender/{slugify(ch_["name"])}.html">Full profile on The Chop</a>, Eleven\'s site for defensive players</p>'
+                       if ch_ and ch_.get("status", "approved") == "approved" else "")
+            play_html = (f'<div class="pl-gl-item"><h3>How they play</h3><ul class="pl-chips">{"".join(f"<li>{e(c)}</li>" for c in chips)}</ul>{quote}{chop_lk}</div>')
+        glance_sec = (f'<section class="hub-sec pl-glance" aria-label="At a glance">{form_html}{next_html}{play_html}</section>'
+                      if (form_html or next_html or play_html) else "")
+
+        # ---- videos: World Table Tennis's YouTube uploads that name the player, click to play
+        vids = vids_by_name.get(p["name"], [])
+
+        def vcard(v):
+            return (f'<li class="pl-vid"><button type="button" class="yt" data-yt="{e(v["id"])}" aria-label="Play video: {e(v["title"])}">'
+                    f'<img src="https://i.ytimg.com/vi/{e(v["id"])}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></button>'
+                    f'<p class="pl-vid-t">{e(v["title"])}</p><p class="pl-gl-sub">{e(dt.date.fromisoformat(v["date"][:10]).strftime("%b %Y") if v.get("approx") else short_date(v["date"]))} · {e(v.get("channel", "YouTube"))}</p></li>')
+        vid_note = '<p class="small">From World Table Tennis\'s YouTube channel, newest first. Videos play from YouTube when selected.</p>'
+        vid_tab = f'<ul class="pl-vids">{"".join(vcard(v) for v in vids[:24])}</ul>{vid_note}' if vids else ""
+        vid_over = (f'<section class="hub-sec"><h2 class="section-title">Latest videos</h2><ul class="pl-vids">{"".join(vcard(v) for v in vids[:3])}</ul>'
+                    f'{entity.tab_link("videos", f"All {min(len(vids), 24)} videos") if len(vids) > 3 else ""}</section>') if vids else ""
 
         # ---- honours: championship medals (researched) and titles (from the database), the Grand Smashes on their own
         medal = {"Gold": "g", "Silver": "s", "Bronze": "b", "Winner": "g", "Runner-up": "s", "Semi-final": "b"}
@@ -801,14 +918,14 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             last_ = dt.date.fromisoformat(ms[0]["d"][:10])
             sents.append(f"The last match on record was at the {ev_link(ms[0]['e'])} in {last_:%B %Y}.")
         summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p></section>'
-        overview = summary_sec + (f'<section class="hub-sec pl-notes">{notes}</section>' if notes else "") + latest_sec + news_over + hon_over
+        overview = glance_sec + summary_sec + (f'<section class="hub-sec pl-notes">{notes}</section>' if notes else "") + latest_sec + vid_over + news_over + hon_over
         results_tab = recent_sec + youth_sec + season + h2h_sec + rank_sec
         rank_tab = rank_sec if (rank_sec or rk) else ""
         if rk and not rank_sec:
             rank_tab = f'<p>World No. {rk["rank"]} with {rk["points"]:,} points.</p>'
         club_tab = club_list + team_sec + league_sec
         tabs = [("overview", "Overview", overview or f'<p>{e(p["name"])} has no results on record yet.</p>'), ("news", "News", news_tab),
-                ("results", "Results", results_tab), ("honours", "Honours", titles_sec), ("clubs", "Club", club_tab)]
+                ("results", "Results", results_tab), ("honours", "Honours", titles_sec), ("videos", "Videos", vid_tab), ("clubs", "Club", club_tab)]
         body = entity.page([("/", "Home"), ("/players/", "Players"), (None, p["name"])], head, tabs,
                            aside=f'{eq_sec}<div class="ad ad-side" data-ad="sidebar"></div>', cls="pl-page")
         xp_ = explainers.combined(explainers.pick(["player"] + (["player-kit"] if p.get("equipment") else [])),
