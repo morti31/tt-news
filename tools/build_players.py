@@ -390,13 +390,32 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                         f'<td>{titles}</td><td>{finals}</td><td>{f"{dw}-{len(d_) - dw}" if d_ else "–"}</td></tr>')
             if pct is not None:
                 chart.append((y, pct, len(s)))
+        # youth events by year and age group (U17, U19, U21), kept apart from the senior rows
+        yall = [m for m in youth_matches().get(pid, []) if not m.get("wo")]
+        yrows = []
+        for y in sorted({(m.get("d") or "")[:4] for m in yall if m.get("d")}, reverse=True):
+            for ag in sorted({m.get("a") or "Youth" for m in yall if (m.get("d") or "")[:4] == y}, key=lambda a: a, reverse=True):
+                grp = [m for m in yall if (m.get("d") or "")[:4] == y and (m.get("a") or "Youth") == ag]
+                s = [m for m in grp if len(m["p"][0]) == 1 and m["k"][1:2] != "T"]
+                d_ = [m for m in grp if len(m["p"][0]) == 2]
+                if not s and not d_:
+                    continue
+                sw, dw = sum(won(m) for m in s), sum(won(m) for m in d_)
+                fin = [m for m in s if m["r"] == "FNL"]
+                pct = round(100 * sw / len(s)) if s else None
+                yrows.append(f'<tr><th scope="row">{y}</th><td>{e(ag)}</td><td>{len(s)}</td><td>{f"{sw}-{len(s) - sw}" if s else "–"}</td><td><b>{f"{pct}%" if pct is not None else "–"}</b></td>'
+                             f'<td>{sum(won(m) for m in fin)}</td><td>{len(fin)}</td><td>{f"{dw}-{len(d_) - dw}" if d_ else "–"}</td></tr>')
+        ytable = (f'<h3 class="pl-sub">Youth events</h3><div class="table-scroll"><table class="pl-table"><thead><tr><th scope="col">Year</th><th scope="col">Age group</th><th scope="col">Singles</th>'
+                  f'<th scope="col">Won-lost</th><th scope="col">Win %</th><th scope="col">Titles</th><th scope="col">Finals</th><th scope="col">Doubles</th></tr></thead><tbody>{"".join(yrows)}</tbody></table></div>'
+                  f'<p class="small">WTT Youth and ITTF junior events since 2025 (under-17, under-19 and under-21), main draw and qualifying, walkovers left out. Counted separately from the senior record.</p>') if yrows else ""
         bars = "".join(f'<div class="pl-bar"><span class="pl-bar-y">{y}</span><span class="pl-bar-t"><span class="pl-bar-f" style="width:{pc}%"></span></span>'
                        f'<span class="pl-bar-v">{pc}%<small> of {n}</small></span></div>' for y, pc, n in sorted(chart))
-        season = (f'<section class="hub-sec" id="seasons"><h2 class="section-title">Season by season</h2>'
-                  f'<div class="pl-bars" aria-label="Singles win percentage by year">{bars}</div>'
+        senior = (f'<div class="pl-bars" aria-label="Singles win percentage by year">{bars}</div>'
                   f'<div class="table-scroll"><table class="pl-table"><thead><tr><th scope="col">Year</th><th scope="col">Singles</th><th scope="col">Won-lost</th><th scope="col">Win %</th>'
                   f'<th scope="col">Titles</th><th scope="col">Finals</th><th scope="col">Doubles</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
-                  f'<p class="small">WTT and ITTF events from {min(years) if years else ""}, main draw and qualifying, walkovers left out. Team-event matches are listed under recent matches but not counted here.</p></section>') if rows else ""
+                  f'<p class="small">WTT and ITTF events from {min(years) if years else ""}, main draw and qualifying, walkovers left out. Team-event matches are listed under recent matches but not counted here.</p>') if rows else ""
+        season = (f'<section class="hub-sec" id="seasons"><h2 class="section-title">Season by season</h2>'
+                  + (f'<h3 class="pl-sub">Senior events</h3>' if senior and ytable else "") + senior + ytable + '</section>') if (senior or ytable) else ""
 
         # ---- recent matches
         def mrow(m):

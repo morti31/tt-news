@@ -1758,3 +1758,4 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 .score-card .now{display:block;margin-top:.3rem;font-size:.72rem;line-height:1.25;opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .an-sec{margin-top:1.6rem}.an-sec .an-desc{margin:-.3rem 0 .8rem}.an-jump{margin:.6rem 0 0}
 .pz-mini{display:block;margin-top:.2rem}.pz-mini>span{display:flex;justify-content:space-between;gap:1rem;font-size:.85rem;line-height:1.5;border-bottom:1px solid rgba(128,128,128,.2)}.pz-mini i{font-style:normal;opacity:.75}.pz-mini b{font-weight:600;font-variant-numeric:tabular-nums}.hub-facts dd em.small{display:block;margin-top:.2rem;font-style:normal;opacity:.65}
+.pl-sub{font-size:1rem;margin:1.2rem 0 .5rem}
