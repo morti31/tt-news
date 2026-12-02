@@ -437,11 +437,12 @@ LANDMARKS = {   # Unsplash Licence; credit: (photographer, page)
     "new-york-statue-of-liberty.jpg": ("Brandon Mowinkel", "https://unsplash.com/photos/UGi_Ng56FRI", "Statue of Liberty, New York"),
     "mumbai-gateway-of-india.jpg": ("Daniel Dara", "https://unsplash.com/photos/a-large-stone-building-with-gateway-of-india-in-the-background-Ub8Z0UsaWIw", "Gateway of India, Mumbai"),
     "brussels-atomium.jpg": ("Cosmin Serban", "https://unsplash.com/photos/atomium-brussels-belgium-JAEog_jEAo0", "Atomium, Brussels"),
+    "seoul-n-tower.jpg": ("Inkwon hwang", "https://unsplash.com/photos/a-tall-tower-with-trees-around-it-gmmUhqbkrhE", "N Seoul Tower, Seoul"),
     "london-big-ben.jpg": ("Tom Athawes", "https://unsplash.com/photos/big-ben-in-london-Wb6smx3Z9uI", "Elizabeth Tower, London"),
 }
 LEAGUE_LANDMARK = {"bundesliga": "berlin-brandenburg-gate.jpg", "t-league": "tokyo-tower.jpg", "pro-a": "paris-eiffel-tower.jpg",
                    "super-league": "beijing-temple-of-heaven.jpg", "mltt": "new-york-statue-of-liberty.jpg", "utt": "mumbai-gateway-of-india.jpg",
-                   "champions-league": "brussels-atomium.jpg", "british-league": "london-big-ben.jpg"}
+                   "champions-league": "brussels-atomium.jpg", "british-league": "london-big-ben.jpg", "kttp": "seoul-n-tower.jpg"}
 # Palettes for kinds of event that share a tier: (main, deep)
 SERIES_COLOURS = {"WTT Finals": ("#c99a2e", "#1b1405"), "WTT Feeder": ("#e2582b", "#2a0f05"), "WTT Invitational": ("#3a66e0", "#0c1a45")}
 

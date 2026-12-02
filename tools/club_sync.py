@@ -10,6 +10,8 @@ competitions with a feed we can read:
   mltt            Major League Table Tennis (mixed)      web.mltt.com, the API behind its schedule and results
   bcl-men         British Clubs League, Premier (senior) Table Tennis England's TT Leagues site, its API
   bcl-women       British Clubs League, Premier (women)  the same
+  kttp-men        Korea Pro League (KTTP), men's singles   kttp.kr: season ranking, schedule and results pages
+  kttp-women      Korea Pro League (KTTP), women's singles kttp.kr
 
 Other competitions (China Super League, UTT, Pro A, ETTU Champions League) have no feed we can read;
 the scheduled update runs keep their files current by hand from official sources (see UPDATE.md).
@@ -338,13 +340,238 @@ def bcl(k):
             "matches": matches}
 
 
-SOURCES = {"bcl-men": lambda: bcl("bcl-men"), "bcl-women": lambda: bcl("bcl-women"), "ttbl": ttbl, "dttbl-women": dttbl_women, "tleague-men": lambda: tleague("m"), "tleague-women": lambda: tleague("w"), "mltt": mltt}
+# ---- KTTP (Korea Professional Table Tennis League): kttp.kr, the federation's own schedule, results and ranking pages.
+# A series of individual tournaments, not a round robin: the "table" is KTTP's season ranking, the matches are the
+# men's and women's singles from each series and the Finals. Names are romanised (WTT spellings where the player is
+# in data/players/wtt.json, else Revised Romanisation; KTTP_NAMES for the rest).
+KTTP = "https://www.kttp.kr/bbs/board.php"
+KTTP_TEAMS = {"국군체육부대": "Korea Armed Forces (Sangmu)", "미래에셋증권": "Mirae Asset Securities", "보람할렐루야": "Boram Hallelujah",
+              "세아": "SeAH", "세아탁구단": "SeAH", "화성도시공사": "Hwaseong Urban Development Corp.", "한국마사회": "Korea Racing Authority", "대한항공": "Korean Air"}
+KTTP_NAMES = {"유시우": "Yoo Siwoo", "이시온": "Lee Zion", "장우진": "Jang Woojin", "이은혜": "Lee Eunhye", "신유빈": "Shin Yubin", "최효주": "Choi Hyojoo",
+              "남성빈": "Nam Seongbeen", "김병현": "Kim Byunghyeon"}
+_RR_I = ["g", "kk", "n", "d", "tt", "r", "m", "b", "pp", "s", "ss", "", "j", "jj", "ch", "k", "t", "p", "h"]
+_RR_V = ["a", "ae", "ya", "yae", "eo", "e", "yeo", "ye", "o", "wa", "wae", "oe", "yo", "u", "wo", "we", "wi", "yu", "eu", "ui", "i"]
+_RR_F = ["", "k", "k", "k", "n", "n", "n", "t", "l", "l", "l", "l", "l", "l", "l", "l", "m", "p", "p", "t", "t", "ng", "t", "t", "k", "t", "p", "t"]
+_SUR = {"이": "Lee", "박": "Park", "김": "Kim", "최": "Choi", "정": "Jung", "조": "Cho", "장": "Jang", "윤": "Yoon", "임": "Lim", "유": "Yoo", "신": "Shin",
+        "오": "Oh", "한": "Han", "서": "Seo", "강": "Kang", "우": "Woo", "안": "An", "양": "Yang", "길": "Gil", "황": "Hwang", "백": "Baek", "남": "Nam",
+        "허": "Heo", "지": "Ji", "심": "Shim", "문": "Moon", "권": "Kwon", "배": "Bae", "노": "Noh", "호": "Ho", "변": "Byun", "류": "Ryu", "전": "Jeon",
+        "홍": "Hong", "송": "Song", "고": "Ko", "성": "Sung", "주": "Joo", "차": "Cha", "구": "Koo", "곽": "Kwak", "민": "Min", "하": "Ha", "엄": "Eom"}
+_KOR = None
+
+
+def _syl(c):
+    n = ord(c) - 0xAC00
+    return c if not 0 <= n < 11172 else _RR_I[n // 588] + _RR_V[(n % 588) // 28] + _RR_F[n % 28]
+
+
+def _knorm(x):
+    x = x.lower().replace(" ", "").replace("-", "")
+    for a, b in (("oo", "u"), ("ee", "i"), ("lee", "i"), ("yoon", "yun"), ("yoo", "yu"), ("choi", "choe"), ("shin", "sin"), ("shim", "sim"), ("woo", "u"),
+                 ("jung", "jeong"), ("cho", "jo"), ("lim", "im"), ("kwon", "gwon"), ("kang", "gang"), ("park", "bak"), ("kim", "gim"), ("noh", "no"),
+                 ("moon", "mun"), ("byun", "byeon"), ("ryu", "yu"), ("hyun", "hyeon"), ("sung", "seong"), ("oh", "o")):
+        x = x.replace(a, b)
+    return x
+
+
+def kname(k):
+    """A Korean player's name in English: WTT's spelling where WTT knows the player, else Revised Romanisation."""
+    global _KOR
+    k = k.strip()
+    if k in KTTP_NAMES:
+        return KTTP_NAMES[k]
+    if not re.fullmatch(r"[가-힣]{2,4}", k):
+        return k
+    rr = f"{_SUR.get(k[0], _syl(k[0]).capitalize())} {''.join(_syl(c) for c in k[1:]).capitalize()}"
+    if _KOR is None:
+        _KOR = {}
+        try:
+            for v in json.load(open(os.path.join(ROOT, "data", "players", "wtt.json"), encoding="utf-8")).values():
+                if v.get("org") == "KOR" and " " in v.get("name", ""):
+                    s_, g_ = v["name"].split(" ", 1)
+                    disp = f"{s_.title()} {g_.replace(' ', '').title()}"
+                    _KOR.setdefault(_knorm(disp), disp)
+        except Exception:
+            pass
+    return _KOR.get(_knorm(rr), rr)
+
+
+def kcomp(name):
+    """'2026 KTTP 총재배 프로탁구리그 시리즈2' -> 'Series 2 (group stage)'; '...본선' -> 'Series 2'; FINALS -> 'Finals'."""
+    if re.search(r"(?i)final", name):
+        return "Finals"
+    m = re.search(r"(?i)(?:시리즈|series)\s*(\d)", name)
+    base = f"Series {m.group(1)}" if m else re.sub(r"^\d{4}\s*", "", name)
+    return base if "본선" in name or not m or "-토너먼트" in name else base + " (group stage)"
+
+
+def kround(r):
+    r = r.strip()
+    m = re.match(r"(\d+)강", r)
+    if m:
+        n = int(m.group(1))
+        return {2: "Final", 4: "Semi-final", 8: "Quarter-final"}.get(n, f"Round of {n}")
+    if "준결승" in r:
+        return "Semi-final"
+    if "결승" in r:
+        return "Final"
+    m = re.match(r"([A-Z\d]+)조", r)
+    return f"Group {m.group(1)}" if m else r
+
+
+def _ktext(x):
+    return html.unescape(re.sub(r"<[^>]+>", " ", x)).split()
+
+
+def kttp_schedule(cid, item):
+    """One competition's singles schedule: [{date, time, status, kind, round, p1, p2, t1, t2, venue}]."""
+    page = get(f"{KTTP}?bo_table=lgschedule&competition_id={cid}&home_jongmok1_id={item}")
+    body = page[page.find('id="scheduleList"'):]
+    body = body[:body.find("</tbody>")]
+    out, date, time_ = [], None, None
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
+        tds = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
+        for td in tds:
+            t = " ".join(_ktext(td))
+            if re.fullmatch(r"\d{1,2}월\s*\d{1,2}일", t):
+                date = t
+            elif re.fullmatch(r"\d{1,2}:\d{2}\s*~\s*\d{1,2}:\d{2}", t):
+                time_ = t.split("~")[0].strip()
+        p1 = re.search(r'sche_player1_name">\s*([^<]*?)\s*<', tr)
+        p2 = re.search(r'sche_player2_name">\s*([^<]*?)\s*<', tr)
+        if not (p1 and p2 and date):
+            continue
+        logos = re.findall(r"team_logo/([^./']+)\.png", tr)
+        rounds = re.findall(r'td_round">\s*([^<]*?)\s*<', tr)
+        st = re.search(r"t_table_no'>([^<]*)<", tr)
+        venue = re.search(r'td_place[^>]*>.*?<p[^>]*>\s*([^<]*?)\s*<', tr, re.S)
+        out.append({"date": date, "time": time_, "status": st.group(1).strip() if st else "", "kind": rounds[0] if rounds else "", "round": rounds[1] if len(rounds) > 1 else "",
+                    "p1": p1.group(1), "p2": p2.group(1), "t1": logos[0] if logos else "", "t2": logos[1] if len(logos) > 1 else "", "venue": venue.group(1) if venue else ""})
+    return out
+
+
+def kttp_results(names):
+    """{(competition, frozenset(players)): (scores by player, games, status)} from the results pages, newest first,
+    stopping once a page holds none of the competitions in names."""
+    res = {}
+    key = lambda x: re.sub(r"\s+", "", x)
+    want = {key(n) for n in names}
+    for pg in range(1, 60):
+        page = get(f"{KTTP}?bo_table=cp_result&page={pg}")
+        blocks = page.split('class="game-div_container result_page"')[1:]
+        if not blocks:
+            break
+        hit = False
+        for b in blocks:
+            comp = re.search(r'game-div_info_div_entry_span">\s*([^<|]*?)\s*\|', b)
+            if not comp or key(comp.group(1)) not in want:
+                continue
+            hit = True
+            st = re.search(r"</i>\s*([^<]*?)\s*</span>", b)
+            sides = []
+            for half in re.split(r'game-div_result_div_player2', b)[:2]:
+                nm = re.search(r'player_name">\s*([^<]*?)\s*<', half)
+                nums = re.findall(r"<span[^>]*>\s*(\d+)\s*</span>", half[half.find("player_name"):]) if nm else []
+                sides.append((nm.group(1) if nm else "", [int(x) for x in nums]))
+            if not all(n for n, _ in sides):
+                continue
+            pl = [re.sub(r"\s+", "", n) for n, _ in sides]   # "이다은(한국마사회)": name and club, as two players can share a name
+            sets = [v[0] if v else 0 for _, v in sides]
+            g1, g2 = sides[0][1][1:], sides[1][1][1:]
+            games = [[a, b_] for a, b_ in zip(g1, g2)]
+            res[(key(comp.group(1)), frozenset(pl))] = ({pl[0]: sets[0], pl[1]: sets[1]}, {pl[0]: 0, pl[1]: 1}, games, st.group(1).strip() if st else "")
+        if not hit and pg > 1:
+            break
+    return res
+
+
+def kttp_ranking(item):
+    page = get(f"{KTTP}?bo_table=ranking&home_jongmok1_id={item}")
+    rows, pos = [], 0
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
+        c = [" ".join(_ktext(td)) for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+        c = [x for x in c if x]
+        if len(c) == 4 and c[0].isdigit() and c[3].isdigit():
+            pos = int(c[0]); c = c[1:]
+        elif len(c) == 3 and c[2].isdigit():
+            pass
+        else:
+            continue
+        rows.append({"pos": pos, "team": kwho(c[0], c[1]), "club": KTTP_TEAMS.get(c[1], c[1]), "pts": int(c[2])})
+    return rows
+
+
+_KTTP = {}
+KTTP_SHORT = {"국군체육부대": "Sangmu", "미래에셋증권": "Mirae Asset", "보람할렐루야": "Boram", "세아": "SeAH", "세아탁구단": "SeAH", "화성도시공사": "Hwaseong",
+              "한국마사회": "KRA", "대한항공": "Korean Air"}
+KTTP_TWINS = {"이다은"}   # names two players share this season: the club goes in brackets
+
+
+def kwho(name, club):
+    return f"{kname(name)} ({KTTP_SHORT.get(club, KTTP_TEAMS.get(club, club))})" if name in KTTP_TWINS else kname(name)
+
+
+def kttp(gender):
+    """KTTP men's (133) or women's (134) singles: season ranking as the table, every series match as the matches."""
+    item = 133 if gender == "m" else 134
+    if "comps" not in _KTTP:
+        page = get(f"{KTTP}?bo_table=lgschedule")
+        comps = re.findall(r'<option\s+value="(\d+)"[^>]*>\s*((?:19|20)\d\d[^<]*?)\s*</option>', page)
+        year = max(c[1][:4] for c in comps)
+        _KTTP["year"] = year
+        _KTTP["comps"] = [(cid, html.unescape(n)) for cid, n in comps if n.startswith(year)]
+        _KTTP["res"] = kttp_results([n for _, n in _KTTP["comps"]])
+    year, kst = _KTTP["year"], ZoneInfo("Asia/Seoul")
+    matches = []
+    for cid, cname in _KTTP["comps"]:
+        for r in kttp_schedule(cid, item):
+            mo, da = map(int, re.findall(r"\d+", r["date"]))
+            hh, mi = map(int, r["time"].split(":")) if r["time"] else (12, 0)
+            when = dt.datetime(int(year), mo, da, hh, mi, tzinfo=kst).astimezone(UTC).strftime("%Y-%m-%dT%H:%M:00Z")
+            k1, k2 = f'{r["p1"]}({r["t1"]})', f'{r["p2"]}({r["t2"]})'
+            got = _KTTP["res"].get((re.sub(r"\s+", "", cname), frozenset((k1, k2))))
+            done = "종료" in r["status"] or (got and "종료" in got[3])
+            live = not done and (("경기중" in r["status"]) or (got and "경기중" in got[3]))
+            score = [got[0].get(k1, 0), got[0].get(k2, 0)] if got else None
+            if got and not done and not live:
+                score = None
+            m = {"when": when, "home": kwho(r["p1"], r["t1"]), "away": kwho(r["p2"], r["t2"]), "score": score if (done or live) else None,
+                 "status": "finished" if done and score else "live" if live else "scheduled",
+                 "round": f"{kcomp(cname)}, {kround(r['round']).lower() if kround(r['round']).startswith(('Final', 'Semi', 'Quarter', 'Round')) else kround(r['round'])}"}
+            if not r["time"]:
+                m["date_only"] = True
+            if got and got[2]:
+                flip = got[1][k1] == 1
+                m["games"] = [f"{b}-{a}" if flip else f"{a}-{b}" for a, b in got[2] if a or b]
+            matches.append(m)
+    rows = kttp_ranking(item)
+    return {"season": year, "source": {"name": "KTTP", "url": "https://www.kttp.kr"},
+            "table": {"columns": ["club", "pts"], "who": "Player", "groups": [{"name": None, "rows": rows}],
+                      "note": "KTTP's season ranking: points from each series, with the top 16 qualifying for the Finals."},
+            "matches": matches}
+
+
+SOURCES = {"bcl-men": lambda: bcl("bcl-men"), "bcl-women": lambda: bcl("bcl-women"), "ttbl": ttbl, "dttbl-women": dttbl_women, "tleague-men": lambda: tleague("m"), "tleague-women": lambda: tleague("w"), "mltt": mltt, "kttp-men": lambda: kttp("m"), "kttp-women": lambda: kttp("w")}
+
+
+def kttp_due(k):
+    """KTTP fetches about 40 pages, so run it once a day (03:00 UTC) unless matches are on within two days."""
+    now = dt.datetime.now(UTC)
+    if now.hour == 3:
+        return True
+    try:
+        ms = json.load(open(os.path.join(OUT, f"{k}.json"), encoding="utf-8")).get("matches") or []
+    except Exception:
+        return True
+    lo, hi = (now - dt.timedelta(days=1)).strftime("%Y-%m-%dT%H"), (now + dt.timedelta(days=2)).strftime("%Y-%m-%dT%H")
+    return any(lo <= (m.get("when") or "") <= hi and m.get("status") != "finished" for m in ms)
 
 
 def main(which):
     os.makedirs(OUT, exist_ok=True)
     bad = 0
     for k in which or SOURCES:
+        if k.startswith("kttp") and not which and not kttp_due(k):
+            continue
         try:
             d = SOURCES[k]()
         except Exception as e:   # keep the last good file

@@ -41,6 +41,10 @@ LEAGUES = [
      "comps": [("cl-men", "Men", "HYLO ETTU Champions League"), ("cl-women", "Women", "ETTU Champions League")],
      "match": r"Champions League|Europe Cup",
      "about": "The European Table Tennis Union's club competitions. Since 2026-27 both start with a central Stage 1 for the qualifiers, who join the seeded clubs in Stage 2."},
+    {"slug": "kttp", "name": "Korea Pro League", "country": "South Korea", "flag": "kr", "colour": "#003478", "aliases": ["KTTP", "Korea Professional Table Tennis League"],
+     "comps": [("kttp-men", "Men", "KTTP"), ("kttp-women", "Women", "KTTP")],
+     "match": r"\bKTTP\b|Korea(?:n)? Pro(?:fessional)? (?:Table Tennis )?League|프로탁구",
+     "about": "The Korea Professional Table Tennis League (KTTP) began in 2025, when a group of corporate teams left the Korea Table Tennis League (KTTL) to form a professional federation. Its season is a series of individual tournaments rather than a round robin: four regular series in 2026, each with a group stage and a knockout, then the Finals for the top 16 men and women in KTTP's season ranking. The fifth game of a singles match is played to six points. A team competition, first to eight matches, was added in 2026. Some of Korea's best-known players, among them Samsung Life's, stayed with the KTTL."},
     {"slug": "mltt", "name": "Major League Table Tennis", "country": "United States", "flag": "us", "colour": "#0a3161",
      "comps": [("mltt", "Mixed", "MLTT")],
      "match": r"\bMLTT\b|Major League Table Tennis",
@@ -50,7 +54,7 @@ LEAGUES = [
      "match": r"\bUTT\b|Ultimate Table Tennis",
      "about": "India's franchise league packs its season into a few weeks each summer. Mixed teams play singles and mixed doubles over three games each, with a Golden Point to settle ties."},
 ]
-COLS = {"p": ("P", "Played"), "w": ("W", "Won"), "d": ("D", "Drawn"), "l": ("L", "Lost"), "pts": ("Pts", "Points"),
+COLS = {"club": ("Club", "Club"), "p": ("P", "Played"), "w": ("W", "Won"), "d": ("D", "Drawn"), "l": ("L", "Lost"), "pts": ("Pts", "Points"),
         "games": ("Games", "Games won and lost"), "matches": ("Matches", "Individual matches won and lost"), "points": ("Points", "Points won and lost")}
 
 
@@ -136,7 +140,7 @@ def table_html(d, label):
                 cells.append(f'<td{" class=pts" if c == "pts" else ""}>{e(str(v))}</td>')
             rows.append(f'<tr{" class=q" if r.get("q") else ""}><td class="pos">{r["pos"]}</td><th scope="row">{e(r["team"])}</th>{"".join(cells)}</tr>')
         cap = f'<caption>{e(g["name"])}</caption>' if g.get("name") else f'<caption class="sr-only">{e(label)} table</caption>'
-        out.append(f'<table class="cl-table">{cap}<thead><tr><th scope="col" class="pos">#</th><th scope="col">Team</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>')
+        out.append(f'<table class="cl-table">{cap}<thead><tr><th scope="col" class="pos">#</th><th scope="col">{e(tab.get("who") or "Team")}</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>')
     note = f'<p class="cl-note">{e(tab["note"])}</p>' if tab.get("note") else ""
     return "".join(out) + note
 

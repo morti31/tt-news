@@ -82,7 +82,7 @@ def pub_time(a):
 
 
 LEAGUE_POSTER = [(r"Champions League", "champions-league"), (r"Bundesliga|TTBL", "bundesliga"), (r"Super League|CTTSL", "super-league"),
-                 (r"T\.? ?League", "t-league"), (r"Pro A\b", "pro-a"), (r"MLTT|Major League", "mltt"), (r"\bUTT\b|Ultimate Table Tennis", "utt")]
+                 (r"T\.? ?League", "t-league"), (r"Pro A\b", "pro-a"), (r"MLTT|Major League", "mltt"), (r"\bUTT\b|Ultimate Table Tennis", "utt"), (r"\bKTTP\b|Korea(?:n)? Pro(?:fessional)? (?:Table Tennis )?League", "kttp")]
 
 
 def fallback_poster(a):

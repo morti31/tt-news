@@ -1,5 +1,5 @@
 name: Club sync
-# Pulls club league tables, fixtures and results (TTBL, women's Bundesliga, T.League, MLTT) every hour, and every league's squads once a day.
+# Pulls club league tables, fixtures and results (TTBL, women's Bundesliga, T.League, MLTT, British Clubs League; KTTP once a day or hourly while it is on) every hour, and every league's squads once a day.
 on:
   schedule:
     - cron: "23 * * * *"

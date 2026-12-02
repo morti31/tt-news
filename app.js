@@ -354,7 +354,7 @@
   // three headlines under it. Every card has a picture: video, event poster, photo or illustration first, then
   // the league's poster for club stories and a topic poster for the rest (img/posters/league-*, topic-*).
   const LEAGUE_POSTER = [[/British (?:Clubs? )?League|\bBCL\b/i, "british-league"], [/Champions League/i, "champions-league"], [/Bundesliga|TTBL/i, "bundesliga"], [/Super League|CTTSL/i, "super-league"],
-    [/T\.? ?League/i, "t-league"], [/Pro A\b/i, "pro-a"], [/MLTT|Major League/i, "mltt"], [/\bUTT\b|Ultimate Table Tennis/i, "utt"]];
+    [/T\.? ?League/i, "t-league"], [/Pro A\b/i, "pro-a"], [/MLTT|Major League/i, "mltt"], [/\bUTT\b|Ultimate Table Tennis/i, "utt"], [/\bKTTP\b|Korea(?:n)? Pro(?:fessional)? (?:Table Tennis )?League/i, "kttp"]];
   // The lead story always has a picture: with no video, poster, photo or illustration it takes this poster too.
   function fallbackPic(s, eager) {
     const text = `${s.headline} ${s.summary || ""}`;
