@@ -786,50 +786,43 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                     if row[0] == pid:
                         pts.append((wk, row[1]))
         rank_sec = ""
-        if len(pts) >= 4:
+        # one point a month: the ranking in the last week published that month
+        by_month = {}
+        for wk, r in pts:
+            by_month[wk[:7]] = (wk, r)
+        mpts = [by_month[k] for k in sorted(by_month)]
+        if len(mpts) >= 3:
             W_, H_, L_, R_, T_, B_ = 640, 230, 44, 28, 14, 26
-            dates_ = [dt.date.fromisoformat(w[:10]) for w, _ in pts]
-            d0, d1 = dates_[0], dates_[-1]
-            span_ = max(1, (d1 - d0).days)
-            best_ = min(r for _, r in pts)
-            worst_ = max(r for _, r in pts)
+            months_ = [dt.date(int(w[:4]), int(w[5:7]), 1) for w, _ in mpts]
+            n_ = len(mpts)
+            X = lambda k: L_ + k * (W_ - L_ - R_) / (n_ - 1)
+            best_ = min(r for _, r in mpts)
+            worst_ = max(r for _, r in mpts)
             step_ = next((t for t in (1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000) if (worst_ - 1) / t <= 5), 1000)
             hi_ = max(step_ + 1, -(-(worst_ - 1) // step_) * step_ + 1) if worst_ > 1 else 2
-            lo_ = 1
-            X = lambda d: L_ + (d - d0).days / span_ * (W_ - L_ - R_)
-            Y = lambda r: T_ + (r - lo_) / max(1, hi_ - lo_) * (H_ - T_ - B_)
+            Y = lambda r: T_ + (r - 1) / max(1, hi_ - 1) * (H_ - T_ - B_)
             ticks_ = sorted({1} | {v for v in range(step_, hi_ + 1, step_)})
             grid = "".join(f'<line x1="{L_}" x2="{W_ - R_}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" class="g"/><text x="{L_ - 6}" y="{Y(v) + 4:.1f}" text-anchor="end">{v}</text>' for v in ticks_)
-            if span_ < 90:   # a few weeks of history: label the weeks
-                marks_ = [(d, f"{d.day} {d:%b}") for d in dates_[::max(1, len(dates_) // 6)]]
-            elif span_ < 500:   # under about 16 months of history: label months, not years
-                mons_, y_, m_ = [], d0.year, d0.month
-                while dt.date(y_, m_, 1) <= d1:
-                    if dt.date(y_, m_, 1) >= d0:
-                        mons_.append(dt.date(y_, m_, 1))
-                    y_, m_ = (y_ + 1, 1) if m_ == 12 else (y_, m_ + 1)
-                if len(mons_) > 8:
-                    mons_ = mons_[::2] if len(mons_) <= 16 else mons_[::3]
-                marks_ = [(d, d.strftime("%b") + (f" {d.year}" if d.month == 1 or d == mons_[0] else "")) for d in mons_]
-            else:
-                yrs_ = list(range(d0.year + (1 if d0.month > 1 or d0.day > 7 else 0), d1.year + 1))
-                if len(yrs_) > 8:
-                    yrs_ = yrs_[::2]
-                marks_ = [(dt.date(y, 1, 1), str(y)) for y in yrs_]
-            xl = "".join(f'<line x1="{X(d):.1f}" x2="{X(d):.1f}" y1="{T_}" y2="{H_ - B_}" class="g v"/><text x="{X(d):.1f}" y="{H_ - 8}" text-anchor="{"end" if X(d) > W_ - 30 else "middle"}">{lab}</text>' for d, lab in marks_ if d0 <= d <= d1)
-            path = "M" + " L".join(f"{X(d):.1f} {Y(r):.1f}" for d, (_, r) in zip(dates_, pts))
-            bi = next(k for k, (_, r) in enumerate(pts) if r == best_)
-            bx, by = X(dates_[bi]), Y(best_)
-            lx, ly = X(d1), Y(pts[-1][1])
-            blab = f"Best: No. {best_}"
+            every = 1 if n_ <= 8 else (2 if n_ <= 16 else (3 if n_ <= 24 else 6))
+            xl = "".join(f'<line x1="{X(k):.1f}" x2="{X(k):.1f}" y1="{T_}" y2="{H_ - B_}" class="g v"/><text x="{X(k):.1f}" y="{H_ - 8}" text-anchor="{"end" if X(k) > W_ - 30 else "middle"}">'
+                         f'{d:%b}{f" {d.year}" if k == 0 or d.month == 1 else ""}</text>' for k, d in enumerate(months_) if k % every == 0 or k == n_ - 1)
+            path = "M" + " L".join(f"{X(k):.1f} {Y(r):.1f}" for k, (_, r) in enumerate(mpts))
+            bi = next(k for k, (_, r) in enumerate(mpts) if r == best_)
+            bx, by = X(bi), Y(best_)
+            lx, ly = X(n_ - 1), Y(mpts[-1][1])
             anchor = "end" if bx > W_ - 110 else ("start" if bx < L_ + 60 else "middle")
-            now_label = f'<text x="{lx - 8:.1f}" y="{ly - 9:.1f}" text-anchor="end" class="n">No. {pts[-1][1]}</text>' if abs(lx - bx) > 60 or abs(ly - by) > 18 else ""
+            now_label = f'<text x="{lx - 8:.1f}" y="{ly - 9:.1f}" text-anchor="end" class="n">No. {mpts[-1][1]}</text>' if bi != n_ - 1 else ""
+            dots = "".join(f'<circle cx="{X(k):.1f}" cy="{Y(r):.1f}" r="2.5" fill="currentColor"/>' for k, (_, r) in enumerate(mpts))
             rank_sec = (f'<section class="hub-sec" id="ranking-chart"><h2 class="section-title">World ranking</h2><svg class="pl-rk" viewBox="0 0 {W_} {H_}" role="img" '
-                        f'aria-label="World ranking by week, from No. {worst_} at its lowest to No. {best_} at its best">{grid}{xl}'
-                        f'<path d="{path}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'
-                        f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="4" class="b"/><text x="{bx:.1f}" y="{by - 9:.1f}" text-anchor="{anchor}" class="n">{blab}, {dates_[bi]:%b %Y}</text>'
-                        f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="4" fill="currentColor"/>{now_label}</svg>'
-                        f'<p class="small">Singles ranking each week since {long_date(pts[0][0])}, from Eleven\'s weekly records.</p></section>')
+                        f'aria-label="World ranking at the end of each month, from No. {worst_} at its lowest to No. {best_} at its best">{grid}{xl}'
+                        f'<path d="{path}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>{dots}'
+                        f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="4.5" class="b"/><text x="{bx:.1f}" y="{by - 10:.1f}" text-anchor="{anchor}" class="n">Best: No. {best_}, {months_[bi]:%b %Y}</text>'
+                        f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="4.5" fill="currentColor"/>{now_label}</svg>'
+                        f'<p class="small">Singles ranking at the end of each month since {months_[0]:%B %Y}.</p></section>')
+        elif mpts:
+            rank_sec = (f'<section class="hub-sec" id="ranking-chart"><h2 class="section-title">World ranking</h2><p>No. {mpts[-1][1]} in singles at the end of {dt.date(int(mpts[-1][0][:4]), int(mpts[-1][0][5:7]), 1):%B %Y}'
+                        f'{f", best of the period No. {min(r for _, r in pts)}" if min(r for _, r in pts) != mpts[-1][1] else ""}.</p>'
+                        f'<p class="small">A month-by-month chart appears once Eleven has three months of rankings on record (from November 2026).</p></section>')
 
         # ---- where the ranking points come from (WTT's breakdown): the counted results first, biggest first
         bd = bdown.get(pid) or {}
