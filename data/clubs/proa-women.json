@@ -1,9 +1,9 @@
 {
   "id": "proa-women",
   "auto": false,
-  "updated": "2026-11-16T23:10:00Z",
+  "updated": "2026-12-02T08:40:00Z",
   "season": "2026-27",
-  "status": "Regular season, matchday 4 played on 8 November",
+  "status": "Regular season, matchday 4 played on 8 November; matchday 5 on 11 December",
   "source": {
     "name": "FFTT",
     "url": "https://www.fftt.com/championnats-pro-a-pro-b/"
@@ -20,37 +20,37 @@
         "rows": [
           {
             "pos": 1,
-            "team": "Étival",
-            "p": 3,
-            "w": 3,
-            "l": 0
-          },
-          {
-            "pos": 2,
             "team": "Grand-Quevilly",
             "p": 4,
             "w": 3,
             "l": 1
           },
           {
-            "pos": 2,
+            "pos": 1,
+            "team": "Le Mans",
+            "p": 4,
+            "w": 3,
+            "l": 1
+          },
+          {
+            "pos": 1,
+            "team": "Metz TT",
+            "p": 4,
+            "w": 3,
+            "l": 1
+          },
+          {
+            "pos": 1,
             "team": "Saint-Denis",
             "p": 4,
             "w": 3,
             "l": 1
           },
           {
-            "pos": 4,
-            "team": "Le Mans",
-            "p": 3,
-            "w": 2,
-            "l": 1
-          },
-          {
-            "pos": 4,
-            "team": "Metz TT",
-            "p": 3,
-            "w": 2,
+            "pos": 1,
+            "team": "Étival",
+            "p": 4,
+            "w": 3,
             "l": 1
           },
           {
@@ -98,14 +98,14 @@
           {
             "pos": 12,
             "team": "Entente Saint-Pierraise",
-            "p": 3,
+            "p": 4,
             "w": 0,
-            "l": 3
+            "l": 4
           }
         ]
       }
     ],
-    "note": "Won and lost from match reports. Teams on the same record share a place here; the official table separates them on points. Matchday 4 (8 November): Grand-Quevilly beat Saint-Quentin (score to be confirmed); Étival, Le Mans, Metz and Entente Saint-Pierraise results to be added once FFTT publishes them."
+    "note": "Won and lost from match reports. Teams on the same record share a place here; the official table separates them on points."
   },
   "matches": [
     {
@@ -343,6 +343,42 @@
       "round": "Matchday 4"
     },
     {
+      "when": "2026-11-08T12:00:00Z",
+      "date_only": true,
+      "home": "Entente Saint-Pierraise",
+      "away": "Metz TT",
+      "score": [
+        0,
+        3
+      ],
+      "status": "finished",
+      "round": "Matchday 4"
+    },
+    {
+      "when": "2026-11-08T12:00:00Z",
+      "date_only": true,
+      "home": "Le Mans",
+      "away": "Étival",
+      "score": [
+        3,
+        2
+      ],
+      "status": "finished",
+      "round": "Matchday 4"
+    },
+    {
+      "when": "2026-11-08T12:00:00Z",
+      "date_only": true,
+      "home": "Grand-Quevilly",
+      "away": "Saint-Quentin",
+      "score": [
+        3,
+        1
+      ],
+      "status": "finished",
+      "round": "Matchday 4"
+    },
+    {
       "when": "2026-12-11T18:30:00Z",
       "home": "Metz TT",
       "away": "Le Mans",
@@ -471,6 +507,10 @@
     {
       "name": "FFTT: Pro A Dames 2026-27 calendar",
       "url": "https://www.fftt.com/wp-content/uploads/2026/07/copie-de-calendrier-pro-a-dames-2026-2027-v2.pdf"
+    },
+    {
+      "name": "FFTT: Pro A women, matchday 4",
+      "url": "https://www.fftt.com/actualites/pro-a-pro-b/la-4e-journee-redistribue-les-cartes-en-pro-a-dames/"
     }
   ]
 }
