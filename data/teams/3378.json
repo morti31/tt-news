@@ -1,11 +1,51 @@
 {
  "event": "3378",
- "updated": "2026-12-03T07:13:00Z",
+ "updated": "2026-12-03T10:45:00Z",
  "format": "games",
  "teams": {
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
+  },
+  "EGY": {
+   "name": "Egypt",
+   "seed": 7,
+   "group": "Group 2"
+  },
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
+  },
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "FRA": {
+   "name": "France",
+   "seed": 6,
+   "group": "Group 1"
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
+   "group": "Group 1"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
    "group": "Group 2"
   },
   "SVK": {
@@ -13,9 +53,14 @@
    "seed": 20,
    "group": "Group 2"
   },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
    "group": "Group 2"
   },
   "POL": {
@@ -23,24 +68,9 @@
    "seed": 18,
    "group": "Group 2"
   },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
-  },
-  "FRA": {
-   "name": "France",
-   "seed": 6,
-   "group": "Group 1"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
+  "IND": {
+   "name": "India",
+   "seed": 10,
    "group": "Group 1"
   },
   "BRA": {
@@ -53,55 +83,25 @@
    "seed": 16,
    "group": "Group 1"
   },
-  "IND": {
-   "name": "India",
-   "seed": 10,
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
    "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
-   "group": "Group 1"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "EGY": {
-   "name": "Egypt",
-   "seed": 7,
-   "group": "Group 2"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
-   "group": "Group 2"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
   },
   "JPN": {
    "name": "Japan",
    "seed": 2,
    "group": "Group 2"
+  },
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
+   "group": "Group 2"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
   }
  },
  "ties": [
@@ -10275,6 +10275,147 @@
      "winner": 1
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200360000--------",
+   "when": "2026-12-03T09:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "TPE",
+    "EGY"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200360001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Peng Yu-han / Feng Yi-hsin",
+       "nat": "TPE"
+      },
+      {
+       "name": "Hend Fathy / Shady Magdy",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200360002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yeh Yi-Tian",
+       "nat": "TPE"
+      },
+      {
+       "name": "Yousra Helmy",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       1
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200360003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Kuo Guan-Hong",
+       "nat": "TPE"
+      },
+      {
+       "name": "Omar Bedair",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200360004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Huang Yu-Jie / Yeh Yi-Tian",
+       "nat": "TPE"
+      },
+      {
+       "name": "Habiba Elbasoumy / Hend Fathy",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
@@ -10397,6 +10538,16 @@
      "ga": 12
     },
     {
+     "nat": "TPE",
+     "name": "Taiwan",
+     "p": 8,
+     "w": 6,
+     "l": 2,
+     "pts": 14,
+     "gf": 55,
+     "ga": 27
+    },
+    {
      "nat": "GER",
      "name": "Germany",
      "p": 7,
@@ -10425,16 +10576,6 @@
      "pts": 13,
      "gf": 48,
      "ga": 44
-    },
-    {
-     "nat": "TPE",
-     "name": "Taiwan",
-     "p": 7,
-     "w": 5,
-     "l": 2,
-     "pts": 12,
-     "gf": 47,
-     "ga": 25
     },
     {
      "nat": "SVK",
@@ -10479,12 +10620,12 @@
     {
      "nat": "EGY",
      "name": "Egypt",
-     "p": 7,
+     "p": 8,
      "w": 0,
-     "l": 7,
-     "pts": 7,
-     "gf": 14,
-     "ga": 56
+     "l": 8,
+     "pts": 8,
+     "gf": 16,
+     "ga": 64
     }
    ]
   }
