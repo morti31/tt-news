@@ -1,3 +1,5 @@
+import { comments, Comments } from "./comments.js";
+export { Comments };
 // Eleven's Worker: serves the static site, plus /api/live, a cached, tidied view of WTT's live
 // match data (used with WTT's permission). Everything else is static assets.
 //
@@ -498,7 +500,7 @@ function chopMove(url) {
 }
 
 // The paths the worker handled before it ran for every request (the old run_worker_first list in wrangler.jsonc)
-const WORKER_PATHS = /^\/(api\/|tag\/|defensive(\/|$)|defenders|defender\/|calendar|reading|legends|glossary|videos|chop|search(\.html)?$|$)/;
+const WORKER_PATHS = /^\/(api\/|admin\/comments$|tag\/|defensive(\/|$)|defenders|defender\/|calendar|reading|legends|glossary|videos|chop|search(\.html)?$|$)/;
 
 export default {
   async fetch(req, env, ctx) {
@@ -511,6 +513,10 @@ export default {
     }
     if (url.hostname === CHOP) return chop(req, env, url);
     if (url.pathname === "/defensive" || url.pathname.startsWith("/defensive/")) return Response.redirect(chopMove(url), 301);
+    if (url.pathname === "/admin/comments" || url.pathname.startsWith("/api/comments")) {
+      if (url.hostname === "www.eleventabletennis.com") return Response.redirect("https://eleventabletennis.com" + url.pathname, 301);
+      return comments(req, env, url);
+    }
     if (url.pathname.startsWith("/api/")) await loadNames(env, url.origin);
     if ((url.pathname === "/api/live" || url.pathname === "/api/match") && (await switches(env, url.origin)).wtt === false) {
       return json({ error: "Live scores are unavailable", disabled: true }, 503, 60);

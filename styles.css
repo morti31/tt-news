@@ -1811,3 +1811,19 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 .cl-az a, .cl-table th a, .cl-t a, .cl-squad h4 a { color: inherit; text-decoration: none; }
 .cl-az a:hover, .cl-table th a:hover, .cl-t a:hover, .cl-squad h4 a:hover { text-decoration: underline; }
 @media (max-width: 760px) { .cl-club-top { grid-template-columns: 1fr; } .cl-notable { columns: 1; } }
+
+/* Reader comments */
+.comments { margin: 28px 0; padding-top: 18px; border-top: 1px solid var(--rule); }
+.comments h2 { font-size: 20px; margin: 0 0 10px; }
+.cm-count { color: var(--muted); font-weight: 400; }
+.cm-list { list-style: none; margin: 0 0 18px; padding: 0; }
+.cm-list > li { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.cm-who { margin: 0 0 4px; font-size: 13px; color: var(--muted); }
+.cm-who b { color: var(--ink); }
+.cm-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.cm-form { display: grid; gap: 10px; max-width: 640px; }
+.cm-form label { display: grid; gap: 4px; font-size: 14px; font-weight: 600; }
+.cm-form input, .cm-form textarea { font: inherit; font-weight: 400; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 8px; background: var(--card); color: var(--ink); }
+.cm-form button { justify-self: start; font: inherit; font-weight: 700; padding: 8px 16px; border-radius: 8px; border: 0; background: var(--ink); color: var(--bg, #fff); cursor: pointer; }
+.cm-form button:disabled { opacity: .5; }
+.cm-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }

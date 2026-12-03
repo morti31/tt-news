@@ -861,6 +861,13 @@ def article_page(a, others, brief=False):
   {correction_note(a)}
   <section class="article-sources"><h2>Sources</h2><ul>{sources}</ul></section>
   {build_tags.topics(TG, TAGFULL.get(a.get("story_id") or a["slug"], []))}
+  <section class="comments" id="comments" data-pagefind-ignore><h2>Comments <span class="cm-count"></span></h2>
+    <ol class="cm-list"><li class="small">Loading comments…</li></ol>
+    <form class="cm-form"><label>Name <input name="name" maxlength="40" required autocomplete="nickname"></label>
+      <label>Comment <textarea name="text" maxlength="1500" rows="4" required></textarea></label>
+      <label class="cm-hp" aria-hidden="true">Leave this empty <input name="email_confirm" tabindex="-1" autocomplete="off"></label>
+      <button type="submit">Post comment</button><p class="cm-note small" role="status">No account needed. Comments are checked before they appear; please keep them civil and on topic.</p></form>
+    <script src="/discuss.js" defer></script></section>
   {f'<section class="more-news"><div class="sec-head"><h2>Related news</h2><a href="/news/">All news</a></div><div class="promos" id="more-news">{more_html}</div></section>' if more_html else ""}
 </article>
 <aside class="article-side">

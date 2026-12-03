@@ -53,6 +53,14 @@ jobs:
       - name: Deploy to Cloudflare
         if: steps.skip.outputs.skip != 'true'
         run: npx --yes wrangler@4 deploy
+      - name: Comments password (the COMMENTS_KEY repository secret, for /admin/comments)
+        if: steps.skip.outputs.skip != 'true'
+        continue-on-error: true
+        env:
+          COMMENTS_KEY: ${{ secrets.COMMENTS_KEY }}
+        run: |
+          [ -n "$COMMENTS_KEY" ] || { echo "No COMMENTS_KEY secret yet: comments queue, but /admin/comments cannot be opened"; exit 0; }
+          echo "$COMMENTS_KEY" | npx --yes wrangler@4 secret put COMMENTS_KEY
       - name: Check www redirects to the main address
         if: steps.skip.outputs.skip != 'true'
         continue-on-error: true
