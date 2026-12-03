@@ -1,8 +1,18 @@
 {
  "event": "3378",
- "updated": "2026-12-03T12:16:00Z",
+ "updated": "2026-12-03T15:17:00Z",
  "format": "games",
  "teams": {
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
+   "group": "Group 1"
+  },
   "KOR": {
    "name": "South Korea",
    "seed": 3,
@@ -62,16 +72,6 @@
    "name": "Russia",
    "seed": 12,
    "group": "Group 2"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
   },
   "TPE": {
    "name": "Taiwan",
@@ -10888,12 +10888,627 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100390000--------",
+   "when": "2026-12-03T11:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "IND",
+    "CRO"
+   ],
+   "score": [
+    7,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100390001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      },
+      {
+       "name": "Hana Arapovic / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100390002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      },
+      {
+       "name": "Lea Rakovac",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100390003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Manav Thakkar",
+       "nat": "IND"
+      },
+      {
+       "name": "Tomislav Pucar",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100390004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade / Syndrela Das",
+       "nat": "IND"
+      },
+      {
+       "name": "Lea Rakovac / Dora Cosic",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100390005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Payas Jain / Manav Thakkar",
+       "nat": "IND"
+      },
+      {
+       "name": "Andrej Gacina / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100400000--------",
+   "when": "2026-12-03T11:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "KOR",
+    "BRA"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100400001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kim Nayeong / Park Ganghyeon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Giulia Takahashi / Guilherme Teodoro",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100400002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yoo Yerin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Laura Watanabe",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100400003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Felipe Arado",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100400004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lee Eunhye / Yoo Yerin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Victoria Strassburger / Giulia Takahashi",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200380000--------",
+   "when": "2026-12-03T11:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "JPN",
+    "USA"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200380001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Sora Matsushima",
+       "nat": "JPN"
+      },
+      {
+       "name": "Sally Moyland / Jishan Liang",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200380002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Honoka Hashimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Amy Wang",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200380003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Tomokazu Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Kanak Jha",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200380004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Hina Hayata",
+       "nat": "JPN"
+      },
+      {
+       "name": "Jessica Reyes Lai / Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100380000--------",
+   "when": "2026-12-03T11:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "CHN",
+    "SGP"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100380001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Chen Yi / Huang Youzheng",
+       "nat": "CHN"
+      },
+      {
+       "name": "Lin Qian Ser / Clarence Chew",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100380002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Kuai Man",
+       "nat": "CHN"
+      },
+      {
+       "name": "Ming Ying Loy",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100380003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Wang Chuqin",
+       "nat": "CHN"
+      },
+      {
+       "name": "Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100380004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Kuai Man / Wang Manyu",
+       "nat": "CHN"
+      },
+      {
+       "name": "Ming Ying Loy / Chloe Lai",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
   {
    "name": "Group 1",
    "rows": [
+    {
+     "nat": "CHN",
+     "name": "China",
+     "p": 8,
+     "w": 8,
+     "l": 0,
+     "pts": 16,
+     "gf": 64,
+     "ga": 8
+    },
     {
      "nat": "FRA",
      "name": "France",
@@ -10905,24 +11520,14 @@
      "ga": 28
     },
     {
-     "nat": "CHN",
-     "name": "China",
-     "p": 7,
-     "w": 7,
-     "l": 0,
-     "pts": 14,
-     "gf": 56,
-     "ga": 6
-    },
-    {
      "nat": "KOR",
      "name": "South Korea",
-     "p": 7,
-     "w": 6,
+     "p": 8,
+     "w": 7,
      "l": 1,
-     "pts": 13,
-     "gf": 49,
-     "ga": 31
+     "pts": 15,
+     "gf": 57,
+     "ga": 33
     },
     {
      "nat": "HKG",
@@ -10945,6 +11550,16 @@
      "ga": 50
     },
     {
+     "nat": "CRO",
+     "name": "Croatia",
+     "p": 8,
+     "w": 3,
+     "l": 5,
+     "pts": 11,
+     "gf": 40,
+     "ga": 51
+    },
+    {
      "nat": "SWE",
      "name": "Sweden",
      "p": 8,
@@ -10955,50 +11570,50 @@
      "ga": 51
     },
     {
-     "nat": "CRO",
-     "name": "Croatia",
-     "p": 7,
+     "nat": "IND",
+     "name": "India",
+     "p": 8,
      "w": 2,
-     "l": 5,
-     "pts": 9,
-     "gf": 32,
-     "ga": 44
+     "l": 6,
+     "pts": 10,
+     "gf": 40,
+     "ga": 56
     },
     {
      "nat": "SGP",
      "name": "Singapore",
-     "p": 7,
+     "p": 8,
      "w": 2,
-     "l": 5,
-     "pts": 9,
-     "gf": 29,
-     "ga": 42
-    },
-    {
-     "nat": "IND",
-     "name": "India",
-     "p": 7,
-     "w": 2,
-     "l": 5,
-     "pts": 9,
-     "gf": 33,
-     "ga": 48
+     "l": 6,
+     "pts": 10,
+     "gf": 31,
+     "ga": 50
     },
     {
      "nat": "BRA",
      "name": "Brazil",
-     "p": 7,
+     "p": 8,
      "w": 0,
-     "l": 7,
-     "pts": 7,
-     "gf": 12,
-     "ga": 56
+     "l": 8,
+     "pts": 8,
+     "gf": 14,
+     "ga": 64
     }
    ]
   },
   {
    "name": "Group 2",
    "rows": [
+    {
+     "nat": "JPN",
+     "name": "Japan",
+     "p": 8,
+     "w": 8,
+     "l": 0,
+     "pts": 16,
+     "gf": 64,
+     "ga": 14
+    },
     {
      "nat": "GER",
      "name": "Germany",
@@ -11010,14 +11625,14 @@
      "ga": 23
     },
     {
-     "nat": "JPN",
-     "name": "Japan",
-     "p": 7,
-     "w": 7,
-     "l": 0,
+     "nat": "RUS",
+     "name": "Russia",
+     "p": 8,
+     "w": 6,
+     "l": 2,
      "pts": 14,
-     "gf": 56,
-     "ga": 12
+     "gf": 54,
+     "ga": 38
     },
     {
      "nat": "TPE",
@@ -11028,16 +11643,6 @@
      "pts": 14,
      "gf": 55,
      "ga": 27
-    },
-    {
-     "nat": "RUS",
-     "name": "Russia",
-     "p": 8,
-     "w": 6,
-     "l": 2,
-     "pts": 14,
-     "gf": 54,
-     "ga": 38
     },
     {
      "nat": "ROU",
@@ -11072,12 +11677,12 @@
     {
      "nat": "USA",
      "name": "United States",
-     "p": 7,
+     "p": 8,
      "w": 2,
-     "l": 5,
-     "pts": 9,
-     "gf": 30,
-     "ga": 48
+     "l": 6,
+     "pts": 10,
+     "gf": 32,
+     "ga": 56
     },
     {
      "nat": "AUS",
