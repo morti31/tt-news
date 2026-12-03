@@ -139,10 +139,14 @@ Recurring formats (use when no calendar piece is due, and after events):
 General list:
 
 0. [Both] Marty Supreme, one year on: what the film did for table tennis (date-pinned: publish 25 December 2026, a year after the film's US release; requested by Tom). Feature on the film's effect on the sport: participation, club and coaching enquiries, equipment sales, search interest, social media and press coverage, how the sport's bodies and players responded, and how the film's 1950s setting and real-life inspiration compare with the sport's history. Back every claim with a source (federation and club figures, retailer statements, press reports, Google Trends); where there is no data on an effect, say so and don't infer one. Verify the release date and all film facts before writing.
-1. [Both] Fan Zhendong: the career, the decline of a dominant era and what comes next (feature: the 2021 Olympic and 2020 World Cup titles, his record of major titles, the shift in Chinese selection and in his recent results from WTT data, how the men's game has changed around him; history of Chinese men's dominance from Rong Guotuan in 1959; verify every title and ranking against the ITTF and WTT records)
-2. [Both] Equal billing? (opinion with data: share of coverage given to men's and women's events at the last three majors)
-3. [Both] Why has table tennis been a niche sport forever? (feature: how the sport was built in the 1920s and 1930s, the Asian centre of gravity, Olympic inclusion in 1988 and why that did not make it mainstream in the West; history from the ITTF's own records and books on the sport's past)
-4. [New] Penhold or shakehand? (feature: how the two grips developed in China, Japan and Europe, who still uses penhold, with a count of grips in the world top 100)
+1. [Both] Equal billing? (opinion with data: share of coverage given to men's and women's events at the last three majors)
+2. [Both] Why has table tennis been a niche sport forever? (feature: how the sport was built in the 1920s and 1930s, the Asian centre of gravity, Olympic inclusion in 1988 and why that did not make it mainstream in the West; history from the ITTF's own records and books on the sport's past)
+3. [New] Penhold or shakehand? (feature: how the two grips developed in China, Japan and Europe, who still uses penhold, with a count of grips in the world top 100)
+4. [Expert] Fakel Orenburg and the Russian Super League: Europe's other big club, its money, its foreign stars from Samsonov to Calderano, and what Liang Jingkun's arrival means (around Liang's expected debut, 12 to 15 December 2026)
+5. [Expert] How China picks its team: the National Championships, internal trials and the Super League, from the 1960s to today (publish around the National Championships in Fuzhou, 16 to 23 December 2026)
+6. [New] How the world ranking works: points, how long they count, the events that matter and why an Olympic champion can have no ranking at all (before WTT Champions Shanghai, January 2027)
+7. [Expert] Japan's rise: the JOC Elite Academy, the T.League and the generation of Harimoto and Matsushima, with Eleven's count of Japanese players in the world top 50 year by year (before WTT Champions Shanghai, January 2027)
+8. [New] Doubles explained: why partners alternate shots, why left-right pairs are prized and how the Olympic doubles changed (before the Singapore Smash, February 2027)
 
 ## Done
 
@@ -163,6 +167,7 @@ General list:
 - 2026-11-24: Russia's road back to table tennis, from the 2022 ban to Chengdu (`russia-return-table-tennis-ittf-ban`) [Both] (requested by Tom)
 - 2026-11-29: Mixed team table tennis, explained: the format that puts men and women on one scoreboard (`mixed-team-table-tennis-format-explained`) [New] (new topic, tied to the Mixed Team World Cup in Chengdu; published in the catch-up after the 07:21 run missed on the usage limit)
 - 2026-12-01: Thirty years of table tennis's season finale, and why it lets outsiders in (`table-tennis-season-finale-wtt-finals-history`) [Both] (new topic, tied to WTT Finals Hong Kong, 9 to 13 December)
+- 2026-12-03: Fan Zhendong left the world stage at his peak. China's men have not been the same since (`fan-zhendong-career-china-mens-dominance`) [Both] (backlog item, tied to the Mixed Team World Cup and WTT Finals Hong Kong and Fan's first Bundesliga defeat)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
