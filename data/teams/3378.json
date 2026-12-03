@@ -1,18 +1,8 @@
 {
  "event": "3378",
- "updated": "2026-12-03T05:13:00Z",
+ "updated": "2026-12-03T06:13:00Z",
  "format": "games",
  "teams": {
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
-  },
   "ROU": {
    "name": "Romania",
    "seed": 9,
@@ -22,6 +12,26 @@
    "name": "Poland",
    "seed": 18,
    "group": "Group 2"
+  },
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
+   "group": "Group 2"
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
+   "group": "Group 1"
   },
   "FRA": {
    "name": "France",
@@ -62,16 +72,6 @@
    "name": "Hong Kong",
    "seed": 8,
    "group": "Group 1"
-  },
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
-   "group": "Group 2"
-  },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
-   "group": "Group 2"
   },
   "GER": {
    "name": "Germany",
@@ -9701,6 +9701,180 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200390000--------",
+   "when": "2026-12-03T04:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "ROU",
+    "POL"
+   ],
+   "score": [
+    8,
+    5
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200390001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Eduard Ionescu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Zuzanna Wielgos / Maciej Kubik",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200390002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Andreea Dragoman",
+       "nat": "ROU"
+      },
+      {
+       "name": "Natalia Bajor",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200390003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      },
+      {
+       "name": "Milosz Redzimski",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200390004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Elizabeta Samara",
+       "nat": "ROU"
+      },
+      {
+       "name": "Anna Brzyska / Zuzanna Wielgos",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200390005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Mateusz Zalewski / Milosz Redzimski",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0100340000--------",
    "when": "2026-12-03T04:00:00Z",
    "round": "Group 1",
@@ -10069,6 +10243,16 @@
      "ga": 30
     },
     {
+     "nat": "ROU",
+     "name": "Romania",
+     "p": 8,
+     "w": 5,
+     "l": 3,
+     "pts": 13,
+     "gf": 48,
+     "ga": 44
+    },
+    {
      "nat": "TPE",
      "name": "Taiwan",
      "p": 7,
@@ -10079,34 +10263,14 @@
      "ga": 25
     },
     {
-     "nat": "ROU",
-     "name": "Romania",
-     "p": 7,
-     "w": 4,
-     "l": 3,
-     "pts": 11,
-     "gf": 40,
-     "ga": 39
-    },
-    {
      "nat": "POL",
      "name": "Poland",
-     "p": 7,
+     "p": 8,
      "w": 2,
-     "l": 5,
-     "pts": 9,
-     "gf": 34,
-     "ga": 45
-    },
-    {
-     "nat": "USA",
-     "name": "United States",
-     "p": 7,
-     "w": 2,
-     "l": 5,
-     "pts": 9,
-     "gf": 30,
-     "ga": 48
+     "l": 6,
+     "pts": 10,
+     "gf": 39,
+     "ga": 53
     },
     {
      "nat": "SVK",
@@ -10117,6 +10281,16 @@
      "pts": 9,
      "gf": 23,
      "ga": 49
+    },
+    {
+     "nat": "USA",
+     "name": "United States",
+     "p": 7,
+     "w": 2,
+     "l": 5,
+     "pts": 9,
+     "gf": 30,
+     "ga": 48
     },
     {
      "nat": "AUS",
