@@ -179,8 +179,8 @@ Reviews can likewise be led by a match, a player or a team's day. No two consecu
 
 ### 9. Headlines name the story
 
-- One story per headline: "Kallberg nearly costs France their semi-final" rather than "China and Japan win their groups as France edge Sweden 8-7".
-- The "Mixed Team World Cup day five" label goes to the kicker and slug, not the headline.
+- Day previews and reviews keep the label at the front: "Mixed Team World Cup day five:" for a review, "Mixed Team World Cup day six preview:" for a preview. After the label, one story: "Kallberg a game from beating France as China and Japan stay perfect" rather than "China and Japan win their groups as France edge Sweden 8-7".
+- The whole headline stays under 110 characters, so shorten the story part to fit the label.
 - The standfirst carries the second story.
 
 ### 10. Length follows the material
