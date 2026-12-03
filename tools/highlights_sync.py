@@ -100,6 +100,12 @@ def parse_ittf(v):
         a, b = (ITTF_TEAMS.get(x.strip(), x.strip()) for x in tie.group(1, 2))
         return {"id": v["id"], "title": f"{a} v {b}, {re.sub(r'^ITTF ', '', name)}", "gender": "X",
                 "tag": f"{name} {tie.group(4)}", "date": v.get("date")}
+    # "Top Points Day 4 - ITTF Mixed Team World Cup Chengdu 2026 Presented by ...": the ITTF's daily round-up (from day 3 of the 2026 Mixed Team World Cup)
+    top = re.match(r"^Top Points Day (\d+)\s*[-:]\s*(ITTF .+?\b(20\d\d))\b", v["title"], re.I)
+    if top:
+        name = re.sub(r"^(ITTF .*?(?:Cup|Championships|Finals|Games))(?:\s+[A-Z][\w-]*)*\s+20\d\d$", r"\1", top.group(2))
+        return {"id": v["id"], "title": f"{re.sub(r'^ITTF ', '', name)} top points, day {top.group(1)}", "gender": "X",
+                "tag": f"{name} {top.group(3)}", "date": v.get("date")}
     parts = [x.strip() for x in v["title"].split("|")]
     if len(parts) < 3 or parts[0].lower() != "highlights":
         return None

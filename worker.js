@@ -386,6 +386,13 @@ async function highlights(ctx, q) {
         out.push({ id: v.id, title: `${ittfTeam(tie[1])} v ${ittfTeam(tie[2])}, ${event}`, gender: "X", channel: "ITTF" });
         continue;
       }
+      // the ITTF's daily round-up: "Top Points Day 4 - ITTF Mixed Team World Cup Chengdu 2026 Presented by China Telecom"
+      const top = v.title.match(/^Top Points Day (\d+)\s*[-:]\s*ITTF (.+?\b20\d\d)\b/i);
+      if (top) {
+        const event = top[2].replace(/^(.*?(?:Cup|Championships|Finals|Games))(?:\s+[A-Z][\w-]*)*\s+20\d\d$/, "$1");
+        out.push({ id: v.id, title: `${event} top points, day ${top[1]}`, gender: "X", channel: "ITTF" });
+        continue;
+      }
       // the ITTF's session round-ups: "Highlights | Day 1 | Session 2 | ITTF Mixed Team World Cup 2026"
       if (parts.length < 3 || parts[0].toLowerCase() !== "highlights" || !/\b20\d\d\b/.test(parts[parts.length - 1])) continue;
       const event = parts[parts.length - 1].replace(/^ITTF\s+/, "").replace(/\s*\b20\d\d\b.*$/, "");
