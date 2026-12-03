@@ -191,6 +191,7 @@ Reviews can likewise be led by a match, a player or a team's day. No two consecu
 ### Before publishing
 
 - Read the finished article from top to bottom, as a reader would, after the last edit. Never edit a body by list position, and never publish a rewrite you have not reread. Then run `python3 tools/check_repeats.py data/articles/<slug>.json`, which flags paragraphs that say the same thing, repeated headings and empty sections. Fix anything it reports.
+- Structure: any piece over 500 words has a subhead every two to four paragraphs, each naming its story, and the sections run in order of importance. Where two sections are linked, the first sentence of the second picks up the thread from the first. Never leave a long run of paragraphs with no subhead, and never stack subheads over a single line of text.
 - No paragraph repeats a fact, a score or a sentence shape already used in another paragraph of the piece. State each point once, where it matters most.
 
 - Could a reader have got this article from the results page? If yes, rewrite.
