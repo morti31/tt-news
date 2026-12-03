@@ -1,7 +1,482 @@
 {
-  "updated": "2026-12-03T12:40:00Z",
+  "updated": "2026-12-03T16:35:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "mixed-team-world-cup-2026-day6-preview",
+      "category": "International",
+      "kind": "Preview",
+      "day": 6,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-04",
+      "published": "2026-12-03T16:35:00Z",
+      "headline": "Mixed Team World Cup day six preview: France meet South Korea and Germany face Taiwan for the semi-finals",
+      "summary": "South Korea v France and Germany v Taiwan on Friday decide who joins China and Japan in the Mixed Team World Cup semi-finals.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        }
+      ]
+    },
+    {
+      "id": "mixed-team-world-cup-2026-day5-review",
+      "category": "International",
+      "kind": "Review",
+      "day": 5,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-03",
+      "published": "2026-12-03T14:05:00Z",
+      "headline": "Mixed Team World Cup day five: China and Japan win their groups as France edge Sweden 8-7",
+      "summary": "China and Japan finished the day with eight wins from eight to top their groups, while France beat Sweden in the last game and Germany beat Russia to go second.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        },
+        {
+          "name": "The Paper (Chinese): Wang Chuqin says China have not yet reached the hard battles after an eighth straight win",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34618828"
+        },
+        {
+          "name": "China.com (Chinese): China's tough start against Singapore",
+          "url": "https://news.china.com/socialgd/10000169/20261203/50000828.html"
+        },
+        {
+          "name": "Sports.fr (French): France beat Sweden 8-7 and Hong Kong 8-4",
+          "url": "https://www.sports.fr/omnisports/tennis-de-table-omnisports/coupe-du-monde-mixte-la-france-toujours-la-1068211.html"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Mixed teams, Group 1",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "France",
+              "nat": "FRA"
+            },
+            {
+              "name": "Sweden",
+              "nat": "SWE"
+            }
+          ],
+          "score": [
+            8,
+            7
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Charlotte Lutz / Alexis Lebrun"
+                },
+                {
+                  "name": "Filippa Bergand / Elias Ranefur"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  12,
+                  14
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Félix Lebrun"
+                },
+                {
+                  "name": "Anton Källberg"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  12,
+                  10
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  10,
+                  12
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Jia Nan Yuan"
+                },
+                {
+                  "name": "Christina Kallberg"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Alexis Lebrun / Simon Gauzy"
+                },
+                {
+                  "name": "Mattias Karlsson / Anton Källberg"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Charlotte Lutz / Prithika Pavade"
+                },
+                {
+                  "name": "Nomin Baasan / Filippa Bergand"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  12,
+                  14
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, Group 2",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Germany",
+              "nat": "GER"
+            },
+            {
+              "name": "Russia",
+              "nat": "RUS"
+            }
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Nina Mittelham / Benedikt Duda"
+                },
+                {
+                  "name": "Mariia Tailakova / Nikita Artemenko"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  10,
+                  12
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Patrick Franziska"
+                },
+                {
+                  "name": "Vladimir Sidorenko"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  3,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  12,
+                  10
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Sabine Winter"
+                },
+                {
+                  "name": "Elizabet Abraamian"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Dang Qiu / Benedikt Duda"
+                },
+                {
+                  "name": "Vladimir Sidorenko / Evgeny Tikhonov"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  9
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  13,
+                  11
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's singles, France v Sweden",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Christina Kallberg",
+              "nat": "SWE"
+            },
+            {
+              "name": "Jia Nan Yuan",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "games": [
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              9
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, Germany v Russia",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Patrick Franziska",
+              "nat": "GER"
+            },
+            {
+              "name": "Vladimir Sidorenko",
+              "nat": "RUS"
+            }
+          ],
+          "score": [
+            2,
+            1
+          ],
+          "games": [
+            [
+              3,
+              11
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              12,
+              10
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, Sweden v Great Britain",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Anna Hursey",
+              "nat": "WAL"
+            },
+            {
+              "name": "Christina Kallberg",
+              "nat": "SWE"
+            }
+          ],
+          "score": [
+            2,
+            1
+          ],
+          "games": [
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              9,
+              11
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, Japan v United States",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Tomokazu Harimoto",
+              "nat": "JPN"
+            },
+            {
+              "name": "Kanak Jha",
+              "nat": "USA"
+            }
+          ],
+          "score": [
+            2,
+            1
+          ],
+          "games": [
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              7,
+              11
+            ]
+          ]
+        }
+      ],
+      "tags": [
+        "Félix Lebrun",
+        "Wang Chuqin",
+        "Patrick Franziska",
+        "Anna Hursey"
+      ],
+      "top": true
+    },
     {
       "id": "chen-meng-not-retired-youth-training-2026",
       "kind": "Update",
@@ -529,8 +1004,7 @@
         "Félix Lebrun",
         "Miwa Harimoto",
         "Anna Hursey"
-      ],
-      "top": true
+      ]
     },
     {
       "id": "ttbl-2026-27-lee-seungsoo-signs-ochsenhausen",
