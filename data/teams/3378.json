@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-03T04:12:00Z",
+ "updated": "2026-12-03T04:42:00Z",
  "format": "games",
  "teams": {
   "FRA": {
@@ -13,6 +13,16 @@
    "seed": 14,
    "group": "Group 1"
   },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
   "BRA": {
    "name": "Brazil",
    "seed": 11,
@@ -21,6 +31,16 @@
   "SGP": {
    "name": "Singapore",
    "seed": 16,
+   "group": "Group 1"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
    "group": "Group 1"
   },
   "IND": {
@@ -53,16 +73,6 @@
    "seed": 20,
    "group": "Group 2"
   },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
-  },
   "GER": {
    "name": "Germany",
    "seed": 4,
@@ -71,16 +81,6 @@
   "EGY": {
    "name": "Egypt",
    "seed": 7,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
    "group": "Group 2"
   },
   "RUS": {
@@ -9117,6 +9117,188 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0100320000--------",
+   "when": "2026-12-03T02:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "FRA",
+    "SWE"
+   ],
+   "score": [
+    8,
+    7
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100320001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Filippa Bergand / Elias Ranefur",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100320002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Félix Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100320003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Jia Nan Yuan",
+       "nat": "FRA"
+      },
+      {
+       "name": "Christina Kallberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100320004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Alexis Lebrun / Simon Gauzy",
+       "nat": "FRA"
+      },
+      {
+       "name": "Mattias Karlsson / Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100320005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Prithika Pavade",
+       "nat": "FRA"
+      },
+      {
+       "name": "Nomin Baasan / Filippa Bergand",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       12,
+       14
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0100330000--------",
    "when": "2026-12-03T02:00:00Z",
    "round": "Group 1",
@@ -9517,12 +9699,138 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100350000--------",
+   "when": "2026-12-03T04:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "BRA",
+    "SGP"
+   ],
+   "score": [
+    1,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100350001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Laura Watanabe / Felipe Arado",
+       "nat": "BRA"
+      },
+      {
+       "name": "Ming Ying Loy / Koen Pang",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       3,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100350002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Giulia Takahashi",
+       "nat": "BRA"
+      },
+      {
+       "name": "Zeng Jian",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100350003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Guilherme Teodoro",
+       "nat": "BRA"
+      },
+      {
+       "name": "Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       15,
+       17
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    }
+   ]
   }
  ],
  "groups": [
   {
    "name": "Group 1",
    "rows": [
+    {
+     "nat": "FRA",
+     "name": "France",
+     "p": 7,
+     "w": 6,
+     "l": 1,
+     "pts": 13,
+     "gf": 50,
+     "ga": 24
+    },
     {
      "nat": "KOR",
      "name": "South Korea",
@@ -9554,16 +9862,6 @@
      "ga": 31
     },
     {
-     "nat": "FRA",
-     "name": "France",
-     "p": 6,
-     "w": 5,
-     "l": 1,
-     "pts": 11,
-     "gf": 42,
-     "ga": 17
-    },
-    {
      "nat": "GBR",
      "name": "Great Britain",
      "p": 7,
@@ -9572,6 +9870,26 @@
      "pts": 10,
      "gf": 26,
      "ga": 45
+    },
+    {
+     "nat": "SWE",
+     "name": "Sweden",
+     "p": 7,
+     "w": 2,
+     "l": 5,
+     "pts": 9,
+     "gf": 39,
+     "ga": 43
+    },
+    {
+     "nat": "SGP",
+     "name": "Singapore",
+     "p": 7,
+     "w": 2,
+     "l": 5,
+     "pts": 9,
+     "gf": 29,
+     "ga": 42
     },
     {
      "nat": "IND",
@@ -9594,34 +9912,14 @@
      "ga": 36
     },
     {
-     "nat": "SWE",
-     "name": "Sweden",
-     "p": 6,
-     "w": 2,
-     "l": 4,
-     "pts": 8,
-     "gf": 32,
-     "ga": 35
-    },
-    {
-     "nat": "SGP",
-     "name": "Singapore",
-     "p": 6,
-     "w": 1,
-     "l": 5,
-     "pts": 7,
-     "gf": 21,
-     "ga": 41
-    },
-    {
      "nat": "BRA",
      "name": "Brazil",
-     "p": 6,
+     "p": 7,
      "w": 0,
-     "l": 6,
-     "pts": 6,
-     "gf": 11,
-     "ga": 48
+     "l": 7,
+     "pts": 7,
+     "gf": 12,
+     "ga": 56
     }
    ]
   },
