@@ -1,16 +1,16 @@
 {
  "event": "3378",
- "updated": "2026-12-03T04:42:00Z",
+ "updated": "2026-12-03T05:13:00Z",
  "format": "games",
  "teams": {
-  "FRA": {
-   "name": "France",
-   "seed": 6,
+  "CHN": {
+   "name": "China",
+   "seed": 1,
    "group": "Group 1"
   },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
    "group": "Group 1"
   },
   "ROU": {
@@ -23,6 +23,16 @@
    "seed": 18,
    "group": "Group 2"
   },
+  "FRA": {
+   "name": "France",
+   "seed": 6,
+   "group": "Group 1"
+  },
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
   "BRA": {
    "name": "Brazil",
    "seed": 11,
@@ -31,16 +41,6 @@
   "SGP": {
    "name": "Singapore",
    "seed": 16,
-   "group": "Group 1"
-  },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
    "group": "Group 1"
   },
   "IND": {
@@ -9701,6 +9701,118 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0100340000--------",
+   "when": "2026-12-03T04:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "CHN",
+    "CRO"
+   ],
+   "score": [
+    8,
+    0
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100340001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kuai Man / Lin Shidong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Dora Cosic / Tomislav Pucar",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100340002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Huang Youzheng",
+       "nat": "CHN"
+      },
+      {
+       "name": "Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100340003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Wang Manyu",
+       "nat": "CHN"
+      },
+      {
+       "name": "Hana Arapovic",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0100350000--------",
    "when": "2026-12-03T04:00:00Z",
    "round": "Group 1",
@@ -9822,6 +9934,16 @@
    "name": "Group 1",
    "rows": [
     {
+     "nat": "CHN",
+     "name": "China",
+     "p": 7,
+     "w": 7,
+     "l": 0,
+     "pts": 14,
+     "gf": 56,
+     "ga": 6
+    },
+    {
      "nat": "FRA",
      "name": "France",
      "p": 7,
@@ -9840,16 +9962,6 @@
      "pts": 13,
      "gf": 49,
      "ga": 31
-    },
-    {
-     "nat": "CHN",
-     "name": "China",
-     "p": 6,
-     "w": 6,
-     "l": 0,
-     "pts": 12,
-     "gf": 48,
-     "ga": 6
     },
     {
      "nat": "HKG",
@@ -9882,6 +9994,16 @@
      "ga": 43
     },
     {
+     "nat": "CRO",
+     "name": "Croatia",
+     "p": 7,
+     "w": 2,
+     "l": 5,
+     "pts": 9,
+     "gf": 32,
+     "ga": 44
+    },
+    {
      "nat": "SGP",
      "name": "Singapore",
      "p": 7,
@@ -9900,16 +10022,6 @@
      "pts": 9,
      "gf": 33,
      "ga": 48
-    },
-    {
-     "nat": "CRO",
-     "name": "Croatia",
-     "p": 6,
-     "w": 2,
-     "l": 4,
-     "pts": 8,
-     "gf": 32,
-     "ga": 36
     },
     {
      "nat": "BRA",
