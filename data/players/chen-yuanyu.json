@@ -5,11 +5,20 @@
  "gender": "M",
  "born": "2005-07-06",
  "hand": "Right",
+ "grip": "Shakehand",
+ "style": "Attacker with a full-body forehand loop and a powerful backhand flip",
+ "equipment": {
+  "forehand": "DHS NEO Hurricane 3",
+  "backhand": "Tibhar Hybrid K3 Pro",
+  "confirmed": "2026-12-03",
+  "source": "https://tabletennis-reference.com/player/detail/6237"
+ },
  "clubs": [],
  "honours": [],
  "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=135050"
+  "https://www.worldtabletennis.com/playerDescription?playerId=135050",
+  "https://tabletennis-reference.com/player/detail/6237",
+  "https://butterflyonline.com/chen-yuanyu-makes-a-statement-in-muscat/"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03"
 }

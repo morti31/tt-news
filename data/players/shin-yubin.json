@@ -5,8 +5,78 @@
  "gender": "W",
  "born": "2004-07-05",
  "hand": "Right",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Korean Air",
+   "current": true
+  }
+ ],
  "honours": [
+  {
+   "year": 2026,
+   "event": "US Smash, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Singapore Smash, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "Singapore Smash, women's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "World Cup, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Games, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "WTT Finals, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2025,
+   "event": "US Smash, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "Europe Smash, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "China Smash, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "World Championships, women's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "World Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "Asian Championships, team",
+   "result": "Bronze"
+  },
   {
    "year": 2024,
    "event": "Olympic Games, mixed doubles",
@@ -14,15 +84,106 @@
   },
   {
    "year": 2024,
-   "event": "Olympic Games, women's team",
+   "event": "Olympic Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "Mixed Team World Cup",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Saudi Smash, women's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Singapore Smash, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "World Championships, women's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "Mixed Team World Cup",
+   "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "Asian Championships, women's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "Asian Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "Asian Games, women's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2022,
+   "event": "Asian Games, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "Asian Games, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "Asian Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, women's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2019,
+   "event": "Team World Cup",
    "result": "Bronze"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=123977",
   "https://ettu.org/en/n/news/2024/july/paris-2024--china-takes-mixed-doubles-gold--korea-republic-bags-bronze",
-  "https://cm.asiae.co.kr/en/article/2024081019184121447"
+  "https://cm.asiae.co.kr/en/article/2024081019184121447",
+  "https://en.wikipedia.org/wiki/Shin_Yu-bin",
+  "https://ko.wikipedia.org/wiki/신유빈",
+  "https://supple.kr/news/cmue9jhx90000dvuugr5y98k4",
+  "https://www.news.cn/20261007/51950c15601e438ead4150d745ddcca5/c.html"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03",
+ "birthplace": "Suwon, South Korea",
+ "height_cm": 169,
+ "grip": "Shakehand"
 }

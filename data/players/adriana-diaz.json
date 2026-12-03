@@ -4,12 +4,263 @@
  "nat": "PUR",
  "gender": "W",
  "born": "2000-10-31",
+ "birthplace": "Arecibo, Puerto Rico",
+ "height_cm": 163,
  "hand": "Right",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=115009"
+ "grip": "Shakehand",
+ "style": "Topspin and counter-attacker",
+ "equipment": {
+  "blade": "Viscaria Super ALC",
+  "sponsor": "Butterfly",
+  "confirmed": "2026-12-03",
+  "source": "https://revspin.net/shop/home/1374-adriana-diaz-pro-line-racket.html"
+ },
+ "clubs": [
+  {
+   "club": "Dabang Smashers",
+   "league": "Ultimate Table Tennis",
+   "from": "2018"
+  },
+  {
+   "club": "Kinoshita Abyell Kanagawa",
+   "league": "T.League",
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2026,
+   "event": "Pan American Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Central American and Caribbean Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Central American and Caribbean Games, doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Central American and Caribbean Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Central American and Caribbean Games, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "Pan American Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2025,
+   "event": "Pan American Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2025,
+   "event": "Pan American Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "Pan American Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "Pan American Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "Pan American Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "Pan American Games, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "Pan American Championships, doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "Pan American Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "Pan American Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "Central American and Caribbean Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "Central American and Caribbean Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "Central American and Caribbean Games, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "Central American and Caribbean Games, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "Pan American Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2022,
+   "event": "Pan American Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "Pan American Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "Pan American Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "Pan American Championships, doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "Pan American Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "Pan American Games, doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "Pan American Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "Pan American Games, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "Pan American Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2018,
+   "event": "Pan American Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "Pan American Championships, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "Central American and Caribbean Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "Central American and Caribbean Games, doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "Central American and Caribbean Games, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "Central American and Caribbean Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2017,
+   "event": "Pan American Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2017,
+   "event": "Pan American Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2015,
+   "event": "Pan American Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2014,
+   "event": "Central American and Caribbean Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2014,
+   "event": "Central American and Caribbean Games, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2014,
+   "event": "Central American and Caribbean Games, doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2014,
+   "event": "Central American and Caribbean Games, singles",
+   "result": "Bronze"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=115009",
+  "https://en.wikipedia.org/wiki/Adriana_D%C3%ADaz_(table_tennis)",
+  "https://revspin.net/shop/home/1374-adriana-diaz-pro-line-racket.html",
+  "https://tabletennis-reference.com/player/detail/1139",
+  "https://tleague.jp/team/ka-kanagawa/player/",
+  "https://www.elnuevodia.com/deportes/otros-deportes/notas/reina-absoluta-de-america-adriana-diaz-conquista-su-septima-corona-panamericana/",
+  "https://en.wikipedia.org/wiki/2017_Pan_American_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2018_Pan_American_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2019_Pan_American_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2021_Pan_American_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2022_Pan_American_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2023_Pan_American_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2024_Pan_American_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2025_Pan_American_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/Table_tennis_at_the_2015_Pan_American_Games",
+  "https://en.wikipedia.org/wiki/Table_tennis_at_the_2019_Pan_American_Games",
+  "https://en.wikipedia.org/wiki/Table_tennis_at_the_2023_Pan_American_Games",
+  "https://en.wikipedia.org/wiki/Table_tennis_at_the_2014_Central_American_and_Caribbean_Games",
+  "https://en.wikipedia.org/wiki/Table_tennis_at_the_2018_Central_American_and_Caribbean_Games",
+  "https://en.wikipedia.org/wiki/Table_tennis_at_the_2023_Central_American_and_Caribbean_Games",
+  "https://en.wikipedia.org/wiki/Table_tennis_at_the_2026_Central_American_and_Caribbean_Games"
+ ],
+ "checked": "2026-12-03"
 }

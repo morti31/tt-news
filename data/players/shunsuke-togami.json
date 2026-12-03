@@ -5,7 +5,38 @@
  "gender": "M",
  "born": "2001-08-24",
  "hand": "Right",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "T.T Saitama",
+   "league": "T.League",
+   "from": "2018",
+   "to": "2020"
+  },
+  {
+   "club": "Ryukyu Asteeda",
+   "league": "T.League",
+   "from": "2020",
+   "to": "2022"
+  },
+  {
+   "club": "TTF Liebherr Ochsenhausen",
+   "league": "Tischtennis Bundesliga",
+   "from": "2022",
+   "to": "2023"
+  },
+  {
+   "club": "Kinoshita Meister Tokyo",
+   "league": "T.League",
+   "from": "2023",
+   "to": "2024"
+  },
+  {
+   "club": "TTF Liebherr Ochsenhausen",
+   "league": "Tischtennis Bundesliga",
+   "from": "2024",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
@@ -13,16 +44,107 @@
    "result": "Silver"
   },
   {
+   "year": 2026,
+   "event": "Asian Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Games, men's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "World Championships, men's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2025,
+   "event": "Mixed Team World Cup",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "Asian Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "WTT Finals, men's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Saudi Smash, men's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, men's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "Mixed Team World Cup",
+   "result": "Bronze"
+  },
+  {
    "year": 2022,
    "event": "World Team Championships",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "World Championships, men's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, men's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "Asian Championships, men's doubles",
    "result": "Bronze"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=133694",
   "https://www.allabouttabletennis.com/world-championships-2022-mens-team-event.html",
-  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/Shunsuke_Togami",
+  "https://ja.wikipedia.org/wiki/戸上隼輔",
+  "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_starcontender_saojosedoscampos_2026/players/010357.html",
+  "https://www.butterfly-global.com/en/sponsoring/detail/togami-shunsuke.html",
+  "https://www.ttbl.de/news/post/69d63a33db7dfa0001c96783",
+  "https://www.news.cn/20261007/51950c15601e438ead4150d745ddcca5/c.html",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/09/042426_amp.html"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03",
+ "birthplace": "Tsu, Japan",
+ "height_cm": 170,
+ "grip": "Shakehand",
+ "style": "Two-winged drive attacker, inverted rubber on both sides",
+ "equipment": {
+  "blade": "Butterfly Fan Zhendong ALC",
+  "sponsor": "Butterfly",
+  "confirmed": "2026-12-03",
+  "source": "https://www.butterfly-global.com/en/sponsoring/detail/togami-shunsuke.html"
+ }
 }

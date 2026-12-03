@@ -3,14 +3,39 @@
  "ittf_id": "132132",
  "nat": "CHN",
  "gender": "W",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Shanghai Center",
+   "league": "China Super League",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
    "event": "Asian Championships, singles",
    "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, doubles",
+   "result": "Bronze"
   }
  ],
- "sources": [],
- "checked": "2026-11-06"
+ "sources": [
+  "https://news.qq.com/rain/a/20260723A001E900",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/10/042774.html",
+  "https://www.news.cn/sports/20261023/1bfabfb84e7a4027b65cc90724ba88b2/c.html"
+ ],
+ "checked": "2026-12-03"
 }

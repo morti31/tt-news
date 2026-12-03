@@ -5,21 +5,104 @@
  "gender": "M",
  "born": "1996-10-29",
  "hand": "Right",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "TTC Frickenhausen",
+   "from": "2014",
+   "to": "2015"
+  },
+  {
+   "club": "TTC Ober-Erlenbach",
+   "from": "2015",
+   "to": "2016"
+  },
+  {
+   "club": "ASV Grünwettersbach",
+   "to": "2021"
+  },
+  {
+   "club": "Borussia Düsseldorf",
+   "league": "Tischtennis Bundesliga",
+   "from": "2021",
+   "current": true
+  }
+ ],
  "honours": [
+  {
+   "year": 2026,
+   "event": "European Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "Mixed Team World Cup",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "European Team Championships",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "WTT Finals, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2022,
+   "event": "European Championships, singles",
+   "result": "Gold"
+  },
   {
    "year": 2022,
    "event": "World Team Championships",
    "result": "Silver"
+  },
+  {
+   "year": 2021,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "European Championships, mixed doubles",
+   "result": "Gold"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=114715",
-  "https://www.allabouttabletennis.com/world-championships-2022-mens-team-event.html"
+  "https://en.wikipedia.org/wiki/Dang_Qiu",
+  "https://de.wikipedia.org/wiki/Dang_Qiu",
+  "https://www.borussia-duesseldorf.com/en/pro/team",
+  "https://www.butterfly-global.com/en/sponsoring/detail/qiu-dang.html",
+  "https://butterflyonline.com/butterfly-favorites-dang-qius-forehand-ovtcharov-as-trainer",
+  "https://ultraspin.pages.dev/articles/insights-from-felix-lebrun-and-qiu-dang-and-the-many-sides-o-59/",
+  "https://www.allabouttabletennis.com/world-championships-2022-mens-team-event.html",
+  "https://en.wikipedia.org/wiki/2026_European_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/List_of_European_Table_Tennis_Championships_medalists",
+  "https://tabletennis.media/2025/12/07/team-china-wins-the-mixed-team-world-cup-again-as-harimoto-faced-controversial-moment/",
+  "https://www.ettu.org/?p=13041"
  ],
- "checked": "2026-11-06",
- "stub": true,
- "notes": [
-  "Not in the main draw at WTT Star Contender Muscat in November 2026 after being listed in the field before qualifying; no reason given."
- ]
+ "checked": "2026-12-03",
+ "birthplace": "Nürtingen, Germany",
+ "height_cm": 180,
+ "grip": "Penhold",
+ "style": "Penhold attacker with a reverse penhold backhand; compact, fast and tactical",
+ "equipment": {
+  "blade": "Butterfly Viscaria CS (custom penhold)",
+  "forehand": "Butterfly Dignics 09C",
+  "sponsor": "Butterfly",
+  "confirmed": "2026-12-03",
+  "source": "https://www.borussia-duesseldorf.com/en/pro/team"
+ }
 }

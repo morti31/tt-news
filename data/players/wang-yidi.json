@@ -8,7 +8,13 @@
  "height_cm": 163,
  "hand": "Right",
  "grip": "Shakehand",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Shandong Weiqiao Xiangshang Sport",
+   "league": "China Super League",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
@@ -19,6 +25,16 @@
    "year": 2026,
    "event": "World Team Championships",
    "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, singles",
+   "result": "Bronze"
   },
   {
    "year": 2024,
@@ -59,7 +75,10 @@
  "sources": [
   "https://en.wikipedia.org/wiki/Wang_Yidi",
   "https://www.allabouttabletennis.com/world-championships-2022-womens-team-event.html",
-  "https://en.wikipedia.org/wiki/2024_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2024_World_Team_Table_Tennis_Championships",
+  "https://news.qq.com/rain/a/20260723A001E900",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/10/042774.html",
+  "https://www.news.cn/sports/20261023/1bfabfb84e7a4027b65cc90724ba88b2/c.html"
  ],
- "checked": "2026-11-06"
+ "checked": "2026-12-03"
 }

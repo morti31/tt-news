@@ -7,19 +7,74 @@
  "hand": "Right",
  "clubs": [
   {
-   "club": "1. FC Saarbrücken",
-   "league": "Tischtennis Bundesliga"
+   "club": "TSV Bad Königshofen",
+   "league": "Tischtennis Bundesliga",
+   "from": "2017",
+   "to": "2018"
   },
   {
-   "club": "KS Orlicz Suchedniów",
+   "club": "1. FC Saarbrücken",
+   "league": "Tischtennis Bundesliga",
+   "from": "2018",
+   "to": "2026"
+  },
+  {
+   "club": "KS Orlicz 1924 Suchedniów",
+   "from": "2026",
    "current": true
   }
  ],
- "honours": [],
+ "honours": [
+  {
+   "year": 2025,
+   "event": "European Team Championships",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "European Championships, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2022,
+   "event": "Mediterranean Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "Mediterranean Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "Mediterranean Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2017,
+   "event": "European Championships, team",
+   "result": "Bronze"
+  }
+ ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=118927",
+  "https://en.wikipedia.org/wiki/Darko_Jorgi%C4%87",
+  "https://de.wikipedia.org/wiki/Darko_Jorgi%C4%87",
+  "https://top16montreux.com/wp-content/uploads/2026/01/Top16-Montreux-Darko-Jorgic.pdf",
+  "https://tibhar.info/en/darko-jorgic/",
+  "https://www.ttbl.de/news/post/698093ff55f24800015b8788",
+  "https://news.tabletennis.tv/news/darko-jorgic-to-leave-1-fc-saarbrucken-tt",
   "https://www.ettu.org/roskilde-and-lille-rock-hylo-ettu-champions-league-with-stunning-upsets/"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03",
+ "birthplace": "Trbovlje, Slovenia",
+ "height_cm": 182,
+ "grip": "Shakehand",
+ "style": "Aggressive modern attacker, known for a backhand serve from the forehand corner",
+ "coach": "Mihovil Vasilj",
+ "equipment": {
+  "sponsor": "Tibhar",
+  "confirmed": "2026-12-03",
+  "source": "https://tibhar.info/en/darko-jorgic/"
+ }
 }

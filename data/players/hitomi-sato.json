@@ -8,7 +8,13 @@
  "height_cm": 163,
  "hand": "Right",
  "grip": "Shakehand",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Nippon Paint Mallets",
+   "league": "T.League",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2022,
@@ -27,7 +33,8 @@
   }
  ],
  "sources": [
-  "https://en.wikipedia.org/wiki/Hitomi_Sato_(table_tennis)"
+  "https://en.wikipedia.org/wiki/Hitomi_Sato_(table_tennis)",
+  "https://tleague.jp/team/np-mallets/player/"
  ],
- "checked": "2026-11-06"
+ "checked": "2026-12-03"
 }

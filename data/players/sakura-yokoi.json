@@ -4,12 +4,53 @@
  "nat": "JPN",
  "gender": "W",
  "born": "2004-04-23",
+ "height_cm": 155,
  "hand": "Right",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=135935"
+ "grip": "Shakehand",
+ "style": "Two-winged drive attacker with inverted rubber on both sides",
+ "coach": "Ryusuke Sakamoto",
+ "equipment": {
+  "blade": "DHS Hurricane Long 5",
+  "forehand": "DHS Hurricane 3 National (blue sponge)",
+  "backhand": "DHS Hurricane 3 National (blue sponge)",
+  "confirmed": "2026-12-03",
+  "source": "https://tabletennis-reference.com/player/detail/6976"
+ },
+ "clubs": [
+  {
+   "club": "Kyushu Asteeda",
+   "league": "T.League",
+   "from": 2021,
+   "to": 2022
+  },
+  {
+   "club": "Nippon Paint Mallets",
+   "league": "T.League",
+   "from": 2022,
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2024,
+   "event": "WTT Finals, women's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, women's doubles",
+   "result": "Gold"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=135935",
+  "https://ja.wikipedia.org/wiki/横井咲桜",
+  "https://www.tv-tokyo.co.jp/wttc2025/players/yokoisakura.html",
+  "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_starcontender_saojosedoscampos_2026/players/010333.html",
+  "https://tabletennis-reference.com/player/detail/6976",
+  "https://en.wikipedia.org/wiki/2024_Asian_Table_Tennis_Championships",
+  "https://spread-sports.jp/?p=354270",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/01/041079.html"
+ ],
+ "checked": "2026-12-03"
 }

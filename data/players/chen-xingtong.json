@@ -4,7 +4,13 @@
  "nat": "CHN",
  "gender": "W",
  "born": "1997-05-27",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Shandong Luneng",
+   "league": "China Super League",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
@@ -26,7 +32,8 @@
   "https://www.wikiwand.com/en/articles/Chen_Xingtong",
   "https://www.allabouttabletennis.com/world-championships-2022-womens-team-event.html",
   "https://en.wikipedia.org/wiki/2024_World_Team_Table_Tennis_Championships",
-  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
+  "https://news.qq.com/rain/a/20260723A001E900"
  ],
- "checked": "2026-11-06"
+ "checked": "2026-12-03"
 }

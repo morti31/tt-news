@@ -4,15 +4,251 @@
  "nat": "GER",
  "gender": "M",
  "born": "1988-09-02",
+ "birthplace": "Kyiv, Ukraine",
+ "height_cm": 186,
  "hand": "Right",
- "clubs": [],
- "honours": [],
+ "grip": "Shakehand",
+ "style": "Attacker with powerful forehand and backhand attacks built on a distinctive, versatile serve",
+ "equipment": {
+  "blade": "Ovtcharov Innerforce ALC",
+  "forehand": "Dignics 09C",
+  "sponsor": "Butterfly",
+  "confirmed": "2026-12-03",
+  "source": "https://www.butterfly-global.com/en/product/ovtcharov-dimitrij/"
+ },
+ "clubs": [
+  {
+   "club": "TSV Schwalbe Tündern",
+   "to": "2007"
+  },
+  {
+   "club": "Borussia Düsseldorf",
+   "from": "2007",
+   "to": "2009"
+  },
+  {
+   "club": "Royal Villette Charleroi",
+   "from": "2009",
+   "to": "2010"
+  },
+  {
+   "club": "Fakel Orenburg",
+   "from": "2010",
+   "to": "2022"
+  },
+  {
+   "club": "Guangdong",
+   "league": "China Super League",
+   "from": "2013"
+  },
+  {
+   "club": "TTC Neu-Ulm",
+   "from": "2022",
+   "to": "2024"
+  },
+  {
+   "club": "Olympiakos Piraeus",
+   "from": "2023",
+   "to": "2024"
+  },
+  {
+   "club": "TTC RhönSprudel Fulda-Maberzell",
+   "league": "Tischtennis Bundesliga",
+   "from": "2024",
+   "current": true
+  }
+ ],
+ "honours": [
+  {
+   "year": 2024,
+   "event": "European Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "World Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "Olympic Games, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "Olympic Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2021,
+   "event": "European Championships, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2019,
+   "event": "European Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2017,
+   "event": "World Cup, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2017,
+   "event": "ITTF World Tour Grand Finals, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2017,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2016,
+   "event": "Olympic Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2015,
+   "event": "European Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2015,
+   "event": "European Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2015,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2015,
+   "event": "World Cup, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2014,
+   "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2014,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2014,
+   "event": "ITTF World Tour Grand Finals, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2013,
+   "event": "World Cup, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2013,
+   "event": "European Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2013,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2012,
+   "event": "Olympic Games, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2012,
+   "event": "Olympic Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2012,
+   "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2012,
+   "event": "European Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2011,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2010,
+   "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2010,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2009,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2008,
+   "event": "Olympic Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2008,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2007,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2007,
+   "event": "European Championships, singles",
+   "result": "Bronze"
+  }
+ ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=107028",
-  "https://www.tischtennis.de/news/mixed-team-world-cup-winter-und-franziska-fuehren-team-in-chengdu-an.html"
+  "https://www.tischtennis.de/news/mixed-team-world-cup-winter-und-franziska-fuehren-team-in-chengdu-an.html",
+  "https://en.wikipedia.org/wiki/Dimitrij_Ovtcharov",
+  "https://de.wikipedia.org/wiki/Dimitrij_Ovtcharov",
+  "https://www.butterfly-global.com/en/product/ovtcharov-dimitrij/",
+  "https://tabletennis-reference.com/player/detail/40",
+  "https://www.ttbl.de/bundesliga/teams",
+  "https://www.ittf.com/2017/12/17/fan-zhendong-turns-tables-wins-astana",
+  "https://www.ettu.org/?p=23893",
+  "https://en.wikipedia.org/wiki/2020_European_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2025_European_Table_Tennis_Championships"
  ],
- "checked": "2026-11-06",
- "stub": true,
+ "checked": "2026-12-03",
  "notes": [
   "Left out of Germany's Mixed Team World Cup squad for Chengdu (November 2026) at his own request; the DTTB said a tournament that long would come too soon after his upper-arm injury."
  ]

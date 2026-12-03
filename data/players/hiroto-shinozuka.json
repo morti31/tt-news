@@ -4,22 +4,87 @@
  "nat": "JPN",
  "gender": "M",
  "born": "2003-12-23",
+ "birthplace": "Aichi Prefecture, Japan",
+ "height_cm": 165,
  "hand": "Left",
- "clubs": [],
+ "grip": "Shakehand",
+ "style": "Left-handed shakehand drive attacker, inverted rubber on both sides",
+ "equipment": {
+  "blade": "Timo Boll ALC",
+  "forehand": "Dignics 09C",
+  "backhand": "Zyre 03",
+  "confirmed": "2026-12-03",
+  "source": "https://tabletennis-reference.com/player/detail/5043"
+ },
+ "clubs": [
+  {
+   "club": "Ryukyu Asteeda",
+   "league": "T.League",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
    "event": "World Team Championships",
    "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Games, doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "World Championships, doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2025,
+   "event": "World Cup, mixed team",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "Asian Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, team",
+   "result": "Bronze"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=134442",
   "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
-  "https://rallys.online/topic/international/261125mixedteamworldcupkawakami/"
+  "https://rallys.online/topic/international/261125mixedteamworldcupkawakami/",
+  "https://en.wikipedia.org/wiki/Hiroto_Shinozuka",
+  "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_champions_yokohama_2026/players/009780.html",
+  "https://tabletennis-reference.com/player/detail/5043",
+  "https://tleague.jp/team/ryukyu/player/"
  ],
- "checked": "2026-11-06",
- "stub": true,
+ "checked": "2026-12-03",
  "notes": [
   "Retired during his last-16 match against Chen Yuanyu at WTT Star Contender Muscat on 20 November 2026 and withdrew from Japan's Mixed Team World Cup squad on 25 November 2026; no reason was given. He had also missed WTT Champions Frankfurt in November 2026 injured."
  ]

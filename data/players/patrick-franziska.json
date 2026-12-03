@@ -7,20 +7,177 @@
  "hand": "Right",
  "clubs": [
   {
+   "club": "TSV 1875 Höchst",
+   "from": "1998",
+   "to": "2005"
+  },
+  {
+   "club": "SV Mörlenbach"
+  },
+  {
+   "club": "TTC 1947 Elz"
+  },
+  {
+   "club": "TG Hanau",
+   "league": "Tischtennis Bundesliga",
+   "from": "2009",
+   "to": "2012"
+  },
+  {
+   "club": "TTC RhönSprudel Fulda-Maberzell",
+   "league": "Tischtennis Bundesliga",
+   "from": "2012",
+   "to": "2014"
+  },
+  {
+   "club": "Borussia Düsseldorf",
+   "league": "Tischtennis Bundesliga",
+   "from": "2014",
+   "to": "2016"
+  },
+  {
    "club": "1. FC Saarbrücken",
    "league": "Tischtennis Bundesliga",
+   "from": "2016",
    "current": true
   }
  ],
- "honours": [],
+ "honours": [
+  {
+   "year": 2025,
+   "event": "Mixed Team World Cup",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "European Team Championships",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "Saudi Smash, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "European Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "World Championships, men's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "Olympic Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2021,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "World Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "European Games, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "European Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2018,
+   "event": "European Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2018,
+   "event": "European Championships, men's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2018,
+   "event": "European Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2017,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2016,
+   "event": "European Championships, men's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2015,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2014,
+   "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2014,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2013,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2010,
+   "event": "European Team Championships",
+   "result": "Gold"
+  }
+ ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=102832",
   "https://www.ttbl.de/bundesliga/teams",
-  "https://www.tagesspiegel.de/sport/dpa-patrick-franziska-trikottrockner-gesucht-tischtennis-star-nimmt-laubblaser-16259361.html"
+  "https://www.tagesspiegel.de/sport/dpa-patrick-franziska-trikottrockner-gesucht-tischtennis-star-nimmt-laubblaser-16259361.html",
+  "https://de.wikipedia.org/wiki/Patrick_Franziska",
+  "https://en.wikipedia.org/wiki/Patrick_Franziska",
+  "https://www.butterfly-global.com/en/sponsoring/detail/franziska-patrick.html"
  ],
- "checked": "2026-11-09",
- "stub": true,
+ "checked": "2026-12-03",
  "notes": [
   "Reached the WTT Champions finals in Montpellier and Frankfurt in consecutive weeks in November 2026, losing to Jang Woojin and Tomokazu Harimoto."
- ]
+ ],
+ "birthplace": "Bensheim, Germany",
+ "height_cm": 190,
+ "grip": "Shakehand",
+ "equipment": {
+  "blade": "Butterfly Franziska Innerforce ZLC",
+  "sponsor": "Butterfly",
+  "confirmed": "2026-12-03",
+  "source": "https://www.butterfly-global.com/en/sponsoring/detail/franziska-patrick.html"
+ }
 }

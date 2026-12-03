@@ -5,16 +5,56 @@
  "gender": "M",
  "born": "1998-12-14",
  "hand": "Left",
- "clubs": [],
- "honours": [],
+ "clubs": [
+  {
+   "club": "Copenhagen BTK"
+  },
+  {
+   "club": "CPH Table Tennis"
+  },
+  {
+   "club": "GV Hennebont",
+   "league": "Pro A"
+  },
+  {
+   "club": "Borussia Dortmund",
+   "league": "Tischtennis Bundesliga",
+   "current": true
+  }
+ ],
+ "honours": [
+  {
+   "year": 2021,
+   "event": "European Team Championships",
+   "result": "Bronze"
+  }
+ ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=115029",
-  "https://www.worldtabletennis.com/eventInfo?eventId=3257"
+  "https://www.worldtabletennis.com/eventInfo?eventId=3257",
+  "https://top16montreux.com/wp-content/uploads/2026/01/Top16-Montreux-Anders-Lind.pdf",
+  "https://tabletennis.media/players/anders-lind",
+  "https://www.donic.com/en/donicfamily/Champions-Talents/Anders-Lind-2026/",
+  "https://www.paddlepalace.com/Anders-Lind-DEN-Champion-Pro-Special-DONIC/productinfo/ZZCSDLHC",
+  "https://www.bvb.de/de/de/mannschaften/tischtennis/1-mannschaft.html",
+  "https://www.ittf.com/2021/10/05/anders-lind-defying-odds-cluj-napoca"
  ],
- "checked": "2026-11-06",
- "stub": true,
+ "checked": "2026-12-03",
  "notes": [
   "Top seed at WTT Contender Istanbul in November 2026, but did not play his opening singles or doubles matches on 12 November; Andre Bertelsmeier took his place in the draw.",
   "Not in the main draw at WTT Star Contender Muscat in November 2026, a week after missing his opening matches in Istanbul; no reason given."
- ]
+ ],
+ "birthplace": "Hørsholm, Denmark",
+ "height_cm": 183,
+ "grip": "Shakehand",
+ "style": "Creative, unpredictable all-round attacker with varied spin, known for backhand sidespin flicks and pushes",
+ "coach": "Michael Maze",
+ "equipment": {
+  "blade": "Donic Anders Lind Hexa Carbon",
+  "forehand": "Donic BlueGrip C2",
+  "backhand": "Donic BlueGrip C2",
+  "sponsor": "Donic",
+  "confirmed": "2026-12-03",
+  "source": "https://www.paddlepalace.com/Anders-Lind-DEN-Champion-Pro-Special-DONIC/productinfo/ZZCSDLHC"
+ }
 }

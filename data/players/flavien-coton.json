@@ -4,18 +4,47 @@
  "nat": "FRA",
  "gender": "M",
  "born": "2008-04-07",
- "clubs": [],
+ "birthplace": "Lambres-lez-Douai, France",
+ "height_cm": 180,
+ "hand": "Right",
+ "grip": "Shakehand",
+ "style": "Close-to-the-table attacker with a strong backhand topspin",
+ "equipment": {
+  "blade": "Donic Relevant",
+  "forehand": "Donic Bluestar A1",
+  "backhand": "Donic Bluestar A1",
+  "sponsor": "Donic",
+  "confirmed": "2026-12-03",
+  "source": "https://www.donic.com/en/donicfamily/Champions-Talents/Flavien-Coton-2026/"
+ },
+ "clubs": [
+  {
+   "club": "CTT Bruille",
+   "league": "Pro A",
+   "from": 2011,
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
    "event": "World Team Championships",
    "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "European Team Championships",
+   "result": "Gold"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=144528",
-  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
+  "https://fr.wikipedia.org/wiki/Flavien_Coton",
+  "https://www.donic.com/en/donicfamily/Champions-Talents/Flavien-Coton-2026/",
+  "https://tabletennis.media/players/flavien-coton",
+  "https://fflose.com/tennis-de-table-le-scenario-inadmissible-de-flavien-coton-en-pro-a/",
+  "https://news.tabletennis.tv/news/france-ettu-european-team-championships-2025-gold-medal"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03"
 }

@@ -5,24 +5,109 @@
  "gender": "W",
  "born": "2002-06-15",
  "hand": "Left",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Kinoshita Abyell Kanagawa",
+   "league": "T.League",
+   "from": "2018",
+   "to": "2021"
+  },
+  {
+   "club": "Nissay Red Elf",
+   "league": "T.League",
+   "from": "2021",
+   "to": "2022"
+  },
+  {
+   "club": "Kinoshita Abyell Kanagawa",
+   "league": "T.League",
+   "from": "2022",
+   "current": true
+  }
+ ],
  "honours": [
+  {
+   "year": 2026,
+   "event": "Asian Games, team",
+   "result": "Silver"
+  },
   {
    "year": 2026,
    "event": "World Team Championships",
    "result": "Silver"
   },
   {
+   "year": 2026,
+   "event": "Asian Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "World Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "WTT Finals, doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "Asian Championships, doubles",
+   "result": "Bronze"
+  },
+  {
    "year": 2022,
+   "event": "Asian Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2022,
+   "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "Asian Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2018,
    "event": "World Team Championships",
    "result": "Silver"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=124591",
+  "https://en.wikipedia.org/wiki/Miyu_Nagasaki",
+  "https://ja.wikipedia.org/wiki/長﨑美柚",
+  "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_contender_taiyuan_2026/players/001482.html",
+  "https://sports.yahoo.co.jp/official/detail/2026100700015-spnaviow",
+  "https://spread-sports.jp/archives/354357",
   "https://www.allabouttabletennis.com/world-championships-2022-womens-team-event.html",
-  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2025_Asian_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2026_Asian_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2023_Asian_Table_Tennis_Championships"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03",
+ "birthplace": "Ebina, Japan",
+ "height_cm": 164,
+ "grip": "Shakehand",
+ "style": "Left-handed attacker with inverted rubbers on both sides, strong backhand flick"
 }

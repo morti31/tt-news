@@ -4,12 +4,110 @@
  "nat": "EGY",
  "gender": "W",
  "born": "2007-12-12",
+ "birthplace": "Cairo, Egypt",
  "hand": "Right",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=131335"
+ "grip": "Shakehand",
+ "style": "Offensive player with an explosive forehand",
+ "equipment": {
+  "blade": "Cybershape Wood",
+  "sponsor": "Stiga",
+  "confirmed": "2026-12-03",
+  "source": "https://www.stigasports.com/eu/hana-goda"
+ },
+ "clubs": [
+  {
+   "club": "Metz TT",
+   "league": "Pro A",
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2026,
+   "event": "African Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "African Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Mediterranean Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Mediterranean Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Mediterranean Games, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "African Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2024,
+   "event": "African Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2024,
+   "event": "African Championships, doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2024,
+   "event": "African Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "African Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "African Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "African Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2022,
+   "event": "Mediterranean Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2022,
+   "event": "African Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "African Championships, singles",
+   "result": "Silver"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=131335",
+  "https://en.wikipedia.org/wiki/Hana_Goda",
+  "https://www.stigasports.com/eu/hana-goda",
+  "https://tabletennis-reference.com/player/detail/1860",
+  "https://egyptian-gazette.com/sports/egypts-goda-seals-african-table-tennis-crown/",
+  "https://sportnewsafrica.com/en/news/table-tennis-egypt-beat-tunisia-to-take-the-title-in-tangier/",
+  "https://en.wikipedia.org/wiki/Table_tennis_at_the_2026_Mediterranean_Games",
+  "https://storage.googleapis.com/stupaprodsguscentral/ettu-website-wordpress/2026/08/2026-Team_Roster_ECLW.pdf",
+  "https://www.fftt.com/actualites/pro-a-pro-b/charlotte-lutz-et-thibault-poret-elus-joueuse-et-joueur-du-mois-en-pro-a/"
+ ],
+ "checked": "2026-12-03"
 }

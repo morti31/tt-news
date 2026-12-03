@@ -5,15 +5,119 @@
  "gender": "W",
  "born": "1992-09-27",
  "hand": "Right",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "TSV Oberalting"
+  },
+  {
+   "club": "SC Wörthsee"
+  },
+  {
+   "club": "TSV Schwabhausen",
+   "from": "2004",
+   "to": "2012"
+  },
+  {
+   "club": "SV DJK Kolbermoor",
+   "league": "Women's Bundesliga",
+   "from": "2012",
+   "to": "2019"
+  },
+  {
+   "club": "TSV Schwabhausen",
+   "from": "2019",
+   "to": "2023"
+  },
+  {
+   "club": "TSV Dachau 1865",
+   "league": "Women's Bundesliga",
+   "from": "2023",
+   "current": true
+  }
+ ],
  "honours": [
+  {
+   "year": 2026,
+   "event": "Singapore Smash, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2026,
+   "event": "World Cup, singles",
+   "result": "Bronze"
+  },
   {
    "year": 2026,
    "event": "World Team Championships",
    "result": "Bronze"
   },
   {
+   "year": 2025,
+   "event": "Mixed Team World Cup",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, team",
+   "result": "Silver"
+  },
+  {
    "year": 2022,
+   "event": "World Team Championships",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "European Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "European Championships, women's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2017,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2016,
+   "event": "European Championships, women's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2015,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2014,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2013,
+   "event": "European Championships, women's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2010,
    "event": "World Team Championships",
    "result": "Bronze"
   }
@@ -21,8 +125,24 @@
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=111066",
   "https://www.allabouttabletennis.com/world-championships-2022-womens-team-event.html",
-  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
+  "https://de.wikipedia.org/wiki/Sabine_Winter",
+  "https://en.wikipedia.org/wiki/Sabine_Winter",
+  "https://andro.de/en/sabine-winter",
+  "https://www.sport1.de/news/tischtennis/2026/02/europe-top-16-antiheldin-winter-siegt-in-montreux",
+  "https://ran.joyn.de/sports/news/tischtennis-winter-im-smash-halbfinale-von-singapur-90643",
+  "https://www.flashscore.de/news/komplett-verruckt-tischtennis-spatstarterin-winter-mischt-die-weltspitze-auf/670OY89t/",
+  "https://www.zdfheute.de/sport/tischtennis-sabine-winter-deutschland-dttb-wtt-champions-frankfurt-100.html",
+  "https://www.hessenschau.de/sport/mehr-sport/hessische-medaillenhoffnungen-scheitern-am-gegner-und-sich-selbst-v1,tischtennis-em-bilanz-100.html"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03",
+ "birthplace": "Bad Soden am Taunus, Germany",
+ "height_cm": 168,
+ "style": "Attacker with a powerful forehand, anti-topspin rubber on the backhand since 2025",
+ "equipment": {
+  "blade": "Andro Novacell OFF/S",
+  "sponsor": "Andro",
+  "confirmed": "2026-12-03",
+  "source": "https://andro.de/en/sabine-winter"
+ }
 }

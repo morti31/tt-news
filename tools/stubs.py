@@ -37,6 +37,9 @@ def main():
             slug = people.slugify(p["name"])
             if slug in slugs:
                 slug = f"{slug}-{p['nat'].lower()}"
+            base, n = slug, 2
+            while slug in slugs:   # never overwrite an existing profile (three players called Lee Daeun)
+                slug, n = f"{base}-{n}", n + 1
             hand = {"Right Hand": "Right", "Left Hand": "Left"}.get(w.get("hand") or "")
             doc = {"name": p["name"], "ittf_id": pid, "nat": p["nat"], "gender": gender, **({"born": born} if born else {}),
                    **({"hand": hand} if hand else {}), "clubs": [], "honours": [],
@@ -56,6 +59,9 @@ def main():
         slug = people.slugify(d["name"])
         if slug in slugs:
             slug = f"{slug}-{d['nat'].lower()}"
+        base, n = slug, 2
+        while slug in slugs:
+            slug, n = f"{base}-{n}", n + 1
         hand = {"Right Hand": "Right", "Left Hand": "Left"}.get(w.get("hand") or "")
         doc = {"name": d["name"], "ittf_id": pid, "nat": d["nat"], **({"gender": d["gender"]} if d["gender"] else {}), **({"born": born} if born else {}),
                **({"hand": hand} if hand else {}), "clubs": [], "honours": [],

@@ -8,7 +8,13 @@
  "height_cm": 162,
  "hand": "Right",
  "grip": "Shakehand",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Shenzhen University",
+   "league": "China Super League",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
@@ -28,6 +34,11 @@
   {
    "year": 2026,
    "event": "Asian Games, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Games, mixed doubles",
    "result": "Silver"
   },
   {
@@ -120,11 +131,13 @@
   "https://en.wikipedia.org/wiki/Sun_Yingsha",
   "https://www.allabouttabletennis.com/world-championships-2022-womens-team-event.html",
   "https://en.wikipedia.org/wiki/2024_World_Team_Table_Tennis_Championships",
-  "https://english.dotdotnews.com/a/202611/18/AP6afd1d93e4b091a65a2fe66c.html"
+  "https://english.dotdotnews.com/a/202611/18/AP6afd1d93e4b091a65a2fe66c.html",
+  "https://news.qq.com/rain/a/20260723A001E900",
+  "https://www.sina.cn/news/detail/5371795051906788.html",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/09/042453.html"
  ],
- "checked": "2026-11-06",
+ "checked": "2026-12-03",
  "notes": [
-  "Withdrew from WTT Champions Frankfurt in November 2026, a day after winning WTT Champions Montpellier.",
   "Given WTT's mixed doubles wild card for the WTT Finals Hong Kong with Wang Chuqin on 18 November 2026, a year after they lost the 2025 final there."
  ]
 }

@@ -4,12 +4,28 @@
  "nat": "RUS",
  "gender": "W",
  "born": "2003-04-29",
+ "birthplace": "Yerevan, Armenia",
  "hand": "Right",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=131231"
+ "clubs": [
+  {
+   "club": "UMMC Verkhnyaya Pyshma",
+   "league": "Professional Table Tennis League (Russia)",
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2026,
+   "event": "European Championships, singles",
+   "result": "Gold"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=131231",
+  "https://en.wikipedia.org/wiki/Elizabet_Abraamian",
+  "https://en.wikipedia.org/wiki/2026_European_Table_Tennis_Championships",
+  "https://news.ru/sport/cel-medal-olimpiady-tennisistka-abraamyan-o-pobedah-i-glavnoj-mechte",
+  "https://eanews.ru/ekaterinburg/20260608135301/zhenskaya-komanda-ugmk-stala-pervym-chempionom-professionalnoy-ligi-nastolnogo-tennisa"
+ ],
+ "checked": "2026-12-03"
 }

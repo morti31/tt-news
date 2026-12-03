@@ -5,18 +5,34 @@
  "gender": "M",
  "born": "1997-01-12",
  "hand": "Right",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Shandong Weiqiao",
+   "league": "China Super League",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
    "event": "World Team Championships",
    "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, team",
+   "result": "Gold"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=119533",
-  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
+  "https://zh.wikipedia.org/wiki/周启豪",
+  "https://en.by.gov.cn/2026-05/13/c_1183711.htm",
+  "https://news.cgtn.com/news/2026-10-23/China-retain-men-s-team-crown-at-table-tennis-Asian-Championships--1RtdlbtQcy4/p.html",
+  "https://www.chinadailyhk.com/article/641549",
+  "https://c.m.163.com/news/a/L2K1FP720549EBOO.html"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03",
+ "birthplace": "Guangzhou, China"
 }

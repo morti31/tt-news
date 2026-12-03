@@ -5,11 +5,71 @@
  "gender": "M",
  "born": "2006-06-12",
  "hand": "Right",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=135367"
+ "clubs": [
+  {
+   "club": "Mirae Asset Securities"
+  },
+  {
+   "club": "AS Pontoise-Cergy",
+   "league": "Pro A"
+  },
+  {
+   "club": "Korea Exchange",
+   "current": true
+  },
+  {
+   "club": "T.T Saitama",
+   "league": "T.League",
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2026,
+   "event": "Asian Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "Mixed Team World Cup",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "Asian Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "Asian Games, team",
+   "result": "Silver"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=135367",
+  "https://tabletennis.media/players/oh-jun-sung",
+  "https://www.butterfly-global.com/en/column/detail/wbp01_ojs.html",
+  "https://mobile.newsis.com/view/NISX20260512_0003626231",
+  "https://www.starnewskorea.com/en/sports/2026/01/27/2026012618481386492",
+  "https://sports.yahoo.co.jp/official/detail/2026100700015-spnaviow",
+  "https://supple.kr/news/cmue9jhx90000dvuugr5y98k4",
+  "https://ittf.com/2024/12/08/china-crowned-ittf-mixed-team-world-cup-2024-champion",
+  "https://en.wikipedia.org/wiki/2024_Asian_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2023_Asian_Table_Tennis_Championships",
+  "https://www.ocagames.com/HZ_Info/AG2022-/en/results/table-tennis/athlete-profile-n2015242-oh-junsung.htm"
+ ],
+ "checked": "2026-12-03",
+ "grip": "Shakehand",
+ "style": "Two-winged attacker with strong topspin and a solid counter-attack",
+ "coach": "Oh Sang-eun (his father, South Korea men's head coach)"
 }

@@ -4,19 +4,150 @@
  "nat": "JPN",
  "gender": "W",
  "born": "2000-04-14",
+ "birthplace": "Numazu, Japan",
+ "height_cm": 158,
  "hand": "Right",
- "clubs": [],
+ "grip": "Shakehand",
+ "style": "Counter-driver with inverted rubber on both sides",
+ "equipment": {
+  "blade": "Butterfly Viscaria",
+  "forehand": "Butterfly Dignics 09C",
+  "backhand": "Butterfly Dignics 05",
+  "confirmed": "2026-12-03",
+  "source": "https://tabletennis-reference.com/player/detail/62"
+ },
+ "clubs": [
+  {
+   "club": "Ordos 1980",
+   "league": "China Super League",
+   "from": 2016,
+   "to": 2016
+  },
+  {
+   "club": "Nissay Red Elf",
+   "league": "T.League",
+   "from": 2018,
+   "to": 2022
+  },
+  {
+   "club": "Kinoshita Abyell Kanagawa",
+   "league": "T.League",
+   "from": 2022,
+   "to": 2026
+  },
+  {
+   "club": "Kyushu Carina",
+   "league": "T.League",
+   "from": 2026,
+   "current": true
+  }
+ ],
  "honours": [
+  {
+   "year": 2024,
+   "event": "Asian Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2024,
+   "event": "Olympic Games, team",
+   "result": "Silver"
+  },
   {
    "year": 2024,
    "event": "World Team Championships",
    "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "World Cup, mixed team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "Asian Championships, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "Asian Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2021,
+   "event": "Olympic Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2019,
+   "event": "Asian Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2018,
+   "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2017,
+   "event": "World Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2017,
+   "event": "Asian Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2017,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2016,
+   "event": "World Cup, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2015,
+   "event": "Asian Championships, doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2015,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2014,
+   "event": "Asian Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2014,
+   "event": "ITTF World Tour Grand Finals, doubles",
+   "result": "Gold"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=117820",
-  "https://en.wikipedia.org/wiki/2024_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2024_World_Team_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/Miu_Hirano",
+  "https://ja.wikipedia.org/wiki/平野美宇",
+  "https://www.tv-tokyo.co.jp/wttc2025/players/hiranomiu.html",
+  "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_starcontender_ljubljana_2026/players/005293.html",
+  "https://tabletennis-reference.com/player/detail/62",
+  "https://spread-sports.jp/?p=393616",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/07/042167.html",
+  "https://en.wikipedia.org/wiki/ITTF_Mixed_Team_World_Cup",
+  "https://en.wikipedia.org/wiki/2024_Asian_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2023_Asian_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/List_of_Asian_Games_medalists_in_table_tennis"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03"
 }

@@ -5,18 +5,76 @@
  "gender": "W",
  "born": "1998-07-05",
  "hand": "Right",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Miki House",
+   "from": "2017",
+   "to": "2024"
+  },
+  {
+   "club": "Kyushu Asteeda",
+   "league": "T.League",
+   "from": "2021",
+   "to": "2022"
+  },
+  {
+   "club": "Nippon Paint Mallets",
+   "league": "T.League",
+   "from": "2022",
+   "to": "2026"
+  },
+  {
+   "club": "Denso",
+   "league": "Japan Table Tennis League",
+   "from": "2024",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
    "event": "World Team Championships",
    "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2025,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "WTT Finals, women's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "World Championships, women's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2017,
+   "event": "Asian Championships, women's doubles",
+   "result": "Bronze"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=133000",
-  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/Honoka_Hashimoto",
+  "https://ja.wikipedia.org/wiki/橋本帆乃香",
+  "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_starcontender_saojosedoscampos_2026/players/010328.html",
+  "https://prtimes.jp/main/html/rd/p/000000096.000049677.html",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/10/042770_amp.html",
+  "https://spread-sports.jp/archives/400996"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03",
+ "birthplace": "Nagoya, Japan",
+ "height_cm": 163,
+ "grip": "Shakehand",
+ "style": "Defender (chopper), inverted rubber on the forehand and pips-out rubber on the backhand"
 }

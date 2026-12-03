@@ -14,7 +14,13 @@
   "confirmed": "2026-11-06",
   "source": "https://en.wikipedia.org/wiki/F%C3%A9lix_Lebrun"
  },
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Alliance Nîmes/Montpellier",
+   "league": "Pro A",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
@@ -73,7 +79,8 @@
   }
  ],
  "sources": [
-  "https://en.wikipedia.org/wiki/F%C3%A9lix_Lebrun"
+  "https://en.wikipedia.org/wiki/F%C3%A9lix_Lebrun",
+  "https://rouen.fr/index.php/fr/evenement/20261123/tennis-de-table-les-lebrun-face-au-spo-rouen-record-daffluence-la-cle"
  ],
- "checked": "2026-11-06"
+ "checked": "2026-12-03"
 }

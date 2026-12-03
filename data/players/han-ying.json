@@ -5,7 +5,23 @@
  "gender": "W",
  "born": "1983-04-29",
  "hand": "Right",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "TV Busenbach",
+   "from": "2002",
+   "to": "2005"
+  },
+  {
+   "club": "MTV Tostedt",
+   "from": "2005",
+   "to": "2012"
+  },
+  {
+   "club": "KTS Enea Siarkopol Tarnobrzeg",
+   "from": "2013",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
@@ -13,16 +29,87 @@
    "result": "Bronze"
   },
   {
+   "year": 2023,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, team",
+   "result": "Silver"
+  },
+  {
    "year": 2022,
    "event": "World Team Championships",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "European Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "European Games, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2018,
+   "event": "European Championships, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2017,
+   "event": "European Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2016,
+   "event": "Olympic Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2015,
+   "event": "European Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2015,
+   "event": "European Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2015,
+   "event": "European Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2014,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2013,
+   "event": "European Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2013,
+   "event": "European Championships, singles",
    "result": "Bronze"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=118762",
+  "https://en.wikipedia.org/wiki/Han_Ying",
+  "https://top16montreux.com/wp-content/uploads/2026/01/Top16-Montreux-Ying-Han.pdf",
+  "https://www.ettu.org/champions-ready-to-defend-their-crown-as-the-ettu-champions-league-women-enters-a-new-season/",
   "https://www.allabouttabletennis.com/world-championships-2022-womens-team-event.html",
   "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03",
+ "birthplace": "Shenyang, China",
+ "height_cm": 170,
+ "grip": "Shakehand",
+ "style": "Defender, modern chopping with heavy underspin"
 }

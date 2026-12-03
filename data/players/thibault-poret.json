@@ -4,19 +4,46 @@
  "nat": "FRA",
  "gender": "M",
  "born": "2004-06-30",
+ "birthplace": "Montivilliers, France",
  "hand": "Right",
- "clubs": [],
+ "grip": "Shakehand",
+ "equipment": {
+  "sponsor": "Andro",
+  "confirmed": "2026-12-03",
+  "source": "https://fr.wikipedia.org/wiki/Thibault_Poret"
+ },
+ "clubs": [
+  {
+   "club": "Bruille",
+   "league": "Pro B",
+   "to": "2025"
+  },
+  {
+   "club": "SPO Rouen",
+   "league": "Pro A",
+   "from": "2025",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
    "event": "World Team Championships",
    "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "European Team Championships",
+   "result": "Gold"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=134718",
-  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
+  "https://fr.wikipedia.org/wiki/Thibault_Poret",
+  "https://en.wikipedia.org/wiki/2025_European_Table_Tennis_Championships",
+  "https://www.fftt.com/actualites/pro-a-pro-b/charlotte-lutz-et-thibault-poret-elus-joueuse-et-joueur-du-mois-en-pro-a/",
+  "https://www.ettu.org/?p=49994"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03"
 }

@@ -5,11 +5,78 @@
  "gender": "W",
  "born": "2004-05-16",
  "hand": "Right",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=133405"
+ "clubs": [
+  {
+   "club": "Miki House",
+   "current": true
+  },
+  {
+   "club": "Nippon Paint Mallets",
+   "league": "T.League",
+   "from": "2021",
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2026,
+   "event": "Asian Championships, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, women's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "World Championships, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "Mixed Team World Cup",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "Europe Smash, women's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "WTT Finals, women's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, women's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, team",
+   "result": "Gold"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=133405",
+  "https://en.wikipedia.org/wiki/Satsuki_Odo",
+  "https://ja.wikipedia.org/wiki/大藤沙月",
+  "https://www.tv-tokyo.co.jp/tabletennis/tournament/wtt_starcontender_saojosedoscampos_2026/players/010329.html",
+  "https://prtimes.jp/main/html/rd/p/000000096.000049677.html",
+  "https://spread-sports.jp/archives/400996",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/10/042770_amp.html",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/10/042774_amp.html"
+ ],
+ "checked": "2026-12-03",
+ "birthplace": "Ōno, Japan",
+ "height_cm": 152,
+ "grip": "Shakehand",
+ "style": "Two-winged drive attacker, inverted rubber on both sides"
 }

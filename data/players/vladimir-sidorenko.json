@@ -5,11 +5,62 @@
  "gender": "M",
  "born": "2002-04-07",
  "hand": "Left",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=124576"
+ "equipment": {
+  "blade": "Mizutani Jun",
+  "forehand": "BlueGrip C2",
+  "backhand": "BlueStar A1",
+  "confirmed": "2026-12-03",
+  "source": "https://tabletennis-reference.com/player/detail/394"
+ },
+ "clubs": [
+  {
+   "club": "TTC Schwalbe Bergneustadt",
+   "from": "2018",
+   "to": "2019"
+  },
+  {
+   "club": "TTF Liebherr Ochsenhausen",
+   "from": "2019",
+   "to": "2020"
+  },
+  {
+   "club": "TTC Neu-Ulm",
+   "from": "2020",
+   "to": "2023"
+  },
+  {
+   "club": "GV Hennebont",
+   "league": "Pro A",
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2026,
+   "event": "US Smash, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "Universiade, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "European Team Championships",
+   "result": "Silver"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=124576",
+  "https://sport24.ru/other/article-769777-nastolnyy-tennis-vladimir-sidorenko-biografiya-universiada-maksim-grebnev-diskvalifikatsiya-na-chempionate-rossii-v-kazani-oskorbleniye-sudi-foto",
+  "https://sport24.ru/other/article-863483-nash-tennisist-ustroil-sensatsiyu-v-ssha-sidorenko-pervyy-za-19-let-iz-rossii-v-top-20-mirovogo-reytinga",
+  "https://en.wikipedia.org/wiki/Table_tennis_at_the_2025_Summer_World_University_Games",
+  "https://ittf.com/2021/10/03/unstoppable-germany-claims-titles-cluj-napoca",
+  "https://www.fftt.com/actualites/pro-a-pro-b/pro-a-les-premieres-grandes-confrontations-redistribuent-les-cartes/",
+  "https://storage.googleapis.com/stupaprodsguscentral/ettu-website-wordpress/2026/08/2026-Team_Roster_ECLM.pdf",
+  "https://www.ettu.org/?p=49994",
+  "https://tabletennis-reference.com/player/detail/394"
+ ],
+ "checked": "2026-12-03"
 }

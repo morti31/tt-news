@@ -4,11 +4,37 @@
  "nat": "KOR",
  "gender": "W",
  "born": "2002-01-20",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=200413"
+ "clubs": [
+  {
+   "club": "Samsung Life",
+   "from": "2018",
+   "current": true
+  },
+  {
+   "club": "Nissay Red Elf",
+   "league": "T.League",
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2026,
+   "event": "Asian Games, team",
+   "result": "Bronze"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=200413",
+  "https://sports.khan.co.kr/article/202601271259003",
+  "https://www.mt.co.kr/sports/2026/07/31/2026073014024843593",
+  "https://tabletennis-reference.com/player/detail/12642",
+  "https://sports.yahoo.co.jp/official/detail/2026100700015-spnaviow",
+  "https://supple.kr/news/cmue9jhx90000dvuugr5y98k4"
+ ],
+ "checked": "2026-12-03",
+ "birthplace": "Shandong, China",
+ "hand": "Right",
+ "grip": "Shakehand",
+ "style": "Attacker",
+ "coach": "Chae Yun-seok (Samsung Life head coach)"
 }

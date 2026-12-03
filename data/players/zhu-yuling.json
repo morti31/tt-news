@@ -8,7 +8,13 @@
  "height_cm": 161,
  "hand": "Right",
  "grip": "Shakehand",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Kinoshita Abyell Kanagawa",
+   "league": "T.League",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2019,
@@ -45,7 +51,8 @@
   "Played for China until 2021 and has represented Macao since 2023."
  ],
  "sources": [
-  "https://en.wikipedia.org/wiki/Zhu_Yuling"
+  "https://en.wikipedia.org/wiki/Zhu_Yuling",
+  "https://tleague.jp/team/ka-kanagawa/player/"
  ],
- "checked": "2026-11-06"
+ "checked": "2026-12-03"
 }

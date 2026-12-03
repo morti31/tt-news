@@ -7,7 +7,19 @@
  "birthplace": "Yancheng, Jiangsu, China",
  "hand": "Left",
  "grip": "Shakehand",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Shenzhen University",
+   "league": "China Super League",
+   "to": "2025"
+  },
+  {
+   "club": "Shandong Luneng",
+   "league": "China Super League",
+   "from": "2026",
+   "current": true
+  }
+ ],
  "honours": [
   {
    "year": 2026,
@@ -30,6 +42,21 @@
    "result": "Gold"
   },
   {
+   "year": 2026,
+   "event": "Asian Championships, doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2026,
+   "event": "Asian Championships, singles",
+   "result": "Bronze"
+  },
+  {
    "year": 2025,
    "event": "World Championships, doubles",
    "result": "Gold"
@@ -46,7 +73,11 @@
   }
  ],
  "sources": [
-  "https://en.wikipedia.org/wiki/Kuai_Man"
+  "https://en.wikipedia.org/wiki/Kuai_Man",
+  "https://news.qq.com/rain/a/20260723A001E900",
+  "https://www.tv-tokyo.co.jp/tabletennis/news/2026/10/042774.html",
+  "https://www.news.cn/sports/20261023/1bfabfb84e7a4027b65cc90724ba88b2/c.html",
+  "https://www.sina.cn/news/detail/5371795051906788.html"
  ],
- "checked": "2026-11-06"
+ "checked": "2026-12-03"
 }

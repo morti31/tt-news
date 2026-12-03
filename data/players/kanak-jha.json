@@ -4,12 +4,89 @@
  "nat": "USA",
  "gender": "M",
  "born": "2000-06-19",
+ "birthplace": "Milpitas, United States",
+ "height_cm": 168,
  "hand": "Right",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=116021"
+ "grip": "Shakehand",
+ "style": "Shakehand attacker",
+ "equipment": {
+  "blade": "Butterfly Timo Boll ALC",
+  "forehand": "Butterfly Zyre 03",
+  "backhand": "Butterfly Zyre 03",
+  "sponsor": "Butterfly",
+  "confirmed": "2026-12-03",
+  "source": "https://tabletennis-reference.com/player/detail/342"
+ },
+ "clubs": [
+  {
+   "club": "TTC Ruhrstadt Herne",
+   "from": 2017,
+   "to": 2018
+  },
+  {
+   "club": "1. FSV Mainz 05",
+   "from": 2018,
+   "to": 2019
+  },
+  {
+   "club": "TTC Zugbrücke Grenzau",
+   "from": 2019,
+   "to": 2020
+  },
+  {
+   "club": "TTF Liebherr Ochsenhausen",
+   "league": "Bundesliga",
+   "from": 2020,
+   "to": 2023
+  },
+  {
+   "club": "TTC Schwalbe Bergneustadt",
+   "league": "Bundesliga",
+   "from": 2024,
+   "to": 2025
+  },
+  {
+   "club": "Borussia Düsseldorf",
+   "league": "Bundesliga",
+   "from": 2025,
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2025,
+   "event": "Pan American Championships, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "Pan American Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2019,
+   "event": "Pan American Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "Pan American Games, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "Pan American Games, mixed doubles",
+   "result": "Bronze"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=116021",
+  "https://en.wikipedia.org/wiki/Kanak_Jha",
+  "https://teamusa.com/profiles/kanak-jha-905786",
+  "https://tabletennis-reference.com/player/detail/342",
+  "https://www.butterflyonline.com/the-many-looks-of-kanak-jha",
+  "https://www.butterflyonline.com/jhas-next-ttbl-chapter-to-be-in-dusseldorf",
+  "https://www.borussia-duesseldorf.com/profis/news/ttbl-knapp-aber-erfolgreich-borussia-siegt-in-grenzau"
+ ],
+ "checked": "2026-12-03"
 }

@@ -5,11 +5,40 @@
  "gender": "W",
  "born": "2001-07-16",
  "hand": "Right",
- "clubs": [],
- "honours": [],
- "sources": [
-  "https://www.worldtabletennis.com/playerDescription?playerId=123120"
+ "clubs": [
+  {
+   "club": "Shanghai Center",
+   "league": "China Super League",
+   "current": true
+  }
  ],
- "checked": "2026-11-06",
- "stub": true
+ "honours": [
+  {
+   "year": 2026,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, team",
+   "result": "Silver"
+  }
+ ],
+ "sources": [
+  "https://www.worldtabletennis.com/playerDescription?playerId=123120",
+  "https://sports.huanqiu.com/article/4Q8ZdPdhCh3",
+  "https://tabletennis-reference.com/player/detail/2915",
+  "https://news.qq.com/rain/a/20260723A001E900",
+  "https://en.wikipedia.org/wiki/2024_Asian_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/2026_Asian_Table_Tennis_Championships"
+ ],
+ "checked": "2026-12-03",
+ "birthplace": "Wuxi, China",
+ "grip": "Shakehand",
+ "style": "Attacker with a powerful forehand loop, varied placement and strong serves",
+ "equipment": {
+  "blade": "Butterfly Viscaria",
+  "confirmed": "2026-12-03",
+  "source": "https://tabletennis-reference.com/player/detail/2915"
+ }
 }

@@ -4,19 +4,184 @@
  "nat": "ROU",
  "gender": "W",
  "born": "1995-03-05",
+ "birthplace": "Târgu Mureș, Romania",
+ "height_cm": 159,
  "hand": "Right",
- "clubs": [],
+ "grip": "Shakehand",
+ "style": "Shakehand attacker",
+ "equipment": {
+  "blade": "Bernadette Szocs Signature 1",
+  "forehand": "Quantum X Pro",
+  "sponsor": "Tibhar",
+  "confirmed": "2026-12-03",
+  "source": "https://revspin.net/shop/pre-assembled-paddles/1521-bernadette-szocs-pro-line-racket.html"
+ },
+ "clubs": [
+  {
+   "club": "Falcons TTC",
+   "from": "2018",
+   "to": "2018"
+  },
+  {
+   "club": "CSA Steaua București",
+   "league": "Superliga",
+   "from": "2019",
+   "current": true
+  },
+  {
+   "club": "Dabang Delhi TTC",
+   "league": "Ultimate Table Tennis",
+   "from": "2019",
+   "to": "2019"
+  },
+  {
+   "club": "Ahmedabad SG Pipers",
+   "from": "2024"
+  }
+ ],
  "honours": [
   {
    "year": 2026,
    "event": "World Team Championships",
    "result": "Bronze"
+  },
+  {
+   "year": 2026,
+   "event": "European Championships, doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2026,
+   "event": "European Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "World Championships, doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2025,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "WTT Finals, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "European Championships, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "European Championships, doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "European Championships, doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2022,
+   "event": "European Championships, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2021,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2019,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2019,
+   "event": "European Games, mixed doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2019,
+   "event": "European Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2017,
+   "event": "European Team Championships",
+   "result": "Gold"
+  },
+  {
+   "year": 2017,
+   "event": "Universiade, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2016,
+   "event": "European Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2015,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2015,
+   "event": "Universiade, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2013,
+   "event": "European Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2012,
+   "event": "European Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2011,
+   "event": "European Team Championships",
+   "result": "Silver"
   }
  ],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=111012",
-  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
+  "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships",
+  "https://en.wikipedia.org/wiki/Bernadette_Sz%C5%91cs",
+  "https://en.wikipedia.org/wiki/2025_European_Table_Tennis_Championships",
+  "https://hurbra.se/?p=35857",
+  "https://ittf.com/2021/10/03/unstoppable-germany-claims-titles-cluj-napoca",
+  "https://www.gandul.ro/sport/duel-incins-in-superliga-a-invins-o-in-premiera-pe-bernadette-szocs-20645238",
+  "https://revspin.net/shop/pre-assembled-paddles/1521-bernadette-szocs-pro-line-racket.html",
+  "https://tabletennis-reference.com/player/detail/84",
+  "https://www.paddlepalace.com/CHAMPION-SPECIAL-Bernadette-SzocsROM-__-Tibhar/productinfo/ZZCSTBSS"
  ],
- "checked": "2026-11-06",
- "stub": true
+ "checked": "2026-12-03"
 }
