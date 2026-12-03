@@ -296,7 +296,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         return f'<a href="/events/{h["id"]}.html">{e(nm)}</a>' if h else e(nm)
 
     # Club squads this season (data/clubs/squads): player -> the teams they are registered with, and each competition's matches
-    import build_clubs, people
+    import build_clubs, club_pages, people
     squad_of, comp_matches = {}, {}
     for lg in build_clubs.LEAGUES:
         for cid, tag, title in lg["comps"]:
@@ -422,6 +422,12 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                     seen_t.append((team_, lg_["name"]))
             club_txt = "; ".join(f"{t} ({l})" for t, l in seen_t[:3])
             now = seen_t
+        club_html = None
+        if club_txt:
+            if p.get("clubs") and any(c.get("current") for c in p["clubs"]):
+                club_html = "; ".join(club_pages.link(c["club"]) + (f' ({e(c["league"])})' if c.get("league") else "") for c in p["clubs"] if c.get("current"))
+            else:
+                club_html = "; ".join(f"{club_pages.link(t)} ({e(l)})" for t, l in now[:3])
 
         # ---- header
         mv = ""
@@ -440,7 +446,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                  ("Plays", ", ".join(x for x in (f"{hand}-handed" if hand else None, grip) if x) or None),
                  ("Style", p.get("style")), ("Coach", p.get("coach")),
                  ("Clubs" if len(now) > 1 else "Club", club_txt)]
-        dl = "".join(f"<dt>{k}</dt><dd>{e(v)}</dd>" for k, v in facts if v)
+        dl = "".join(f"<dt>{k}</dt><dd>{club_html if k in ('Club', 'Clubs') and club_html else e(v)}</dd>" for k, v in facts if v)
         gl = {"M": "Men", "W": "Women"}.get(p.get("gender"))
         head = f'''<header class="pl-head">{player_card(p, rk["rank"] if rk else None)}
 <div class="pl-id"><p class="small-label">{f"{gl} · " if gl else ""}{components.flag(p.get("nat"))} {e(p.get("nat") or "")}</p>
@@ -585,7 +591,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                 opp = m["away"] if home else m["home"]
                 return (f'<tr class="{cls_}"><td class="pl-date">{e(short_date(when))}</td>'
                         f'<td><a href="/clubs/{lg_["slug"]}.html">{e(lg_["name"])}</a><span class="pl-sub">{e(", ".join(x for x in (tag_ if tag_ != "Mixed" else None, m.get("round")) if x))}</span></td>'
-                        f'<td>{e(team_)} <span class="pl-sub">{"v" if home else "at"} {e(opp)}</span></td>{res_td}</tr>')
+                        f'<td>{club_pages.link(team_)} <span class="pl-sub">{"v" if home else "at"} {club_pages.link(opp)}</span></td>{res_td}</tr>')
             rows_ = [trow(r) for r in fix[:3][::-1]] + [trow(r) for r in res[:8]]
             if rows_:
                 team_sec = (f'<section class="hub-sec" id="club-team"><h2 class="section-title">Club fixtures and results</h2>'
@@ -869,7 +875,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         clubs = p.get("clubs") or []
         club_list = ""
         if clubs:
-            lis = "".join(f'<li><b>{e(c["club"])}</b>{" · " + e(c["league"]) if c.get("league") else ""}<span class="pl-sub">{e(" to ".join(x for x in (str(c.get("from") or ""), str(c.get("to") or "")) if x) or ("Current" if c.get("current") else ""))}</span></li>' for c in reversed(clubs))
+            lis = "".join(f'<li><b>{club_pages.link(c["club"])}</b>{" · " + e(c["league"]) if c.get("league") else ""}<span class="pl-sub">{e(" to ".join(x for x in (str(c.get("from") or ""), str(c.get("to") or "")) if x) or ("Current" if c.get("current") else ""))}</span></li>' for c in reversed(clubs))
             club_list = f'<section class="hub-sec" id="club-history"><h2 class="section-title">Clubs</h2><ul class="pl-list">{lis}</ul></section>'
         eq = p.get("equipment") or {}
         eq_rows = [(k, eq.get(x)) for k, x in (("Blade", "blade"), ("Forehand", "forehand"), ("Backhand", "backhand"), ("Sponsor", "sponsor")) if eq.get(x)]

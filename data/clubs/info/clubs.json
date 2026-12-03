@@ -1,0 +1,2047 @@
+{
+ "note": "One entry per club. Researched fields (city, founded, venue, coach, website, honours, notable, europe, about) are filled only from cited sources; leave a field out when it is not known. Current-season data comes from the league files.",
+ "clubs": [
+  {
+   "slug": "1-fc-saarbrucken",
+   "name": "1. FC Saarbrücken",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Saarbrücken",
+   "founded": "2011",
+   "about": "The table tennis section of the football club 1. FC Saarbrücken became a club in its own right in 2011. The men have played in the Bundesliga since 2009 and won their first German title in 2020.",
+   "honours": [
+    {
+     "title": "German champions",
+     "years": [
+      2020,
+      2026
+     ]
+    },
+    {
+     "title": "German Cup",
+     "years": [
+      2022,
+      2026
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "title": "Champions League winners",
+     "years": [
+      2023,
+      2024,
+      2025,
+      2026
+     ]
+    },
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2021
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (de): 1. FC Saarbrücken-Tischtennis",
+     "url": "https://de.wikipedia.org/wiki/1._FC_Saarbr%C3%BCcken-Tischtennis"
+    },
+    {
+     "name": "Wikipedia (de): Bundesliga 2025/26",
+     "url": "https://de.wikipedia.org/wiki/Tischtennis-Bundesliga_2025/26"
+    },
+    {
+     "name": "Wikipedia (de): Bundesliga 2021/22",
+     "url": "https://de.wikipedia.org/wiki/Tischtennis-Bundesliga_2021/22"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "ahmedabad-apl-pipers",
+   "name": "Ahmedabad APL Pipers",
+   "aliases": [],
+   "country": "India",
+   "city": "Ahmedabad"
+  },
+  {
+   "slug": "alliance-nimes-montpellier",
+   "name": "Alliance Nîmes/Montpellier",
+   "aliases": [],
+   "country": "France",
+   "city": "Nîmes and Montpellier",
+   "honours": [
+    {
+     "title": "French champions (men)",
+     "years": [
+      2025
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2026
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Pro A",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "anhui-zhongcheng-yinhe",
+   "name": "Anhui Zhongcheng Yinhe",
+   "aliases": [],
+   "country": "China",
+   "city": "Anhui"
+  },
+  {
+   "slug": "as-pontoise-cergy",
+   "name": "AS Pontoise-Cergy",
+   "aliases": [],
+   "country": "France",
+   "city": "Cergy-Pontoise",
+   "honours": [
+    {
+     "title": "French champions",
+     "years": [
+      2015,
+      2016,
+      2024
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "title": "Champions League winners",
+     "years": [
+      2014,
+      2016
+     ]
+    },
+    {
+     "title": "ETTU Cup",
+     "years": [
+      2021
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Pro A",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    },
+    {
+     "name": "Wikipedia (fr): ETTU Cup",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_d'Europe_ETTU"
+    }
+   ]
+  },
+  {
+   "slug": "asc-grunwettersbach",
+   "name": "ASC Grünwettersbach",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Karlsruhe-Grünwettersbach",
+   "honours": [
+    {
+     "title": "German Cup",
+     "years": [
+      2020
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (de): Bundesliga 2019/20",
+     "url": "https://de.wikipedia.org/wiki/Tischtennis-Bundesliga_2019/20"
+    }
+   ]
+  },
+  {
+   "slug": "asd-quattro-mori-cagliari",
+   "name": "ASD Quattro Mori Cagliari",
+   "aliases": [],
+   "country": "Italy",
+   "city": "Cagliari"
+  },
+  {
+   "slug": "asd-tt-santa-tecla-nulvi",
+   "name": "ASD TT Santa Tecla Nulvi",
+   "aliases": [],
+   "country": "Italy",
+   "city": "Nulvi"
+  },
+  {
+   "slug": "atlanta-blazers",
+   "name": "Atlanta Blazers",
+   "aliases": [],
+   "country": "United States",
+   "city": "Atlanta"
+  },
+  {
+   "slug": "batts",
+   "name": "BATTS",
+   "aliases": [
+    "BATTS 1"
+   ],
+   "country": "Britain"
+  },
+  {
+   "slug": "bay-area-blasters",
+   "name": "Bay Area Blasters",
+   "aliases": [],
+   "country": "United States",
+   "city": "Bay Area"
+  },
+  {
+   "slug": "beijing-yidian-xindong",
+   "name": "Beijing Yidian Xindong",
+   "aliases": [],
+   "country": "China",
+   "city": "Beijing"
+  },
+  {
+   "slug": "borussia-dortmund",
+   "name": "Borussia Dortmund",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Dortmund"
+  },
+  {
+   "slug": "borussia-dusseldorf",
+   "name": "Borussia Düsseldorf",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Düsseldorf",
+   "founded": "1949",
+   "venue": "ARAG CenterCourt",
+   "website": "https://www.borussia-duesseldorf.com/",
+   "honours": [
+    {
+     "title": "German champions",
+     "text": "34 titles, the most recent in 2024 (a record)"
+    },
+    {
+     "title": "German Cup",
+     "text": "28 wins, the most recent in 2024"
+    }
+   ],
+   "europe": [
+    {
+     "title": "Champions League winners",
+     "years": [
+      2000,
+      2009,
+      2010,
+      2011,
+      2018,
+      2021,
+      2022
+     ]
+    },
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      1999,
+      2015,
+      2017,
+      2023,
+      2024,
+      2025
+     ]
+    },
+    {
+     "title": "European Club Cup of Champions",
+     "years": [
+      1989,
+      1991,
+      1992,
+      1993,
+      1997,
+      1998
+     ]
+    },
+    {
+     "title": "ETTU Cup",
+     "years": [
+      1987,
+      1995,
+      2007,
+      2012
+     ]
+    }
+   ],
+   "notable": [
+    "Timo Boll",
+    "Jörg Roßkopf",
+    "Jörgen Persson",
+    "Vladimir Samsonov",
+    "Dimitrij Ovtcharov",
+    "Jun Mizutani",
+    "Patrick Franziska",
+    "Kristian Karlsson"
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: Borussia Düsseldorf",
+     "url": "https://en.wikipedia.org/wiki/Borussia_D%C3%BCsseldorf"
+    },
+    {
+     "name": "Sport1: 34th German title (2024)",
+     "url": "https://www.sport1.de/news/tischtennis/2024/06/dusseldorf-um-boll-zum-34-mal-deutscher-meister"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "bruille",
+   "name": "Bruille",
+   "aliases": [],
+   "country": "France",
+   "city": "Bruille-Saint-Amand"
+  },
+  {
+   "slug": "carolina-gold-rush",
+   "name": "Carolina Gold Rush",
+   "aliases": [],
+   "country": "United States",
+   "city": "Carolina",
+   "honours": [
+    {
+     "title": "MLTT champions",
+     "years": [
+      "2025"
+     ]
+    },
+    {
+     "title": "MLTT runners-up",
+     "years": [
+      "2026"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "MLTT: 2025 MLTT Cup",
+     "url": "https://www.mltt.com/news/carolina-gold-rush-defeat-texas-smash-to-win-2025-mltt-cup"
+    },
+    {
+     "name": "MLTT: Season 3 final",
+     "url": "https://www.mltt.com/news/portland-defeats-carolina-21-18-to-win-season-3-mltt-championship"
+    }
+   ]
+  },
+  {
+   "slug": "chartres",
+   "name": "Chartres",
+   "aliases": [],
+   "country": "France",
+   "city": "Chartres",
+   "honours": [
+    {
+     "title": "French champions",
+     "years": [
+      2012,
+      2013,
+      2014,
+      2017
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2013
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Pro A",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table"
+    },
+    {
+     "name": "Wikipedia (fr): Pro A 2013-14",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table_2013-2014"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "chengdu-gaoxin-ruoshuiju",
+   "name": "Chengdu Gaoxin Ruoshuiju",
+   "aliases": [],
+   "country": "China",
+   "city": "Chengdu"
+  },
+  {
+   "slug": "chicago-wind",
+   "name": "Chicago Wind",
+   "aliases": [],
+   "country": "United States",
+   "city": "Chicago"
+  },
+  {
+   "slug": "css-szak-odorheiu-secuiesc",
+   "name": "CSS-SZAK Odorheiu Secuiesc",
+   "aliases": [],
+   "country": "Romania",
+   "city": "Odorheiu Secuiesc"
+  },
+  {
+   "slug": "ctt-les-borges-vall",
+   "name": "CTT Les Borges Vall",
+   "aliases": [],
+   "country": "Spain",
+   "city": "Les Borges Blanques"
+  },
+  {
+   "slug": "ctt-olot",
+   "name": "CTT Olot",
+   "aliases": [],
+   "country": "Spain",
+   "city": "Olot"
+  },
+  {
+   "slug": "dabang-delhi-ttc",
+   "name": "Dabang Delhi TTC",
+   "aliases": [],
+   "country": "India",
+   "city": "Delhi",
+   "honours": [
+    {
+     "title": "UTT champions",
+     "years": [
+      "2018"
+     ]
+    },
+    {
+     "title": "UTT runners-up",
+     "years": [
+      "2019",
+      "2024"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: Ultimate Table Tennis",
+     "url": "https://en.wikipedia.org/wiki/Ultimate_Table_Tennis"
+    }
+   ]
+  },
+  {
+   "slug": "dempo-goa-challengers",
+   "name": "Dempo Goa Challengers",
+   "aliases": [],
+   "country": "India",
+   "city": "Goa",
+   "honours": [
+    {
+     "title": "UTT champions",
+     "years": [
+      "2023",
+      "2024"
+     ]
+    },
+    {
+     "title": "UTT runners-up",
+     "years": [
+      "2026"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: Ultimate Table Tennis",
+     "url": "https://en.wikipedia.org/wiki/Ultimate_Table_Tennis"
+    }
+   ]
+  },
+  {
+   "slug": "dhs-hurricane-kingsway",
+   "name": "DHS Hurricane Kingsway",
+   "aliases": [],
+   "country": "Britain"
+  },
+  {
+   "slug": "drumchapel-glasgow",
+   "name": "Drumchapel Glasgow",
+   "aliases": [
+    "Drumchapel Glasgow 1"
+   ],
+   "country": "Scotland",
+   "city": "Glasgow"
+  },
+  {
+   "slug": "east-china-university-of-science-and-technology",
+   "name": "East China University of Science and Technology",
+   "aliases": [],
+   "country": "China"
+  },
+  {
+   "slug": "ebatt",
+   "name": "eBaTT",
+   "aliases": [
+    "eBaTT 1"
+   ],
+   "country": "Britain"
+  },
+  {
+   "slug": "entente-saint-pierraise",
+   "name": "Entente Saint-Pierraise",
+   "aliases": [],
+   "country": "France",
+   "city": "Saint-Pierre-du-Mont"
+  },
+  {
+   "slug": "esv-weil",
+   "name": "ESV Weil",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Weil am Rhein"
+  },
+  {
+   "slug": "etival-asrtt",
+   "name": "Etival ASRTT",
+   "aliases": [
+    "Étival"
+   ],
+   "country": "France",
+   "city": "Étival-Clairefontaine",
+   "europe": [
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "honours": [
+    {
+     "title": "French runners-up (women)",
+     "years": [
+      2023
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    },
+    {
+     "name": "Wikipedia (fr): Pro A 2022-23",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table_2022-2023"
+    }
+   ]
+  },
+  {
+   "slug": "florida-crocs",
+   "name": "Florida Crocs",
+   "aliases": [],
+   "country": "United States",
+   "city": "Florida"
+  },
+  {
+   "slug": "fusion",
+   "name": "Fusion",
+   "aliases": [
+    "Fusion 1"
+   ],
+   "country": "Britain"
+  },
+  {
+   "slug": "grand-quevilly",
+   "name": "Grand-Quevilly",
+   "aliases": [],
+   "country": "France",
+   "city": "Le Grand-Quevilly"
+  },
+  {
+   "slug": "gv-hennebont",
+   "name": "GV Hennebont",
+   "aliases": [],
+   "country": "France",
+   "city": "Hennebont",
+   "founded": "1969",
+   "venue": "Hennebont Ping Center",
+   "website": "https://gvhtt.com",
+   "about": "Garde du Vœu Hennebont joined the French elite in 2003 and won four national titles in its first years there.",
+   "honours": [
+    {
+     "title": "French champions",
+     "years": [
+      2005,
+      2006,
+      2007,
+      2009,
+      2023
+     ]
+    },
+    {
+     "title": "French runners-up",
+     "years": [
+      2019,
+      2025,
+      2026
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): GV Hennebont TT",
+     "url": "https://fr.wikipedia.org/wiki/Garde_du_V%C5%93u_Hennebont_TT"
+    },
+    {
+     "name": "Wikipedia (fr): Pro A",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table"
+    }
+   ]
+  },
+  {
+   "slug": "halton-tt-club",
+   "name": "Halton TT Club",
+   "aliases": [],
+   "country": "England",
+   "city": "Halton"
+  },
+  {
+   "slug": "hb-ostrov",
+   "name": "HB Ostrov",
+   "aliases": [],
+   "country": "Czech Republic",
+   "city": "Ostrov"
+  },
+  {
+   "slug": "huangshi-dongchu",
+   "name": "Huangshi Dongchu",
+   "aliases": [],
+   "country": "China",
+   "city": "Huangshi"
+  },
+  {
+   "slug": "hvr-kolkata-thunderblades",
+   "name": "HVR Kolkata ThunderBlades",
+   "aliases": [],
+   "country": "India",
+   "city": "Kolkata"
+  },
+  {
+   "slug": "joue-les-tours",
+   "name": "Joué-lès-Tours",
+   "aliases": [],
+   "country": "France",
+   "city": "Joué-lès-Tours"
+  },
+  {
+   "slug": "kanazawa-port",
+   "name": "Kanazawa Port",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Kanazawa"
+  },
+  {
+   "slug": "kinoshita-abyell-kanagawa",
+   "name": "Kinoshita Abyell Kanagawa",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Kanagawa",
+   "honours": [
+    {
+     "title": "T.League champions",
+     "years": [
+      "2022-23",
+      "2024-25"
+     ]
+    },
+    {
+     "title": "T.League runners-up",
+     "years": [
+      "2018-19",
+      "2019-20",
+      "2020-21",
+      "2023-24"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: T.League",
+     "url": "https://en.wikipedia.org/wiki/T.League"
+    }
+   ]
+  },
+  {
+   "slug": "kinoshita-meister-tokyo",
+   "name": "Kinoshita Meister Tokyo",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Tokyo",
+   "honours": [
+    {
+     "title": "T.League champions",
+     "years": [
+      "2018-19",
+      "2019-20",
+      "2021-22",
+      "2023-24"
+     ]
+    },
+    {
+     "title": "T.League runners-up",
+     "years": [
+      "2020-21",
+      "2022-23"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: T.League",
+     "url": "https://en.wikipedia.org/wiki/T.League"
+    }
+   ]
+  },
+  {
+   "slug": "ks-bogoria-grodzisk-mazowiecki",
+   "name": "KS Bogoria Grodzisk Mazowiecki",
+   "aliases": [],
+   "country": "Poland",
+   "city": "Grodzisk Mazowiecki",
+   "honours": [
+    {
+     "title": "Polish champions",
+     "years": [
+      2008,
+      2009,
+      2010,
+      2012,
+      2014,
+      2019,
+      2022,
+      2023,
+      2024
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (pl): Polska Superliga",
+     "url": "https://pl.wikipedia.org/wiki/Polska_Superliga_Tenisa_Sto%C5%82owego"
+    }
+   ]
+  },
+  {
+   "slug": "ks-dekorglass-dziadowo",
+   "name": "KS Dekorglass Działdowo",
+   "aliases": [],
+   "country": "Poland",
+   "city": "Działdowo",
+   "honours": [
+    {
+     "title": "Polish runners-up",
+     "years": [
+      2023,
+      2024
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (pl): Superliga 2023/24",
+     "url": "https://pl.wikipedia.org/wiki/Polska_Superliga_Tenisa_Sto%C5%82owego_2023/2024"
+    }
+   ]
+  },
+  {
+   "slug": "ks-dojlidy-biaystok",
+   "name": "KS Dojlidy Białystok",
+   "aliases": [],
+   "country": "Poland",
+   "city": "Białystok"
+  },
+  {
+   "slug": "ks-orlicz-suchedniow",
+   "name": "KS Orlicz Suchedniów",
+   "aliases": [],
+   "country": "Poland",
+   "city": "Suchedniów"
+  },
+  {
+   "slug": "kts-enea-siarkopol-tarnobrzeg",
+   "name": "KTS Enea Siarkopol Tarnobrzeg",
+   "aliases": [],
+   "country": "Poland",
+   "city": "Tarnobrzeg",
+   "founded": "1987",
+   "venue": "Hala MOSiR, Tarnobrzeg",
+   "about": "Founded on 1 June 1987 as part of KS Siarka Tarnobrzeg and independent since 1994, Poland's most successful women's club.",
+   "honours": [
+    {
+     "title": "Polish champions (women)",
+     "text": "26 titles by 2017, more since"
+    }
+   ],
+   "europe": [
+    {
+     "title": "Champions League winners",
+     "years": [
+      2019,
+      2022,
+      2023,
+      2024,
+      2026
+     ]
+    },
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2016,
+      2017
+     ]
+    },
+    {
+     "title": "ETTU Cup",
+     "years": [
+      2015
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (pl): KTS Tarnobrzeg",
+     "url": "https://pl.wikipedia.org/wiki/KTS_Tarnobrzeg"
+    },
+    {
+     "name": "Wikipedia (pl): KTS Tarnobrzeg 2016/17",
+     "url": "https://pl.wikipedia.org/wiki/KTS_Tarnobrzeg_2016/2017"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "ku-azs-politechnika-rzeszow",
+   "name": "KU AZS Politechnika Rzeszów",
+   "aliases": [],
+   "country": "Poland",
+   "city": "Rzeszów"
+  },
+  {
+   "slug": "kyoto-kaguya-rise",
+   "name": "Kyoto Kaguya Rise",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Kyoto"
+  },
+  {
+   "slug": "kyushu-karina",
+   "name": "Kyushu Karina",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Kyushu"
+  },
+  {
+   "slug": "la-romagne",
+   "name": "La Romagne",
+   "aliases": [],
+   "country": "France",
+   "city": "La Romagne",
+   "honours": [
+    {
+     "title": "French champions",
+     "years": [
+      2018
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Pro A 2018-19",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table_2018-2019"
+    }
+   ]
+  },
+  {
+   "slug": "le-mans",
+   "name": "Le Mans",
+   "aliases": [],
+   "country": "France",
+   "city": "Le Mans"
+  },
+  {
+   "slug": "lille-metropole-tt",
+   "name": "Lille Métropole TT",
+   "aliases": [],
+   "country": "France",
+   "city": "Lille"
+  },
+  {
+   "slug": "linz-ag-froschberg",
+   "name": "Linz AG Froschberg",
+   "aliases": [],
+   "country": "Austria",
+   "city": "Linz",
+   "europe": [
+    {
+     "title": "Champions League winners",
+     "years": [
+      2009,
+      2013
+     ]
+    },
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2010,
+      2015,
+      2021
+     ]
+    }
+   ],
+   "honours": [
+    {
+     "title": "Superliga (women)",
+     "text": "Winners in 2001, 2002, 2006 and 2007, among others"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    },
+    {
+     "name": "Wikipedia (de): Superliga",
+     "url": "https://de.wikipedia.org/wiki/Superliga_(Europa)"
+    }
+   ]
+  },
+  {
+   "slug": "loire-nord-tt-roanne",
+   "name": "Loire Nord TT (Roanne)",
+   "aliases": [],
+   "country": "France",
+   "city": "Roanne"
+  },
+  {
+   "slug": "los-angeles-spinners",
+   "name": "Los Angeles Spinners",
+   "aliases": [],
+   "country": "United States",
+   "city": "Los Angeles"
+  },
+  {
+   "slug": "loups-d-angers",
+   "name": "Loups d'Angers",
+   "aliases": [],
+   "country": "France",
+   "city": "Angers",
+   "honours": [
+    {
+     "title": "French champions",
+     "years": [
+      2021,
+      2022
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Pro A 2021-22",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table_2021-2022"
+    }
+   ]
+  },
+  {
+   "slug": "lys-lille-metropole",
+   "name": "Lys Lille Métropole",
+   "aliases": [],
+   "country": "France",
+   "city": "Lys-lez-Lannoy"
+  },
+  {
+   "slug": "metz-tt",
+   "name": "Metz TT",
+   "aliases": [],
+   "country": "France",
+   "city": "Metz",
+   "founded": "2009",
+   "venue": "Complexe Sportif Saint-Symphorien",
+   "website": "https://www.metz-tt.com",
+   "about": "Founded in 2009 after the SMEC Metz club stopped; the women won the club's first French title in 2015.",
+   "honours": [
+    {
+     "title": "French champions (women)",
+     "years": [
+      2015,
+      2016,
+      2017,
+      2022,
+      2023,
+      2025,
+      2026
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2023,
+      2025,
+      2026
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Metz TT",
+     "url": "https://fr.wikipedia.org/wiki/Metz_TT"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "mili-pingpong",
+   "name": "Mili Pingpong",
+   "aliases": [],
+   "country": "China"
+  },
+  {
+   "slug": "miro-ganxets",
+   "name": "MIRÓ Ganxets",
+   "aliases": [],
+   "country": "Spain"
+  },
+  {
+   "slug": "new-york-slice",
+   "name": "New York Slice",
+   "aliases": [],
+   "country": "United States",
+   "city": "New York"
+  },
+  {
+   "slug": "nippon-life-red-elf",
+   "name": "Nippon Life Red Elf",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Osaka",
+   "honours": [
+    {
+     "title": "T.League champions",
+     "years": [
+      "2018-19",
+      "2019-20",
+      "2020-21",
+      "2021-22",
+      "2023-24"
+     ]
+    },
+    {
+     "title": "T.League runners-up",
+     "years": [
+      "2022-23"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: T.League",
+     "url": "https://en.wikipedia.org/wiki/T.League"
+    }
+   ]
+  },
+  {
+   "slug": "nippon-paint-mallets",
+   "name": "Nippon Paint Mallets",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Osaka",
+   "honours": [
+    {
+     "title": "T.League runners-up",
+     "years": [
+      "2021-22",
+      "2024-25"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: T.League",
+     "url": "https://en.wikipedia.org/wiki/T.League"
+    }
+   ]
+  },
+  {
+   "slug": "north-ayrshire-tt",
+   "name": "North Ayrshire TT",
+   "aliases": [
+    "North Ayrshire TT A"
+   ],
+   "country": "Scotland"
+  },
+  {
+   "slug": "nottingham",
+   "name": "Nottingham",
+   "aliases": [
+    "Nottingham 1"
+   ],
+   "country": "England",
+   "city": "Nottingham"
+  },
+  {
+   "slug": "okayama-rivets",
+   "name": "Okayama Rivets",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Okayama",
+   "honours": [
+    {
+     "title": "T.League runners-up",
+     "years": [
+      "2018-19",
+      "2023-24"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: T.League",
+     "url": "https://en.wikipedia.org/wiki/T.League"
+    }
+   ]
+  },
+  {
+   "slug": "ormeau",
+   "name": "Ormeau",
+   "aliases": [
+    "Ormeau 1"
+   ],
+   "country": "Northern Ireland",
+   "city": "Belfast"
+  },
+  {
+   "slug": "ormesby-ttc",
+   "name": "Ormesby TTC",
+   "aliases": [
+    "Ormesby TTC 1"
+   ],
+   "country": "England",
+   "city": "Middlesbrough"
+  },
+  {
+   "slug": "pbg-pune-jaguars",
+   "name": "PBG Pune Jaguars",
+   "aliases": [],
+   "country": "India",
+   "city": "Pune"
+  },
+  {
+   "slug": "poitiers",
+   "name": "Poitiers",
+   "aliases": [],
+   "country": "France",
+   "city": "Poitiers",
+   "honours": [
+    {
+     "title": "French champions (women)",
+     "years": [
+      2018
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Pro A 2018-19",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table_2018-2019"
+    }
+   ]
+  },
+  {
+   "slug": "portland-paddlers",
+   "name": "Portland Paddlers",
+   "aliases": [],
+   "country": "United States",
+   "city": "Portland",
+   "honours": [
+    {
+     "title": "MLTT champions",
+     "years": [
+      "2026"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "MLTT: Season 3 final",
+     "url": "https://www.mltt.com/news/portland-defeats-carolina-21-18-to-win-season-3-mltt-championship"
+    }
+   ]
+  },
+  {
+   "slug": "post-sv-muhlhausen",
+   "name": "Post SV Mühlhausen",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Mühlhausen",
+   "about": "In the Bundesliga without a break since 2013.",
+   "sources": [
+    {
+     "name": "Wikipedia (de): Sport in Thüringen",
+     "url": "https://de.wikipedia.org/wiki/Sport_in_Th%C3%BCringen"
+    }
+   ]
+  },
+  {
+   "slug": "princeton-revolution",
+   "name": "Princeton Revolution",
+   "aliases": [],
+   "country": "United States",
+   "city": "Princeton",
+   "honours": [
+    {
+     "title": "MLTT runners-up",
+     "years": [
+      "2024"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "MLTT: first MLTT Cup",
+     "url": "https://www.mltt.com/news/texas-smash-defeat-princeton-revolution-to-win-first-mltt-cup"
+    }
+   ]
+  },
+  {
+   "slug": "quimper",
+   "name": "Quimper",
+   "aliases": [],
+   "country": "France",
+   "city": "Quimper"
+  },
+  {
+   "slug": "real-club-cajasur-priego",
+   "name": "Real Club Cajasur Priego",
+   "aliases": [],
+   "country": "Spain",
+   "city": "Priego de Córdoba"
+  },
+  {
+   "slug": "roskilde-btk-61",
+   "name": "Roskilde BTK 61",
+   "aliases": [],
+   "country": "Denmark",
+   "city": "Roskilde"
+  },
+  {
+   "slug": "ryukyu-asteeda",
+   "name": "Ryukyu Asteeda",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Okinawa",
+   "honours": [
+    {
+     "title": "T.League champions",
+     "years": [
+      "2020-21",
+      "2022-23"
+     ]
+    },
+    {
+     "title": "T.League runners-up",
+     "years": [
+      "2019-20",
+      "2024-25"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: T.League",
+     "url": "https://en.wikipedia.org/wiki/T.League"
+    }
+   ]
+  },
+  {
+   "slug": "saint-quentin-tt",
+   "name": "Saint-Quentin TT",
+   "aliases": [
+    "Saint-Quentin"
+   ],
+   "country": "France",
+   "city": "Saint-Quentin",
+   "honours": [
+    {
+     "title": "French champions (women)",
+     "years": [
+      2024
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Pro A 2023-24",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table_2023-2024"
+    }
+   ]
+  },
+  {
+   "slug": "sf-skk-el-nino-praha",
+   "name": "SF SKK El Niño Praha",
+   "aliases": [],
+   "country": "Czech Republic",
+   "city": "Prague"
+  },
+  {
+   "slug": "sh-itb-budaorsi-sc",
+   "name": "SH-ITB Budaörsi SC",
+   "aliases": [],
+   "country": "Hungary",
+   "city": "Budaörs",
+   "europe": [
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2013
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "shandong-luneng",
+   "name": "Shandong Luneng",
+   "aliases": [],
+   "country": "China",
+   "city": "Shandong",
+   "honours": [
+    {
+     "title": "China Super League champions",
+     "text": "Men 2023, women 2024"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Longhua district, 2023 finals",
+     "url": "https://www.szlhq.gov.cn/english/news/content/post_11071348.html"
+    },
+    {
+     "name": "CGTN, 2 January 2025",
+     "url": "https://news.cgtn.com/news/2025-01-02/Shandong-clubs-sweep-titles-in-China-Table-Tennis-Super-League-1zPpyU0nLkA/share_amp.html"
+    }
+   ]
+  },
+  {
+   "slug": "shandong-weiqiao",
+   "name": "Shandong Weiqiao",
+   "aliases": [],
+   "country": "China",
+   "city": "Shandong",
+   "honours": [
+    {
+     "title": "China Super League champions (men)",
+     "text": "Including 2024 and 2025"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CGTN, 2 January 2025",
+     "url": "https://news.cgtn.com/news/2025-01-02/Shandong-clubs-sweep-titles-in-China-Table-Tennis-Super-League-1zPpyU0nLkA/share_amp.html"
+    },
+    {
+     "name": "CGTN, 29 December 2025",
+     "url": "https://news.cgtn.com/news/2025-12-29/Shandong-Weiqiao-tops-Huangshi-Huaxin-to-keep-men-s-table-tennis-title-1JuFGYXoUVy/share_amp.html"
+    }
+   ]
+  },
+  {
+   "slug": "shanghai-centre",
+   "name": "Shanghai Centre",
+   "aliases": [],
+   "country": "China",
+   "city": "Shanghai"
+  },
+  {
+   "slug": "shanghai-real-estate-group",
+   "name": "Shanghai Real Estate Group",
+   "aliases": [],
+   "country": "China",
+   "city": "Shanghai"
+  },
+  {
+   "slug": "shantou-mingrun",
+   "name": "Shantou Mingrun",
+   "aliases": [],
+   "country": "China",
+   "city": "Shantou"
+  },
+  {
+   "slug": "shenzhen-university",
+   "name": "Shenzhen University",
+   "aliases": [],
+   "country": "China",
+   "city": "Shenzhen",
+   "about": "The university team made its Super League debut in 2016.",
+   "honours": [
+    {
+     "title": "China Super League champions (women)",
+     "text": "Three titles, including 2023 and 2025"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Shenzhen University, 30 December 2025",
+     "url": "https://pes.szu.edu.cn/en/info/1051/1233.htm"
+    },
+    {
+     "name": "Shenzhen University, 27 December 2023",
+     "url": "https://en.szu.edu.cn/info/1013/1532.htm"
+    }
+   ]
+  },
+  {
+   "slug": "shizuoka-jade",
+   "name": "Shizuoka Jade",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Shizuoka"
+  },
+  {
+   "slug": "sichuan-fenggu",
+   "name": "Sichuan Fenggu",
+   "aliases": [],
+   "country": "China",
+   "city": "Sichuan"
+  },
+  {
+   "slug": "skst-havirov",
+   "name": "SKST Havířov",
+   "aliases": [],
+   "country": "Czech Republic",
+   "city": "Havířov"
+  },
+  {
+   "slug": "skst-plus-hodonin",
+   "name": "SKST Plus Hodonín",
+   "aliases": [],
+   "country": "Czech Republic",
+   "city": "Hodonín"
+  },
+  {
+   "slug": "son-cladera-ttc-mallorca",
+   "name": "Son Cladera TTC Mallorca",
+   "aliases": [],
+   "country": "Spain",
+   "city": "Palma, Mallorca"
+  },
+  {
+   "slug": "spg-felbermayr-wels",
+   "name": "SPG Felbermayr Wels",
+   "aliases": [],
+   "country": "Austria",
+   "city": "Wels"
+  },
+  {
+   "slug": "spo-rouen",
+   "name": "SPO Rouen",
+   "aliases": [],
+   "country": "France",
+   "city": "Rouen",
+   "honours": [
+    {
+     "title": "French champions",
+     "years": [
+      2026
+     ]
+    },
+    {
+     "title": "French runners-up",
+     "years": [
+      2023,
+      2024
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Pro A",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table"
+    }
+   ]
+  },
+  {
+   "slug": "stk-dr-casl-zagreb",
+   "name": "STK Dr. Časl Zagreb",
+   "aliases": [],
+   "country": "Croatia",
+   "city": "Zagreb",
+   "europe": [
+    {
+     "title": "Champions League winners",
+     "years": [
+      2018
+     ]
+    },
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2019
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "stk-starr-croatia",
+   "name": "STK Starr Croatia",
+   "aliases": [],
+   "country": "Croatia"
+  },
+  {
+   "slug": "stk-vyhne",
+   "name": "STK Vyhne",
+   "aliases": [],
+   "country": "Slovakia",
+   "city": "Vyhne"
+  },
+  {
+   "slug": "sv-djk-kolbermoor",
+   "name": "SV DJK Kolbermoor",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Kolbermoor"
+  },
+  {
+   "slug": "t-t-saitama",
+   "name": "T.T Saitama",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Saitama",
+   "honours": [
+    {
+     "title": "T.League champions",
+     "years": [
+      "2024-25"
+     ]
+    },
+    {
+     "title": "T.League runners-up",
+     "years": [
+      "2021-22"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: T.League",
+     "url": "https://en.wikipedia.org/wiki/T.League"
+    }
+   ]
+  },
+  {
+   "slug": "texas-smash",
+   "name": "Texas Smash",
+   "aliases": [],
+   "country": "United States",
+   "city": "Texas",
+   "honours": [
+    {
+     "title": "MLTT champions",
+     "years": [
+      "2024"
+     ]
+    },
+    {
+     "title": "MLTT runners-up",
+     "years": [
+      "2025"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "MLTT: first MLTT Cup",
+     "url": "https://www.mltt.com/news/texas-smash-defeat-princeton-revolution-to-win-first-mltt-cup"
+    },
+    {
+     "name": "MLTT: 2025 MLTT Cup",
+     "url": "https://www.mltt.com/news/carolina-gold-rush-defeat-texas-smash-to-win-2025-mltt-cup"
+    }
+   ]
+  },
+  {
+   "slug": "tftt-thorigne-fouillard",
+   "name": "TFTT Thorigné-Fouillard",
+   "aliases": [],
+   "country": "France",
+   "city": "Thorigné-Fouillard"
+  },
+  {
+   "slug": "tg-langenselbold",
+   "name": "TG Langenselbold",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Langenselbold"
+  },
+  {
+   "slug": "tianjin-729",
+   "name": "Tianjin 729",
+   "aliases": [],
+   "country": "China",
+   "city": "Tianjin"
+  },
+  {
+   "slug": "top-otome-pingpongs-nagoya",
+   "name": "Top Otome Pingpongs Nagoya",
+   "aliases": [],
+   "country": "Japan",
+   "city": "Nagoya"
+  },
+  {
+   "slug": "topspin-fusion-women",
+   "name": "Topspin Fusion Women",
+   "aliases": [
+    "Topspin Fusion Women 1"
+   ],
+   "country": "Britain"
+  },
+  {
+   "slug": "tsv-bad-konigshofen",
+   "name": "TSV Bad Königshofen",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Bad Königshofen",
+   "founded": "1861",
+   "about": "A multi-sport club founded in 1861; its table tennis men have played in the Bundesliga since 2017-18.",
+   "sources": [
+    {
+     "name": "Wikipedia (de): TSV Bad Königshofen",
+     "url": "https://de.wikipedia.org/wiki/TSV_Bad_K%C3%B6nigshofen"
+    }
+   ]
+  },
+  {
+   "slug": "tsv-dachau",
+   "name": "TSV Dachau",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Dachau"
+  },
+  {
+   "slug": "tt-saint-denis",
+   "name": "TT Saint-Denis",
+   "aliases": [
+    "Saint-Denis"
+   ],
+   "country": "France",
+   "city": "Saint-Denis",
+   "honours": [
+    {
+     "title": "French champions (women)",
+     "years": [
+      2021
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (fr): Pro A 2021-22",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_Pro_A_de_tennis_de_table_2021-2022"
+    }
+   ]
+  },
+  {
+   "slug": "ttc-bad-homburg",
+   "name": "TTC Bad Homburg",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Bad Homburg"
+  },
+  {
+   "slug": "ttc-bergneustadt",
+   "name": "TTC Bergneustadt",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Bergneustadt",
+   "about": "Named after its main sponsor, the tyre maker Schwalbe, the club's men have played in the Bundesliga since 2014-15.",
+   "sources": [
+    {
+     "name": "Wikipedia (de): TTC Schwalbe Bergneustadt",
+     "url": "https://de.wikipedia.org/wiki/TTC_Schwalbe_Bergneustadt"
+    }
+   ]
+  },
+  {
+   "slug": "ttc-berlin-eastside",
+   "name": "TTC Berlin Eastside",
+   "aliases": [
+    "TTC Berlin eastside"
+   ],
+   "country": "Germany",
+   "city": "Berlin",
+   "venue": "Freizeitforum Marzahn",
+   "honours": [
+    {
+     "title": "German champions (women)",
+     "text": "11 titles, the most recent in 2026"
+    },
+    {
+     "title": "German Cup (women)",
+     "years": [
+      2025,
+      2026
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "title": "Champions League winners",
+     "years": [
+      2012,
+      2014,
+      2016,
+      2017,
+      2021,
+      2025
+     ]
+    },
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2022
+     ]
+    },
+    {
+     "title": "ETTU Cup",
+     "years": [
+      2002,
+      2004,
+      2007
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: TTC Berlin Eastside",
+     "url": "https://en.wikipedia.org/wiki/TTC_Berlin_Eastside"
+    },
+    {
+     "name": "Wikipedia (de): Bundesliga 2025/26",
+     "url": "https://de.wikipedia.org/wiki/Tischtennis-Bundesliga_2025/26"
+    },
+    {
+     "name": "Wikipedia (de): Tischtennis-Bundesliga",
+     "url": "https://de.wikipedia.org/wiki/Deutsche_Tischtennis_Liga"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "ttc-fulda-maberzell",
+   "name": "TTC Fulda-Maberzell",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Fulda"
+  },
+  {
+   "slug": "ttc-grenzau",
+   "name": "TTC Grenzau",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Höhr-Grenzhausen",
+   "founded": "1952",
+   "honours": [
+    {
+     "title": "German champions",
+     "years": [
+      1987,
+      1991,
+      1994,
+      1999,
+      2001,
+      2002
+     ]
+    },
+    {
+     "title": "German Cup",
+     "years": [
+      1987,
+      1993,
+      2001,
+      2006
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "title": "European Club Cup of Champions",
+     "years": [
+      1987,
+      1988
+     ]
+    },
+    {
+     "title": "ETTU Cup",
+     "years": [
+      1998
+     ]
+    },
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2003,
+      2004
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: TTC Zugbrücke Grenzau",
+     "url": "https://en.wikipedia.org/wiki/TTC_Zugbr%C3%BCcke_Grenzau"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "ttc-ostrava-2016",
+   "name": "TTC Ostrava 2016",
+   "aliases": [],
+   "country": "Czech Republic",
+   "city": "Ostrava"
+  },
+  {
+   "slug": "ttc-sokah-hoboken",
+   "name": "TTC Sokah Hoboken",
+   "aliases": [],
+   "country": "Belgium",
+   "city": "Hoboken, Antwerp"
+  },
+  {
+   "slug": "ttc-weinheim",
+   "name": "TTC Weinheim",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Weinheim",
+   "honours": [
+    {
+     "title": "German champions (women)",
+     "years": [
+      2025
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (de): Bundesliga 2024/25",
+     "url": "https://de.wikipedia.org/wiki/Tischtennis-Bundesliga_2024/25"
+    }
+   ]
+  },
+  {
+   "slug": "ttf-ochsenhausen",
+   "name": "TTF Ochsenhausen",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Ochsenhausen",
+   "founded": "1956",
+   "venue": "Dr.-Hans-Liebherr-Halle",
+   "honours": [
+    {
+     "title": "German champions",
+     "years": [
+      1997,
+      2000,
+      2004,
+      2019,
+      2025
+     ]
+    },
+    {
+     "title": "German Cup",
+     "years": [
+      2002,
+      2003,
+      2004,
+      2019,
+      2025
+     ]
+    }
+   ],
+   "europe": [
+    {
+     "title": "ETTU Cup",
+     "years": [
+      1996,
+      1997
+     ]
+    },
+    {
+     "title": "Champions League runners-up",
+     "years": [
+      2009
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia: TTF Liebherr Ochsenhausen",
+     "url": "https://en.wikipedia.org/wiki/TTF_Liebherr_Ochsenhausen"
+    },
+    {
+     "name": "Wikipedia (de): Bundesliga 2024/25",
+     "url": "https://de.wikipedia.org/wiki/Tischtennis-Bundesliga_2024/25"
+    },
+    {
+     "name": "Wikipedia: European Champions League",
+     "url": "https://en.wikipedia.org/wiki/European_Champions_League_(table_tennis)"
+    }
+   ]
+  },
+  {
+   "slug": "ttg-bingen-munster-sarmsheim",
+   "name": "TTG Bingen/Münster-Sarmsheim",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Bingen"
+  },
+  {
+   "slug": "tus-furstenfeldbruck",
+   "name": "TuS Fürstenfeldbruck",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Fürstenfeldbruck"
+  },
+  {
+   "slug": "u-mumba-tt",
+   "name": "U Mumba TT",
+   "aliases": [],
+   "country": "India",
+   "city": "Mumbai",
+   "honours": [
+    {
+     "title": "UTT champions",
+     "years": [
+      "2025",
+      "2026"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Tribune India: Season 6 final",
+     "url": "https://www.tribuneindia.com/news/sports/utt-season-6-u-mumba-tt-secure-first-ever-title-beat-jaipur-patriots"
+    },
+    {
+     "name": "Eleven: UTT Season 7 results",
+     "url": "/clubs/utt.html"
+    }
+   ]
+  },
+  {
+   "slug": "ucam-cartagena-t-m",
+   "name": "UCAM Cartagena T.M",
+   "aliases": [],
+   "country": "Spain",
+   "city": "Cartagena"
+  },
+  {
+   "slug": "up-prometheans",
+   "name": "UP Prometheans",
+   "aliases": [],
+   "country": "India",
+   "city": "Uttar Pradesh"
+  },
+  {
+   "slug": "wensum-ttc",
+   "name": "Wensum TTC",
+   "aliases": [],
+   "country": "England",
+   "city": "Norwich"
+  },
+  {
+   "slug": "werder-bremen",
+   "name": "Werder Bremen",
+   "aliases": [],
+   "country": "Germany",
+   "city": "Bremen",
+   "honours": [
+    {
+     "title": "German champions",
+     "years": [
+      2013
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (de): Bundesliga 2012/13",
+     "url": "https://de.wikipedia.org/wiki/Tischtennis-Bundesliga_2012/13"
+    }
+   ]
+  },
+  {
+   "slug": "worthing-ttc",
+   "name": "Worthing TTC",
+   "aliases": [
+    "Worthing TTC A"
+   ],
+   "country": "England",
+   "city": "Worthing"
+  },
+  {
+   "slug": "zhongchao-cable-fujian-fu-an",
+   "name": "Zhongchao Cable Fujian Fu'an",
+   "aliases": [],
+   "country": "China"
+  }
+ ]
+}

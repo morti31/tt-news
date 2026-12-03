@@ -88,7 +88,7 @@ def squads_html(comps, profiles):
                 + link(p["name"]) + (f' <span class="cl-rec">{e(p["rec"])}</span>' if p.get("rec") else "") + "</li>"
                 for p in t["players"])
             coach = f'<p class="cl-coach">Coach: {e(t["coach"])}</p>' if t.get("coach") else ""
-            cards.append(f'<div class="cl-squad"><h4>{e(t["team"])}</h4><ul>{lis}</ul>{coach}</div>')
+            cards.append(f'<div class="cl-squad"><h4>{pname(t["team"], False)}</h4><ul>{lis}</ul>{coach}</div>')
         note = f' {e(sq["note"])}' if sq.get("note") else ""
         src = sq.get("source") or {}
         upd = sq.get("updated")
@@ -186,10 +186,13 @@ def pname(name, who=True):
         k = lambda n: " ".join(sorted(re.findall(r"[a-z]+", unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower())))
         _PROFILES.update({k(n): u for n, u in raw.items()})
         _PROFILES["_k"] = k
-    if not who or "(" in name:
+    import club_pages
+    if not who:
+        return club_pages.link(name)
+    if "(" in name:
         return e(name)
     url = _PROFILES.get(_PROFILES["_k"](name))
-    return f'<a href="{e(url)}">{e(name)}</a>' if url else e(name)
+    return f'<a href="{e(url)}">{e(name)}</a>' if url else club_pages.link(name)
 
 
 def grid_html(teams, meets, caption):
@@ -239,7 +242,7 @@ def grids_html(d):
         if not names or not round_robin(set(names), ms):
             continue
         meets = [(m["home"], m["away"], *(m["score"] if m.get("score") is not None and m.get("status") != "live" else (None, None))) for m in ms]
-        out.append(grid_html([(n, e(n)) for n in names], meets, f'{g.get("name") or "Table"}: head to head'))
+        out.append(grid_html([(n, pname(n, False)) for n in names], meets, f'{g.get("name") or "Table"}: head to head'))
     if not out:
         return ""
     return "".join(out) + '<p class="cl-note">Each row reads across: that team\'s result against the team numbered above, green for a win, grey for a defeat. Numbers follow the table order, and a blank cell means no result yet. Where teams meet twice, both scores show.</p>'
@@ -533,6 +536,7 @@ def hub(stories, now):
 <p class="small"><span data-tz-note>Times are UK time.</span></p></section></div>
 <section class="hub-sec" id="leagues"><h2 class="section-title">Leagues</h2><ul class="cl-cards">{"".join(cards)}</ul></section>
 {f'<section class="hub-sec" id="news"><h2 class="section-title">Club news</h2>{news_list(clubs_news, 12)}</section>' if clubs_news else ""}
+{__import__("club_pages").index_html()}
 </main>'''
 
 
@@ -652,4 +656,6 @@ def build(page, site, stories):
             f'{lg["name"]} {season} ({lg["country"]}): {what}, plus the latest news.',
             f'{site}/clubs/{lg["slug"]}.html', body))
         urls.append((f'{site}/clubs/{lg["slug"]}.html', today))
+    import club_pages
+    urls += club_pages.build(page, site, LEAGUES, load, load_squads, match_row, lambda n: pname(n, True) if _PROFILES.get(_PROFILES["_k"](n)) else e(n))
     return urls
