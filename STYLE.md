@@ -190,6 +190,9 @@ Reviews can likewise be led by a match, a player or a team's day. No two consecu
 
 ### Before publishing
 
+- Read the finished article from top to bottom, as a reader would, after the last edit. Never edit a body by list position, and never publish a rewrite you have not reread. Then run `python3 tools/check_repeats.py data/articles/<slug>.json`, which flags paragraphs that say the same thing, repeated headings and empty sections. Fix anything it reports.
+- No paragraph repeats a fact, a score or a sentence shape already used in another paragraph of the piece. State each point once, where it matters most.
+
 - Could a reader have got this article from the results page? If yes, rewrite.
 - Does the intro name a person and a moment?
 - Have at least two storylines moved on?
