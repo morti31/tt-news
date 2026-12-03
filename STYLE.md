@@ -106,6 +106,97 @@ These apply to every news story, and most of all when something unexpected happe
 - **Follow it.** A shock creates the next story: the winner's next match, the loser's response, the ranking change. Set it up in the closing paragraph and come back to it.
 - **Titles by outsiders** (a WTT champion ranked outside the top 100, a first-time winner, a qualifier or wild card going all the way) follow the same rules as a shock: say how far down the rankings they started, and lead with it.
 
+## Previews and reviews: the storyline rules (approved by Tom, 3 December 2026)
+
+These apply to every day preview and day review, and to match-day pieces about team events. They sit on top of the rest of this guide. A day piece that reads like the results page is not finished.
+
+### 1. Scores live in the results list
+
+- Prose gives the match score ("won 3-1", "8-7"). Game-by-game scores appear in prose only when the score is itself the story: a 20-18 game, an 11-0, a decider at 14-12, a comeback from 0-2. That means **no more than three per article**.
+- `## Results in full` keeps every score, as now.
+- Whatever doesn't make the story goes in a short round-up paragraph that covers several ties per sentence: "Elsewhere, Romania beat Poland and Croatia edged India in the last game of their tie."
+
+### 2. Start every event with its storylines
+
+When an event begins, write its four to six storylines into `data/story-ledger.json`. For the Mixed Team World Cup that is the list above.
+
+- Every preview and review **moves at least two of them on**, and says where each one now stands ("Russia are a game away from the semi-finals they were told they would never see again" needs sources; "Russia need to win and hope" doesn't).
+- New storylines join the list as they appear, such as a teenager's run or an injury.
+- By the end of the event, every storyline has had its answer.
+
+### 3. A review leads with a story, not a tally
+
+- **Intro:** the one moment or person of the day, told as a scene where we have the material for it (a run of points, a timeout, a comeback, a quote). The score comes in the first or second paragraph.
+- **Paragraphs 2 to 4:** what it means for the event and for one of the storylines, with one number that shows how big it is: the last time it happened, a ranking gap, a streak.
+- **Then** two or three sections, **each headed by the story rather than the group** ("Russia's long way back", not "Group 2"). Each section is about one match or one thread, with a turning point and a quote.
+- **Then** the round-up paragraph, results in full and what's next.
+- Both draws, men's and women's, get equal weight, as now.
+
+### 4. A preview makes an argument
+
+- **Intro:** the question the day answers ("France and South Korea have beaten everyone except China. On Friday one of them stops.").
+- **The match that matters:**
+  - the head-to-head (last meeting, overall record, where they met);
+  - the styles (a chopper against an attacker, two left-handers, a pairing that has never lost);
+  - form this week;
+  - what each side needs;
+  - who has the edge and why, as Eleven's judgement based on the evidence. No odds and no betting language.
+- **Two or three storylines** carried forward, each with something new to say.
+- **One to watch:** a lesser-known player or pairing, with a reason.
+- **Order of play and how to watch** at the bottom, as compact lists.
+
+### 5. Colour from sources only
+
+Eleven isn't in the hall, so colour has to come from what we can check. Never invent a reaction, a crowd noise or a gesture. Sources:
+
+- **Point-by-point data** (`data/pbp`): runs of points, a timeout at 3-8, saved game points, the longest rally where it is recorded.
+- **Match cards:** length, timeouts, yellow cards.
+- **Official photos and highlights titles,** and what reports describe: the crowd, the celebration, the coach on the bench.
+- **Quotes,** following STYLE.md: several voices, winners and losers, sought out in Chinese, Japanese, German, French and Korean outlets.
+
+### 6. One line of who each player is
+
+The first time a key player appears, give one fact beyond their ranking: their age, where they come from, what happened last time at this event, a recent title, a return from injury.
+
+Ranking numbers are for the players who matter to the story. Don't attach a ranking to every name.
+
+### 7. A point of view, plainly told
+
+Keep the Guardian sport voice. Analysis can reach conclusions ("Germany look the likelier team, because..."), as long as the evidence is on the page.
+
+Dry wit is fine. Tabloid verbs and hype words are not (see STYLE.md).
+
+### 8. Vary the shape
+
+Over an event, previews rotate through:
+
+- the standard shape (above);
+- "the tie that decides it", a single-match preview with the rest in brief;
+- a player-led preview built around one person's day;
+- a question-led preview with three questions as subheadings.
+
+Reviews can likewise be led by a match, a player or a team's day. No two consecutive pieces should open in the same way.
+
+### 9. Headlines name the story
+
+- One story per headline: "Kallberg nearly costs France their semi-final" rather than "China and Japan win their groups as France edge Sweden 8-7".
+- The "Mixed Team World Cup day five" label goes to the kicker and slug, not the headline.
+- The standfirst carries the second story.
+
+### 10. Length follows the material
+
+- Keep 400 words as the minimum for Google, but reach it with context, history, quotes and analysis, never with game scores.
+- If a day really has only one story, write a shorter review and fold the rest into the round-up and results.
+
+### Before publishing
+
+- Could a reader have got this article from the results page? If yes, rewrite.
+- Does the intro name a person and a moment?
+- Have at least two storylines moved on?
+- Are there no more than three game-by-game scores outside the results list?
+- Is there at least one fact that isn't in the results (history, a quote, the head-to-head, a run of points)?
+- Is every piece of colour sourced?
+
 ## Features
 
 - **Register**: Guardian long read and New Yorker: intelligent, precise, sophisticated, with a point of view. Every feature carries substantial historical context, woven through it (see FEATURES.md), and is pitched at newer fans, at both new and established fans, or at expert fans, a third each (see FEATURES.md).
