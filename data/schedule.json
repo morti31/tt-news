@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:15:00Z",
+  "updated": "2026-12-03T11:46:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1286,16 +1286,6 @@
       "detail": "Table 3"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200400000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Germany v Russia, mixed teams, group 2",
-      "start": "2026-12-03T09:30:00Z",
-      "end": "2026-12-03T11:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200400000--------",
-      "detail": "Table 2"
-    },
-    {
       "id": "wtt-3378-ttexteamgp0100360000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: France v Hong Kong, mixed teams, group 1",
@@ -1304,6 +1294,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------GP0100360000--------",
       "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3378-ttexteamgp0200400000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Germany v Russia, mixed teams, group 2",
+      "start": "2026-12-03T09:30:00Z",
+      "end": "2026-12-03T11:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------GP0200400000--------",
+      "detail": "Table 2"
     },
     {
       "id": "wtt-3378-ttexteamgp0200360000",
