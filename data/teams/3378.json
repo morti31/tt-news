@@ -1,16 +1,16 @@
 {
  "event": "3378",
- "updated": "2026-12-04T04:22:00Z",
+ "updated": "2026-12-04T04:52:00Z",
  "format": "games",
  "teams": {
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
+  "USA": {
+   "name": "United States",
+   "seed": 15,
    "group": "Group 2"
   },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
    "group": "Group 2"
   },
   "IND": {
@@ -23,16 +23,6 @@
    "seed": 11,
    "group": "Group 1"
   },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
   "CHN": {
    "name": "China",
    "seed": 1,
@@ -43,15 +33,25 @@
    "seed": 14,
    "group": "Group 1"
   },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
    "group": "Group 2"
   },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
    "group": "Group 2"
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
   },
   "EGY": {
    "name": "Egypt",
@@ -11928,6 +11928,147 @@
      "winner": 1
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100430000--------",
+   "when": "2026-12-04T04:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "IND",
+    "BRA"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100430001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Syndrela Das / Payas Jain",
+       "nat": "IND"
+      },
+      {
+       "name": "Giulia Takahashi / Guilherme Teodoro",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100430002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Manush Shah",
+       "nat": "IND"
+      },
+      {
+       "name": "Leonardo Iizuka",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100430003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Diya Chitale",
+       "nat": "IND"
+      },
+      {
+       "name": "Victoria Strassburger",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100430004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Manush Shah / Manav Thakkar",
+       "nat": "IND"
+      },
+      {
+       "name": "Guilherme Teodoro / Felipe Arado",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
@@ -11985,6 +12126,16 @@
      "ga": 58
     },
     {
+     "nat": "IND",
+     "name": "India",
+     "p": 9,
+     "w": 3,
+     "l": 6,
+     "pts": 12,
+     "gf": 48,
+     "ga": 58
+    },
+    {
      "nat": "CRO",
      "name": "Croatia",
      "p": 8,
@@ -12005,16 +12156,6 @@
      "ga": 51
     },
     {
-     "nat": "IND",
-     "name": "India",
-     "p": 8,
-     "w": 2,
-     "l": 6,
-     "pts": 10,
-     "gf": 40,
-     "ga": 56
-    },
-    {
      "nat": "SGP",
      "name": "Singapore",
      "p": 8,
@@ -12027,12 +12168,12 @@
     {
      "nat": "BRA",
      "name": "Brazil",
-     "p": 8,
+     "p": 9,
      "w": 0,
-     "l": 8,
-     "pts": 8,
-     "gf": 14,
-     "ga": 64
+     "l": 9,
+     "pts": 9,
+     "gf": 16,
+     "ga": 72
     }
    ]
   },
