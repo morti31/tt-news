@@ -1,7 +1,554 @@
 {
-  "updated": "2026-12-04T12:35:00Z",
+  "updated": "2026-12-04T16:50:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "mixed-team-world-cup-2026-day7-preview",
+      "category": "International",
+      "kind": "Preview",
+      "day": 7,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-05",
+      "published": "2026-12-04T16:45:00Z",
+      "headline": "Mixed Team World Cup day seven preview: Japan meet South Korea and Germany take on China",
+      "summary": "Japan play South Korea at 3.30am UK time and China face Germany at 10am for places in Sunday's Mixed Team World Cup final.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        }
+      ]
+    },
+    {
+      "id": "mixed-team-world-cup-2026-day6-review",
+      "category": "International",
+      "kind": "Review",
+      "day": 6,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-04",
+      "published": "2026-12-04T16:35:00Z",
+      "headline": "Mixed Team World Cup day six: South Korea win a 16-14 game to knock out France and meet Japan",
+      "summary": "Lee Eunhye and Yoo Yerin saved three game points in a 16-14 game to give South Korea an 8-5 win over France and a semi-final against Japan.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule and official results (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        },
+        {
+          "name": "Orange Sports / Media365 (French): France beaten 8-5 by South Korea",
+          "url": "https://sports.orange.fr/plus-de-sport/article/tennis-de-table-coupe-du-monde-mixte-que-de-regrets-pour-les-bleus-exclu-CNT000002ucwG7.html"
+        },
+        {
+          "name": "Midi Libre (French): France lose 8-5 to South Korea despite Pavade's win",
+          "url": "https://www.midilibre.fr/2026/12/04/coupe-du-monde-par-equipes-mixtes-malgre-lexploit-de-prithika-pavade-les-bleus-des-freres-lebrun-craquent-8-5-face-a-la-coree-et-sarretent-avant-les-13686155.php"
+        },
+        {
+          "name": "tischtennis.de (German): Germany reach the semi-finals",
+          "url": "https://www.tischtennis.de/news/mixed-team-world-cup-endspiel-um-halbfinaleinzug-gegen-taiwan-ab-1230-uhr.html"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Mixed teams, Group 1",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "South Korea",
+              "nat": "KOR"
+            },
+            {
+              "name": "France",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            8,
+            5
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Yoo Yerin / Lim Jonghoon"
+                },
+                {
+                  "name": "Charlotte Lutz / Alexis Lebrun"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Jang Woojin"
+                },
+                {
+                  "name": "Félix Lebrun"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shin Yubin"
+                },
+                {
+                  "name": "Prithika Pavade"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lim Jonghoon / Oh Junsung"
+                },
+                {
+                  "name": "Simon Gauzy / Alexis Lebrun"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lee Eunhye / Yoo Yerin"
+                },
+                {
+                  "name": "Prithika Pavade / Nina Guo Zheng"
+                }
+              ],
+              "score": [
+                1,
+                0
+              ],
+              "games": [
+                [
+                  16,
+                  14
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, Group 2",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Germany",
+              "nat": "GER"
+            },
+            {
+              "name": "Taiwan",
+              "nat": "TPE"
+            }
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Nina Mittelham / Benedikt Duda"
+                },
+                {
+                  "name": "Peng Yu-han / Feng Yi-Hsin"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Annett Kaufmann"
+                },
+                {
+                  "name": "Yeh Yi-Tian"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Dang Qiu"
+                },
+                {
+                  "name": "Kuo Guan-Hong"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Annett Kaufmann / Sabine Winter"
+                },
+                {
+                  "name": "Huang Yu-Jie / Yeh Yi-Tian"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, Group 1",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "China",
+              "nat": "CHN"
+            },
+            {
+              "name": "Sweden",
+              "nat": "SWE"
+            }
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Kuai Man / Lin Shidong"
+                },
+                {
+                  "name": "Alma Roose / Anders Eriksson"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  3
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhou Qihao"
+                },
+                {
+                  "name": "Anton Källberg"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Sun Yingsha"
+                },
+                {
+                  "name": "Filippa Bergand"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, Group 2",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Japan",
+              "nat": "JPN"
+            },
+            {
+              "name": "Australia",
+              "nat": "AUS"
+            }
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Satsuki Odo / Sora Matsushima"
+                },
+                {
+                  "name": "Yangzi Liu / Nicholas Lum"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Ryuusei Kawakami"
+                },
+                {
+                  "name": "Finn Luu"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  8,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Honoka Hashimoto"
+                },
+                {
+                  "name": "Jiamuwa Wu"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "Prithika Pavade",
+        "Félix Lebrun",
+        "Annett Kaufmann",
+        "Sun Yingsha"
+      ],
+      "top": true
+    },
     {
       "id": "eu-countries-cut-visas-russian-athletes-sports-ban-pending",
       "kind": "Update",
@@ -562,8 +1109,7 @@
         "Wang Chuqin",
         "Patrick Franziska",
         "Anna Hursey"
-      ],
-      "top": true
+      ]
     },
     {
       "id": "chen-meng-not-retired-youth-training-2026",
