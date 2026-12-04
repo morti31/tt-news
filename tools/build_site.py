@@ -1092,7 +1092,7 @@ def main():
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += "".join(f"  <url><loc>{e(u)}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)
-    open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n"
+    open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write("".join(f"User-agent: {u}\nDisallow: /\n\n" for u in ("Keenable", "LinkupBot", "Baiduspider", "meta-webindexer")) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n"
                                                                    "Sitemap: https://defensive.eleventabletennis.com/chop-sitemap.xml\n")
     # Google News sitemap: every story from the last two days, quick updates included
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=2)

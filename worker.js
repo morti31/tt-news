@@ -528,8 +528,13 @@ function chopMove(url) {
 // The paths the worker handled before it ran for every request (the old run_worker_first list in wrangler.jsonc)
 const WORKER_PATHS = /^\/(api\/|admin\/comments$|tag\/|defensive(\/|$)|defenders|defender\/|calendar|reading|legends|glossary|videos|chop|search(\.html)?$|$)/;
 
+// Crawlers that send Eleven nothing back (no search traffic, no referrals) but cost a worker run per request.
+// Googlebot, Bingbot and the social link-preview bots are not listed. robots.txt asks the same of them.
+const BLOCKED_BOTS = /Keenable|LinkupBot|Baiduspider|meta-webindexer/i;
+
 export default {
   async fetch(req, env, ctx) {
+    if (BLOCKED_BOTS.test(req.headers.get("User-Agent") || "")) return new Response("Blocked", { status: 403, headers: { "Cache-Control": "no-store" } });
     const url = new URL(req.url);
     // The worker now runs for every request (run_worker_first: true) so that every www address redirects. Paths that
     // used to bypass the worker go straight to the files as before, on every host, once www has been redirected.
