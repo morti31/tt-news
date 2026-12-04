@@ -1,16 +1,16 @@
 {
  "event": "3378",
- "updated": "2026-12-04T11:55:00Z",
+ "updated": "2026-12-04T13:56:00Z",
  "format": "games",
  "teams": {
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
    "group": "Group 1"
   },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
+  "FRA": {
+   "name": "France",
+   "seed": 6,
    "group": "Group 1"
   },
   "GER": {
@@ -23,14 +23,14 @@
    "seed": 5,
    "group": "Group 2"
   },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
    "group": "Group 1"
   },
-  "FRA": {
-   "name": "France",
-   "seed": 6,
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
    "group": "Group 1"
   },
   "JPN": {
@@ -12632,6 +12632,155 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200450000--------",
+   "when": "2026-12-04T11:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "GER",
+    "TPE"
+   ],
+   "score": [
+    8,
+    4
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200450001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Nina Mittelham / Benedikt Duda",
+       "nat": "GER"
+      },
+      {
+       "name": "Peng Yu-han / Feng Yi-hsin",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200450002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Annett Kaufmann",
+       "nat": "GER"
+      },
+      {
+       "name": "Yeh Yi-Tian",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200450003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Dang Qiu",
+       "nat": "GER"
+      },
+      {
+       "name": "Kuo Guan-Hong",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200450004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Annett Kaufmann / Sabine Winter",
+       "nat": "GER"
+      },
+      {
+       "name": "Huang Yu-Jie / Yeh Yi-Tian",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
@@ -12754,6 +12903,16 @@
      "ga": 15
     },
     {
+     "nat": "GER",
+     "name": "Germany",
+     "p": 9,
+     "w": 8,
+     "l": 1,
+     "pts": 17,
+     "gf": 68,
+     "ga": 27
+    },
+    {
      "nat": "RUS",
      "name": "Russia",
      "p": 9,
@@ -12764,24 +12923,14 @@
      "ga": 43
     },
     {
-     "nat": "GER",
-     "name": "Germany",
-     "p": 8,
-     "w": 7,
-     "l": 1,
-     "pts": 15,
-     "gf": 60,
-     "ga": 23
-    },
-    {
      "nat": "TPE",
      "name": "Taiwan",
-     "p": 8,
+     "p": 9,
      "w": 6,
-     "l": 2,
-     "pts": 14,
-     "gf": 55,
-     "ga": 27
+     "l": 3,
+     "pts": 15,
+     "gf": 59,
+     "ga": 35
     },
     {
      "nat": "ROU",
