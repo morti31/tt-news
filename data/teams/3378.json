@@ -1,8 +1,48 @@
 {
  "event": "3378",
- "updated": "2026-12-04T08:24:00Z",
+ "updated": "2026-12-04T11:55:00Z",
  "format": "games",
  "teams": {
+  "SGP": {
+   "name": "Singapore",
+   "seed": 16,
+   "group": "Group 1"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
+   "group": "Group 1"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
+  },
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
+  "FRA": {
+   "name": "France",
+   "seed": 6,
+   "group": "Group 1"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "AUS": {
+   "name": "Australia",
+   "seed": 13,
+   "group": "Group 2"
+  },
   "USA": {
    "name": "United States",
    "seed": 15,
@@ -61,46 +101,6 @@
   "SVK": {
    "name": "Slovakia",
    "seed": 20,
-   "group": "Group 2"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
-  },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "SGP": {
-   "name": "Singapore",
-   "seed": 16,
-   "group": "Group 1"
-  },
-  "FRA": {
-   "name": "France",
-   "seed": 6,
-   "group": "Group 1"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
-  },
-  "AUS": {
-   "name": "Australia",
-   "seed": 13,
    "group": "Group 2"
   }
  },
@@ -12367,6 +12367,271 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100440000--------",
+   "when": "2026-12-04T09:30:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "SGP",
+    "CRO"
+   ],
+   "score": [
+    4,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100440001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ming Ying Loy / Koen Pang",
+       "nat": "SGP"
+      },
+      {
+       "name": "Hana Arapovic / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100440002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Zeng Jian",
+       "nat": "SGP"
+      },
+      {
+       "name": "Lea Rakovac",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100440003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Izaac Quek",
+       "nat": "SGP"
+      },
+      {
+       "name": "Tomislav Pucar",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100440004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Ming Ying Loy / Lin Qian Ser",
+       "nat": "SGP"
+      },
+      {
+       "name": "Lea Rakovac / Dora Cosic",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200420000--------",
+   "when": "2026-12-04T09:30:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "JPN",
+    "AUS"
+   ],
+   "score": [
+    8,
+    1
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200420001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Sora Matsushima",
+       "nat": "JPN"
+      },
+      {
+       "name": "Yangzi Liu / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200420002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Ryuusei Kawakami",
+       "nat": "JPN"
+      },
+      {
+       "name": "Finn Luu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200420003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Honoka Hashimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Jiamuwa Wu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   }
  ],
  "groups": [
@@ -12424,6 +12689,16 @@
      "ga": 58
     },
     {
+     "nat": "CRO",
+     "name": "Croatia",
+     "p": 9,
+     "w": 4,
+     "l": 5,
+     "pts": 13,
+     "gf": 48,
+     "ga": 55
+    },
+    {
      "nat": "IND",
      "name": "India",
      "p": 9,
@@ -12432,16 +12707,6 @@
      "pts": 12,
      "gf": 48,
      "ga": 58
-    },
-    {
-     "nat": "CRO",
-     "name": "Croatia",
-     "p": 8,
-     "w": 3,
-     "l": 5,
-     "pts": 11,
-     "gf": 40,
-     "ga": 51
     },
     {
      "nat": "SWE",
@@ -12456,12 +12721,12 @@
     {
      "nat": "SGP",
      "name": "Singapore",
-     "p": 8,
+     "p": 9,
      "w": 2,
-     "l": 6,
-     "pts": 10,
-     "gf": 31,
-     "ga": 50
+     "l": 7,
+     "pts": 11,
+     "gf": 35,
+     "ga": 58
     },
     {
      "nat": "BRA",
@@ -12481,12 +12746,12 @@
     {
      "nat": "JPN",
      "name": "Japan",
-     "p": 8,
-     "w": 8,
+     "p": 9,
+     "w": 9,
      "l": 0,
-     "pts": 16,
-     "gf": 64,
-     "ga": 14
+     "pts": 18,
+     "gf": 72,
+     "ga": 15
     },
     {
      "nat": "RUS",
@@ -12561,12 +12826,12 @@
     {
      "nat": "AUS",
      "name": "Australia",
-     "p": 8,
+     "p": 9,
      "w": 1,
-     "l": 7,
-     "pts": 9,
-     "gf": 35,
-     "ga": 61
+     "l": 8,
+     "pts": 10,
+     "gf": 36,
+     "ga": 69
     },
     {
      "nat": "EGY",
