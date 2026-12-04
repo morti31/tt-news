@@ -1,11 +1,66 @@
 {
  "event": "3378",
- "updated": "2026-12-03T15:17:00Z",
+ "updated": "2026-12-04T03:22:00Z",
  "format": "games",
  "teams": {
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
+   "group": "Group 2"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
+  "EGY": {
+   "name": "Egypt",
+   "seed": 7,
+   "group": "Group 2"
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
   "IND": {
    "name": "India",
    "seed": 10,
+   "group": "Group 1"
+  },
+  "BRA": {
+   "name": "Brazil",
+   "seed": 11,
    "group": "Group 1"
   },
   "CRO": {
@@ -18,39 +73,14 @@
    "seed": 3,
    "group": "Group 1"
   },
-  "BRA": {
-   "name": "Brazil",
-   "seed": 11,
-   "group": "Group 1"
-  },
   "JPN": {
    "name": "Japan",
    "seed": 2,
    "group": "Group 2"
   },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
-   "group": "Group 2"
-  },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
   "SGP": {
    "name": "Singapore",
    "seed": 16,
-   "group": "Group 1"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
    "group": "Group 1"
   },
   "FRA": {
@@ -58,44 +88,14 @@
    "seed": 6,
    "group": "Group 1"
   },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
-   "group": "Group 1"
-  },
   "GER": {
    "name": "Germany",
    "seed": 4,
    "group": "Group 2"
   },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
   "TPE": {
    "name": "Taiwan",
    "seed": 5,
-   "group": "Group 2"
-  },
-  "EGY": {
-   "name": "Egypt",
-   "seed": 7,
-   "group": "Group 2"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
-   "group": "Group 2"
-  },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
    "group": "Group 2"
   },
   "AUS": {
@@ -11493,6 +11493,118 @@
      "winner": 0
     }
    ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0200410000--------",
+   "when": "2026-12-04T02:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "EGY",
+    "SVK"
+   ],
+   "score": [
+    0,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200410001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Yousra Helmy / Omar Bedair",
+       "nat": "EGY"
+      },
+      {
+       "name": "Tatiana Kukulkova / Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       0,
+       11
+      ],
+      [
+       0,
+       11
+      ],
+      [
+       0,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200410002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Shady Magdy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200410003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Hend Fathy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Ema Labosova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       3,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   }
  ],
  "groups": [
@@ -11657,11 +11769,11 @@
     {
      "nat": "SVK",
      "name": "Slovakia",
-     "p": 8,
-     "w": 3,
+     "p": 9,
+     "w": 4,
      "l": 5,
-     "pts": 11,
-     "gf": 31,
+     "pts": 13,
+     "gf": 39,
      "ga": 54
     },
     {
@@ -11697,12 +11809,12 @@
     {
      "nat": "EGY",
      "name": "Egypt",
-     "p": 8,
+     "p": 9,
      "w": 0,
-     "l": 8,
-     "pts": 8,
+     "l": 9,
+     "pts": 9,
      "gf": 16,
-     "ga": 64
+     "ga": 72
     }
    ]
   }
