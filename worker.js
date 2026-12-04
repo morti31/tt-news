@@ -94,6 +94,13 @@ function finish(t) {
 // Team ties (Mixed Team World Cup, World Team Championships): the countries' names, the tie score (games for a
 // first-to-eight format, matches otherwise) and every match inside the tie, each with its own code for point by
 // point. td is the event's data/teams/<id>.json (tools/teams.py), for names, the format and the kind of each match.
+// WTT's GetMatchCardDetails capitalises every key inside a tie's teamParentData ("Value", "Competitiors", "GameScores"),
+// its result lists do not. Lower the first letter of every key so both read the same.
+function camel(o) {
+  if (Array.isArray(o)) return o.map(camel);
+  if (o && typeof o === "object") { const r = {}; for (const k of Object.keys(o)) r[k.charAt(0).toLowerCase() + k.slice(1)] = camel(o[k]); return r; }
+  return o;
+}
 const gameOver = (g) => Math.max(g[0], g[1]) >= 11 && Math.abs(g[0] - g[1]) >= 2;
 function teamMatch(card, td) {
   const tie = ((card.teamParentData || {}).extended_info || {}).matches;
@@ -181,11 +188,14 @@ async function oneTable(eventId, env, origin) {
 const fullCode = (c) => (c ? String(c).toUpperCase().padEnd(42, "-") : c);
 
 async function live(eventId, ctx, env, origin, all = false) {
-  const [now, done, ranks] = await Promise.all([
+  const [now, done0, recent, ranks] = await Promise.all([
     cached(`${WTT}/GetLiveResult?EventId=${eventId}&include_match_card=true`, ctx, 8),
     cached(`${WTT}/GetOfficialResult?EventId=${eventId}&include_match_card=true&take=${all ? 150 : 40}`, ctx, 45),   // all: every result of the event (event pages)
+    cached(`${WTT}/GetOfficialResult?EventId=${eventId}&include_match_card=true&take=10`, ctx, 45).catch(() => []),   // WTT's long list has dropped a just-finished tie its short one carried
     rankMap(env, origin, ctx),
   ]);
+  const have = new Set((done0 || []).map((x) => x.documentCode));
+  const done = (done0 || []).concat((recent || []).filter((x) => !have.has(x.documentCode)));
   let dbg = null;
   const one = await oneTable(eventId, env, origin);
   const td = await teamData(env, origin, eventId);
@@ -207,7 +217,7 @@ async function live(eventId, ctx, env, origin, all = false) {
       if (!code) return null;
       try {
         const card = await cached(`${WTT}/GetMatchCardDetails/${eventId}/${encodeURIComponent(code)}?no_cache=true&require_full_msg=true&require_play_by_play_full=true`, ctx, 20);
-        const m = match(card, ranks, one, td);
+        const m = match(camel(card), ranks, one, td);
         if (!m || !m.sides.length || (m.score[0] === 0 && m.score[1] === 0 && !m.games.some(([a, b]) => a || b))) return null;
         const need = Math.ceil((Number((card.matchConfig || {}).bestOfXGames) || 5) / 2);
         if (m.status === "live" && !m.team && Math.max(...m.score) >= need) { m.status = "final"; m.games = m.games.filter(([a, b]) => a || b); }
@@ -230,7 +240,7 @@ async function matchDetail(eventId, code, ctx, env, origin) {
   const url = `${WTT}/GetMatchCardDetails/${eventId}/${encodeURIComponent(code)}?no_cache=true&require_full_msg=true&require_play_by_play_full=true`;
   const [card, ranks] = await Promise.all([cached(url, ctx, 5), rankMap(env, origin, ctx)]);
   const td = await teamData(env, origin, eventId);
-  let m = match(card, ranks, await oneTable(eventId, env, origin), td);
+  let m = match(camel(card), ranks, await oneTable(eventId, env, origin), td);
   if (!m) throw new Error("No such match");
   // A whole team tie: WTT's card for the tie has no scores, no matches inside it and the federations' names, so take the
   // tie from the live and results lists (which carry the matches), else from Eleven's teams file
@@ -591,3 +601,4 @@ export default {
     return env.ASSETS.fetch(req);
   },
 };
+export { match, camel };

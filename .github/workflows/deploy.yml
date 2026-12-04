@@ -44,6 +44,9 @@ jobs:
         with:
           path: ~/.npm
           key: npm-pagefind-1.5.2-wrangler-4
+      - name: Test the live team-tie reader
+        if: steps.skip.outputs.skip != 'true'
+        run: node tests/worker_ties.test.mjs
       - name: Build the site
         if: steps.skip.outputs.skip != 'true'
         run: python3 tools/build_site.py
