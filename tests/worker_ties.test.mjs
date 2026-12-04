@@ -13,3 +13,10 @@ if (m.rubbers.length !== 3) fail(`expected 3 rubbers, got ${m.rubbers.length}`);
 if (m.score[0] !== 8 || m.score[1] !== 1) fail(`expected 8-1 in games, got ${m.score}`);
 if (m.sides[0].nat !== "JPN" || m.sides[1].nat !== "AUS") fail("wrong sides");
 console.log("ok: Japan 8-1 Australia, 3 rubbers");
+
+// CPU guard: the list refresh must never ask WTT for the full play-by-play (575 KB a card, parsed up to a dozen at a time).
+// Only the single-match pop-up (matchDetail) may use it.
+const src = readFileSync(new URL("../worker.js", import.meta.url), "utf8");
+const live = src.slice(src.indexOf("async function live("), src.indexOf("// ---- One match, point by point"));
+if (/require_full_msg|require_play_by_play/.test(live)) fail("live() asks WTT for full play-by-play: this exceeds the free CPU limit");
+console.log("ok: live() uses light match cards");

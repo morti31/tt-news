@@ -211,18 +211,27 @@ async function live(eventId, ctx, env, origin, all = false) {
     const t = Date.now();
     const missing = (sched.fixtures || []).filter((f) => f.id.startsWith(`wtt-${eventId}-`) && f.start && Date.parse(f.start) < t - 12 * 6e4 && Date.parse(f.start) > t - 36 * 36e5
       && !seen.has(f.id.slice(`wtt-${eventId}-`.length))).sort((a, b) => b.start.localeCompare(a.start)).slice(0, 12);
+    // Each fixture is read once and the small finished result is kept in memory: a final never changes (10 min), a live
+    // or not-yet-listed one is re-read every 20 s, an empty one every 90 s. The card is fetched without the full
+    // play-by-play (575 KB against 80 KB, same scores): parsing a dozen of those on every refresh used up the CPU limit.
     const found = await Promise.all(missing.map(async (f) => {
       const k = f.id.slice(`wtt-${eventId}-`.length).toUpperCase();
       const code = fullCode(f.code) || (k.length >= 12 && /^\d{6}$/.test(k.slice(-6)) ? `${k.slice(0, 11).padEnd(22, "-")}${k.slice(11, -6)}-${k.slice(-6)}`.padEnd(42, "-") : null);
       if (!code) return null;
+      const memo = MEMO[`fix:${eventId}:${code}`], nowMs = Date.now();
+      if (memo && nowMs - memo.t < memo.ttl) return memo.v;
+      let v = null, ttl = 90000;
       try {
-        const card = await cached(`${WTT}/GetMatchCardDetails/${eventId}/${encodeURIComponent(code)}?no_cache=true&require_full_msg=true&require_play_by_play_full=true`, ctx, 20);
+        const card = await cached(`${WTT}/GetMatchCardDetails/${eventId}/${encodeURIComponent(code)}?no_cache=true`, ctx, 20);
         const m = match(camel(card), ranks, one, td);
-        if (!m || !m.sides.length || (m.score[0] === 0 && m.score[1] === 0 && !m.games.some(([a, b]) => a || b))) return null;
-        const need = Math.ceil((Number((card.matchConfig || {}).bestOfXGames) || 5) / 2);
-        if (m.status === "live" && !m.team && Math.max(...m.score) >= need) { m.status = "final"; m.games = m.games.filter(([a, b]) => a || b); }
-        return m;
-      } catch (e) { return null; }
+        if (m && m.sides.length && !(m.score[0] === 0 && m.score[1] === 0 && !m.games.some(([a, b]) => a || b))) {
+          const need = Math.ceil((Number((card.matchConfig || {}).bestOfXGames) || 5) / 2);
+          if (m.status === "live" && !m.team && Math.max(...m.score) >= need) { m.status = "final"; m.games = m.games.filter(([a, b]) => a || b); }
+          v = m; ttl = m.status === "live" ? 20000 : 600000;
+        }
+      } catch (e) {}
+      MEMO[`fix:${eventId}:${code}`] = { t: nowMs, ttl, v };
+      return v;
     }));
     for (const m of found.filter((m) => m && !young(m))) (m.status === "live" ? liveNow : results).push(m);
     results.sort((a, b) => String(b.start || "").localeCompare(String(a.start || "")));
