@@ -1,8 +1,38 @@
 {
  "event": "3378",
- "updated": "2026-12-04T03:22:00Z",
+ "updated": "2026-12-04T04:22:00Z",
  "format": "games",
  "teams": {
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "BRA": {
+   "name": "Brazil",
+   "seed": 11,
+   "group": "Group 1"
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
   "CHN": {
    "name": "China",
    "seed": 1,
@@ -23,26 +53,6 @@
    "seed": 18,
    "group": "Group 2"
   },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
   "EGY": {
    "name": "Egypt",
    "seed": 7,
@@ -52,16 +62,6 @@
    "name": "Slovakia",
    "seed": 20,
    "group": "Group 2"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "BRA": {
-   "name": "Brazil",
-   "seed": 11,
-   "group": "Group 1"
   },
   "CRO": {
    "name": "Croatia",
@@ -11495,6 +11495,329 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200430000--------",
+   "when": "2026-12-04T02:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "ROU",
+    "RUS"
+   ],
+   "score": [
+    5,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200430001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Elena Zaharia / Darius Movileanu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Mariia Tailakova / Nikita Artemenko",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200430002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      },
+      {
+       "name": "Vladimir Sidorenko",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       15,
+       13
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200430003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs",
+       "nat": "ROU"
+      },
+      {
+       "name": "Elizabet Abraamian",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200430004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Vladimir Sidorenko / Evgeny Tikhonov",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200430005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Elizabeta Samara",
+       "nat": "ROU"
+      },
+      {
+       "name": "Elizabet Abraamian / Vlada Voronina",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      1
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------GP0100410000--------",
+   "when": "2026-12-04T02:00:00Z",
+   "round": "Group 1",
+   "group": "Group 1",
+   "sides": [
+    "HKG",
+    "GBR"
+   ],
+   "score": [
+    8,
+    4
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100410001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Wong Chun Ting",
+       "nat": "HKG"
+      },
+      {
+       "name": "Tin-Tin Ho / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100410002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Su Tsz Tung",
+       "nat": "HKG"
+      },
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100410003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100410004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Doo Hoi Kem",
+       "nat": "HKG"
+      },
+      {
+       "name": "Tianer Yu / Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0200410000--------",
    "when": "2026-12-04T02:00:00Z",
    "round": "Group 2",
@@ -11644,22 +11967,22 @@
     {
      "nat": "HKG",
      "name": "Hong Kong",
-     "p": 8,
-     "w": 5,
+     "p": 9,
+     "w": 6,
      "l": 3,
-     "pts": 13,
-     "gf": 48,
-     "ga": 39
+     "pts": 15,
+     "gf": 56,
+     "ga": 43
     },
     {
      "nat": "GBR",
      "name": "Great Britain",
-     "p": 8,
+     "p": 9,
      "w": 4,
-     "l": 4,
-     "pts": 12,
-     "gf": 34,
-     "ga": 50
+     "l": 5,
+     "pts": 13,
+     "gf": 38,
+     "ga": 58
     },
     {
      "nat": "CRO",
@@ -11727,6 +12050,16 @@
      "ga": 14
     },
     {
+     "nat": "RUS",
+     "name": "Russia",
+     "p": 9,
+     "w": 7,
+     "l": 2,
+     "pts": 16,
+     "gf": 62,
+     "ga": 43
+    },
+    {
      "nat": "GER",
      "name": "Germany",
      "p": 8,
@@ -11735,16 +12068,6 @@
      "pts": 15,
      "gf": 60,
      "ga": 23
-    },
-    {
-     "nat": "RUS",
-     "name": "Russia",
-     "p": 8,
-     "w": 6,
-     "l": 2,
-     "pts": 14,
-     "gf": 54,
-     "ga": 38
     },
     {
      "nat": "TPE",
@@ -11759,12 +12082,12 @@
     {
      "nat": "ROU",
      "name": "Romania",
-     "p": 8,
+     "p": 9,
      "w": 5,
-     "l": 3,
-     "pts": 13,
-     "gf": 48,
-     "ga": 44
+     "l": 4,
+     "pts": 14,
+     "gf": 53,
+     "ga": 52
     },
     {
      "nat": "SVK",
