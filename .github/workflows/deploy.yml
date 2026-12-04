@@ -44,9 +44,11 @@ jobs:
         with:
           path: ~/.npm
           key: npm-pagefind-1.5.2-wrangler-4
-      - name: Test the live team-tie reader
+      - name: Test the live team-tie reader and check articles for repeated paragraphs
         if: steps.skip.outputs.skip != 'true'
-        run: node tests/worker_ties.test.mjs
+        run: |
+          node tests/worker_ties.test.mjs
+          python3 tools/check_repeats.py data/articles/*.json
       - name: Build the site
         if: steps.skip.outputs.skip != 'true'
         run: python3 tools/build_site.py

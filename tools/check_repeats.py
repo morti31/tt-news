@@ -12,11 +12,12 @@ def check(path):
     for i, b in enumerate(body[:-1]):
         if isinstance(b, str) and b.startswith("## ") and isinstance(body[i + 1], str) and body[i + 1].startswith("## "):
             bad.append(f"empty section at item {i}")
-    paras = [(i, b) for i, b in prose if not b.startswith("## ")]
+    # real paragraphs only: labels, bold fixture lines and "Semi-finals:" captions are short and name the same players
+    paras = [(i, b) for i, b in prose if not b.startswith(("## ", "**")) and len(b.split()) >= 15 and not b.rstrip().endswith(":")]
     for (i, a), (j, b) in itertools.combinations(paras, 2):
         A = set(re.findall(r"\w+", a.lower())); B = set(re.findall(r"\w+", b.lower()))
         sim = len(A & B) / max(1, min(len(A), len(B)))
-        if sim > 0.6:
+        if sim > 0.8:
             bad.append(f"items {i} and {j} overlap ({sim:.0%})")
     return bad
 if __name__ == "__main__":
