@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-04T06:23:00Z",
+ "updated": "2026-12-04T08:24:00Z",
  "format": "games",
  "teams": {
   "USA": {
@@ -11930,6 +11930,188 @@
    ]
   },
   {
+   "code": "TTEXTEAM--------------GP0200440000--------",
+   "when": "2026-12-04T04:00:00Z",
+   "round": "Group 2",
+   "group": "Group 2",
+   "sides": [
+    "USA",
+    "POL"
+   ],
+   "score": [
+    8,
+    7
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200440001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Sally Moyland / Jishan Liang",
+       "nat": "USA"
+      },
+      {
+       "name": "Zuzanna Wielgos / Maciej Kubik",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200440002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Nandan Naresh",
+       "nat": "USA"
+      },
+      {
+       "name": "Milosz Redzimski",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       13,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200440003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Amy Wang",
+       "nat": "USA"
+      },
+      {
+       "name": "Natalia Bajor",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200440004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Kanak Jha / Jishan Liang",
+       "nat": "USA"
+      },
+      {
+       "name": "Mateusz Zalewski / Maciej Kubik",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200440005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lily Zhang / Sally Moyland",
+       "nat": "USA"
+      },
+      {
+       "name": "Anna Brzyska / Zuzanna Wielgos",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
    "code": "TTEXTEAM--------------GP0100420000--------",
    "when": "2026-12-04T04:00:00Z",
    "round": "Group 1",
@@ -12357,24 +12539,24 @@
      "ga": 54
     },
     {
-     "nat": "POL",
-     "name": "Poland",
-     "p": 8,
-     "w": 2,
-     "l": 6,
-     "pts": 10,
-     "gf": 39,
-     "ga": 53
-    },
-    {
      "nat": "USA",
      "name": "United States",
-     "p": 8,
-     "w": 2,
+     "p": 9,
+     "w": 3,
      "l": 6,
-     "pts": 10,
-     "gf": 32,
-     "ga": 56
+     "pts": 12,
+     "gf": 40,
+     "ga": 63
+    },
+    {
+     "nat": "POL",
+     "name": "Poland",
+     "p": 9,
+     "w": 2,
+     "l": 7,
+     "pts": 11,
+     "gf": 46,
+     "ga": 61
     },
     {
      "nat": "AUS",
