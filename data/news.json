@@ -3,12 +3,652 @@
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
+      "id": "mixed-team-world-cup-2026-day8-preview",
+      "category": "International",
+      "kind": "Preview",
+      "day": 8,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-06",
+      "published": "2026-12-05T16:21:00Z",
+      "headline": "Mixed Team World Cup day eight preview: can Japan end China's winning run in the final?",
+      "summary": "Unbeaten China and Japan meet in Sunday's final at about noon UK time, after Germany and South Korea play for bronze.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule, official results and point by point (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        },
+        {
+          "name": "Xinhua: China and Japan reach the final for a second year running",
+          "url": "https://english.news.cn/20261205/0128db4fe47a4d84ae737b1d7c9b0beb/c.html"
+        },
+        {
+          "name": "Lianhe Zaobao (Chinese): China and Japan beat Germany and South Korea",
+          "url": "https://www.zaobao.com.sg/news/sports/story20261205-10110875"
+        }
+      ]
+    },
+    {
+      "id": "mixed-team-world-cup-2026-day7-review",
+      "category": "International",
+      "kind": "Review",
+      "day": 7,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-05",
+      "published": "2026-12-05T16:17:00Z",
+      "headline": "Mixed Team World Cup day seven: Japan survive South Korea as China set up another final",
+      "summary": "Japan beat South Korea 8-6 and China beat Germany 8-1 to set up a second successive Mixed Team World Cup final between them.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule, official results and point by point (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        },
+        {
+          "name": "Xinhua: China and Japan reach the final for a second year running",
+          "url": "https://english.news.cn/20261205/0128db4fe47a4d84ae737b1d7c9b0beb/c.html"
+        },
+        {
+          "name": "Lianhe Zaobao (Chinese): China and Japan beat Germany and South Korea",
+          "url": "https://www.zaobao.com.sg/news/sports/story20261205-10110875"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Mixed teams, semi-final",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "South Korea",
+              "nat": "KOR"
+            },
+            {
+              "name": "Japan",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            6,
+            8
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Yoo Yerin / Lim Jonghoon"
+                },
+                {
+                  "name": "Satsuki Odo / Sora Matsushima"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Jang Woojin"
+                },
+                {
+                  "name": "Tomokazu Harimoto"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  7,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shin Yubin"
+                },
+                {
+                  "name": "Miwa Harimoto"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lim Jonghoon / Oh Junsung"
+                },
+                {
+                  "name": "Shunsuke Togami / Sora Matsushima"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  12,
+                  10
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  12,
+                  10
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lee Eunhye / Yoo Yerin"
+                },
+                {
+                  "name": "Hina Hayata / Miwa Harimoto"
+                }
+              ],
+              "score": [
+                0,
+                2
+              ],
+              "games": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  5,
+                  11
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, semi-final",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "China",
+              "nat": "CHN"
+            },
+            {
+              "name": "Germany",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Kuai Man / Lin Shidong"
+                },
+                {
+                  "name": "Nina Mittelham / Benedikt Duda"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Chuqin"
+                },
+                {
+                  "name": "Patrick Franziska"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  6,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Sun Yingsha"
+                },
+                {
+                  "name": "Sabine Winter"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, 11th and 12th place",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Great Britain",
+              "nat": "GBR"
+            },
+            {
+              "name": "Romania",
+              "nat": "ROU"
+            }
+          ],
+          "score": [
+            8,
+            6
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Tin-Tin Ho / Samuel Walker"
+                },
+                {
+                  "name": "Andreea Dragoman / Darius Movileanu"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Anna Hursey"
+                },
+                {
+                  "name": "Bernadette Szőcs"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  12,
+                  10
+                ],
+                [
+                  1,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Connor Green"
+                },
+                {
+                  "name": "Iulian Chirita"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  2,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Charlotte Carey / Anna Hursey"
+                },
+                {
+                  "name": "Bernadette Szőcs / Elizabeta Samara"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  6,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Connor Green / Tom Jarvis"
+                },
+                {
+                  "name": "Eduard Ionescu / Darius Movileanu"
+                }
+              ],
+              "score": [
+                1,
+                1
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  16,
+                  14
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, 13th and 14th place",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "India",
+              "nat": "IND"
+            },
+            {
+              "name": "Sweden",
+              "nat": "SWE"
+            }
+          ],
+          "score": [
+            8,
+            7
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Diya Chitale / Manush Shah"
+                },
+                {
+                  "name": "Filippa Bergand / Elias Ranefur"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  6,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Payas Jain"
+                },
+                {
+                  "name": "Anton Källberg"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  7,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Yashaswini Ghorpade"
+                },
+                {
+                  "name": "Christina Kallberg"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Manush Shah / Manav Thakkar"
+                },
+                {
+                  "name": "Mattias Karlsson / Anton Källberg"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Yashaswini Ghorpade / Syndrela Das"
+                },
+                {
+                  "name": "Nomin Baasan / Filippa Bergand"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "0D91yT_BSx8",
+          "title": "Japan vs South Korea, semi-final",
+          "channel": "ITTF"
+        },
+        {
+          "id": "fjoG3s3o1Mc",
+          "title": "China vs Germany, semi-final",
+          "channel": "ITTF"
+        }
+      ],
+      "top": true
+    },
+    {
       "id": "mixed-team-world-cup-2026-japan-south-korea-semi-final",
       "category": "International",
       "event": "mixed-team-world-cup-2026",
       "date": "2026-12-05",
       "published": "2026-12-05T08:14:00Z",
-      "top": true,
       "headline": "Japan edge South Korea 8-6 to reach the Mixed Team World Cup final",
       "summary": "Hina Hayata and Miwa Harimoto won the deciding women's doubles 2-0 to send Japan into Sunday's final in Chengdu and South Korea into the bronze-medal tie.",
       "matches": [
