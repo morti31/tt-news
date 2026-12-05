@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:30:00Z",
+  "updated": "2026-12-05T01:00:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1155,16 +1155,6 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
-      "id": "wtt-3378-ttexteam131600020000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: Sweden v United States, mixed teams, positions 13 to 16",
-      "start": "2026-12-05T01:30:00Z",
-      "end": "2026-12-05T03:30:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------131600020000--------",
-      "detail": "Table 1"
-    },
-    {
       "id": "wtt-3378-ttexteam131600010000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: India v Poland, mixed teams, positions 13 to 16",
@@ -1173,6 +1163,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------131600010000--------",
       "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3378-ttexteam131600020000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Sweden v United States, mixed teams, positions 13 to 16",
+      "start": "2026-12-05T01:30:00Z",
+      "end": "2026-12-05T03:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------131600020000--------",
+      "detail": "Table 1"
     },
     {
       "id": "wtt-3378-ttexteamsfnl00020000",
