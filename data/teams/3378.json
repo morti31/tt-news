@@ -1,8 +1,28 @@
 {
  "event": "3378",
- "updated": "2026-12-05T08:02:00Z",
+ "updated": "2026-12-05T10:33:00Z",
  "format": "games",
  "teams": {
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
+   "group": "Group 2"
+  },
   "HKG": {
    "name": "Hong Kong",
    "seed": 8,
@@ -63,26 +83,6 @@
    "seed": 20,
    "group": "Group 2"
   },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
-   "group": "Group 2"
-  },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
-   "group": "Group 2"
-  },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
   "SGP": {
    "name": "Singapore",
    "seed": 16,
@@ -100,7 +100,6 @@
   },
   "EGY": {
    "name": "Egypt",
-   "seed": 7,
    "group": "Group 2"
   }
  },
