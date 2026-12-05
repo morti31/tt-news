@@ -1,7 +1,192 @@
 {
-  "updated": "2026-12-04T20:10:00Z",
+  "updated": "2026-12-05T00:14:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "mixed-team-world-cup-2026-kim-nayeong-back-pain-misses-france",
+      "kind": "Update",
+      "category": "International",
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-05",
+      "published": "2026-12-05T00:14:00Z",
+      "headline": "Kim Nayeong missed South Korea's Mixed Team World Cup win over France with back pain, report says",
+      "summary": "Kim Nayeong was left out of South Korea's 8-5 win over France in Chengdu on Friday after a recurrence of lower back pain, Ilgan Sports reported, a day before the semi-final against Japan.",
+      "body": [
+        "A long-standing lower back problem flared up after Kim had been playing singles and doubles day after day, the Korean newspaper said. South Korea reached the semi-finals without her, and no announcement has been made on whether she will be fit to face Japan at about 3.30am UK time on Saturday.",
+        "Kim, 21, had played in each of South Korea's first eight ties, including six mixed doubles, four of which she won. Yoo Yerin, 18, took her mixed place against France and beat Charlotte Lutz and Alexis Lebrun 2-1 with Lim Jonghoon, then won the first game of the women's doubles with Lee Eunhye 16-14 to settle the tie.",
+        "The winners of the semi-final play China or Germany in Sunday's final, and the losers play for bronze. Eleven's [day seven preview](/news/mixed-team-world-cup-2026-day-seven-preview-order-of-play.html) has the full order of play, and the [day six review](/news/mixed-team-world-cup-2026-day-six-review-results-highlights.html) tells how South Korea knocked out France."
+      ],
+      "matches": [
+        {
+          "label": "Mixed teams, Group 1",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "South Korea",
+              "nat": "KOR"
+            },
+            {
+              "name": "France",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            8,
+            5
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Yoo Yerin / Lim Jonghoon"
+                },
+                {
+                  "name": "Charlotte Lutz / Alexis Lebrun"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Jang Woojin"
+                },
+                {
+                  "name": "Félix Lebrun"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shin Yubin"
+                },
+                {
+                  "name": "Prithika Pavade"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lim Jonghoon / Oh Junsung"
+                },
+                {
+                  "name": "Simon Gauzy / Alexis Lebrun"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lee Eunhye / Yoo Yerin"
+                },
+                {
+                  "name": "Prithika Pavade / Nina Guo Zheng"
+                }
+              ],
+              "score": [
+                1,
+                0
+              ],
+              "games": [
+                [
+                  16,
+                  14
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Ilgan Sports (Korean): South Korea beat France to reach the Mixed Team World Cup semi-finals",
+          "url": "https://isplus.com/article/view/isp202612050012"
+        },
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, official results (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        }
+      ],
+      "lang": "Korean",
+      "tags": [
+        "Kim Nayeong",
+        "Yoo Yerin",
+        "South Korea"
+      ]
+    },
     {
       "id": "poland-bars-russian-athletes-neutrals-table-tennis-events",
       "kind": "Update",
