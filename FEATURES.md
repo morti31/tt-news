@@ -104,9 +104,8 @@ These calendar pieces take priority over the general list on their dates: when a
 ## Up next
 
 Date-pinned calendar pieces (run on or near the date given):
-- [Both] (previews) WTT Finals Hong Kong 2026: men's ones to watch, form guide on race points, results and head-to-heads (publish 5 December)
-- [Both] (previews) WTT Finals Hong Kong 2026: women's and mixed doubles ones to watch (publish 6 December)
-- [Both] (lookbacks) Five WTT Finals matches worth rewatching (publish 7 December; link today's season-finale history feature)
+- [Both] (previews) WTT Finals Hong Kong 2026: women's and mixed doubles ones to watch (publish 7 December; moved from 6 December under the one-feature-every-other-day rule; link the men's preview)
+- [Both] (lookbacks) Five WTT Finals matches worth rewatching (publish 9 December, the first day of the event; link the season-finale history feature)
 - [Both] (talking-points) WTT Finals Hong Kong 2026: what we learned (publish 14 or 15 December)
 - [Expert] (talking-points) Tactics room: one WTT Finals final broken down rally by rally from Eleven's point-by-point data (publish 16 December)
 - [Both] (season) 2026 in numbers: titles by country, the biggest ranking climbers, who played the most matches (publish 18 December)
@@ -168,6 +167,7 @@ General list:
 - 2026-11-29: Mixed team table tennis, explained: the format that puts men and women on one scoreboard (`mixed-team-table-tennis-format-explained`) [New] (new topic, tied to the Mixed Team World Cup in Chengdu; published in the catch-up after the 07:21 run missed on the usage limit)
 - 2026-12-01: Thirty years of table tennis's season finale, and why it lets outsiders in (`table-tennis-season-finale-wtt-finals-history`) [Both] (new topic, tied to WTT Finals Hong Kong, 9 to 13 December)
 - 2026-12-03: Fan Zhendong left the world stage at his peak. China's men have not been the same since (`fan-zhendong-career-china-mens-dominance`) [Both] (backlog item, tied to the Mixed Team World Cup and WTT Finals Hong Kong and Fan's first Bundesliga defeat)
+- 2026-12-05: WTT Finals Hong Kong men's preview: why the 13th man in the race is the one to avoid (`wtt-finals-hong-kong-2026-mens-preview-form-guide`) [Both] (date-pinned preview)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
