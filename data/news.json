@@ -1,7 +1,201 @@
 {
-  "updated": "2026-12-05T00:14:00Z",
+  "updated": "2026-12-05T08:14:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "mixed-team-world-cup-2026-japan-south-korea-semi-final",
+      "category": "International",
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-05",
+      "published": "2026-12-05T08:40:00Z",
+      "top": true,
+      "headline": "Japan edge South Korea 8-6 to reach the Mixed Team World Cup final",
+      "summary": "Hina Hayata and Miwa Harimoto won the deciding women's doubles 2-0 to send Japan into Sunday's final in Chengdu and South Korea into the bronze-medal tie.",
+      "matches": [
+        {
+          "label": "Mixed teams, semi-final",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "Japan",
+              "nat": "JPN"
+            },
+            {
+              "name": "South Korea",
+              "nat": "KOR"
+            }
+          ],
+          "score": [
+            8,
+            6
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Satsuki Odo / Sora Matsushima"
+                },
+                {
+                  "name": "Yoo Yerin / Lim Jonghoon"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  2,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Tomokazu Harimoto"
+                },
+                {
+                  "name": "Jang Woojin"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Miwa Harimoto"
+                },
+                {
+                  "name": "Shin Yubin"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shunsuke Togami / Sora Matsushima"
+                },
+                {
+                  "name": "Lim Jonghoon / Oh Junsung"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  10,
+                  12
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Hina Hayata / Miwa Harimoto"
+                },
+                {
+                  "name": "Lee Eunhye / Yoo Yerin"
+                }
+              ],
+              "score": [
+                2,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, official results and point by point (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        },
+        {
+          "name": "Rallys (Japanese): Hayata and Harimoto settle the semi-final from 6-6",
+          "url": "https://rallys.online/topic/international/261205mixedteamworldcupjapankorea/"
+        },
+        {
+          "name": "Rallys (Japanese): line-ups and head-to-heads before Japan v South Korea",
+          "url": "https://rallys.online/topic/international/261205mixedteamworldcupjapanvskorea/"
+        },
+        {
+          "name": "Newsis (Korean): South Korea lose 8-6 to Japan and will play for bronze",
+          "url": "https://www.newsis.com/view/NISX20261205_0003897076"
+        },
+        {
+          "name": "Newspim (Korean): South Korea miss the final for a second year running",
+          "url": "https://www.newspim.com/news/view/20261205000089"
+        },
+        {
+          "name": "ITTF world ranking, week 49",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ]
+    },
     {
       "id": "mixed-team-world-cup-2026-kim-nayeong-back-pain-misses-france",
       "kind": "Update",
@@ -783,8 +977,7 @@
         "Félix Lebrun",
         "Annett Kaufmann",
         "Sun Yingsha"
-      ],
-      "top": true
+      ]
     },
     {
       "id": "eu-countries-cut-visas-russian-athletes-sports-ban-pending",
