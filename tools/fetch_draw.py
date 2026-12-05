@@ -17,6 +17,11 @@ ALL_SUBEVENTS = {"women": ("Women's singles", "TTEWSINGLES"), "men": ("Men's sin
                  "wdoubles": ("Women's doubles", "TTEWDOUBLES"), "mdoubles": ("Men's doubles", "TTEMDOUBLES"),
                  "mixed": ("Mixed doubles", "TTEXDOUBLES"), "wteam": ("Women's team", "TTEWTEAM"), "mteam": ("Men's team", "TTEMTEAM"),
                  "xteam": ("Mixed team", "TTEXTEAM")}
+# Team events (Mixed Team World Cup): after the groups, WTT lists the semi-finals, the final and a play-off for every place.
+# Order is how the draw reads left to right on the page.
+TEAM_ROUNDS = [("SFNL", "Semi-finals"), ("FNL-", "Final"), ("34--", "Third place"), ("58--", "Positions 5 to 8"), ("56--", "Fifth place"),
+               ("78--", "Seventh place"), ("912-", "Positions 9 to 12"), ("910-", "Ninth place"), ("1112", "Eleventh place"),
+               ("1316", "Positions 13 to 16"), ("1314", "Thirteenth place"), ("1516", "Fifteenth place")]
 ROUNDS = {"R128": "Last 128", "R64-": "Last 64", "R32-": "Last 32", "8FNL": "Last 16", "QFNL": "Quarter-finals", "SFNL": "Semi-finals", "FNL-": "Final"}
 import names   # how Eleven writes player names: data/names.json
 FAMILY_FIRST, FIXES = names.FAMILY_FIRST, names.FIXES
@@ -104,10 +109,16 @@ def convert(j, offset):
                    for p in m["CompetitorPlace"])
     brackets = j["Competition"]["Bracket"]
     main = next((b for b in brackets if b.get("Code") == "MAIN"), brackets[0])   # the other is qualifying ("PREL")
-    for rd in reversed(main["BracketItems"]):
+    rds = list(reversed(main["BracketItems"]))
+    names_ = dict(ROUNDS)
+    if any(str(m.get("Code", "")).startswith(("TTEXTEAM", "TTEWTEAM", "TTEMTEAM")) for rd in rds for m in rd["BracketItem"]):
+        order = {c: i for i, (c, _) in enumerate(TEAM_ROUNDS)}
+        rds.sort(key=lambda r: order.get(r["Code"], 99))
+        names_.update(dict(TEAM_ROUNDS))
+    for rd in rds:
         matches = []
         items = rd["BracketItem"]
-        if any(is_team(m) for m in items):   # team events also list the ties' individual matches: keep the ties only
+        if any(is_team(m) for m in items) or str(items[0].get("Code", "")).startswith(("TTEXTEAM", "TTEWTEAM", "TTEMTEAM")):   # team events also list the ties' individual matches: keep the ties only
             items = [m for m in items if m["Code"].endswith("0000")]
         for m in sorted(items, key=lambda x: x["Order"]):
             places = sorted(m["CompetitorPlace"], key=lambda p: p["Pos"])
@@ -132,7 +143,7 @@ def convert(j, offset):
             if winner is not None:
                 match["winner"] = winner
             matches.append(match)
-        rounds.append({"round": ROUNDS.get(rd["Code"], rd["Code"]), "matches": matches})
+        rounds.append({"round": names_.get(rd["Code"], rd["Code"]), "matches": matches})
     return rounds
 
 
