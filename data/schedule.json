@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:35:00Z",
+  "updated": "2026-12-05T15:05:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1193,16 +1193,6 @@
       "detail": "Table 2"
     },
     {
-      "id": "wtt-3378-ttexteam131400010000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: India v Sweden, mixed teams, 13th & 14th place",
-      "start": "2026-12-05T12:30:00Z",
-      "end": "2026-12-05T15:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------131400010000--------",
-      "detail": "Table 1"
-    },
-    {
       "id": "wtt-3378-ttexteam111200010000",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Great Britain v Romania, mixed teams, 11th & 12th place",
@@ -1211,6 +1201,16 @@
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------111200010000--------",
       "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3378-ttexteam131400010000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: India v Sweden, mixed teams, 13th & 14th place",
+      "start": "2026-12-05T12:30:00Z",
+      "end": "2026-12-05T15:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------131400010000--------",
+      "detail": "Table 1"
     },
     {
       "id": "mixed-team-world-cup-2026-s15",
