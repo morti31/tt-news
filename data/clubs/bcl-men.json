@@ -1,7 +1,7 @@
 {
  "id": "bcl-men",
  "auto": true,
- "updated": "2026-11-17T14:23:00Z",
+ "updated": "2026-12-05T14:34:00Z",
  "season": "2026-27",
  "source": {
   "name": "Table Tennis England, British Clubs League",
@@ -22,6 +22,18 @@
     "rows": [
      {
       "pos": 1,
+      "team": "Ormesby TTC 1",
+      "p": 5,
+      "w": 5,
+      "d": 0,
+      "l": 0,
+      "for": 26,
+      "against": 9,
+      "diff": 17,
+      "pts": 15
+     },
+     {
+      "pos": 2,
       "team": "BATTS 1",
       "p": 4,
       "w": 4,
@@ -30,18 +42,6 @@
       "for": 25,
       "against": 3,
       "diff": 22,
-      "pts": 12
-     },
-     {
-      "pos": 2,
-      "team": "Ormesby TTC 1",
-      "p": 4,
-      "w": 4,
-      "d": 0,
-      "l": 0,
-      "for": 22,
-      "against": 6,
-      "diff": 16,
       "pts": 12
      },
      {
@@ -58,6 +58,18 @@
      },
      {
       "pos": 4,
+      "team": "Fusion 1",
+      "p": 5,
+      "w": 2,
+      "d": 0,
+      "l": 3,
+      "for": 16,
+      "against": 19,
+      "diff": -3,
+      "pts": 9
+     },
+     {
+      "pos": 5,
       "team": "eBaTT 1",
       "p": 4,
       "w": 2,
@@ -69,19 +81,19 @@
       "pts": 8
      },
      {
-      "pos": 5,
-      "team": "Fusion 1",
-      "p": 4,
-      "w": 2,
+      "pos": 6,
+      "team": "North Ayrshire TT A",
+      "p": 5,
+      "w": 1,
       "d": 0,
-      "l": 2,
-      "for": 13,
-      "against": 15,
-      "diff": -2,
-      "pts": 8
+      "l": 4,
+      "for": 14,
+      "against": 21,
+      "diff": -7,
+      "pts": 7
      },
      {
-      "pos": 6,
+      "pos": 7,
       "team": "Ormeau 1",
       "p": 4,
       "w": 1,
@@ -93,28 +105,16 @@
       "pts": 6
      },
      {
-      "pos": 7,
-      "team": "North Ayrshire TT A",
-      "p": 4,
-      "w": 0,
-      "d": 0,
-      "l": 4,
-      "for": 8,
-      "against": 20,
-      "diff": -12,
-      "pts": 4
-     },
-     {
       "pos": 8,
       "team": "Nottingham 1",
-      "p": 4,
+      "p": 5,
       "w": 0,
       "d": 0,
-      "l": 4,
-      "for": 1,
-      "against": 27,
-      "diff": -26,
-      "pts": 4
+      "l": 5,
+      "for": 2,
+      "against": 33,
+      "diff": -31,
+      "pts": 5
      }
     ]
    }
@@ -302,8 +302,11 @@
    "when": "2026-12-05T10:30:00Z",
    "home": "Ormesby TTC 1",
    "away": "Fusion 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    4,
+    3
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
@@ -318,8 +321,11 @@
    "when": "2026-12-05T10:30:00Z",
    "home": "Nottingham 1",
    "away": "North Ayrshire TT A",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    1,
+    6
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
