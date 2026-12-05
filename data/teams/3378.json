@@ -1,18 +1,8 @@
 {
  "event": "3378",
- "updated": "2026-12-05T10:33:00Z",
+ "updated": "2026-12-05T11:03:00Z",
  "format": "games",
  "teams": {
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
   "POL": {
    "name": "Poland",
    "seed": 18,
@@ -21,6 +11,16 @@
   "USA": {
    "name": "United States",
    "seed": 15,
+   "group": "Group 2"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
    "group": "Group 2"
   },
   "HKG": {
@@ -13748,6 +13748,184 @@
      ],
      "score": [
       1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------58--00020000--------",
+   "when": "2026-12-05T06:00:00Z",
+   "round": "positions 5 to 8",
+   "group": null,
+   "sides": [
+    "HKG",
+    "RUS"
+   ],
+   "score": [
+    6,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------58--00020001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Doo Hoi Kem / Wong Chun Ting",
+       "nat": "HKG"
+      },
+      {
+       "name": "Mariia Tailakova / Nikita Artemenko",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------58--00020002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Evgeny Tikhonov",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------58--00020003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Su Tsz Tung",
+       "nat": "HKG"
+      },
+      {
+       "name": "Vlada Voronina",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------58--00020004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lam Siu Hang / Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Vladimir Sidorenko / Evgeny Tikhonov",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       3,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------58--00020005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Doo Hoi Kem / Ng Wing Lam",
+       "nat": "HKG"
+      },
+      {
+       "name": "Elizabet Abraamian / Vlada Voronina",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       12,
+       14
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      0,
       2
      ],
      "winner": 1
