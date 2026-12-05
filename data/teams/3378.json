@@ -1,8 +1,38 @@
 {
  "event": "3378",
- "updated": "2026-12-05T12:04:00Z",
+ "updated": "2026-12-05T16:05:00Z",
  "format": "games",
  "teams": {
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "IND": {
+   "name": "India",
+   "seed": 10,
+   "group": "Group 1"
+  },
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
+   "group": "Group 2"
+  },
   "CHN": {
    "name": "China",
    "seed": 1,
@@ -52,36 +82,6 @@
    "name": "Croatia",
    "seed": 17,
    "group": "Group 1"
-  },
-  "IND": {
-   "name": "India",
-   "seed": 10,
-   "group": "Group 1"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
-   "group": "Group 1"
-  },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
-   "group": "Group 2"
-  },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
-   "group": "Group 2"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
   },
   "SGP": {
    "name": "Singapore",
@@ -14178,6 +14178,511 @@
       [
        11,
        7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------151600010000--------",
+   "when": "2026-12-05T10:30:00Z",
+   "round": "15th & 16th place",
+   "group": null,
+   "sides": [
+    "POL",
+    "USA"
+   ],
+   "score": [
+    3,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------151600010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Zuzanna Wielgos / Maciej Kubik",
+       "nat": "POL"
+      },
+      {
+       "name": "Sally Moyland / Jishan Liang",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------151600010002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Katarzyna Wegrzyn",
+       "nat": "POL"
+      },
+      {
+       "name": "Jessica Reyes Lai",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       3,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------151600010003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Mateusz Zalewski",
+       "nat": "POL"
+      },
+      {
+       "name": "Nandan Naresh",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------151600010004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Anna Brzyska / Zuzanna Wielgos",
+       "nat": "POL"
+      },
+      {
+       "name": "Amy Wang / Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "score": [
+      0,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------111200010000--------",
+   "when": "2026-12-05T12:30:00Z",
+   "round": "11th & 12th place",
+   "group": null,
+   "sides": [
+    "GBR",
+    "ROU"
+   ],
+   "score": [
+    8,
+    6
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------111200010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Tin-Tin Ho / Samuel Walker",
+       "nat": "GBR"
+      },
+      {
+       "name": "Andreea Dragoman / Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------111200010002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      },
+      {
+       "name": "Bernadette Szőcs",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       1,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------111200010003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Connor Green",
+       "nat": "GBR"
+      },
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------111200010004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Charlotte Carey / Anna Hursey",
+       "nat": "GBR"
+      },
+      {
+       "name": "Bernadette Szőcs / Elizabeta Samara",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------111200010005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Connor Green / Tom Jarvis",
+       "nat": "GBR"
+      },
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       16,
+       14
+      ]
+     ],
+     "score": [
+      1,
+      1
+     ],
+     "winner": null
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------131400010000--------",
+   "when": "2026-12-05T12:30:00Z",
+   "round": "13th & 14th place",
+   "group": null,
+   "sides": [
+    "IND",
+    "SWE"
+   ],
+   "score": [
+    8,
+    7
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------131400010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      },
+      {
+       "name": "Filippa Bergand / Elias Ranefur",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------131400010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Payas Jain",
+       "nat": "IND"
+      },
+      {
+       "name": "Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------131400010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      },
+      {
+       "name": "Christina Kallberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------131400010004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Manush Shah / Manav Thakkar",
+       "nat": "IND"
+      },
+      {
+       "name": "Mattias Karlsson / Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------131400010005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade / Syndrela Das",
+       "nat": "IND"
+      },
+      {
+       "name": "Nomin Baasan / Filippa Bergand",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
       ]
      ],
      "score": [
