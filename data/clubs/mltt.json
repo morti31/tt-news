@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-05T03:00:00Z",
+ "updated": "2026-12-05T04:01:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -540,8 +540,11 @@
    "when": "2026-12-05T03:30:00Z",
    "home": "Princeton Revolution",
    "away": "Bay Area Blasters",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    2,
+    1
+   ],
+   "status": "live",
    "venue": "Fremont"
   },
   {
