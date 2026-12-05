@@ -1,7 +1,7 @@
 {
  "id": "bcl-men",
  "auto": true,
- "updated": "2026-12-05T15:04:00Z",
+ "updated": "2026-12-05T16:05:00Z",
  "season": "2026-27",
  "source": {
   "name": "Table Tennis England, British Clubs League",
@@ -313,8 +313,11 @@
    "when": "2026-12-05T10:30:00Z",
    "home": "BATTS 1",
    "away": "Ormeau 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    2,
+    0
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
