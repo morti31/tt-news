@@ -1,56 +1,16 @@
 {
  "event": "3378",
- "updated": "2026-12-05T04:01:00Z",
+ "updated": "2026-12-05T08:02:00Z",
  "format": "games",
  "teams": {
-  "IND": {
-   "name": "India",
-   "seed": 10,
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
    "group": "Group 1"
   },
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
-   "group": "Group 2"
-  },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
-   "group": "Group 2"
-  },
-  "SWE": {
-   "name": "Sweden",
-   "seed": 14,
-   "group": "Group 1"
-  },
-  "GBR": {
-   "name": "Great Britain",
-   "seed": 19,
-   "group": "Group 1"
-  },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
-   "group": "Group 2"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
-  },
-  "ROU": {
-   "name": "Romania",
-   "seed": 9,
-   "group": "Group 2"
-  },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
    "group": "Group 2"
   },
   "FRA": {
@@ -63,14 +23,54 @@
    "seed": 5,
    "group": "Group 2"
   },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
+  "IND": {
+   "name": "India",
+   "seed": 10,
    "group": "Group 1"
   },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
+  "SWE": {
+   "name": "Sweden",
+   "seed": 14,
+   "group": "Group 1"
+  },
+  "GBR": {
+   "name": "Great Britain",
+   "seed": 19,
+   "group": "Group 1"
+  },
+  "ROU": {
+   "name": "Romania",
+   "seed": 9,
+   "group": "Group 2"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
+   "group": "Group 1"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
    "group": "Group 2"
   },
   "CHN": {
@@ -13269,6 +13269,623 @@
       [
        11,
        9
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------SFNL00020000--------",
+   "when": "2026-12-05T03:30:00Z",
+   "round": "semi-final",
+   "group": null,
+   "sides": [
+    "KOR",
+    "JPN"
+   ],
+   "score": [
+    6,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------SFNL00020001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Yoo Yerin / Lim Jonghoon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Satsuki Odo / Sora Matsushima",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------SFNL00020002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Jang Woojin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Tomokazu Harimoto",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------SFNL00020003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Shin Yubin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Miwa Harimoto",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------SFNL00020004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lim Jonghoon / Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Shunsuke Togami / Sora Matsushima",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------SFNL00020005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lee Eunhye / Yoo Yerin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Hina Hayata / Miwa Harimoto",
+       "nat": "JPN"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------912-00020000--------",
+   "when": "2026-12-05T04:00:00Z",
+   "round": "positions 9 to 12",
+   "group": null,
+   "sides": [
+    "CRO",
+    "ROU"
+   ],
+   "score": [
+    8,
+    7
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------912-00020001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Hana Arapovic / Ivor Ban",
+       "nat": "CRO"
+      },
+      {
+       "name": "Elena Zaharia / Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       13,
+       11
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------912-00020002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Tomislav Pucar",
+       "nat": "CRO"
+      },
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------912-00020003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Lea Rakovac",
+       "nat": "CRO"
+      },
+      {
+       "name": "Bernadette Szőcs",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------912-00020004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Andrej Gacina / Ivor Ban",
+       "nat": "CRO"
+      },
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------912-00020005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lea Rakovac / Dora Cosic",
+       "nat": "CRO"
+      },
+      {
+       "name": "Bernadette Szőcs / Elizabeta Samara",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       2,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------912-00010000--------",
+   "when": "2026-12-05T04:00:00Z",
+   "round": "positions 9 to 12",
+   "group": null,
+   "sides": [
+    "GBR",
+    "SVK"
+   ],
+   "score": [
+    1,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------912-00010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Tin-Tin Ho / Connor Green",
+       "nat": "GBR"
+      },
+      {
+       "name": "Ema Labosova / Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------912-00010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      },
+      {
+       "name": "Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       14,
+       16
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------912-00010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      },
+      {
+       "name": "Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------58--00010000--------",
+   "when": "2026-12-05T06:00:00Z",
+   "round": "positions 5 to 8",
+   "group": null,
+   "sides": [
+    "FRA",
+    "TPE"
+   ],
+   "score": [
+    8,
+    2
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------58--00010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Huang Yu-Jie / Kuo Guan-Hong",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------58--00010002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Prithika Pavade",
+       "nat": "FRA"
+      },
+      {
+       "name": "Yeh Yi-Tian",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------58--00010003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Flavien Coton",
+       "nat": "FRA"
+      },
+      {
+       "name": "Feng Yi-hsin",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------58--00010004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Prithika Pavade / Nina Guo Zheng",
+       "nat": "FRA"
+      },
+      {
+       "name": "Huang Yu-Jie / Wu Ying Syuan",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
       ]
      ],
      "score": [
