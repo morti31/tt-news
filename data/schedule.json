@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T11:33:00Z",
+  "updated": "2026-12-05T12:04:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1039,36 +1039,6 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
-      "id": "wtt-3378-ttexteamgp0200440000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: United States v Poland, mixed teams, group 2",
-      "start": "2026-12-04T04:00:00Z",
-      "end": "2026-12-04T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0200440000--------",
-      "detail": "Table 2"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0100420000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: China v Sweden, mixed teams, group 1",
-      "start": "2026-12-04T04:00:00Z",
-      "end": "2026-12-04T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100420000--------",
-      "detail": "Table 1"
-    },
-    {
-      "id": "wtt-3378-ttexteamgp0100430000",
-      "event_id": "mixed-team-world-cup-2026",
-      "name": "Mixed Team World Cup: India v Brazil, mixed teams, group 1",
-      "start": "2026-12-04T04:00:00Z",
-      "end": "2026-12-04T06:00:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
-      "code": "TTEXTEAM--------------GP0100430000--------",
-      "detail": "Table 3"
-    },
-    {
       "id": "mixed-team-world-cup-2026-s12",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Group stage, session 12",
@@ -1251,12 +1221,62 @@
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
     },
     {
+      "id": "wtt-3378-ttexteam91000010000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Slovakia v Croatia, mixed teams, 9th & 10th place",
+      "start": "2026-12-06T01:30:00Z",
+      "end": "2026-12-06T03:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------910-00010000--------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3378-ttexteam5600010000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: France v Russia, mixed teams, 5th & 6th place",
+      "start": "2026-12-06T03:30:00Z",
+      "end": "2026-12-06T05:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------56--00010000--------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3378-ttexteam3400010000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Germany v South Korea, mixed teams, bronze medal",
+      "start": "2026-12-06T05:30:00Z",
+      "end": "2026-12-06T07:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------34--00010000--------",
+      "detail": "Table 1"
+    },
+    {
       "id": "mixed-team-world-cup-2026-s16",
       "event_id": "mixed-team-world-cup-2026",
       "name": "Mixed Team World Cup: Final, session 16",
       "start": "2026-12-06T10:00:00Z",
       "end": "2026-12-06T14:00:00Z",
       "source": "https://www.ittf.com/tournament/3378/ITTF%20Mixed%20Team%20World%20Cup%20Chengdu%202026/"
+    },
+    {
+      "id": "wtt-3378-ttexteam7800010000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: Taiwan v Hong Kong, mixed teams, 7th & 8th place",
+      "start": "2026-12-06T10:00:00Z",
+      "end": "2026-12-06T12:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------78--00010000--------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3378-ttexteamfnl00010000",
+      "event_id": "mixed-team-world-cup-2026",
+      "name": "Mixed Team World Cup: China v Japan, mixed teams, final",
+      "start": "2026-12-06T12:00:00Z",
+      "end": "2026-12-06T14:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
+      "code": "TTEXTEAM--------------FNL-00010000--------",
+      "detail": "Table 1"
     }
   ]
 }

@@ -1,26 +1,21 @@
 {
  "event": "3378",
- "updated": "2026-12-05T11:03:00Z",
+ "updated": "2026-12-05T12:04:00Z",
  "format": "games",
  "teams": {
-  "POL": {
-   "name": "Poland",
-   "seed": 18,
-   "group": "Group 2"
-  },
-  "USA": {
-   "name": "United States",
-   "seed": 15,
-   "group": "Group 2"
-  },
   "CHN": {
    "name": "China",
    "seed": 1,
    "group": "Group 1"
   },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
    "group": "Group 2"
   },
   "HKG": {
@@ -28,20 +23,35 @@
    "seed": 8,
    "group": "Group 1"
   },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
    "group": "Group 2"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
   },
   "FRA": {
    "name": "France",
    "seed": 6,
    "group": "Group 1"
   },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
    "group": "Group 2"
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
+   "group": "Group 1"
   },
   "IND": {
    "name": "India",
@@ -53,6 +63,16 @@
    "seed": 14,
    "group": "Group 1"
   },
+  "POL": {
+   "name": "Poland",
+   "seed": 18,
+   "group": "Group 2"
+  },
+  "USA": {
+   "name": "United States",
+   "seed": 15,
+   "group": "Group 2"
+  },
   "GBR": {
    "name": "Great Britain",
    "seed": 19,
@@ -61,26 +81,6 @@
   "ROU": {
    "name": "Romania",
    "seed": 9,
-   "group": "Group 2"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
-  },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
    "group": "Group 2"
   },
   "SGP": {
@@ -95,7 +95,6 @@
   },
   "BRA": {
    "name": "Brazil",
-   "seed": 11,
    "group": "Group 1"
   },
   "EGY": {
@@ -14067,6 +14066,122 @@
      ],
      "score": [
       1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------SFNL00010000--------",
+   "when": "2026-12-05T10:00:00Z",
+   "round": "semi-final",
+   "group": null,
+   "sides": [
+    "CHN",
+    "GER"
+   ],
+   "score": [
+    8,
+    1
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------SFNL00010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kuai Man / Lin Shidong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Nina Mittelham / Benedikt Duda",
+       "nat": "GER"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------SFNL00010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Wang Chuqin",
+       "nat": "CHN"
+      },
+      {
+       "name": "Patrick Franziska",
+       "nat": "GER"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------SFNL00010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Sun Yingsha",
+       "nat": "CHN"
+      },
+      {
+       "name": "Sabine Winter",
+       "nat": "GER"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
       0
      ],
      "winner": 0
