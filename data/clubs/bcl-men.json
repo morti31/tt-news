@@ -1,7 +1,7 @@
 {
  "id": "bcl-men",
  "auto": true,
- "updated": "2026-12-05T16:05:00Z",
+ "updated": "2026-12-05T18:36:00Z",
  "season": "2026-27",
  "source": {
   "name": "Table Tennis England, British Clubs League",
@@ -22,6 +22,18 @@
     "rows": [
      {
       "pos": 1,
+      "team": "BATTS 1",
+      "p": 5,
+      "w": 5,
+      "d": 0,
+      "l": 0,
+      "for": 30,
+      "against": 5,
+      "diff": 25,
+      "pts": 15
+     },
+     {
+      "pos": 2,
       "team": "Ormesby TTC 1",
       "p": 5,
       "w": 5,
@@ -33,64 +45,52 @@
       "pts": 15
      },
      {
-      "pos": 2,
-      "team": "BATTS 1",
-      "p": 4,
-      "w": 4,
-      "d": 0,
-      "l": 0,
-      "for": 25,
-      "against": 3,
-      "diff": 22,
-      "pts": 12
-     },
-     {
       "pos": 3,
       "team": "eBaTT 1",
-      "p": 5,
-      "w": 3,
+      "p": 6,
+      "w": 4,
       "d": 0,
       "l": 2,
-      "for": 20,
-      "against": 15,
-      "diff": 5,
-      "pts": 11
+      "for": 24,
+      "against": 18,
+      "diff": 6,
+      "pts": 14
      },
      {
       "pos": 4,
-      "team": "DHS Hurricane Kingsway",
-      "p": 5,
+      "team": "Fusion 1",
+      "p": 6,
       "w": 3,
       "d": 0,
-      "l": 2,
-      "for": 19,
-      "against": 16,
-      "diff": 3,
-      "pts": 11
+      "l": 3,
+      "for": 21,
+      "against": 21,
+      "diff": 0,
+      "pts": 12
      },
      {
       "pos": 5,
-      "team": "Fusion 1",
-      "p": 5,
-      "w": 2,
+      "team": "DHS Hurricane Kingsway",
+      "p": 6,
+      "w": 3,
       "d": 0,
       "l": 3,
-      "for": 16,
-      "against": 19,
-      "diff": -3,
-      "pts": 9
+      "for": 21,
+      "against": 21,
+      "diff": 0,
+      "pts": 12
      },
      {
       "pos": 6,
       "team": "North Ayrshire TT A",
-      "p": 5,
+      "p": 6,
       "w": 1,
       "d": 0,
-      "l": 4,
-      "for": 14,
-      "against": 21,
-      "diff": -7,
-      "pts": 7
+      "l": 5,
+      "for": 17,
+      "against": 25,
+      "diff": -8,
+      "pts": 8
      },
      {
       "pos": 7,
@@ -107,14 +107,14 @@
      {
       "pos": 8,
       "team": "Nottingham 1",
-      "p": 5,
+      "p": 6,
       "w": 0,
       "d": 0,
-      "l": 5,
-      "for": 2,
-      "against": 33,
-      "diff": -31,
-      "pts": 5
+      "l": 6,
+      "for": 4,
+      "against": 38,
+      "diff": -34,
+      "pts": 6
      }
     ]
    }
@@ -354,24 +354,33 @@
    "when": "2026-12-05T14:30:00Z",
    "home": "BATTS 1",
    "away": "DHS Hurricane Kingsway",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    5,
+    2
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
    "when": "2026-12-05T14:30:00Z",
    "home": "Fusion 1",
    "away": "Nottingham 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    5,
+    2
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
    "when": "2026-12-05T14:30:00Z",
    "home": "North Ayrshire TT A",
    "away": "eBaTT 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    4
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
