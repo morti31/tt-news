@@ -2,7 +2,7 @@
  "event": "Mixed Team World Cup",
  "wtt_event_id": "3378",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378&selectedTab=Draws",
- "updated": "2026-12-05T06:32:00Z",
+ "updated": "2026-12-05T07:02:00Z",
  "events": {
   "xteam": {
    "name": "Mixed team",
@@ -159,7 +159,9 @@
          "nat": "ROU"
         }
        ],
-       "when": "2026-12-05T04:00:00Z"
+       "when": "2026-12-05T04:00:00Z",
+       "score": "8-7",
+       "winner": 0
       }
      ]
     },
@@ -172,7 +174,10 @@
          "name": "Slovakia",
          "nat": "SVK"
         },
-        null
+        {
+         "name": "Croatia",
+         "nat": "CRO"
+        }
        ]
       }
      ]
@@ -186,7 +191,10 @@
          "name": "Great Britain",
          "nat": "GBR"
         },
-        null
+        {
+         "name": "Romania",
+         "nat": "ROU"
+        }
        ],
        "when": "2026-12-05T12:30:00Z"
       }
