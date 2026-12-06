@@ -1,7 +1,7 @@
 {
  "id": "kttp-men",
  "auto": true,
- "updated": "2026-12-05T03:01:00Z",
+ "updated": "2026-12-06T03:10:00Z",
  "season": "2026",
  "source": {
   "name": "KTTP",
@@ -193,21 +193,15 @@
      },
      {
       "pos": 30,
-      "team": "Lee Gihun",
-      "club": "Korea Racing Authority",
-      "pts": 40
-     },
-     {
-      "pos": 30,
       "team": "Han Doyun",
       "club": "SeAH",
       "pts": 40
      },
      {
-      "pos": 32,
-      "team": "Kwon Yonghae",
-      "club": "Mirae Asset Securities",
-      "pts": 32
+      "pos": 30,
+      "team": "Lee Gihun",
+      "club": "Korea Racing Authority",
+      "pts": 40
      },
      {
       "pos": 32,
@@ -216,15 +210,21 @@
       "pts": 32
      },
      {
-      "pos": 34,
-      "team": "Han Eunho",
-      "club": "Korea Racing Authority",
-      "pts": 27
+      "pos": 32,
+      "team": "Kwon Yonghae",
+      "club": "Mirae Asset Securities",
+      "pts": 32
      },
      {
       "pos": 34,
       "team": "Moon Seonung",
       "club": "SeAH",
+      "pts": 27
+     },
+     {
+      "pos": 34,
+      "team": "Han Eunho",
+      "club": "Korea Racing Authority",
       "pts": 27
      },
      {

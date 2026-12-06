@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-06T02:09:00Z",
+ "updated": "2026-12-06T03:09:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -50,13 +50,13 @@
      },
      {
       "team": "Princeton Revolution",
-      "p": 7,
+      "p": 8,
       "w": 4,
-      "l": 3,
-      "for": 80,
-      "against": 67,
+      "l": 4,
+      "for": 88,
+      "against": 80,
       "pos": 4,
-      "diff": 13
+      "diff": 8
      },
      {
       "team": "New York Slice",
@@ -94,13 +94,23 @@
       "diff": 9
      },
      {
+      "team": "Texas Smash",
+      "p": 8,
+      "w": 4,
+      "l": 4,
+      "for": 88,
+      "against": 80,
+      "pos": 3,
+      "diff": 8
+     },
+     {
       "team": "Bay Area Blasters",
       "p": 4,
       "w": 3,
       "l": 1,
       "for": 54,
       "against": 30,
-      "pos": 3,
+      "pos": 4,
       "diff": 24
      },
      {
@@ -110,18 +120,8 @@
       "l": 3,
       "for": 64,
       "against": 62,
-      "pos": 4,
-      "diff": 2
-     },
-     {
-      "team": "Texas Smash",
-      "p": 7,
-      "w": 3,
-      "l": 4,
-      "for": 75,
-      "against": 72,
       "pos": 5,
-      "diff": 3
+      "diff": 2
      }
     ]
    }
@@ -552,10 +552,10 @@
    "home": "Texas Smash",
    "away": "Princeton Revolution",
    "score": [
-    7,
-    7
+    13,
+    8
    ],
-   "status": "live",
+   "status": "finished",
    "venue": "Fremont"
   },
   {
