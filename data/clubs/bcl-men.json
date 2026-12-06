@@ -1,7 +1,7 @@
 {
  "id": "bcl-men",
  "auto": true,
- "updated": "2026-12-06T16:44:00Z",
+ "updated": "2026-12-06T17:44:00Z",
  "season": "2026-27",
  "source": {
   "name": "Table Tennis England, British Clubs League",
@@ -22,6 +22,18 @@
     "rows": [
      {
       "pos": 1,
+      "team": "Ormesby TTC 1",
+      "p": 7,
+      "w": 7,
+      "d": 0,
+      "l": 0,
+      "for": 37,
+      "against": 12,
+      "diff": 25,
+      "pts": 21
+     },
+     {
+      "pos": 2,
       "team": "BATTS 1",
       "p": 7,
       "w": 6,
@@ -31,18 +43,6 @@
       "against": 11,
       "diff": 27,
       "pts": 19
-     },
-     {
-      "pos": 2,
-      "team": "Ormesby TTC 1",
-      "p": 6,
-      "w": 6,
-      "d": 0,
-      "l": 0,
-      "for": 32,
-      "against": 10,
-      "diff": 22,
-      "pts": 18
      },
      {
       "pos": 3,
@@ -59,14 +59,14 @@
      {
       "pos": 4,
       "team": "DHS Hurricane Kingsway",
-      "p": 7,
+      "p": 8,
       "w": 3,
       "d": 0,
-      "l": 4,
-      "for": 23,
-      "against": 26,
-      "diff": -3,
-      "pts": 13
+      "l": 5,
+      "for": 25,
+      "against": 31,
+      "diff": -6,
+      "pts": 14
      },
      {
       "pos": 5,
@@ -428,8 +428,11 @@
    "when": "2026-12-06T13:30:00Z",
    "home": "DHS Hurricane Kingsway",
    "away": "Ormesby TTC 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    2,
+    5
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
