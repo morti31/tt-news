@@ -1,7 +1,7 @@
 {
  "id": "bcl-men",
  "auto": true,
- "updated": "2026-12-05T18:36:00Z",
+ "updated": "2026-12-06T13:45:00Z",
  "season": "2026-27",
  "source": {
   "name": "Table Tennis England, British Clubs League",
@@ -22,6 +22,18 @@
     "rows": [
      {
       "pos": 1,
+      "team": "eBaTT 1",
+      "p": 7,
+      "w": 5,
+      "d": 0,
+      "l": 2,
+      "for": 30,
+      "against": 19,
+      "diff": 11,
+      "pts": 17
+     },
+     {
+      "pos": 2,
       "team": "BATTS 1",
       "p": 5,
       "w": 5,
@@ -33,7 +45,7 @@
       "pts": 15
      },
      {
-      "pos": 2,
+      "pos": 3,
       "team": "Ormesby TTC 1",
       "p": 5,
       "w": 5,
@@ -45,28 +57,16 @@
       "pts": 15
      },
      {
-      "pos": 3,
-      "team": "eBaTT 1",
-      "p": 6,
-      "w": 4,
-      "d": 0,
-      "l": 2,
-      "for": 24,
-      "against": 18,
-      "diff": 6,
-      "pts": 14
-     },
-     {
       "pos": 4,
       "team": "Fusion 1",
-      "p": 6,
+      "p": 7,
       "w": 3,
       "d": 0,
-      "l": 3,
-      "for": 21,
-      "against": 21,
-      "diff": 0,
-      "pts": 12
+      "l": 4,
+      "for": 22,
+      "against": 27,
+      "diff": -5,
+      "pts": 13
      },
      {
       "pos": 5,
@@ -403,8 +403,11 @@
    "when": "2026-12-06T09:30:00Z",
    "home": "eBaTT 1",
    "away": "Fusion 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    6,
+    1
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
