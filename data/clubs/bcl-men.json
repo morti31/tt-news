@@ -1,7 +1,7 @@
 {
  "id": "bcl-men",
  "auto": true,
- "updated": "2026-12-06T13:45:00Z",
+ "updated": "2026-12-06T14:13:00Z",
  "season": "2026-27",
  "source": {
   "name": "Table Tennis England, British Clubs League",
@@ -58,6 +58,18 @@
      },
      {
       "pos": 4,
+      "team": "DHS Hurricane Kingsway",
+      "p": 7,
+      "w": 3,
+      "d": 0,
+      "l": 4,
+      "for": 23,
+      "against": 26,
+      "diff": -3,
+      "pts": 13
+     },
+     {
+      "pos": 5,
       "team": "Fusion 1",
       "p": 7,
       "w": 3,
@@ -69,28 +81,16 @@
       "pts": 13
      },
      {
-      "pos": 5,
-      "team": "DHS Hurricane Kingsway",
-      "p": 6,
-      "w": 3,
-      "d": 0,
-      "l": 3,
-      "for": 21,
-      "against": 21,
-      "diff": 0,
-      "pts": 12
-     },
-     {
       "pos": 6,
       "team": "North Ayrshire TT A",
-      "p": 6,
-      "w": 1,
+      "p": 7,
+      "w": 2,
       "d": 0,
       "l": 5,
-      "for": 17,
-      "against": 25,
-      "diff": -8,
-      "pts": 8
+      "for": 22,
+      "against": 27,
+      "diff": -5,
+      "pts": 11
      },
      {
       "pos": 7,
@@ -414,8 +414,11 @@
    "when": "2026-12-06T09:30:00Z",
    "home": "DHS Hurricane Kingsway",
    "away": "North Ayrshire TT A",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    2,
+    5
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
