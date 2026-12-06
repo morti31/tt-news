@@ -1,8 +1,58 @@
 {
  "event": "3378",
- "updated": "2026-12-05T17:36:00Z",
+ "updated": "2026-12-06T04:09:00Z",
  "format": "games",
  "teams": {
+  "FRA": {
+   "name": "France",
+   "seed": 6,
+   "group": "Group 1"
+  },
+  "RUS": {
+   "name": "Russia",
+   "seed": 12,
+   "group": "Group 2"
+  },
+  "SVK": {
+   "name": "Slovakia",
+   "seed": 20,
+   "group": "Group 2"
+  },
+  "CRO": {
+   "name": "Croatia",
+   "seed": 17,
+   "group": "Group 1"
+  },
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
+   "group": "Group 1"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
   "GBR": {
    "name": "Great Britain",
    "seed": 19,
@@ -32,56 +82,6 @@
    "name": "United States",
    "seed": 15,
    "group": "Group 2"
-  },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
-  },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
-   "group": "Group 1"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
-  },
-  "FRA": {
-   "name": "France",
-   "seed": 6,
-   "group": "Group 1"
-  },
-  "RUS": {
-   "name": "Russia",
-   "seed": 12,
-   "group": "Group 2"
-  },
-  "SVK": {
-   "name": "Slovakia",
-   "seed": 20,
-   "group": "Group 2"
-  },
-  "CRO": {
-   "name": "Croatia",
-   "seed": 17,
-   "group": "Group 1"
   },
   "SGP": {
    "name": "Singapore",
@@ -14688,6 +14688,151 @@
       0
      ],
      "winner": 0
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------910-00010000--------",
+   "when": "2026-12-06T01:30:00Z",
+   "round": "9th & 10th place",
+   "group": null,
+   "sides": [
+    "SVK",
+    "CRO"
+   ],
+   "score": [
+    3,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------910-00010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ema Labosova / Wang Yang",
+       "nat": "SVK"
+      },
+      {
+       "name": "Hana Arapovic / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------910-00010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Lubomir Pistej",
+       "nat": "SVK"
+      },
+      {
+       "name": "Tomislav Pucar",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------910-00010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Tatiana Kukulkova",
+       "nat": "SVK"
+      },
+      {
+       "name": "Lea Rakovac",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------910-00010004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lubomir Pistej / Jakub Zelinka",
+       "nat": "SVK"
+      },
+      {
+       "name": "Andrej Gacina / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      2
+     ],
+     "winner": 1
     }
    ]
   }
