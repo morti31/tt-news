@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-06T14:13:00Z",
+ "updated": "2026-12-06T20:15:00Z",
  "format": "games",
  "teams": {
   "CHN": {
@@ -75,12 +75,10 @@
   },
   "POL": {
    "name": "Poland",
-   "seed": 18,
    "group": "Group 2"
   },
   "USA": {
    "name": "United States",
-   "seed": 15,
    "group": "Group 2"
   },
   "SGP": {
@@ -118,7 +116,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200040001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Jiamuwa Wu / Hwan Bae",
@@ -151,7 +149,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200040002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Nicholas Lum",
@@ -184,7 +182,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200040003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yangzi Liu",
@@ -217,7 +215,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200040004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Finn Luu / Nicholas Lum",
@@ -250,7 +248,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200040005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Constantina Psihogios / Yangzi Liu",
@@ -416,7 +414,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200020001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Alaa Yehia / Badr Mostafa",
@@ -449,7 +447,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200020002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Omar Assar",
@@ -482,7 +480,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200020003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yousra Helmy",
@@ -4770,7 +4768,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200160001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Jiamuwa Wu / Nicholas Lum",
@@ -4803,7 +4801,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200160002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yangzi Liu",
@@ -4836,7 +4834,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200160003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Aditya Sareen",
@@ -4869,7 +4867,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200160004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Constantina Psihogios / Yangzi Liu",
@@ -6017,7 +6015,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200220001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Yousra Helmy / Omar Bedair",
@@ -6050,7 +6048,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200220002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Hend Fathy",
@@ -6083,7 +6081,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200220003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Omar Assar",
@@ -11942,7 +11940,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200440001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Sally Moyland / Jishan Liang",
@@ -11975,7 +11973,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200440002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Nandan Naresh",
@@ -12008,7 +12006,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200440003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Amy Wang",
@@ -12041,7 +12039,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200440004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Kanak Jha / Jishan Liang",
@@ -12074,7 +12072,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200440005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lily Zhang / Sally Moyland",
@@ -14203,7 +14201,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------151600010001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Zuzanna Wielgos / Maciej Kubik",
@@ -14236,7 +14234,7 @@
     },
     {
      "code": "TTEXTEAM--------------151600010002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Katarzyna Wegrzyn",
@@ -14269,7 +14267,7 @@
     },
     {
      "code": "TTEXTEAM--------------151600010003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Mateusz Zalewski",
@@ -14302,7 +14300,7 @@
     },
     {
      "code": "TTEXTEAM--------------151600010004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Anna Brzyska / Zuzanna Wielgos",
