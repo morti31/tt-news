@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-05T06:31:00Z",
+ "updated": "2026-12-06T01:08:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -551,8 +551,11 @@
    "when": "2026-12-06T00:00:00Z",
    "home": "Texas Smash",
    "away": "Princeton Revolution",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    4,
+    4
+   ],
+   "status": "live",
    "venue": "Fremont"
   },
   {
