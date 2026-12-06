@@ -2,7 +2,7 @@
  "event": "Mixed Team World Cup",
  "wtt_event_id": "3378",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378&selectedTab=Draws",
- "updated": "2026-12-06T08:11:00Z",
+ "updated": "2026-12-06T12:12:00Z",
  "events": {
   "xteam": {
    "name": "Mixed team",
@@ -163,7 +163,9 @@
          "seed": 8
         }
        ],
-       "when": "2026-12-06T10:00:00Z"
+       "when": "2026-12-06T10:00:00Z",
+       "score": "8-5",
+       "winner": 0
       }
      ]
     },

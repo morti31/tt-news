@@ -1,8 +1,28 @@
 {
  "event": "3378",
- "updated": "2026-12-06T09:11:00Z",
+ "updated": "2026-12-06T12:12:00Z",
  "format": "games",
  "teams": {
+  "TPE": {
+   "name": "Taiwan",
+   "seed": 5,
+   "group": "Group 2"
+  },
+  "HKG": {
+   "name": "Hong Kong",
+   "seed": 8,
+   "group": "Group 1"
+  },
+  "CHN": {
+   "name": "China",
+   "seed": 1,
+   "group": "Group 1"
+  },
+  "JPN": {
+   "name": "Japan",
+   "seed": 2,
+   "group": "Group 2"
+  },
   "GER": {
    "name": "Germany",
    "seed": 4,
@@ -32,26 +52,6 @@
    "name": "Croatia",
    "seed": 17,
    "group": "Group 1"
-  },
-  "TPE": {
-   "name": "Taiwan",
-   "seed": 5,
-   "group": "Group 2"
-  },
-  "HKG": {
-   "name": "Hong Kong",
-   "seed": 8,
-   "group": "Group 1"
-  },
-  "CHN": {
-   "name": "China",
-   "seed": 1,
-   "group": "Group 1"
-  },
-  "JPN": {
-   "name": "Japan",
-   "seed": 2,
-   "group": "Group 2"
   },
   "GBR": {
    "name": "Great Britain",
@@ -15160,6 +15160,180 @@
       1
      ],
      "winner": null
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------78--00010000--------",
+   "when": "2026-12-06T10:00:00Z",
+   "round": "7th & 8th place",
+   "group": null,
+   "sides": [
+    "TPE",
+    "HKG"
+   ],
+   "score": [
+    8,
+    5
+   ],
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------78--00010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Peng Yu-han / Feng Yi-hsin",
+       "nat": "TPE"
+      },
+      {
+       "name": "Doo Hoi Kem / Wong Chun Ting",
+       "nat": "HKG"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------78--00010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Kuo Guan-Hong",
+       "nat": "TPE"
+      },
+      {
+       "name": "Kwan Man Ho",
+       "nat": "HKG"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------78--00010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yeh Yi-Tian",
+       "nat": "TPE"
+      },
+      {
+       "name": "Ng Wing Lam",
+       "nat": "HKG"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------78--00010004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Hsu Hsien-Chia / Kuo Guan-Hong",
+       "nat": "TPE"
+      },
+      {
+       "name": "Chan Baldwin / Wong Chun Ting",
+       "nat": "HKG"
+      }
+     ],
+     "games": [
+      [
+       12,
+       14
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------78--00010005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Huang Yu-Jie / Yeh Yi-Tian",
+       "nat": "TPE"
+      },
+      {
+       "name": "Mak Ming Shum / Ng Wing Lam",
+       "nat": "HKG"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
     }
    ]
   }
