@@ -1,8 +1,18 @@
 {
  "event": "3378",
- "updated": "2026-12-06T04:09:00Z",
+ "updated": "2026-12-06T07:41:00Z",
  "format": "games",
  "teams": {
+  "GER": {
+   "name": "Germany",
+   "seed": 4,
+   "group": "Group 2"
+  },
+  "KOR": {
+   "name": "South Korea",
+   "seed": 3,
+   "group": "Group 1"
+  },
   "FRA": {
    "name": "France",
    "seed": 6,
@@ -42,16 +52,6 @@
    "name": "Japan",
    "seed": 2,
    "group": "Group 2"
-  },
-  "GER": {
-   "name": "Germany",
-   "seed": 4,
-   "group": "Group 2"
-  },
-  "KOR": {
-   "name": "South Korea",
-   "seed": 3,
-   "group": "Group 1"
   },
   "GBR": {
    "name": "Great Britain",
@@ -14830,6 +14830,188 @@
      ],
      "score": [
       0,
+      2
+     ],
+     "winner": 1
+    }
+   ]
+  },
+  {
+   "code": "TTEXTEAM--------------56--00010000--------",
+   "when": "2026-12-06T03:30:00Z",
+   "round": "5th & 6th place",
+   "group": null,
+   "sides": [
+    "FRA",
+    "RUS"
+   ],
+   "score": [
+    7,
+    8
+   ],
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------56--00010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Maria Panfilova / Evgeny Tikhonov",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------56--00010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Flavien Coton",
+       "nat": "FRA"
+      },
+      {
+       "name": "Denis Ivonin",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------56--00010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Prithika Pavade",
+       "nat": "FRA"
+      },
+      {
+       "name": "Vlada Voronina",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------56--00010004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Alexis Lebrun / Félix Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Vladimir Sidorenko / Evgeny Tikhonov",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------56--00010005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Prithika Pavade / Nina Guo Zheng",
+       "nat": "FRA"
+      },
+      {
+       "name": "Elizabet Abraamian / Vlada Voronina",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
       2
      ],
      "winner": 1
