@@ -187,22 +187,37 @@ async function oneTable(eventId, env, origin) {
 // answer only to the full 42 ("...FNL-000100----------"). Every code sent to WTT goes through here.
 const fullCode = (c) => (c ? String(c).toUpperCase().padEnd(42, "-") : c);
 
+// Finished ties from data/teams/<id>.json, in the shape match() gives a tie (kept in memory with the file, 5 minutes)
+function teamResults(td) {
+  if (td._res) return td._res;
+  const nm = (n) => ((td.teams || {})[n] || {}).name || n;
+  
+  td._res = (td.ties || []).filter((t) => t.winner === 0 || t.winner === 1).map((t) => ({
+    code: fullCode(t.code), team: true, status: "final", start: t.when, label: `${/TTEXTEAM/.test(t.code) ? "Mixed teams" : /TTEWTEAM/.test(t.code) ? "Women's teams" : "Men's teams"}, ${String(t.round || "").toLowerCase()}`,
+    sides: t.sides.map((n) => ({ name: nm(n), nat: n })), score: t.score, games: [],
+    rubbers: (t.rubbers || []).map((r) => ({ code: fullCode(r.code), kind: r.kind, sides: r.sides, games: r.games, score: r.score, status: "final" })),
+  })).sort((a, b) => String(b.start || "").localeCompare(String(a.start || "")));
+  return td._res;
+}
+
 async function live(eventId, ctx, env, origin, all = false) {
-  const [now, done0, recent, ranks] = await Promise.all([
+  const td = await teamData(env, origin, eventId);
+  // Team events: WTT's result list carries every match card of every tie (about 100 KB a tie, 8 MB for take=150), and
+  // parsing that blew the free plan's CPU limit. Finished ties come from Eleven's own teams file instead (tools/teams.py,
+  // refreshed every 30 minutes by the WTT sync); ties finished since then are read from their own light match card below.
+  const teamEvent = !!(td && td.format === "games" && (td.ties || []).length);   // a teams-only event (Mixed Team World Cup)
+  const [now, done, ranks] = await Promise.all([
     cached(`${WTT}/GetLiveResult?EventId=${eventId}&include_match_card=true`, ctx, 8),
-    cached(`${WTT}/GetOfficialResult?EventId=${eventId}&include_match_card=true&take=${all ? 150 : 40}`, ctx, 45),   // all: every result of the event (event pages)
-    cached(`${WTT}/GetOfficialResult?EventId=${eventId}&include_match_card=true&take=10`, ctx, 45).catch(() => []),   // WTT's long list has dropped a just-finished tie its short one carried
+    teamEvent ? Promise.resolve([]) : cached(`${WTT}/GetOfficialResult?EventId=${eventId}&include_match_card=true&take=${all ? 150 : 40}`, ctx, 45),   // all: every result of the event (event pages)
     rankMap(env, origin, ctx),
   ]);
-  const have = new Set((done0 || []).map((x) => x.documentCode));
-  const done = (done0 || []).concat((recent || []).filter((x) => !have.has(x.documentCode)));
   let dbg = null;
   const one = await oneTable(eventId, env, origin);
-  const td = await teamData(env, origin, eventId);
   // Eleven's age rule: no under-15, -13 or -11 matches (World Youth Championships and other youth events)
   const young = (m) => /-U1[135]/.test(String(m.code || ""));
   const liveNow = (now || []).map((x) => match(x.match_card, ranks, one, td)).filter((m) => m && !young(m));
   const results = (done || []).map((x) => match(x.match_card, ranks, one, td)).filter((m) => m && !young(m));
+  if (teamEvent) results.push(...teamResults(td));
   // WTT's result list can lag behind: matches on the order of play that started a while ago and are in neither
   // list are read from their own match card, so every page shows the same score
   try {
@@ -246,9 +261,19 @@ async function live(eventId, ctx, env, origin, all = false) {
 //   { k: "to", by: 0|1, h, a }                                        a time-out
 async function matchDetail(eventId, code, ctx, env, origin) {
   code = fullCode(code);
+  const td = await teamData(env, origin, eventId);
+  // A whole team tie in Eleven's teams file: answer from the live and results lists without WTT's tie card, which with
+  // the full play-by-play runs to 575 KB (too much to parse on the free plan's CPU limit)
+  const key0 = (c) => String(c || "").replace(/-+$/, "").toUpperCase();
+  if (td && (td.ties || []).some((t) => key0(t.code) === key0(code))) {
+    try {
+      const l = await live(eventId, ctx, env, origin, true);
+      const got = l.live.concat(l.results).find((x) => key0(x.code) === key0(code) && x.team);
+      if (got) return { ...got, best: 0, points: [] };
+    } catch (e) {}
+  }
   const url = `${WTT}/GetMatchCardDetails/${eventId}/${encodeURIComponent(code)}?no_cache=true&require_full_msg=true&require_play_by_play_full=true`;
   const [card, ranks] = await Promise.all([cached(url, ctx, 5), rankMap(env, origin, ctx)]);
-  const td = await teamData(env, origin, eventId);
   let m = match(camel(card), ranks, await oneTable(eventId, env, origin), td);
   if (!m) throw new Error("No such match");
   // A whole team tie: WTT's card for the tie has no scores, no matches inside it and the federations' names, so take the
@@ -565,7 +590,9 @@ export default {
         const hit = await cache.match(key);
         if (hit) return new Response(hit.body, { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=8" } });
         const out = await live(id, ctx, env, url.origin, all);
-        ctx.waitUntil(cache.put(key, new Response(JSON.stringify(out), { headers: { "Content-Type": "application/json", "Cache-Control": "max-age=6" } })));
+        // Nothing in play (finished events, gaps between sessions, crawlers on old event pages): keep the reply for 2 minutes
+        const ttl = out.live.length ? 6 : 120;
+        ctx.waitUntil(cache.put(key, new Response(JSON.stringify(out), { headers: { "Content-Type": "application/json", "Cache-Control": `max-age=${ttl}` } })));
         return json(out);
       } catch (err) {
         return json({ error: "Live data is unavailable right now", detail: String(err.message || err) }, 502, 5);

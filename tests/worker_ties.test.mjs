@@ -20,3 +20,7 @@ const src = readFileSync(new URL("../worker.js", import.meta.url), "utf8");
 const live = src.slice(src.indexOf("async function live("), src.indexOf("// ---- One match, point by point"));
 if (/require_full_msg|require_play_by_play/.test(live)) fail("live() asks WTT for full play-by-play: this exceeds the free CPU limit");
 console.log("ok: live() uses light match cards");
+
+// CPU guard: a teams-only event never asks WTT for its result list (8 MB of match cards for the Mixed Team World Cup)
+if (!/teamEvent \? Promise\.resolve\(\[\]\)/.test(live)) fail("live() fetches GetOfficialResult for a teams-only event");
+console.log("ok: team events read finished ties from Eleven's teams file");
