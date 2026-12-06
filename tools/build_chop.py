@@ -193,6 +193,35 @@ def build():
                         if pid and pid in ms:
                             ms[pid].append(({"d": t["d"], "p": [["c0"], ["c1"]], "w": r["w"], "s": r["s"], "lbl": f'{label}: {t["home"]} v {t["away"]}',
                                              "on": nm2[1 - side]}, side))
+    # Team events on Eleven (Mixed Team World Cup, World Team Championships: data/teams/<WTT id>.json from tools/teams.py).
+    # Singles count towards form and record like any match; doubles go only into the recent results (dbl), with the partner named.
+    EVN = {str(x.get("wtt_id")): re.sub(r"\s+Presented by.*$", "", f'{x["name"]} {x.get("year", "")}'.strip())
+           for x in load("data/events.json", {}).get("events", []) if x.get("wtt_id")}
+    dbl = {i: [] for i in ids}
+    for f in glob.glob(os.path.join(ROOT, "data", "teams", "*.json")):
+        td = load(os.path.relpath(f, ROOT), {})
+        tn = {k: v.get("name", k) for k, v in (td.get("teams") or {}).items()}
+        evn = EVN.get(os.path.basename(f)[:-5], "Team event")
+        for t in td.get("ties", []):
+            if not t.get("when"):
+                continue
+            tie = f'{evn}: {tn.get(t["sides"][0], t["sides"][0])} v {tn.get(t["sides"][1], t["sides"][1])}'
+            for r in t.get("rubbers", []):
+                sc = r.get("score") or [0, 0]
+                if sc[0] == sc[1]:
+                    continue   # a match cut short once the tie was decided, games level
+                w = 0 if sc[0] > sc[1] else 1
+                single = "singles" in (r.get("kind") or "").lower()
+                for side in (0, 1):
+                    who = [x.strip() for x in r["sides"][side]["name"].split("/")]
+                    for n in who:
+                        pid = byname.get(key(n))
+                        if not pid or pid not in ms:
+                            continue
+                        mate = [x for x in who if key(x) != key(n)]
+                        row = {"d": t["when"], "p": [["c0"], ["c1"]], "w": w, "s": sc, "on": r["sides"][1 - side]["name"],
+                               "lbl": f'{tie}, {(r.get("kind") or "").lower()}{" with " + mate[0] if mate else ""}'}
+                        (ms if single else dbl)[pid].append((row, side))
     for v in ms.values():
         v.sort(key=lambda t: t[0].get("d") or "", reverse=True)
 
@@ -641,6 +670,9 @@ def build():
         for m, s in ms.get(p.get("ittf_id"), []):
             if (m.get("d") or "") >= (now - dt.timedelta(days=RECENT_DAYS)).isoformat()[:19] and m.get("w") in (0, 1):
                 allrec.append((m["d"], p, m, s))
+        for m, s in dbl.get(p.get("ittf_id"), []):
+            if (m.get("d") or "") >= (now - dt.timedelta(days=RECENT_DAYS)).isoformat()[:19]:
+                allrec.append((m["d"], p, m, s))
     allrec.sort(key=lambda t: t[0], reverse=True)
 
     def rec_li(p, m, s, show_day=True):
@@ -695,7 +727,7 @@ def build():
 <ul class="ch-evcards">{"".join(ev_cards) or "<li>No tournaments in view.</li>"}</ul></section>
 <section class="ch-sec" id="matches"><div class="ch-tabs" role="tablist" aria-label="Fixtures and results"><button type="button" role="tab" data-t="fixtures" aria-selected="true">Fixtures</button><button type="button" role="tab" data-t="results" aria-selected="false">Recent results</button></div>
 <div class="ch-panel" data-p="fixtures" id="fixtures"><h2 class="sr-only">Fixtures</h2>{fx or "<p>Nothing scheduled yet.</p>"}</div>
-<div class="ch-panel" data-p="results" id="results" hidden><h2 class="sr-only">Recent results</h2><p class="ch-small">Every result for the defenders in the last {RECENT_DAYS} days, at WTT and ITTF events and in the club leagues, newest first. Updated automatically as results come in.</p>{rx or "<p>No results in the last two weeks.</p>"}</div></section>"""
+<div class="ch-panel" data-p="results" id="results" hidden><h2 class="sr-only">Recent results</h2><p class="ch-small">Every result for the defenders in the last {RECENT_DAYS} days, at WTT and ITTF events (team events included) and in the club leagues, newest first. Updated automatically as results come in.</p>{rx or "<p>No results in the last two weeks.</p>"}</div></section>"""
     open(os.path.join(OUT, "calendar.html"), "w", encoding="utf-8").write(page(
         "When the defenders play next | The Chop", "Where table tennis's choppers and defenders are likely to play next, their upcoming fixtures and their latest results.", "/calendar.html", cbody, "calendar"))
 
