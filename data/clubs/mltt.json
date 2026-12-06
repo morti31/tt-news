@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-06T21:16:00Z",
+ "updated": "2026-12-06T22:16:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -29,13 +29,23 @@
       "diff": 16
      },
      {
+      "team": "Princeton Revolution",
+      "p": 9,
+      "w": 5,
+      "l": 4,
+      "for": 107,
+      "against": 82,
+      "pos": 2,
+      "diff": 25
+     },
+     {
       "team": "Atlanta Blazers",
       "p": 12,
       "w": 5,
       "l": 7,
       "for": 104,
       "against": 148,
-      "pos": 2,
+      "pos": 3,
       "diff": -44
      },
      {
@@ -45,28 +55,18 @@
       "l": 2,
       "for": 83,
       "against": 43,
-      "pos": 3,
+      "pos": 4,
       "diff": 40
      },
      {
-      "team": "Princeton Revolution",
-      "p": 8,
-      "w": 4,
-      "l": 4,
-      "for": 88,
-      "against": 80,
-      "pos": 4,
-      "diff": 8
-     },
-     {
       "team": "New York Slice",
-      "p": 11,
+      "p": 12,
       "w": 1,
-      "l": 10,
-      "for": 73,
-      "against": 158,
+      "l": 11,
+      "for": 75,
+      "against": 177,
       "pos": 5,
-      "diff": -85
+      "diff": -102
      }
     ]
    },
@@ -577,7 +577,7 @@
     2,
     19
    ],
-   "status": "live",
+   "status": "finished",
    "venue": "Fremont"
   },
   {
