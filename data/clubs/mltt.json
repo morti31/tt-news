@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-06T03:09:00Z",
+ "updated": "2026-12-06T04:06:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -562,8 +562,11 @@
    "when": "2026-12-06T03:30:00Z",
    "home": "New York Slice",
    "away": "Bay Area Blasters",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    2
+   ],
+   "status": "live",
    "venue": "Fremont"
   },
   {
