@@ -1,7 +1,7 @@
 {
  "id": "dttbl-women",
  "auto": true,
- "updated": "2026-12-05T17:05:00Z",
+ "updated": "2026-12-06T15:13:00Z",
  "season": "2026-27",
  "source": {
   "name": "DTTB click-TT",
@@ -23,14 +23,14 @@
      {
       "pos": 1,
       "team": "TTC Weinheim",
-      "p": 5,
-      "w": 4,
+      "p": 6,
+      "w": 5,
       "d": 1,
       "l": 0,
-      "for": 29,
-      "against": 9,
-      "diff": 20,
-      "pts": 9
+      "for": 35,
+      "against": 10,
+      "diff": 25,
+      "pts": 11
      },
      {
       "pos": 2,
@@ -107,13 +107,13 @@
      {
       "pos": 8,
       "team": "TTG Bingen/Münster-Sarmsheim",
-      "p": 4,
+      "p": 5,
       "w": 0,
       "d": 0,
-      "l": 4,
-      "for": 4,
-      "against": 24,
-      "diff": -20,
+      "l": 5,
+      "for": 5,
+      "against": 30,
+      "diff": -25,
       "pts": 0
      }
     ]
@@ -326,8 +326,11 @@
    "when": "2026-12-06T13:00:00Z",
    "home": "TTG Bingen/Münster-Sarmsheim",
    "away": "TTC Weinheim",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    1,
+    6
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-11T17:00:00Z",

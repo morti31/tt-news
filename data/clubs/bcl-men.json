@@ -1,7 +1,7 @@
 {
  "id": "bcl-men",
  "auto": true,
- "updated": "2026-12-06T14:13:00Z",
+ "updated": "2026-12-06T15:13:00Z",
  "season": "2026-27",
  "source": {
   "name": "Table Tennis England, British Clubs League",
@@ -22,6 +22,18 @@
     "rows": [
      {
       "pos": 1,
+      "team": "Ormesby TTC 1",
+      "p": 6,
+      "w": 6,
+      "d": 0,
+      "l": 0,
+      "for": 32,
+      "against": 10,
+      "diff": 22,
+      "pts": 18
+     },
+     {
+      "pos": 2,
       "team": "eBaTT 1",
       "p": 7,
       "w": 5,
@@ -33,28 +45,16 @@
       "pts": 17
      },
      {
-      "pos": 2,
-      "team": "BATTS 1",
-      "p": 5,
-      "w": 5,
-      "d": 0,
-      "l": 0,
-      "for": 30,
-      "against": 5,
-      "diff": 25,
-      "pts": 15
-     },
-     {
       "pos": 3,
-      "team": "Ormesby TTC 1",
-      "p": 5,
+      "team": "BATTS 1",
+      "p": 6,
       "w": 5,
       "d": 0,
-      "l": 0,
-      "for": 26,
-      "against": 9,
-      "diff": 17,
-      "pts": 15
+      "l": 1,
+      "for": 31,
+      "against": 11,
+      "diff": 20,
+      "pts": 16
      },
      {
       "pos": 4,
@@ -387,8 +387,11 @@
    "when": "2026-12-06T09:30:00Z",
    "home": "Ormesby TTC 1",
    "away": "BATTS 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    6,
+    1
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
