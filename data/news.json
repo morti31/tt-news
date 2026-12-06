@@ -3,6 +3,266 @@
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
+      "id": "mixed-team-world-cup-2026-day8-review",
+      "category": "International",
+      "kind": "Review",
+      "day": 8,
+      "event": "mixed-team-world-cup-2026",
+      "date": "2026-12-06",
+      "published": "2026-12-06T13:55:00Z",
+      "top": true,
+      "headline": "Mixed Team World Cup day eight: China beat Japan 8-1 for a fourth title without losing a match",
+      "summary": "China beat Japan 8-1 in the final for a fourth Mixed Team World Cup title, winning all 35 matches they played in Chengdu, while South Korea beat Germany 8-3 for bronze.",
+      "sources": [
+        {
+          "name": "WTT: ITTF Mixed Team World Cup Chengdu 2026, schedule, official results and point by point (event 3378)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+        },
+        {
+          "name": "Xinhua via Sina (Chinese): China win all 11 ties for a fourth Mixed Team World Cup title",
+          "url": "https://k.sina.cn/article_1699432410_654b47da02001yfrx.html"
+        },
+        {
+          "name": "Daily Sports (Japanese): Japan beaten 8-1 by China, runners-up again",
+          "url": "https://www.daily.co.jp/general/2026/12/06/0021110906.shtml"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Mixed teams, final",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "China",
+              "nat": "CHN"
+            },
+            {
+              "name": "Japan",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Kuai Man / Lin Shidong"
+                },
+                {
+                  "name": "Satsuki Odo / Sora Matsushima"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  3
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Chuqin"
+                },
+                {
+                  "name": "Tomokazu Harimoto"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  6,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Sun Yingsha"
+                },
+                {
+                  "name": "Miwa Harimoto"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  15,
+                  13
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Mixed teams, bronze medal",
+          "event": "Mixed Team World Cup, Chengdu",
+          "sides": [
+            {
+              "name": "South Korea",
+              "nat": "KOR"
+            },
+            {
+              "name": "Germany",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Yoo Yerin / Lim Jonghoon"
+                },
+                {
+                  "name": "Nina Mittelham / Benedikt Duda"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Jang Woojin"
+                },
+                {
+                  "name": "Patrick Franziska"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  3
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shin Yubin"
+                },
+                {
+                  "name": "Annett Kaufmann"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  13,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lim Jonghoon / Oh Junsung"
+                },
+                {
+                  "name": "Dang Qiu / Benedikt Duda"
+                }
+              ],
+              "score": [
+                1,
+                1
+              ],
+              "games": [
+                [
+                  6,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "mixed-team-world-cup-2026-day8-preview",
       "category": "International",
       "kind": "Preview",
@@ -640,8 +900,7 @@
           "title": "China vs Germany, semi-final",
           "channel": "ITTF"
         }
-      ],
-      "top": true
+      ]
     },
     {
       "id": "mixed-team-world-cup-2026-japan-south-korea-semi-final",
