@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-06T20:15:00Z",
+ "updated": "2026-12-06T21:16:00Z",
  "format": "games",
  "teams": {
   "CHN": {
@@ -55,22 +55,18 @@
   },
   "GBR": {
    "name": "Great Britain",
-   "seed": 19,
    "group": "Group 1"
   },
   "ROU": {
    "name": "Romania",
-   "seed": 9,
    "group": "Group 2"
   },
   "IND": {
    "name": "India",
-   "seed": 10,
    "group": "Group 1"
   },
   "SWE": {
    "name": "Sweden",
-   "seed": 14,
    "group": "Group 1"
   },
   "POL": {
@@ -1603,7 +1599,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100090001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Laura Watanabe / Leonardo Iizuka",
@@ -1636,7 +1632,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100090002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Victoria Strassburger",
@@ -1669,7 +1665,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100090003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Guilherme Teodoro",
@@ -1702,7 +1698,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100090004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Beatriz Kanashiro / Victoria Strassburger",
@@ -2415,7 +2411,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100040001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Filippa Bergand / Elias Ranefur",
@@ -2448,7 +2444,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100040002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Anton Källberg",
@@ -2481,7 +2477,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100040003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Christina Kallberg",
@@ -2514,7 +2510,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100040004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Mattias Karlsson / Anton Källberg",
@@ -2929,7 +2925,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200150001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Bernadette Szőcs / Eduard Ionescu",
@@ -2962,7 +2958,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200150002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Iulian Chirita",
@@ -2995,7 +2991,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200150003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Andreea Dragoman",
@@ -3028,7 +3024,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200150004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Eduard Ionescu / Darius Movileanu",
@@ -4006,7 +4002,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200180001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Hend Fathy / Shady Magdy",
@@ -4039,7 +4035,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200180002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Omar Assar",
@@ -4072,7 +4068,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200180003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Alaa Yehia",
@@ -4105,7 +4101,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200180004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Omar Assar / Badr Mostafa",
@@ -4138,7 +4134,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200180005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Yousra Helmy / Hend Fathy",
@@ -4180,7 +4176,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100150001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Diya Chitale / Manush Shah",
@@ -4213,7 +4209,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100150002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Payas Jain",
@@ -4246,7 +4242,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100150003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yashaswini Ghorpade",
@@ -4279,7 +4275,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100150004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Manush Shah / Manav Thakkar",
@@ -5617,7 +5613,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100190001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Ming Ying Loy / Koen Pang",
@@ -5650,7 +5646,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100190002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Izaac Quek",
@@ -5683,7 +5679,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100190003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Zeng Jian",
@@ -7105,7 +7101,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100250001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Laura Watanabe / Felipe Arado",
@@ -7138,7 +7134,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100250002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Guilherme Teodoro",
@@ -7171,7 +7167,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100250003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Giulia Takahashi",
@@ -7627,7 +7623,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200290001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Bernadette Szőcs / Eduard Ionescu",
@@ -7660,7 +7656,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200290002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Iulian Chirita",
@@ -7693,7 +7689,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200290003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Andreea Dragoman",
@@ -7726,7 +7722,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200290004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Eduard Ionescu / Darius Movileanu",
@@ -8070,7 +8066,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100290001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Diya Chitale / Manush Shah",
@@ -8103,7 +8099,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100290002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Payas Jain",
@@ -8136,7 +8132,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100290003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yashaswini Ghorpade",
@@ -8169,7 +8165,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100290004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Manush Shah / Manav Thakkar",
@@ -8202,7 +8198,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100290005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Yashaswini Ghorpade / Syndrela Das",
@@ -9309,7 +9305,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100330001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Diya Chitale / Manush Shah",
@@ -9342,7 +9338,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100330002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yashaswini Ghorpade",
@@ -9375,7 +9371,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100330003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Payas Jain",
@@ -9408,7 +9404,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100330004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Syndrela Das / Yashaswini Ghorpade",
@@ -9885,7 +9881,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200390001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Bernadette Szőcs / Eduard Ionescu",
@@ -9918,7 +9914,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200390002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Andreea Dragoman",
@@ -9951,7 +9947,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200390003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Iulian Chirita",
@@ -9984,7 +9980,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200390004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Bernadette Szőcs / Elizabeta Samara",
@@ -10017,7 +10013,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200390005--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Eduard Ionescu / Darius Movileanu",
@@ -10287,7 +10283,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100370001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Filippa Bergand / Mattias Karlsson",
@@ -10320,7 +10316,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100370002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Elias Ranefur",
@@ -10353,7 +10349,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100370003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Christina Kallberg",
@@ -10386,7 +10382,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100370004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Mattias Karlsson / Anton Källberg",
@@ -10419,7 +10415,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100370005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Nomin Baasan / Filippa Bergand",
@@ -12238,7 +12234,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100430001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Syndrela Das / Payas Jain",
@@ -12271,7 +12267,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100430002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Manush Shah",
@@ -12304,7 +12300,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100430003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Diya Chitale",
@@ -12337,7 +12333,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100430004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Manush Shah / Manav Thakkar",
@@ -12967,7 +12963,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------131600010001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Diya Chitale / Manush Shah",
@@ -13000,7 +12996,7 @@
     },
     {
      "code": "TTEXTEAM--------------131600010002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Payas Jain",
@@ -13033,7 +13029,7 @@
     },
     {
      "code": "TTEXTEAM--------------131600010003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yashaswini Ghorpade",
@@ -13066,7 +13062,7 @@
     },
     {
      "code": "TTEXTEAM--------------131600010004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Manush Shah / Manav Thakkar",
@@ -13099,7 +13095,7 @@
     },
     {
      "code": "TTEXTEAM--------------131600010005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Yashaswini Ghorpade / Syndrela Das",
@@ -13149,7 +13145,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------131600020001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Filippa Bergand / Elias Ranefur",
@@ -13182,7 +13178,7 @@
     },
     {
      "code": "TTEXTEAM--------------131600020002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Anton Källberg",
@@ -13215,7 +13211,7 @@
     },
     {
      "code": "TTEXTEAM--------------131600020003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Christina Kallberg",
@@ -13248,7 +13244,7 @@
     },
     {
      "code": "TTEXTEAM--------------131600020004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Mattias Karlsson / Anton Källberg",
@@ -14346,7 +14342,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------111200010001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Tin-Tin Ho / Samuel Walker",
@@ -14379,7 +14375,7 @@
     },
     {
      "code": "TTEXTEAM--------------111200010002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Anna Hursey",
@@ -14412,7 +14408,7 @@
     },
     {
      "code": "TTEXTEAM--------------111200010003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Connor Green",
@@ -14445,7 +14441,7 @@
     },
     {
      "code": "TTEXTEAM--------------111200010004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Charlotte Carey / Anna Hursey",
@@ -14478,7 +14474,7 @@
     },
     {
      "code": "TTEXTEAM--------------111200010005--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Connor Green / Tom Jarvis",
@@ -14524,7 +14520,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------131400010001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Diya Chitale / Manush Shah",
@@ -14557,7 +14553,7 @@
     },
     {
      "code": "TTEXTEAM--------------131400010002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Payas Jain",
@@ -14590,7 +14586,7 @@
     },
     {
      "code": "TTEXTEAM--------------131400010003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yashaswini Ghorpade",
@@ -14623,7 +14619,7 @@
     },
     {
      "code": "TTEXTEAM--------------131400010004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Manush Shah / Manav Thakkar",
@@ -14656,7 +14652,7 @@
     },
     {
      "code": "TTEXTEAM--------------131400010005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Yashaswini Ghorpade / Syndrela Das",
