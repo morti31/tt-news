@@ -232,7 +232,7 @@ To add a player (when someone enters the top 10, or later the top 20 and beyond)
 A story is never only a story. Before committing, apply what it changes everywhere else on the site, in the same commit:
 
 - **Player profiles**: an injury, withdrawal or comeback → update that player's `notes` (dated, e.g. "Withdrew from WTT Champions Frankfurt in November 2026 with a back injury"), and remove notes that no longer apply; a club move → `clubs`; a new sponsor or blade → `equipment` with `confirmed` and `source`; a medal at a major championship → `honours`. Match results need nothing: the match sync adds them.
-- **Event pages**: withdrawals, venue or date changes and champions go into `data/events.json` and the schedule; a finished event Eleven did not cover day by day gets its `story`.
+- **Event pages**: a named field or a withdrawal goes into `data/entries/<event id>.json` (see Entry lists); venue or date changes and champions go into `data/events.json` and the schedule; a finished event Eleven did not cover day by day gets its `story`.
 - **Club pages**: league results and table changes for the manual leagues (see Club leagues).
 - **Tags**: a player or competition the build does not know goes into `data/tag-registry.json`.
 - **Rankings**: if WTT publishes a new ranking, the sync picks it up; mention big moves in the news.
@@ -294,6 +294,12 @@ defensive.eleventabletennis.com is a custom domain on the tt-news Worker (set up
 ## British Clubs League
 
 `/clubs/british-league.html` pairs the Premier Divisions of Table Tennis England's British Clubs League: senior (`bcl-men`) and women's (`bcl-women`). `tools/club_sync.py` reads them hourly from TT Leagues' API (`ttleagues-api.azurewebsites.net/api/`, header `Tenant: british.ttleagues.com`; the site's newer front-door address refuses scripts). Matches are labelled by weekend gathering. The Club game hub's Latest results and Coming up always include each league's nearest matchday within a month, so the British weekends aren't crowded out by weekly leagues. Squads (`tools/squad_sync.py`) are the players each team has used, with singles records. Each season is a new competition: update `BCL_DIV` with the new competition and Premier Division ids (API `competitions/all`, then `competitions/<id>/divisions`).
+
+## Entry lists (who is playing)
+
+Every individual event of 3 stars and up (Star Contender, Champions, Grand Smash, WTT Finals, World Cup, World Championships, continental championships, Olympic Games) gets a Players section on its event page as soon as the organiser names any of the field, even part of it, from WTT's player list, a WTT or ITTF qualification announcement, or the federation. It reads `data/entries/<event id>.json`:
+`{"event", "updated": "YYYY-MM-DD", "note"?, "source": {"name", "url"}, "story"?: "/news/<slug>.html", "lists": [{"event": "Men's singles", "basis"?: "how the field was chosen", "players": [{"name": "A" or "A / B" for doubles, "nat": "JPN" or "KOR/JPN", "points"?: 1234, "how"?: "Defending champion" or "Wild card"}]}], "withdrawn": [{"event", "name", "replaced_by"?, "date"?, "note"?}]}`.
+Names exactly as Eleven's profiles or the rankings have them (the build adds the world ranking and profile link). When a player withdraws, add them to `withdrawn` (the list strikes them through), add the replacement to the list, and update the player's profile notes. Once the draw is out the draw shows the field; the Players section stays until the event ends. **In every news run, run `python3 tools/check_entries.py`**: it lists events starting in the next 21 days with neither a player list nor a draw. For each one, look for the published field (WTT event page "Player List" tab, WTT and ITTF news, federations) and add what has been named. If nothing has been published yet, leave it and check again next run. (Tom, 7 December 2026: the WTT Finals field was announced on 23 November but never reached the event page.)
 
 ## Team tournament squads
 

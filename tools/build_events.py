@@ -236,6 +236,64 @@ def squads_sec(ev, st):
             f'<ul class="sq-grid">{"".join(cards)}</ul>{wait_html}</section>')
 
 
+def entries_sec(ev, st):
+    """Who is playing an individual event, from data/entries/<event id>.json (UPDATE.md, "Entry lists"): one list per
+    event (men's singles, women's singles, mixed doubles ...) in the order the organiser gives, with how each player
+    qualified, world ranking and profile link, then withdrawals and replacements. Shown before and during the event;
+    once the draw is out the draw section carries the same names, and the list stays as a record."""
+    try:
+        en = json.load(open(os.path.join(ROOT, "data", "entries", f'{ev["id"]}.json'), encoding="utf-8"))
+    except Exception:
+        return ""
+    try:
+        profiles = json.load(open(os.path.join(ROOT, "data", "profiles.json"), encoding="utf-8"))
+    except Exception:
+        profiles = {}
+    try:
+        R = json.load(open(os.path.join(ROOT, "data", "rankings.json"), encoding="utf-8"))
+        ranks = {g: {r["name"]: r["rank"] for r in R.get(g, [])} for g in ("men", "women")}
+    except Exception:
+        ranks = {"men": {}, "women": {}}
+    out = {(w.get("event"), w.get("name")) for w in en.get("withdrawn", [])}
+    def one(n, g):
+        nm = f'<a href="{e(profiles[n])}">{e(n)}</a>' if n in profiles else e(n)
+        rk = (ranks.get(g) or {}).get(n) if g else None
+        return nm, rk
+    lists = []
+    for L in en.get("lists", []):
+        g = "men" if L["event"].lower().startswith("men") else "women" if L["event"].lower().startswith("women") else None
+        rows = []
+        for i, p in enumerate(L.get("players", []), 1):
+            names, nats = p["name"].split(" / "), (p.get("nat") or "").split("/")
+            cells = []
+            for j, n in enumerate(names):
+                gg = g or ("men" if j == 0 else "women") if L["event"].lower().startswith("mixed") else g
+                nm, rk = one(n, gg)
+                cells.append(f'{components.flag(nats[j] if j < len(nats) else nats[0])}{nm}{f" <span class=sq-rk>World No {rk}</span>" if rk else ""}')
+            gone = " en-out" if (L["event"], p["name"]) in out else ""
+            how = f'<span class="en-how">{e(p["how"])}</span>' if p.get("how") else ""
+            pts = f'<span class="en-pts">{p["points"]:,} pts</span>' if isinstance(p.get("points"), int) else ""
+            rows.append(f'<li class="en-row{gone}"><span class="en-n">{i}</span><span class="en-who">{" / ".join(cells)}</span>{pts}{how}</li>')
+        basis = f'<p class="small">{_md(L["basis"])}</p>' if L.get("basis") else ""
+        lists.append(f'<div class="en-list"><h3>{e(L["event"])}</h3>{basis}<ol class="en-rows">{"".join(rows)}</ol></div>')
+    wd = "".join(f'<li>{e(w["name"])} ({e(w.get("event", ""))}){", replaced by " + e(w["replaced_by"]) if w.get("replaced_by") else ""}'
+                 f'{" on " + e(w["date"]) if w.get("date") else ""}{(": " + e(w["note"])) if w.get("note") else ""}</li>'
+                 for w in en.get("withdrawn", []))
+    wd = f'<h3>Withdrawals</h3><ul class="en-wd">{wd}</ul>' if wd else ""
+    src = en.get("source") or {}
+    upd = ""
+    try:
+        d = dt.date.fromisoformat(en.get("updated", ""))
+        upd = f"Updated {d.day} {d:%B %Y}. "
+    except Exception:
+        pass
+    foot = f'<p class="sq-src">{upd}Source: <a href="{e(src.get("url", "#"))}" rel="noopener">{e(src.get("name", ""))}</a>' + \
+        (f' · <a href="{e(en["story"])}">Eleven\'s story</a>' if en.get("story") else "") + "</p>" if src else ""
+    lede = f'<p class="small">{_md(en["note"])}</p>' if en.get("note") else ""
+    return (f'<section class="hub-sec" id="players"><h2 class="section-title">Players</h2>{lede}'
+            f'<div class="en-grid">{"".join(lists)}</div>{wd}{foot}</section>')
+
+
 # ---- Prize money and ranking points (data/prizes.json from tools/prize_sync.py, WTT's own breakdowns)
 # Singles ranking points for events WTT's breakdown files don't cover, read from the ITTF ranking's own entries in
 # data/ranking-breakdown.json (2026 results at these events): World Cup Macao 2026, Asian and European Championships 2026.
@@ -487,12 +545,12 @@ def hub(ev, items, schedule, today, news):
 <p>{e(it.get("standfirst") or it.get("summary", ""))}</p><time>{e(byline)}</time></a></li>''' for it, url, pub, byline in items)
     news_sec = f'<section class="hub-sec" id="news"><h2 class="section-title">News</h2><ul class="archive hub-news">{stories}</ul></section>' if items else ""
     fixtures = "" if mc else _fixtures(ev, schedule)
-    squads = squads_sec(ev, st)
+    squads = squads_sec(ev, st) or (entries_sec(ev, st) if st != "past" or not ev.get("draw") else "")
     groups = groups_sec(ev)
     rules = rules_sec(ev)
     prizes, rankings, pheads = prize_sec(ev, _all_events())
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
-    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads", "Squads", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("rankings", "Ranking Points", rankings),
+    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads" if "id=\"squads\"" in squads else "players", "Squads" if "id=\"squads\"" in squads else "Players", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("rankings", "Ranking Points", rankings),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
     facts = "".join(f"<dt>{k}</dt><dd>{v if k in ('Prize money', 'Ranking points') else e(v)}</dd>" for k, v in (("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
                                                                    ("Level", ev.get("level") or TIER_NAMES.get(ev["tier"], "")),

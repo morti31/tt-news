@@ -1827,3 +1827,8 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 .cm-form button { justify-self: start; font: inherit; font-weight: 700; padding: 8px 16px; border-radius: 8px; border: 0; background: var(--ink); color: var(--bg, #fff); cursor: pointer; }
 .cm-form button:disabled { opacity: .5; }
 .cm-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* Players (entry lists) on event pages: data/entries */
+.en-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}.en-list h3{margin:0 0 4px;font-size:17px}
+.en-rows{list-style:none;margin:8px 0 0;padding:0}.en-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:6px 0;border-bottom:1px solid var(--line,rgba(128,128,128,.2));font-size:15px}
+.en-n{width:1.6em;color:var(--muted);font-variant-numeric:tabular-nums}.en-who{flex:1;min-width:0}.en-pts{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.en-how{flex-basis:100%;padding-left:2.2em;font-size:13px;color:var(--muted)}.en-out .en-who{text-decoration:line-through;opacity:.6}.en-wd{font-size:14px}
