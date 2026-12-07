@@ -142,10 +142,12 @@ def event_ld(ev, poster):
     if not ev.get("start"):
         return ""
     known = ev.get("country") not in (None, "", "To be announced")
+    if not known:
+        return ""   # Google requires a location for event markup: leave it out until the host is announced
     ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": f'{ev["name"]} {ev["year"]}', "sport": "Table tennis",
           "startDate": ev["start"], "endDate": ev.get("end") or ev["start"], "eventStatus": "https://schema.org/EventScheduled",
           "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "url": f'{SITE}/events/{ev["id"]}.html',
-          "description": event_summary(ev)}
+          "isAccessibleForFree": True, "description": event_summary(ev)}
     perf = event_performers(ev)
     if perf:
         ld["performer"] = perf

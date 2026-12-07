@@ -516,6 +516,7 @@ footer + * , .footer { margin-top: 0; }
 .hub-status.now { background: var(--live); color: #fff; }
 .hub-status.past { background: transparent; border: 1px solid var(--rule); color: var(--muted); }
 .hub-meta { margin: 0; color: var(--muted); font-size: 16px; }
+.hub-updated { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
 .hub-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 .hub-jump { display: flex; gap: 4px; overflow-x: auto; padding: 10px 0; margin-bottom: 8px; border-bottom: 1px solid var(--rule); position: sticky; top: 0; background: var(--bg); z-index: 5; }
 .hub-jump a { padding: 6px 12px; border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px; white-space: nowrap; }
