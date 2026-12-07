@@ -201,7 +201,7 @@ def records(eds, cols):
                     f'<li>{components.flag(natof.get(n, ""))}{e(n)} <b>{x}</b></li>' for n, x in best) + "</ol></div>")
     if nations:
         import teams
-        nm = lambda n: {"YUG": "Yugoslavia", "URS": "Soviet Union", "TCH": "Czechoslovakia", "FRG": "West Germany", "GDR": "East Germany"}.get(n) or teams.team_name(n)
+        nm = lambda n: {"YUG": "Yugoslavia", "URS": "Soviet Union", "TCH": "Czechoslovakia", "FRG": "West Germany", "GDR": "East Germany", "COR": "Korea (unified team)", "SAA": "Saar"}.get(n) or teams.team_name(n)
         out.append('<div class="cp-rec"><h3>Titles by country</h3><ol>' + "".join(
             f'<li>{components.flag(n)}{e(nm(n))} <b>{k}</b></li>' for n, k in nations.most_common(10)) + "</ol></div>")
     return f'<div class="cp-recs">{"".join(out)}</div>' if out else ""

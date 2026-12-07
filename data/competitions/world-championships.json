@@ -1,0 +1,1742 @@
+{
+ "slug": "world-championships",
+ "name": "World Table Tennis Championships",
+ "short": "World Championships",
+ "kicker": "Majors",
+ "tier": "world",
+ "organiser": "ITTF",
+ "founded": "1926",
+ "frequency": "Every two years (odd years) for the individual events",
+ "tagline": "The sport's oldest title, since London 1926",
+ "match": "^world-championships-\\d{4}$",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles"
+ ],
+ "facts": [
+  [
+   "Events",
+   "Men's and women's singles, men's and women's doubles, mixed doubles"
+  ],
+  [
+   "Trophies",
+   "St Bride Vase (men's singles), Geist Prize (women's singles), Iran Cup (men's doubles), W.J. Pope Trophy (women's doubles), Heydusek Cup (mixed doubles)"
+  ],
+  [
+   "Team events",
+   "Held separately since 2000: see the [World Team Championships](/competitions/world-team-championships.html)"
+  ]
+ ],
+ "summary": [
+  "The World Table Tennis Championships are the ITTF's oldest competition, first played in London in December 1926. They were held most years until 1957 and every two years since, and from 2000 the individual and team events became separate championships: the individual events in odd years, the [team championships](/competitions/world-team-championships.html) in even years.",
+  "Hungary dominated the early championships, Japan and Czechoslovakia won big titles in the 1950s, and China have been the leading nation since the 1960s. Each event has its own trophy, held by the winning association and returned for the next championships."
+ ],
+ "editions": [
+  {
+   "year": "1926",
+   "city": "London",
+   "country": "England",
+   "champions": {
+    "Men's singles": "Roland Jacobi|HUN",
+    "Women's singles": "Mária Mednyánszky|HUN",
+    "Men's doubles": "Roland Jacobi|HUN / Daniel Pecsi|HUN",
+    "Mixed doubles": "Zoltán Mechlovits|HUN / Mária Mednyánszky|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Zoltán Mechlovits|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Doris Gubbins|WAL"
+    },
+    "Men's doubles": {
+     "runner_up": "Béla von Kehrling|HUN / Zoltán Mechlovits|HUN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Roland Jacobi|HUN / Linda Gleeson|ENG"
+    }
+   }
+  },
+  {
+   "year": "1928",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "champions": {
+    "Men's singles": "Zoltán Mechlovits|HUN",
+    "Women's singles": "Mária Mednyánszky|HUN",
+    "Men's doubles": "Alfred Liebster|AUT / Robert Thum|AUT",
+    "Women's doubles": "Fanchette Flamm|AUT / Mária Mednyánszky|HUN",
+    "Mixed doubles": "Zoltán Mechlovits|HUN / Mária Mednyánszky|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Laszlo Bellak|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Erika Metzger|GER"
+    },
+    "Men's doubles": {
+     "runner_up": "Charlie Bull|ENG / Fred Perry|ENG"
+    },
+    "Women's doubles": {
+     "runner_up": "Doris Gubbins|WAL / Brenda Sommerville|ENG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Daniel Pecsi|HUN / Erika Metzger|GER"
+    }
+   }
+  },
+  {
+   "year": "1929",
+   "city": "Budapest",
+   "country": "Hungary",
+   "champions": {
+    "Men's singles": "Fred Perry|ENG",
+    "Women's singles": "Mária Mednyánszky|HUN",
+    "Men's doubles": "Viktor Barna|HUN / Miklós Szabados|HUN",
+    "Women's doubles": "Erika Metzger|GER / Mona Rüster|GER",
+    "Mixed doubles": "Stephen Kelen|HUN / Anna Sipos|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Miklós Szabados|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Gertrude Wildam|AUT"
+    },
+    "Men's doubles": {
+     "runner_up": "Laszlo Bellak|HUN / Sándor Glancz|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Fanchette Flamm|AUT / Gertrude Wildam|AUT"
+    },
+    "Mixed doubles": {
+     "runner_up": "Laszlo Bellak|HUN / Magda Gál|HUN"
+    }
+   }
+  },
+  {
+   "year": "1930",
+   "city": "Berlin",
+   "country": "Germany",
+   "champions": {
+    "Men's singles": "Viktor Barna|HUN",
+    "Women's singles": "Mária Mednyánszky|HUN",
+    "Men's doubles": "Viktor Barna|HUN / Miklós Szabados|HUN",
+    "Women's doubles": "Mária Mednyánszky|HUN / Anna Sipos|HUN",
+    "Mixed doubles": "Miklós Szabados|HUN / Mária Mednyánszky|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Laszlo Bellak|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Anna Sipos|HUN"
+    },
+    "Men's doubles": {
+     "runner_up": "Alfred Liebster|AUT / Robert Thum|AUT"
+    },
+    "Women's doubles": {
+     "runner_up": "Magda Gál|HUN / Márta Komáromi|HUN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Stephen Kelen|HUN / Anna Sipos|HUN"
+    }
+   }
+  },
+  {
+   "year": "1931",
+   "city": "Budapest",
+   "country": "Hungary",
+   "champions": {
+    "Men's singles": "Miklós Szabados|HUN",
+    "Women's singles": "Mária Mednyánszky|HUN",
+    "Men's doubles": "Viktor Barna|HUN / Miklós Szabados|HUN",
+    "Women's doubles": "Mária Mednyánszky|HUN / Anna Sipos|HUN",
+    "Mixed doubles": "Miklós Szabados|HUN / Mária Mednyánszky|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Viktor Barna|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Mona Muller-Rüster|GER"
+    },
+    "Men's doubles": {
+     "runner_up": "Lajos Dávid|HUN / Stephen Kelen|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Magda Gál|HUN / Lili Tiszai|HUN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Viktor Barna|HUN / Anna Sipos|HUN"
+    }
+   }
+  },
+  {
+   "year": "1932",
+   "city": "Prague",
+   "country": "Czechoslovakia",
+   "champions": {
+    "Men's singles": "Viktor Barna|HUN",
+    "Women's singles": "Anna Sipos|HUN",
+    "Men's doubles": "Viktor Barna|HUN / Miklós Szabados|HUN",
+    "Women's doubles": "Mária Mednyánszky|HUN / Anna Sipos|HUN",
+    "Mixed doubles": "Viktor Barna|HUN / Anna Sipos|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Miklós Szabados|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Mária Mednyánszky|HUN"
+    },
+    "Men's doubles": {
+     "runner_up": "Laszlo Bellak|HUN / Sándor Glancz|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Anna Braunová|TCH / Marie Šmídová|TCH"
+    },
+    "Mixed doubles": {
+     "runner_up": "Miklós Szabados|HUN / Mária Mednyánszky|HUN"
+    }
+   }
+  },
+  {
+   "year": "1933",
+   "city": "Baden bei Wien",
+   "country": "Austria",
+   "champions": {
+    "Men's singles": "Viktor Barna|HUN",
+    "Women's singles": "Anna Sipos|HUN",
+    "Men's doubles": "Viktor Barna|HUN / Sándor Glancz|HUN",
+    "Women's doubles": "Mária Mednyánszky|HUN / Anna Sipos|HUN",
+    "Mixed doubles": "Stephen Kelen|HUN / Mária Mednyánszky|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Stanislav Kolář|TCH"
+    },
+    "Women's singles": {
+     "runner_up": "Mária Mednyánszky|HUN"
+    },
+    "Men's doubles": {
+     "runner_up": "Lajos Dávid|HUN / Stephen Kelen|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Magda Gál|HUN / Emilné Rácz|HUN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Sándor Glancz|HUN / Magda Gál|HUN"
+    }
+   }
+  },
+  {
+   "year": "1934",
+   "city": "Paris",
+   "country": "France",
+   "champions": {
+    "Men's singles": "Viktor Barna|HUN",
+    "Women's singles": "Marie Kettnerová|TCH",
+    "Men's doubles": "Viktor Barna|HUN / Miklós Szabados|HUN",
+    "Women's doubles": "Mária Mednyánszky|HUN / Anna Sipos|HUN",
+    "Mixed doubles": "Miklós Szabados|HUN / Mária Mednyánszky|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Laszlo Bellak|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Astrid Krebsbach|GER"
+    },
+    "Men's doubles": {
+     "runner_up": "Sándor Glancz|HUN / Tibor Házi|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Anita Felguth|GER / Astrid Krebsbach|GER"
+    },
+    "Mixed doubles": {
+     "runner_up": "Viktor Barna|HUN / Anna Sipos|HUN"
+    }
+   }
+  },
+  {
+   "year": "1935",
+   "city": "Wembley",
+   "country": "England",
+   "champions": {
+    "Men's singles": "Viktor Barna|HUN",
+    "Women's singles": "Marie Kettnerová|TCH",
+    "Men's doubles": "Viktor Barna|HUN / Miklós Szabados|HUN",
+    "Women's doubles": "Mária Mednyánszky|HUN / Anna Sipos|HUN",
+    "Mixed doubles": "Viktor Barna|HUN / Anna Sipos|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Miklós Szabados|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Magda Gál|HUN"
+    },
+    "Men's doubles": {
+     "runner_up": "Adrian Haydon|ENG / Alfred Liebster|AUT"
+    },
+    "Women's doubles": {
+     "runner_up": "Marie Kettnerová|TCH / Marie Šmídová|TCH"
+    },
+    "Mixed doubles": {
+     "runner_up": "Stanislav Kolář|TCH / Marie Kettnerová|TCH"
+    }
+   }
+  },
+  {
+   "year": "1936",
+   "city": "Prague",
+   "country": "Czechoslovakia",
+   "champions": {
+    "Men's singles": "Stanislav Kolář|TCH",
+    "Women's singles": "Ruth Aarons|USA",
+    "Men's doubles": "Robert Blattner|USA / James McClure|USA",
+    "Women's doubles": "Marie Kettnerová|TCH / Marie Šmídová|TCH",
+    "Mixed doubles": "Miloslav Hamr|TCH / Gertrude Kleinová|TCH"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Alojzy Ehrlich|POL"
+    },
+    "Women's singles": {
+     "runner_up": "Astrid Krebsbach|GER"
+    },
+    "Men's doubles": {
+     "runner_up": "Stanislav Kolář|TCH / Okter Petrisek|TCH"
+    },
+    "Women's doubles": {
+     "runner_up": "Vlasta Depetrisová|TCH / Věra Votrubcová|TCH"
+    },
+    "Mixed doubles": {
+     "runner_up": "Stephen Kelen|HUN / Mária Mednyánszky|HUN"
+    }
+   }
+  },
+  {
+   "year": "1937",
+   "city": "Baden bei Wien",
+   "country": "Austria",
+   "champions": {
+    "Men's singles": "Richard Bergmann|AUT",
+    "Men's doubles": "Robert Blattner|USA / James McClure|USA",
+    "Women's doubles": "Vlasta Depetrisová|TCH / Věra Votrubcová|TCH",
+    "Mixed doubles": "Bohumil Váňa|TCH / Věra Votrubcová|TCH"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Alojzy Ehrlich|POL"
+    },
+    "Men's doubles": {
+     "runner_up": "Richard Bergmann|AUT / Helmut Goebel|AUT"
+    },
+    "Women's doubles": {
+     "runner_up": "Margaret Osborne|ENG / Wendy Woodhead|ENG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Stanislav Kolář|TCH / Marie Kettnerová|TCH"
+    }
+   },
+   "note": "Women's singles: the final between Ruth Aarons (USA) and Gertrude Pritzi (AUT) went over the time limit and the title was left vacant; both are now recognised as champions."
+  },
+  {
+   "year": "1938",
+   "city": "Wembley",
+   "country": "England",
+   "champions": {
+    "Men's singles": "Bohumil Váňa|TCH",
+    "Women's singles": "Gertrude Pritzi|AUT",
+    "Men's doubles": "James McClure|USA / Sol Schiff|USA",
+    "Women's doubles": "Vlasta Depetrisová|TCH / Věra Votrubcová|TCH",
+    "Mixed doubles": "Laszlo Bellak|HUN / Wendy Woodhead|ENG"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Richard Bergmann|AUT"
+    },
+    "Women's singles": {
+     "runner_up": "Vlasta Depetrisová|TCH"
+    },
+    "Men's doubles": {
+     "runner_up": "Viktor Barna|HUN / Laszlo Bellak|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Dora Beregi|HUN / Ida Ferenczy|HUN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Bohumil Váňa|TCH / Věra Votrubcová|TCH"
+    }
+   }
+  },
+  {
+   "year": "1939",
+   "city": "Cairo",
+   "country": "Egypt",
+   "champions": {
+    "Men's singles": "Richard Bergmann|ENG",
+    "Women's singles": "Vlasta Depetrisová|TCH",
+    "Men's doubles": "Viktor Barna|ENG / Richard Bergmann|ENG",
+    "Women's doubles": "Hilde Bussmann|GER / Gertrude Pritzi|GER",
+    "Mixed doubles": "Bohumil Váňa|TCH / Věra Votrubcová|TCH"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Alojzy Ehrlich|POL"
+    },
+    "Women's singles": {
+     "runner_up": "Gertrude Pritzi|GER"
+    },
+    "Men's doubles": {
+     "runner_up": "Miloslav Hamr|TCH / Josef Tartakower|LUX"
+    },
+    "Women's doubles": {
+     "runner_up": "Angelica Adelstein|ROU / Sari Kolozsvári|ROU"
+    },
+    "Mixed doubles": {
+     "runner_up": "Václav Tereba|TCH / Marie Kettnerová|TCH"
+    }
+   }
+  },
+  {
+   "year": "1947",
+   "city": "Paris",
+   "country": "France",
+   "champions": {
+    "Men's singles": "Bohumil Váňa|TCH",
+    "Women's singles": "Gizella Farkas|HUN",
+    "Men's doubles": "Adolf Šlár|TCH / Bohumil Váňa|TCH",
+    "Women's doubles": "Gizella Farkas|HUN / Gertrude Pritzi|AUT",
+    "Mixed doubles": "Ferenc Soos|HUN / Gizella Farkas|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ferenc Sidó|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Elizabeth Blackbourn|ENG"
+    },
+    "Men's doubles": {
+     "runner_up": "Jack Carrington|ENG / Johnny Leach|ENG"
+    },
+    "Women's doubles": {
+     "runner_up": "Mae Clouther|USA / Reba Monness|USA"
+    },
+    "Mixed doubles": {
+     "runner_up": "Adolf Šlár|TCH / Vlasta Depetrisová|TCH"
+    }
+   }
+  },
+  {
+   "year": "1948",
+   "city": "Wembley",
+   "country": "England",
+   "champions": {
+    "Men's singles": "Richard Bergmann|ENG",
+    "Women's singles": "Gizella Farkas|HUN",
+    "Men's doubles": "Ladislav Štípek|TCH / Bohumil Váňa|TCH",
+    "Women's doubles": "Margaret Franks|ENG / Vera Thomas|ENG",
+    "Mixed doubles": "Dick Miles|USA / Thelma Thall|USA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Bohumil Váňa|TCH"
+    },
+    "Women's singles": {
+     "runner_up": "Vera Thomas|ENG"
+    },
+    "Men's doubles": {
+     "runner_up": "Adrian Haydon|ENG / Ferenc Soos|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Dora Beregi|ENG / Helen Elliot|SCO"
+    },
+    "Mixed doubles": {
+     "runner_up": "Bohumil Váňa|TCH / Vlasta Pokorna|TCH"
+    }
+   }
+  },
+  {
+   "year": "1949",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "champions": {
+    "Men's singles": "Johnny Leach|ENG",
+    "Women's singles": "Gizella Farkas|HUN",
+    "Men's doubles": "Ivan Andreadis|TCH / František Tokár|TCH",
+    "Women's doubles": "Helen Elliot|SCO / Gizella Farkas|HUN",
+    "Mixed doubles": "Ferenc Sidó|HUN / Gizella Farkas|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Bohumil Váňa|TCH"
+    },
+    "Women's singles": {
+     "runner_up": "Kveta Hrusakova|TCH"
+    },
+    "Men's doubles": {
+     "runner_up": "Ladislav Štípek|TCH / Bohumil Váňa|TCH"
+    },
+    "Women's doubles": {
+     "runner_up": "Pinkie Barnes|ENG / Joan Crosby|ENG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Bohumil Váňa|TCH / Kveta Hrusakova|TCH"
+    }
+   }
+  },
+  {
+   "year": "1950",
+   "city": "Budapest",
+   "country": "Hungary",
+   "champions": {
+    "Men's singles": "Richard Bergmann|ENG",
+    "Women's singles": "Angelica Rozeanu|ROU",
+    "Men's doubles": "Ferenc Sidó|HUN / Ferenc Soos|HUN",
+    "Women's doubles": "Dora Beregi|ENG / Helen Elliot|SCO",
+    "Mixed doubles": "Ferenc Sidó|HUN / Gizella Farkas|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ferenc Soos|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Gizella Farkas|HUN"
+    },
+    "Men's doubles": {
+     "runner_up": "Ivan Andreadis|TCH / František Tokár|TCH"
+    },
+    "Women's doubles": {
+     "runner_up": "Gizella Farkas|HUN / Angelica Rozeanu|ROU"
+    },
+    "Mixed doubles": {
+     "runner_up": "Bohumil Váňa|TCH / Kveta Hrusakova|TCH"
+    }
+   }
+  },
+  {
+   "year": "1951",
+   "city": "Vienna",
+   "country": "Austria",
+   "champions": {
+    "Men's singles": "Johnny Leach|ENG",
+    "Women's singles": "Angelica Rozeanu|ROU",
+    "Men's doubles": "Ivan Andreadis|TCH / Bohumil Váňa|TCH",
+    "Women's doubles": "Diane Rowe|ENG / Rosalind Rowe|ENG",
+    "Mixed doubles": "Bohumil Váňa|TCH / Angelica Rozeanu|ROU"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ivan Andreadis|TCH"
+    },
+    "Women's singles": {
+     "runner_up": "Gizella Farkas|HUN"
+    },
+    "Men's doubles": {
+     "runner_up": "József Kóczián|HUN / Ferenc Sidó|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Angelica Rozeanu|ROU / Sári Szász|ROU"
+    },
+    "Mixed doubles": {
+     "runner_up": "Vilim Harangozo|YUG / Ermelinde Wertl|AUT"
+    }
+   }
+  },
+  {
+   "year": "1952",
+   "city": "Mumbai",
+   "country": "India",
+   "champions": {
+    "Men's singles": "Hiroji Sato|JPN",
+    "Women's singles": "Angelica Rozeanu|ROU",
+    "Men's doubles": "Norikazu Fujii|JPN / Tadaki Hayashi|JPN",
+    "Women's doubles": "Shizuki Narahara|JPN / Tomie Nishimura|JPN",
+    "Mixed doubles": "Ferenc Sidó|HUN / Angelica Rozeanu|ROU"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "József Kóczián|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Gizella Farkas|HUN"
+    },
+    "Men's doubles": {
+     "runner_up": "Richard Bergmann|ENG / Johnny Leach|ENG"
+    },
+    "Women's doubles": {
+     "runner_up": "Diane Rowe|ENG / Rosalind Rowe|ENG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Johnny Leach|ENG / Diane Rowe|ENG"
+    }
+   }
+  },
+  {
+   "year": "1953",
+   "city": "Bucharest",
+   "country": "Romania",
+   "champions": {
+    "Men's singles": "Ferenc Sidó|HUN",
+    "Women's singles": "Angelica Rozeanu|ROU",
+    "Men's doubles": "József Kóczián|HUN / Ferenc Sidó|HUN",
+    "Women's doubles": "Gizella Gervai|HUN / Angelica Rozeanu|ROU",
+    "Mixed doubles": "Ferenc Sidó|HUN / Angelica Rozeanu|ROU"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ivan Andreadis|TCH"
+    },
+    "Women's singles": {
+     "runner_up": "Gizella Farkas|HUN"
+    },
+    "Men's doubles": {
+     "runner_up": "Richard Bergmann|ENG / Johnny Leach|ENG"
+    },
+    "Women's doubles": {
+     "runner_up": "Diane Rowe|ENG / Rosalind Rowe|ENG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Žarko Dolinar|YUG / Ermelinde Wertl|AUT"
+    }
+   }
+  },
+  {
+   "year": "1954",
+   "city": "Wembley",
+   "country": "England",
+   "champions": {
+    "Men's singles": "Ichiro Ogimura|JPN",
+    "Women's singles": "Angelica Rozeanu|ROU",
+    "Men's doubles": "Žarko Dolinar|YUG / Vilim Harangozo|YUG",
+    "Women's doubles": "Diane Rowe|ENG / Rosalind Rowe|ENG",
+    "Mixed doubles": "Ivan Andreadis|TCH / Gizella Gervai|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Tage Flisberg|SWE"
+    },
+    "Women's singles": {
+     "runner_up": "Yoshiko Tanaka|JPN"
+    },
+    "Men's doubles": {
+     "runner_up": "Viktor Barna|ENG / Michel Haguenauer|FRA"
+    },
+    "Women's doubles": {
+     "runner_up": "Kathleen Best|ENG / Ann Haydon|ENG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Yoshio Tomita|JPN / Fujie Eguchi|JPN"
+    }
+   }
+  },
+  {
+   "year": "1955",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "champions": {
+    "Men's singles": "Toshiaki Tanaka|JPN",
+    "Women's singles": "Angelica Rozeanu|ROU",
+    "Men's doubles": "Ivan Andreadis|TCH / Ladislav Štípek|TCH",
+    "Women's doubles": "Angelica Rozeanu|ROU / Ella Zeller|ROU",
+    "Mixed doubles": "Kálmán Szepesi|HUN / Éva Kóczián|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Žarko Dolinar|YUG"
+    },
+    "Women's singles": {
+     "runner_up": "Ermelinde Wertl|AUT"
+    },
+    "Men's doubles": {
+     "runner_up": "Žarko Dolinar|YUG / Vilim Harangozo|YUG"
+    },
+    "Women's doubles": {
+     "runner_up": "Diane Rowe|ENG / Rosalind Rowe|ENG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Aubrey Simons|ENG / Helen Elliot|SCO"
+    }
+   }
+  },
+  {
+   "year": "1956",
+   "city": "Tokyo",
+   "country": "Japan",
+   "champions": {
+    "Men's singles": "Ichiro Ogimura|JPN",
+    "Women's singles": "Tomi Okawa|JPN",
+    "Men's doubles": "Ichiro Ogimura|JPN / Yoshio Tomita|JPN",
+    "Women's doubles": "Angelica Rozeanu|ROU / Ella Zeller|ROU",
+    "Mixed doubles": "Erwin Klein|USA / Leah Neuberger|USA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Toshiaki Tanaka|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Kiiko Watanabe|JPN"
+    },
+    "Men's doubles": {
+     "runner_up": "Ivan Andreadis|TCH / Ladislav Štípek|TCH"
+    },
+    "Women's doubles": {
+     "runner_up": "Fujie Eguchi|JPN / Kiiko Watanabe|JPN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Ivan Andreadis|TCH / Ann Haydon|ENG"
+    }
+   }
+  },
+  {
+   "year": "1957",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "champions": {
+    "Men's singles": "Toshiaki Tanaka|JPN",
+    "Women's singles": "Fujie Eguchi|JPN",
+    "Men's doubles": "Ivan Andreadis|TCH / Ladislav Štípek|TCH",
+    "Women's doubles": "Lívia Mossóczy|HUN / Agnes Simon|HUN",
+    "Mixed doubles": "Ichiro Ogimura|JPN / Fujie Eguchi|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ichiro Ogimura|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Ann Haydon|ENG"
+    },
+    "Men's doubles": {
+     "runner_up": "Ichiro Ogimura|JPN / Toshiaki Tanaka|JPN"
+    },
+    "Women's doubles": {
+     "runner_up": "Ann Haydon|ENG / Diane Rowe|ENG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Ivan Andreadis|TCH / Ann Haydon|ENG"
+    }
+   }
+  },
+  {
+   "year": "1959",
+   "city": "Dortmund",
+   "country": "FR Germany",
+   "champions": {
+    "Men's singles": "Rong Guotuan|CHN",
+    "Women's singles": "Kimiyo Matsuzaki|JPN",
+    "Men's doubles": "Teruo Murakami|JPN / Ichiro Ogimura|JPN",
+    "Women's doubles": "Taeko Namba|JPN / Kazuko Yamaizumi|JPN",
+    "Mixed doubles": "Ichiro Ogimura|JPN / Fujie Eguchi|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ferenc Sidó|HUN"
+    },
+    "Women's singles": {
+     "runner_up": "Fujie Eguchi|JPN"
+    },
+    "Men's doubles": {
+     "runner_up": "Ladislav Štípek|TCH / Ludvík Vyhnanovský|TCH"
+    },
+    "Women's doubles": {
+     "runner_up": "Fujie Eguchi|JPN / Kimiyo Matsuzaki|JPN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Teruo Murakami|JPN / Kimiyo Matsuzaki|JPN"
+    }
+   }
+  },
+  {
+   "year": "1961",
+   "city": "Beijing",
+   "country": "China",
+   "champions": {
+    "Men's singles": "Zhuang Zedong|CHN",
+    "Women's singles": "Qiu Zhonghui|CHN",
+    "Men's doubles": "Nobuya Hoshino|JPN / Koji Kimura|JPN",
+    "Women's doubles": "Maria Alexandru|ROU / Georgeta Pitică|ROU",
+    "Mixed doubles": "Ichiro Ogimura|JPN / Kimiyo Matsuzaki|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Li Furong|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Éva Kóczián|HUN"
+    },
+    "Men's doubles": {
+     "runner_up": "Zoltán Berczik|HUN / Ferenc Sidó|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Qiu Zhonghui|CHN / Sun Meiying|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Li Furong|CHN / Han Yuzhen|CHN"
+    }
+   }
+  },
+  {
+   "year": "1963",
+   "city": "Prague",
+   "country": "Czechoslovakia",
+   "champions": {
+    "Men's singles": "Zhuang Zedong|CHN",
+    "Women's singles": "Kimiyo Matsuzaki|JPN",
+    "Men's doubles": "Wang Zhiliang|CHN / Zhang Xielin|CHN",
+    "Women's doubles": "Kimiyo Matsuzaki|JPN / Masako Seki|JPN",
+    "Mixed doubles": "Koji Kimura|JPN / Kazuko Ito-Yamaizumi|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Li Furong|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Maria Alexandru|ROU"
+    },
+    "Men's doubles": {
+     "runner_up": "Xu Yinsheng|CHN / Zhuang Zedong|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Diane Rowe|ENG / Mary Shannon|ENG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Keiichi Miki|JPN / Masako Seki|JPN"
+    }
+   }
+  },
+  {
+   "year": "1965",
+   "city": "Ljubljana",
+   "country": "Yugoslavia",
+   "champions": {
+    "Men's singles": "Zhuang Zedong|CHN",
+    "Women's singles": "Naoko Fukatsu|JPN",
+    "Men's doubles": "Xu Yinsheng|CHN / Zhuang Zedong|CHN",
+    "Women's doubles": "Lin Huiqing|CHN / Zheng Minzhi|CHN",
+    "Mixed doubles": "Koji Kimura|JPN / Masako Seki|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Li Furong|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Lin Huiqing|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Wang Zhiliang|CHN / Zhang Xielin|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Masako Seki|JPN / Noriko Yamanaka|JPN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Zhang Xielin|CHN / Lin Huiqing|CHN"
+    }
+   }
+  },
+  {
+   "year": "1967",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "champions": {
+    "Men's singles": "Nobuhiko Hasegawa|JPN",
+    "Women's singles": "Sachiko Morisawa|JPN",
+    "Men's doubles": "Hans Alsér|SWE / Kjell Johansson|SWE",
+    "Women's doubles": "Saeko Hirota|JPN / Sachiko Morisawa|JPN",
+    "Mixed doubles": "Nobuhiko Hasegawa|JPN / Noriko Yamanaka|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Mitsuru Kohno|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Naoko Fukatsu|JPN"
+    },
+    "Men's doubles": {
+     "runner_up": "Anatoly Amelin|URS / Stanislav Gomozkov|URS"
+    },
+    "Women's doubles": {
+     "runner_up": "Naoko Fukatsu|JPN / Noriko Yamanaka|JPN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Koji Kimura|JPN / Naoko Fukatsu|JPN"
+    }
+   }
+  },
+  {
+   "year": "1969",
+   "city": "Munich",
+   "country": "FR Germany",
+   "champions": {
+    "Men's singles": "Shigeo Itoh|JPN",
+    "Women's singles": "Toshiko Kowada|JPN",
+    "Men's doubles": "Hans Alsér|SWE / Kjell Johansson|SWE",
+    "Women's doubles": "Svetlana Grinberg|URS / Zoja Rudnova|URS",
+    "Mixed doubles": "Nobuhiko Hasegawa|JPN / Yasuko Konno|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Eberhard Schöler|FRG"
+    },
+    "Women's singles": {
+     "runner_up": "Gabriele Geißler|GDR"
+    },
+    "Men's doubles": {
+     "runner_up": "Nobuhiko Hasegawa|JPN / Tokio Tasaka|JPN"
+    },
+    "Women's doubles": {
+     "runner_up": "Maria Alexandru|ROU / Eleonora Mihalca|ROU"
+    },
+    "Mixed doubles": {
+     "runner_up": "Mitsuru Kono|JPN / Saeko Hirota|JPN"
+    }
+   }
+  },
+  {
+   "year": "1971",
+   "city": "Nagoya",
+   "country": "Japan",
+   "champions": {
+    "Men's singles": "Stellan Bengtsson|SWE",
+    "Women's singles": "Lin Huiqing|CHN",
+    "Men's doubles": "István Jónyer|HUN / Tibor Klampár|HUN",
+    "Women's doubles": "Lin Huiqing|CHN / Zheng Minzhi|CHN",
+    "Mixed doubles": "Zhang Xielin|CHN / Lin Huiqing|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Shigeo Itoh|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Zheng Minzhi|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Liang Geliang|CHN / Zhuang Zedong|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Mieko Hirano|JPN / Reiko Sakamoto|JPN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Antun Stipančić|YUG / Maria Alexandru|ROU"
+    }
+   }
+  },
+  {
+   "year": "1973",
+   "city": "Sarajevo",
+   "country": "Yugoslavia",
+   "champions": {
+    "Men's singles": "Xi Enting|CHN",
+    "Women's singles": "Hu Yulan|CHN",
+    "Men's doubles": "Stellan Bengtsson|SWE / Kjell Johansson|SWE",
+    "Women's doubles": "Maria Alexandru|ROU / Miho Hamada|JPN",
+    "Mixed doubles": "Liang Geliang|CHN / Li Li|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kjell Johansson|SWE"
+    },
+    "Women's singles": {
+     "runner_up": "Alica Grofová|TCH"
+    },
+    "Men's doubles": {
+     "runner_up": "István Jónyer|HUN / Tibor Klampár|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Lin Meiqun|CHN / Qiu Baoqin|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Anatoli Strokatov|URS / Asta Gedraitite|URS"
+    }
+   }
+  },
+  {
+   "year": "1975",
+   "city": "Kolkata",
+   "country": "India",
+   "champions": {
+    "Men's singles": "István Jónyer|HUN",
+    "Women's singles": "Pak Yung-sun|PRK",
+    "Men's doubles": "Gábor Gergely|HUN / István Jónyer|HUN",
+    "Women's doubles": "Maria Alexandru|ROU / Shoko Takahashi|JPN",
+    "Mixed doubles": "Stanislav Gomozkov|URS / Tatiana Ferdman|URS"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Antun Stipančić|YUG"
+    },
+    "Women's singles": {
+     "runner_up": "Zhang Li|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Antun Stipančić|YUG / Dragutin Šurbek|YUG"
+    },
+    "Women's doubles": {
+     "runner_up": "Lin Meiqun|CHN / Zhu Xiangyun|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Sarkis Sarchayan|URS / Elmira Antonyan|URS"
+    }
+   }
+  },
+  {
+   "year": "1977",
+   "city": "Birmingham",
+   "country": "England",
+   "champions": {
+    "Men's singles": "Mitsuru Kohno|JPN",
+    "Women's singles": "Pak Yung-sun|PRK",
+    "Men's doubles": "Li Zhenshi|CHN / Liang Geliang|CHN",
+    "Women's doubles": "Pak Yong-ok|PRK / Yang Ying|CHN",
+    "Mixed doubles": "Jacques Secrétin|FRA / Claude Bergeret|FRA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Guo Yuehua|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Zhang Li|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Huang Liang|CHN / Lu Yuansheng|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Wei Lijie|CHN / Zhu Xiangyun|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Tokio Tasaka|JPN / Sachiko Yokota|JPN"
+    }
+   }
+  },
+  {
+   "year": "1979",
+   "city": "Pyongyang",
+   "country": "DPR Korea",
+   "champions": {
+    "Men's singles": "Seiji Ono|JPN",
+    "Women's singles": "Ge Xinai|CHN",
+    "Men's doubles": "Antun Stipančić|YUG / Dragutin Šurbek|YUG",
+    "Women's doubles": "Zhang Deying|CHN / Zhang Li|CHN",
+    "Mixed doubles": "Liang Geliang|CHN / Ge Xin'ai|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Guo Yuehua|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Li Song-suk|PRK"
+    },
+    "Men's doubles": {
+     "runner_up": "István Jónyer|HUN / Tibor Klampár|HUN"
+    },
+    "Women's doubles": {
+     "runner_up": "Ge Xin'ai|CHN / Yan Guili|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Li Zhenshi|CHN / Yan Guili|CHN"
+    }
+   }
+  },
+  {
+   "year": "1981",
+   "city": "Novi Sad",
+   "country": "Yugoslavia",
+   "champions": {
+    "Men's singles": "Guo Yuehua|CHN",
+    "Women's singles": "Tong Ling|CHN",
+    "Men's doubles": "Cai Zhenhua|CHN / Li Zhenshi|CHN",
+    "Women's doubles": "Cao Yanhua|CHN / Zhang Deying|CHN",
+    "Mixed doubles": "Xie Saike|CHN / Huang Junqun|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Cai Zhenhua|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Cao Yanhua|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Guo Yuehua|CHN / Xie Saike|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Pu Qijuan|CHN / Tong Ling|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Chen Xinhua|CHN / Tong Ling|CHN"
+    }
+   }
+  },
+  {
+   "year": "1983",
+   "city": "Tokyo",
+   "country": "Japan",
+   "champions": {
+    "Men's singles": "Guo Yuehua|CHN",
+    "Women's singles": "Cao Yanhua|CHN",
+    "Men's doubles": "Zoran Kalinić|YUG / Dragutin Šurbek|YUG",
+    "Women's doubles": "Dai Lili|CHN / Shen Jianping|CHN",
+    "Mixed doubles": "Guo Yuehua|CHN / Ni Xialian|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Cai Zhenhua|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Yang Young-ja|KOR"
+    },
+    "Men's doubles": {
+     "runner_up": "Jiang Jialiang|CHN / Xie Saike|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Geng Lijuan|CHN / Huang Junqun|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Chen Xinhua|CHN / Tong Ling|CHN"
+    }
+   }
+  },
+  {
+   "year": "1985",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "champions": {
+    "Men's singles": "Jiang Jialiang|CHN",
+    "Women's singles": "Cao Yanhua|CHN",
+    "Men's doubles": "Mikael Appelgren|SWE / Ulf Carlsson|SWE",
+    "Women's doubles": "Dai Lili|CHN / Geng Lijuan|CHN",
+    "Mixed doubles": "Cai Zhenhua|CHN / Cao Yanhua|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Chen Longcan|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Geng Lijuan|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Milan Orlowski|TCH / Jindřich Panský|TCH"
+    },
+    "Women's doubles": {
+     "runner_up": "Cao Yanhua|CHN / Ni Xialian|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Jindřich Panský|TCH / Marie Hrachová|TCH"
+    }
+   }
+  },
+  {
+   "year": "1987",
+   "city": "New Delhi",
+   "country": "India",
+   "champions": {
+    "Men's singles": "Jiang Jialiang|CHN",
+    "Women's singles": "He Zhili|CHN",
+    "Men's doubles": "Chen Longcan|CHN / Wei Qingguang|CHN",
+    "Women's doubles": "Hyun Jung-hwa|KOR / Yang Young-ja|KOR",
+    "Mixed doubles": "Hui Jun|CHN / Geng Lijuan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jan-Ove Waldner|SWE"
+    },
+    "Women's singles": {
+     "runner_up": "Yang Young-ja|KOR"
+    },
+    "Men's doubles": {
+     "runner_up": "Ilija Lupulesku|YUG / Zoran Primorac|YUG"
+    },
+    "Women's doubles": {
+     "runner_up": "Dai Lili|CHN / Li Huifen|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Jiang Jialiang|CHN / Jiao Zhimin|CHN"
+    }
+   }
+  },
+  {
+   "year": "1989",
+   "city": "Dortmund",
+   "country": "FR Germany",
+   "champions": {
+    "Men's singles": "Jan-Ove Waldner|SWE",
+    "Women's singles": "Qiao Hong|CHN",
+    "Men's doubles": "Steffen Fetzner|FRG / Jörg Roßkopf|FRG",
+    "Women's doubles": "Deng Yaping|CHN / Qiao Hong|CHN",
+    "Mixed doubles": "Yoo Nam-kyu|KOR / Hyun Jung-hwa|KOR"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jörgen Persson|SWE"
+    },
+    "Women's singles": {
+     "runner_up": "Li Bun-hui|PRK"
+    },
+    "Men's doubles": {
+     "runner_up": "Zoran Kalinić|YUG / Leszek Kucharski|POL"
+    },
+    "Women's doubles": {
+     "runner_up": "Chen Jing|CHN / Hu Xiaoxin|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Zoran Kalinić|YUG / Gordana Perkučin|YUG"
+    }
+   }
+  },
+  {
+   "year": "1991",
+   "city": "Chiba City",
+   "country": "Japan",
+   "champions": {
+    "Men's singles": "Jörgen Persson|SWE",
+    "Women's singles": "Deng Yaping|CHN",
+    "Men's doubles": "Peter Karlsson|SWE / Thomas von Scheele|SWE",
+    "Women's doubles": "Chen Zihe|CHN / Gao Jun|CHN",
+    "Mixed doubles": "Wang Tao|CHN / Liu Wei|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jan-Ove Waldner|SWE"
+    },
+    "Women's singles": {
+     "runner_up": "Li Bun-hui|COR"
+    },
+    "Men's doubles": {
+     "runner_up": "Lü Lin|CHN / Wang Tao|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Deng Yaping|CHN / Qiao Hong|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Xie Chaojie|CHN / Chen Zihe|CHN"
+    }
+   }
+  },
+  {
+   "year": "1993",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "champions": {
+    "Men's singles": "Jean-Philippe Gatien|FRA",
+    "Women's singles": "Hyun Jung-hwa|KOR",
+    "Men's doubles": "Lü Lin|CHN / Wang Tao|CHN",
+    "Women's doubles": "Liu Wei|CHN / Qiao Yunping|CHN",
+    "Mixed doubles": "Wang Tao|CHN / Liu Wei|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jean-Michel Saive|BEL"
+    },
+    "Women's singles": {
+     "runner_up": "Chen Jing|TPE"
+    },
+    "Men's doubles": {
+     "runner_up": "Ma Wenge|CHN / Zhang Lei|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Deng Yaping|CHN / Qiao Hong|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Yoo Nam-kyu|KOR / Hyun Jung-hwa|KOR"
+    }
+   }
+  },
+  {
+   "year": "1995",
+   "city": "Tianjin",
+   "country": "China",
+   "champions": {
+    "Men's singles": "Kong Linghui|CHN",
+    "Women's singles": "Deng Yaping|CHN",
+    "Men's doubles": "Lü Lin|CHN / Wang Tao|CHN",
+    "Women's doubles": "Deng Yaping|CHN / Qiao Hong|CHN",
+    "Mixed doubles": "Wang Tao|CHN / Liu Wei|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Liu Guoliang|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Qiao Hong|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Zoran Primorac|CRO / Vladimir Samsonov|BLR"
+    },
+    "Women's doubles": {
+     "runner_up": "Liu Wei|CHN / Qiao Yunping|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Kong Linghui|CHN / Deng Yaping|CHN"
+    }
+   }
+  },
+  {
+   "year": "1997",
+   "city": "Manchester",
+   "country": "England",
+   "champions": {
+    "Men's singles": "Jan-Ove Waldner|SWE",
+    "Women's singles": "Deng Yaping|CHN",
+    "Men's doubles": "Kong Linghui|CHN / Liu Guoliang|CHN",
+    "Women's doubles": "Deng Yaping|CHN / Yang Ying|CHN",
+    "Mixed doubles": "Liu Guoliang|CHN / Wu Na|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Vladimir Samsonov|BLR"
+    },
+    "Women's singles": {
+     "runner_up": "Wang Nan|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Jörgen Persson|SWE / Jan-Ove Waldner|SWE"
+    },
+    "Women's doubles": {
+     "runner_up": "Li Ju|CHN / Wang Nan|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Kong Linghui|CHN / Deng Yaping|CHN"
+    }
+   }
+  },
+  {
+   "year": "1999",
+   "city": "Eindhoven",
+   "country": "Netherlands",
+   "champions": {
+    "Men's singles": "Liu Guoliang|CHN",
+    "Women's singles": "Wang Nan|CHN",
+    "Men's doubles": "Kong Linghui|CHN / Liu Guoliang|CHN",
+    "Women's doubles": "Li Ju|CHN / Wang Nan|CHN",
+    "Mixed doubles": "Ma Lin|CHN / Zhang Yingying|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ma Lin|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Zhang Yining|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Wang Liqin|CHN / Yan Sen|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Sun Jin|CHN / Yang Ying|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Feng Zhe|CHN / Sun Jin|CHN"
+    }
+   }
+  },
+  {
+   "year": "2001",
+   "city": "Osaka",
+   "country": "Japan",
+   "champions": {
+    "Men's singles": "Wang Liqin|CHN",
+    "Women's singles": "Wang Nan|CHN",
+    "Men's doubles": "Wang Liqin|CHN / Yan Sen|CHN",
+    "Women's doubles": "Li Ju|CHN / Wang Nan|CHN",
+    "Mixed doubles": "Qin Zhijian|CHN / Yang Ying|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kong Linghui|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Lin Ling|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Kong Linghui|CHN / Liu Guoliang|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Sun Jin|CHN / Yang Ying|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Oh Sang-eun|KOR / Kim Moo-kyo|KOR"
+    }
+   }
+  },
+  {
+   "year": "2003",
+   "city": "Paris",
+   "country": "France",
+   "champions": {
+    "Men's singles": "Werner Schlager|AUT",
+    "Women's singles": "Wang Nan|CHN",
+    "Men's doubles": "Wang Liqin|CHN / Yan Sen|CHN",
+    "Women's doubles": "Wang Nan|CHN / Zhang Yining|CHN",
+    "Mixed doubles": "Ma Lin|CHN / Wang Nan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Joo Se-hyuk|KOR"
+    },
+    "Women's singles": {
+     "runner_up": "Zhang Yining|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Kong Linghui|CHN / Wang Hao|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Guo Yue|CHN / Niu Jianfeng|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Liu Guozheng|CHN / Bai Yang|CHN"
+    }
+   }
+  },
+  {
+   "year": "2005",
+   "city": "Shanghai",
+   "country": "China",
+   "champions": {
+    "Men's singles": "Wang Liqin|CHN / Ma Lin|CHN",
+    "Women's singles": "Zhang Yining|CHN",
+    "Men's doubles": "Kong Linghui|CHN / Wang Hao|CHN",
+    "Women's doubles": "Wang Nan|CHN / Zhang Yining|CHN",
+    "Mixed doubles": "Wang Liqin|CHN / Guo Yue|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Michael Maze|DEN"
+    },
+    "Women's singles": {
+     "runner_up": "Guo Yan|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Timo Boll|GER / Christian Süß|GER"
+    },
+    "Women's doubles": {
+     "runner_up": "Guo Yue|CHN / Niu Jianfeng|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Liu Guozheng|CHN / Bai Yang|CHN"
+    }
+   }
+  },
+  {
+   "year": "2007",
+   "city": "Zagreb",
+   "country": "Croatia",
+   "champions": {
+    "Men's singles": "Wang Liqin|CHN",
+    "Women's singles": "Guo Yue|CHN",
+    "Men's doubles": "Chen Qi|CHN / Ma Lin|CHN",
+    "Women's doubles": "Wang Nan|CHN / Zhang Yining|CHN",
+    "Mixed doubles": "Wang Liqin|CHN / Guo Yue|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ma Lin|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Li Xiaoxia|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Wang Hao|CHN / Wang Liqin|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Guo Yue|CHN / Li Xiaoxia|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Ma Lin|CHN / Wang Nan|CHN"
+    }
+   }
+  },
+  {
+   "year": "2009",
+   "city": "Yokohama",
+   "country": "Japan",
+   "champions": {
+    "Men's singles": "Wang Hao|CHN",
+    "Women's singles": "Zhang Yining|CHN",
+    "Men's doubles": "Chen Qi|CHN / Wang Hao|CHN",
+    "Women's doubles": "Guo Yue|CHN / Li Xiaoxia|CHN",
+    "Mixed doubles": "Li Ping|CHN / Cao Zhen|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Liqin|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Guo Yue|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Ma Long|CHN / Xu Xin|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Ding Ning|CHN / Guo Yan|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Zhang Jike|CHN / Mu Zi|CHN"
+    }
+   }
+  },
+  {
+   "year": "2011",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "champions": {
+    "Men's singles": "Zhang Jike|CHN",
+    "Women's singles": "Ding Ning|CHN",
+    "Men's doubles": "Ma Long|CHN / Xu Xin|CHN",
+    "Women's doubles": "Guo Yue|CHN / Li Xiaoxia|CHN",
+    "Mixed doubles": "Zhang Chao|CHN / Cao Zhen|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Hao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Li Xiaoxia|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Chen Qi|CHN / Ma Lin|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Ding Ning|CHN / Guo Yan|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Hao Shuai|CHN / Mu Zi|CHN"
+    }
+   }
+  },
+  {
+   "year": "2013",
+   "city": "Paris",
+   "country": "France",
+   "champions": {
+    "Men's singles": "Zhang Jike|CHN",
+    "Women's singles": "Li Xiaoxia|CHN",
+    "Men's doubles": "Chen Chien-an|TPE / Chuang Chih-yuan|TPE",
+    "Women's doubles": "Guo Yue|CHN / Li Xiaoxia|CHN",
+    "Mixed doubles": "Kim Hyok-bong|PRK / Kim Jong|PRK"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Hao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Liu Shiwen|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Hao Shuai|CHN / Ma Lin|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Ding Ning|CHN / Liu Shiwen|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Lee Sang-su|KOR / Park Young-sook|KOR"
+    }
+   }
+  },
+  {
+   "year": "2015",
+   "city": "Suzhou",
+   "country": "China",
+   "champions": {
+    "Men's singles": "Ma Long|CHN",
+    "Women's singles": "Ding Ning|CHN",
+    "Men's doubles": "Xu Xin|CHN / Zhang Jike|CHN",
+    "Women's doubles": "Liu Shiwen|CHN / Zhu Yuling|CHN",
+    "Mixed doubles": "Xu Xin|CHN / Yang Ha-eun|KOR"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Fang Bo|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Liu Shiwen|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Fan Zhendong|CHN / Zhou Yu|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Ding Ning|CHN / Li Xiaoxia|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Maharu Yoshimura|JPN / Kasumi Ishikawa|JPN"
+    }
+   }
+  },
+  {
+   "year": "2017",
+   "city": "Düsseldorf",
+   "country": "Germany",
+   "champions": {
+    "Men's singles": "Ma Long|CHN",
+    "Women's singles": "Ding Ning|CHN",
+    "Men's doubles": "Fan Zhendong|CHN / Xu Xin|CHN",
+    "Women's doubles": "Ding Ning|CHN / Liu Shiwen|CHN",
+    "Mixed doubles": "Maharu Yoshimura|JPN / Kasumi Ishikawa|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Fan Zhendong|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Zhu Yuling|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Masataka Morizono|JPN / Yuya Oshima|JPN"
+    },
+    "Women's doubles": {
+     "runner_up": "Chen Meng|CHN / Zhu Yuling|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Chen Chien-an|TPE / Cheng I-ching|TPE"
+    }
+   }
+  },
+  {
+   "year": "2019",
+   "city": "Budapest",
+   "country": "Hungary",
+   "champions": {
+    "Men's singles": "Ma Long|CHN",
+    "Women's singles": "Liu Shiwen|CHN",
+    "Men's doubles": "Ma Long|CHN / Wang Chuqin|CHN",
+    "Women's doubles": "Sun Yingsha|CHN / Wang Manyu|CHN",
+    "Mixed doubles": "Xu Xin|CHN / Liu Shiwen|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Mattias Falck|SWE"
+    },
+    "Women's singles": {
+     "runner_up": "Chen Meng|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Ovidiu Ionescu|ROU / Álvaro Robles|ESP"
+    },
+    "Women's doubles": {
+     "runner_up": "Hina Hayata|JPN / Mima Ito|JPN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Maharu Yoshimura|JPN / Kasumi Ishikawa|JPN"
+    }
+   }
+  },
+  {
+   "year": "2021",
+   "city": "Houston",
+   "country": "United States",
+   "champions": {
+    "Men's singles": "Fan Zhendong|CHN",
+    "Women's singles": "Wang Manyu|CHN",
+    "Men's doubles": "Mattias Falck|SWE / Kristian Karlsson|SWE",
+    "Women's doubles": "Sun Yingsha|CHN / Wang Manyu|CHN",
+    "Mixed doubles": "Wang Chuqin|CHN / Sun Yingsha|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Truls Möregårdh|SWE"
+    },
+    "Women's singles": {
+     "runner_up": "Sun Yingsha|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Jang Woo-jin|KOR / Lim Jong-hoon|KOR"
+    },
+    "Women's doubles": {
+     "runner_up": "Hina Hayata|JPN / Mima Ito|JPN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Tomokazu Harimoto|JPN / Hina Hayata|JPN"
+    }
+   }
+  },
+  {
+   "year": "2023",
+   "city": "Durban",
+   "country": "South Africa",
+   "champions": {
+    "Men's singles": "Fan Zhendong|CHN",
+    "Women's singles": "Sun Yingsha|CHN",
+    "Men's doubles": "Fan Zhendong|CHN / Wang Chuqin|CHN",
+    "Women's doubles": "Chen Meng|CHN / Wang Yidi|CHN",
+    "Mixed doubles": "Wang Chuqin|CHN / Sun Yingsha|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Chuqin|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Chen Meng|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Jang Woo-jin|KOR / Lim Jong-hoon|KOR"
+    },
+    "Women's doubles": {
+     "runner_up": "Jeon Ji-hee|KOR / Shin Yu-bin|KOR"
+    },
+    "Mixed doubles": {
+     "runner_up": "Tomokazu Harimoto|JPN / Hina Hayata|JPN"
+    }
+   }
+  },
+  {
+   "year": "2025",
+   "city": "Doha",
+   "country": "Qatar",
+   "champions": {
+    "Men's singles": "Wang Chuqin|CHN",
+    "Women's singles": "Sun Yingsha|CHN",
+    "Men's doubles": "Hiroto Shinozuka|JPN / Shunsuke Togami|JPN",
+    "Women's doubles": "Kuai Man|CHN / Wang Manyu|CHN",
+    "Mixed doubles": "Wang Chuqin|CHN / Sun Yingsha|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Hugo Calderano|BRA"
+    },
+    "Women's singles": {
+     "runner_up": "Wang Manyu|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Kao Cheng-jui|TPE / Lin Yun-ju|TPE"
+    },
+    "Women's doubles": {
+     "runner_up": "Sofia Polcanova|AUT / Bernadette Szőcs|ROU"
+    },
+    "Mixed doubles": {
+     "runner_up": "Maharu Yoshimura|JPN / Satsuki Odo|JPN"
+    }
+   }
+  }
+ ],
+ "history": [
+  {
+   "h": "The trophies",
+   "p": [
+    "The St Bride Vase for the men's singles was donated in 1929 after Fred Perry of England won the title in Budapest, and the Geist Prize for the women's singles in 1931 by Gaspar Geist, president of the Hungarian association. The Iran Cup for men's doubles was first presented in 1947, and the W.J. Pope Trophy (women's doubles) and Heydusek Cup (mixed doubles) date from 1948. The Egypt Cup, donated in 1939, goes to the next host."
+   ]
+  },
+  {
+   "h": "Mária Mednyánszky",
+   "p": [
+    "Hungary's Mária Mednyánszky won 18 world titles between 1926 and 1936, more than any other player in the championships' history."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: List of World Table Tennis Championships medalists",
+   "url": "https://en.wikipedia.org/wiki/List_of_World_Table_Tennis_Championships_medalists"
+  },
+  {
+   "name": "Wikipedia: World Table Tennis Championships (hosts, trophies, most titles)",
+   "url": "https://en.wikipedia.org/wiki/World_Table_Tennis_Championships"
+  },
+  {
+   "name": "ITTF: The World Championship trophies, a retrospective",
+   "url": "https://www.ittf.com/world-championships-trophies-retrospective/"
+  }
+ ]
+}

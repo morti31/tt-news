@@ -1,0 +1,992 @@
+{
+ "slug": "world-team-championships",
+ "name": "World Team Table Tennis Championships",
+ "short": "World Team Championships",
+ "kicker": "Majors",
+ "tier": "world",
+ "organiser": "ITTF",
+ "founded": "1926",
+ "frequency": "Every two years (even years) since 2000",
+ "tagline": "The Swaythling and Corbillon Cups",
+ "match": "^world-team-championships-\\d{4}$",
+ "columns": [
+  "Men's team",
+  "Women's team"
+ ],
+ "facts": [
+  [
+   "Trophies",
+   "Swaythling Cup (men, since 1926), Corbillon Cup (women, since 1934)"
+  ],
+  [
+   "Individual events",
+   "Held separately since 2000: see the [World Championships](/competitions/world-championships.html)"
+  ]
+ ],
+ "summary": [
+  "The men's and women's team titles were part of the World Championships from the start, the men's from 1926 and the women's from 1934, and have been a separate championship, in even years, since Kuala Lumpur 2000.",
+  "The men play for the Swaythling Cup, donated in 1926 by Gladys, Baroness Swaythling, mother of the first ITTF president, Ivor Montagu. The women play for the Corbillon Cup, donated in 1933 by Marcel Corbillon of the French association; the original went missing in Berlin after the Second World War and today's cup is a 1949 replica."
+ ],
+ "editions": [
+  {
+   "year": "1926",
+   "city": "London",
+   "country": "England",
+   "champions": {
+    "Men's team": "Hungary|HUN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Austria|AUT"
+    }
+   }
+  },
+  {
+   "year": "1928",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "champions": {
+    "Men's team": "Hungary|HUN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Austria|AUT"
+    }
+   }
+  },
+  {
+   "year": "1929",
+   "city": "Budapest",
+   "country": "Hungary",
+   "champions": {
+    "Men's team": "Hungary|HUN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Austria|AUT"
+    }
+   }
+  },
+  {
+   "year": "1930",
+   "city": "Berlin",
+   "country": "Germany",
+   "champions": {
+    "Men's team": "Hungary|HUN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Sweden|SWE"
+    }
+   }
+  },
+  {
+   "year": "1931",
+   "city": "Budapest",
+   "country": "Hungary",
+   "champions": {
+    "Men's team": "Hungary|HUN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Czechoslovakia|TCH"
+    }
+   }
+  },
+  {
+   "year": "1932",
+   "city": "Prague",
+   "country": "Czechoslovakia",
+   "champions": {
+    "Men's team": "Czechoslovakia|TCH"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Hungary|HUN"
+    }
+   }
+  },
+  {
+   "year": "1933",
+   "city": "Baden bei Wien",
+   "country": "Austria",
+   "champions": {
+    "Men's team": "Hungary|HUN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Czechoslovakia|TCH"
+    }
+   }
+  },
+  {
+   "year": "1934",
+   "city": "Paris",
+   "country": "France",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "Germany|GER"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Austria|AUT"
+    },
+    "Women's team": {
+     "runner_up": "Hungary|HUN"
+    }
+   }
+  },
+  {
+   "year": "1935",
+   "city": "Wembley",
+   "country": "England",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "Czechoslovakia|TCH"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Czechoslovakia|TCH"
+    },
+    "Women's team": {
+     "runner_up": "Hungary|HUN"
+    }
+   }
+  },
+  {
+   "year": "1936",
+   "city": "Prague",
+   "country": "Czechoslovakia",
+   "champions": {
+    "Men's team": "Austria|AUT",
+    "Women's team": "Czechoslovakia|TCH"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Romania|ROU"
+    },
+    "Women's team": {
+     "runner_up": "Germany|GER"
+    }
+   }
+  },
+  {
+   "year": "1937",
+   "city": "Baden bei Wien",
+   "country": "Austria",
+   "champions": {
+    "Men's team": "United States|USA",
+    "Women's team": "United States|USA"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Hungary|HUN"
+    },
+    "Women's team": {
+     "runner_up": "Germany|GER"
+    }
+   }
+  },
+  {
+   "year": "1938",
+   "city": "Wembley",
+   "country": "England",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "Czechoslovakia|TCH"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Austria|AUT"
+    },
+    "Women's team": {
+     "runner_up": "England|ENG"
+    }
+   }
+  },
+  {
+   "year": "1939",
+   "city": "Cairo",
+   "country": "Egypt",
+   "champions": {
+    "Men's team": "Czechoslovakia|TCH",
+    "Women's team": "Germany|GER"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Yugoslavia|YUG"
+    },
+    "Women's team": {
+     "runner_up": "Czechoslovakia|TCH"
+    }
+   }
+  },
+  {
+   "year": "1947",
+   "city": "Paris",
+   "country": "France",
+   "champions": {
+    "Men's team": "Czechoslovakia|TCH",
+    "Women's team": "England|ENG"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "United States|USA"
+    },
+    "Women's team": {
+     "runner_up": "Hungary|HUN"
+    }
+   }
+  },
+  {
+   "year": "1948",
+   "city": "Wembley",
+   "country": "England",
+   "champions": {
+    "Men's team": "Czechoslovakia|TCH",
+    "Women's team": "England|ENG"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "France|FRA"
+    },
+    "Women's team": {
+     "runner_up": "Hungary|HUN"
+    }
+   }
+  },
+  {
+   "year": "1949",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "United States|USA"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Czechoslovakia|TCH"
+    },
+    "Women's team": {
+     "runner_up": "England|ENG"
+    }
+   }
+  },
+  {
+   "year": "1950",
+   "city": "Budapest",
+   "country": "Hungary",
+   "champions": {
+    "Men's team": "Czechoslovakia|TCH",
+    "Women's team": "Romania|ROU"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Hungary|HUN"
+    },
+    "Women's team": {
+     "runner_up": "Hungary|HUN"
+    }
+   }
+  },
+  {
+   "year": "1951",
+   "city": "Vienna",
+   "country": "Austria",
+   "champions": {
+    "Men's team": "Czechoslovakia|TCH",
+    "Women's team": "Romania|ROU"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Hungary|HUN"
+    },
+    "Women's team": {
+     "runner_up": "Austria|AUT"
+    }
+   }
+  },
+  {
+   "year": "1952",
+   "city": "Mumbai",
+   "country": "India",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "England|ENG"
+    },
+    "Women's team": {
+     "runner_up": "Romania|ROU"
+    }
+   }
+  },
+  {
+   "year": "1953",
+   "city": "Bucharest",
+   "country": "Romania",
+   "champions": {
+    "Men's team": "England|ENG",
+    "Women's team": "Romania|ROU"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Hungary|HUN"
+    },
+    "Women's team": {
+     "runner_up": "England|ENG"
+    }
+   }
+  },
+  {
+   "year": "1954",
+   "city": "Wembley",
+   "country": "England",
+   "champions": {
+    "Men's team": "Japan|JPN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Czechoslovakia|TCH"
+    },
+    "Women's team": {
+     "runner_up": "Hungary|HUN"
+    }
+   }
+  },
+  {
+   "year": "1955",
+   "city": "Utrecht",
+   "country": "Netherlands",
+   "champions": {
+    "Men's team": "Japan|JPN",
+    "Women's team": "Romania|ROU"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Czechoslovakia|TCH"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "1956",
+   "city": "Tokyo",
+   "country": "Japan",
+   "champions": {
+    "Men's team": "Japan|JPN",
+    "Women's team": "Romania|ROU"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Czechoslovakia|TCH"
+    },
+    "Women's team": {
+     "runner_up": "England|ENG"
+    }
+   }
+  },
+  {
+   "year": "1957",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "champions": {
+    "Men's team": "Japan|JPN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Hungary|HUN"
+    },
+    "Women's team": {
+     "runner_up": "Romania|ROU"
+    }
+   }
+  },
+  {
+   "year": "1959",
+   "city": "Dortmund",
+   "country": "FR Germany",
+   "champions": {
+    "Men's team": "Japan|JPN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Hungary|HUN"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1961",
+   "city": "Beijing",
+   "country": "China",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "China|CHN"
+    }
+   }
+  },
+  {
+   "year": "1963",
+   "city": "Prague",
+   "country": "Czechoslovakia",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "Romania|ROU"
+    }
+   }
+  },
+  {
+   "year": "1965",
+   "city": "Ljubljana",
+   "country": "Yugoslavia",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "1967",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "champions": {
+    "Men's team": "Japan|JPN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "North Korea|PRK"
+    },
+    "Women's team": {
+     "runner_up": "Soviet Union|URS"
+    }
+   }
+  },
+  {
+   "year": "1969",
+   "city": "Munich",
+   "country": "FR Germany",
+   "champions": {
+    "Men's team": "Japan|JPN",
+    "Women's team": "Soviet Union|URS"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "West Germany|FRG"
+    },
+    "Women's team": {
+     "runner_up": "Romania|ROU"
+    }
+   }
+  },
+  {
+   "year": "1971",
+   "city": "Nagoya",
+   "country": "Japan",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "China|CHN"
+    }
+   }
+  },
+  {
+   "year": "1973",
+   "city": "Sarajevo",
+   "country": "Yugoslavia",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "South Korea|KOR"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "China|CHN"
+    },
+    "Women's team": {
+     "runner_up": "China|CHN"
+    }
+   }
+  },
+  {
+   "year": "1975",
+   "city": "Kolkata",
+   "country": "India",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Yugoslavia|YUG"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1977",
+   "city": "Birmingham",
+   "country": "England",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1979",
+   "city": "Pyongyang",
+   "country": "DPR Korea",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "China|CHN"
+    },
+    "Women's team": {
+     "runner_up": "North Korea|PRK"
+    }
+   }
+  },
+  {
+   "year": "1981",
+   "city": "Novi Sad",
+   "country": "Yugoslavia",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Hungary|HUN"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1983",
+   "city": "Tokyo",
+   "country": "Japan",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Sweden|SWE"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "1985",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Sweden|SWE"
+    },
+    "Women's team": {
+     "runner_up": "North Korea|PRK"
+    }
+   }
+  },
+  {
+   "year": "1987",
+   "city": "New Delhi",
+   "country": "India",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Sweden|SWE"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1989",
+   "city": "Dortmund",
+   "country": "FR Germany",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "China|CHN"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1991",
+   "city": "Chiba City",
+   "country": "Japan",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Korea|COR"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Yugoslavia|YUG"
+    },
+    "Women's team": {
+     "runner_up": "China|CHN"
+    }
+   },
+   "note": "Women's team: a unified Korea team, with players from North and South Korea, won the Corbillon Cup."
+  },
+  {
+   "year": "1993",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "China|CHN"
+    },
+    "Women's team": {
+     "runner_up": "North Korea|PRK"
+    }
+   }
+  },
+  {
+   "year": "1995",
+   "city": "Tianjin",
+   "country": "China",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Sweden|SWE"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1997",
+   "city": "Manchester",
+   "country": "England",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "France|FRA"
+    },
+    "Women's team": {
+     "runner_up": "North Korea|PRK"
+    }
+   }
+  },
+  {
+   "year": "2000",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "China|CHN"
+    },
+    "Women's team": {
+     "runner_up": "Chinese Taipei|TPE"
+    }
+   }
+  },
+  {
+   "year": "2001",
+   "city": "Osaka",
+   "country": "Japan",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Belgium|BEL"
+    },
+    "Women's team": {
+     "runner_up": "North Korea|PRK"
+    }
+   }
+  },
+  {
+   "year": "2004",
+   "city": "Doha",
+   "country": "Qatar",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Germany|GER"
+    },
+    "Women's team": {
+     "runner_up": "Hong Kong|HKG"
+    }
+   }
+  },
+  {
+   "year": "2006",
+   "city": "Bremen",
+   "country": "Germany",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Hong Kong|HKG"
+    }
+   }
+  },
+  {
+   "year": "2008",
+   "city": "Guangzhou",
+   "country": "China",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Singapore|SIN"
+    }
+   }
+  },
+  {
+   "year": "2010",
+   "city": "Moscow",
+   "country": "Russia",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "Singapore|SIN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Germany|GER"
+    },
+    "Women's team": {
+     "runner_up": "China|CHN"
+    }
+   }
+  },
+  {
+   "year": "2012",
+   "city": "Dortmund",
+   "country": "Germany",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Germany|GER"
+    },
+    "Women's team": {
+     "runner_up": "Singapore|SIN"
+    }
+   }
+  },
+  {
+   "year": "2014",
+   "city": "Tokyo",
+   "country": "Japan",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Germany|GER"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2016",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2018",
+   "city": "Halmstad",
+   "country": "Sweden",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Germany|GER"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2022",
+   "city": "Chengdu",
+   "country": "China",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Germany|GER"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2024",
+   "city": "Busan",
+   "country": "South Korea",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "France|FRA"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2026",
+   "city": "London",
+   "country": "England",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  }
+ ],
+ "history": [
+  {
+   "h": "Who has won",
+   "p": [
+    "Hungary's men won the Swaythling Cup 12 times in the early decades, Japan led in the 1950s, and China have been the dominant nation since the 1960s; Sweden's men won four times between 1989 and 2000. China's women have lost the Corbillon Cup only twice since 1975."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: List of World Table Tennis Championships medalists",
+   "url": "https://en.wikipedia.org/wiki/List_of_World_Table_Tennis_Championships_medalists"
+  },
+  {
+   "name": "Wikipedia: World Table Tennis Championships (hosts, trophies, most titles)",
+   "url": "https://en.wikipedia.org/wiki/World_Table_Tennis_Championships"
+  }
+ ]
+}
