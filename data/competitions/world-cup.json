@@ -1,0 +1,696 @@
+{
+ "slug": "world-cup",
+ "name": "ITTF World Cup",
+ "short": "World Cup",
+ "kicker": "Majors",
+ "tier": "world",
+ "organiser": "ITTF",
+ "founded": "1980",
+ "frequency": "Every year",
+ "tagline": "The singles World Cup, since Hong Kong 1980",
+ "series": "ITTF World Cup",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles"
+ ],
+ "facts": [
+  [
+   "Field (2024 on)",
+   "48 players a side: the world champion, the U19 world champion, the top four from each continental cup and the rest from the world ranking, with no more than four from one association (up to six with the world and U19 champions)"
+  ],
+  [
+   "Women's singles",
+   "Since 1996"
+  ],
+  [
+   "Doubles",
+   "Held in 1990 and 1992 only"
+  ]
+ ],
+ "summary": [
+  "The ITTF World Cup began in Hong Kong in 1980 as a men's singles event for a small invited field. A women's World Cup followed in 1996, and the event was held every year from 1980 to 2020.",
+  "After a break from 2021 to 2023 it returned in 2024 as a larger singles championship in Macao, with 48 players in each draw chosen by world title, continental cup and world ranking. Its team events had become the [Team World Cup](/competitions/team-world-cup.html), and in 2023 the World Cup name passed to a new [Mixed Team World Cup](/competitions/mixed-team-world-cup.html)."
+ ],
+ "editions": [
+  {
+   "year": "1980",
+   "city": "Hong Kong",
+   "champions": {
+    "Men's singles": "Guo Yuehua|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Li Zhenshi|CHN"
+    }
+   }
+  },
+  {
+   "year": "1981",
+   "city": "Kuala Lumpur",
+   "champions": {
+    "Men's singles": "Tibor Klampár|HUN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Xie Saike|CHN"
+    }
+   }
+  },
+  {
+   "year": "1982",
+   "city": "Hong Kong",
+   "champions": {
+    "Men's singles": "Guo Yuehua|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Mikael Appelgren|SWE"
+    }
+   }
+  },
+  {
+   "year": "1983",
+   "city": "Barbados",
+   "champions": {
+    "Men's singles": "Mikael Appelgren|SWE"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jan-Ove Waldner|SWE"
+    }
+   }
+  },
+  {
+   "year": "1984",
+   "city": "Kuala Lumpur",
+   "champions": {
+    "Men's singles": "Jiang Jialiang|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kim Wan|KOR"
+    }
+   }
+  },
+  {
+   "year": "1985",
+   "city": "Foshan",
+   "champions": {
+    "Men's singles": "Chen Xinhua|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Andrzej Grubba|POL"
+    }
+   }
+  },
+  {
+   "year": "1986",
+   "city": "Port of Spain",
+   "champions": {
+    "Men's singles": "Chen Longcan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jiang Jialiang|CHN"
+    }
+   }
+  },
+  {
+   "year": "1987",
+   "city": "Macao",
+   "champions": {
+    "Men's singles": "Teng Yi|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jiang Jialiang|CHN"
+    }
+   }
+  },
+  {
+   "year": "1988",
+   "city": "Guangzhou & Wuhan",
+   "champions": {
+    "Men's singles": "Andrzej Grubba|POL"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Chen Longcan|CHN"
+    }
+   }
+  },
+  {
+   "year": "1989",
+   "city": "Nairobi",
+   "champions": {
+    "Men's singles": "Ma Wenge|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Andrzej Grubba|POL"
+    }
+   }
+  },
+  {
+   "year": "1990",
+   "city": "Chiba",
+   "champions": {
+    "Men's singles": "Jan-Ove Waldner|SWE",
+    "Men's doubles": "Kim Taek-soo|KOR / Yoo Nam-kyu|KOR",
+    "Women's doubles": "Hong Cha-ok|KOR / Hyun Jung-hwa|KOR"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ma Wenge|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Steffen Fetzner|GER / Jörg Roßkopf|GER"
+    },
+    "Women's doubles": {
+     "runner_up": "Chai Po Wa|HKG / Chan Tan Lui|HKG"
+    }
+   }
+  },
+  {
+   "year": "1991",
+   "city": "Kuala Lumpur",
+   "champions": {
+    "Men's singles": "Jörgen Persson|SWE"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jean-Philippe Gatien|FRA"
+    }
+   }
+  },
+  {
+   "year": "1992",
+   "city": "Ho Chi Minh City",
+   "champions": {
+    "Men's singles": "Ma Wenge|CHN",
+    "Men's doubles": "Kim Taek-soo|KOR / Yoo Nam-kyu|KOR",
+    "Women's doubles": "Deng Yaping|CHN / Qiao Hong|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kim Taek-soo|KOR"
+    },
+    "Men's doubles": {
+     "runner_up": "Andrei Mazunov|RUS / Dmitrij Mazunov|RUS"
+    },
+    "Women's doubles": {
+     "runner_up": "Hong Cha-ok|KOR / Hyun Jung-hwa|KOR"
+    }
+   }
+  },
+  {
+   "year": "1993",
+   "city": "Guangzhou",
+   "champions": {
+    "Men's singles": "Zoran Primorac|CRO"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Tao|CHN"
+    }
+   }
+  },
+  {
+   "year": "1994",
+   "city": "Taipei",
+   "champions": {
+    "Men's singles": "Jean-Philippe Gatien|FRA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jean-Michel Saive|BEL"
+    }
+   }
+  },
+  {
+   "year": "1995",
+   "city": "Nimes",
+   "champions": {
+    "Men's singles": "Kong Linghui|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jörg Roßkopf|GER"
+    }
+   }
+  },
+  {
+   "year": "1996",
+   "city": "Nimes",
+   "champions": {
+    "Men's singles": "Liu Guoliang|CHN",
+    "Women's singles": "Deng Yaping|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jan-Ove Waldner|SWE"
+    },
+    "Women's singles": {
+     "runner_up": "Yang Ying|CHN"
+    }
+   }
+  },
+  {
+   "year": "1997",
+   "city": "Nimes",
+   "champions": {
+    "Men's singles": "Zoran Primorac|CRO",
+    "Women's singles": "Wang Nan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kong Linghui|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Li Ju|CHN"
+    }
+   }
+  },
+  {
+   "year": "1998",
+   "city": "Shantou",
+   "champions": {
+    "Men's singles": "Jörg Roßkopf|GER",
+    "Women's singles": "Wang Nan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kim Taek-soo|KOR"
+    },
+    "Women's singles": {
+     "runner_up": "Li Ju|CHN"
+    }
+   }
+  },
+  {
+   "year": "1999",
+   "city": "Xiaolan",
+   "champions": {
+    "Men's singles": "Vladimir Samsonov|BLR"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Werner Schlager|AUT"
+    }
+   }
+  },
+  {
+   "year": "2000",
+   "city": "Yangzhou",
+   "champions": {
+    "Men's singles": "Ma Lin|CHN",
+    "Women's singles": "Li Ju|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kim Taek-soo|KOR"
+    },
+    "Women's singles": {
+     "runner_up": "Wang Nan|CHN"
+    }
+   }
+  },
+  {
+   "year": "2001",
+   "city": "Courmayeur",
+   "champions": {
+    "Men's singles": "Vladimir Samsonov|BLR",
+    "Women's singles": "Zhang Yining|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Liqin|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Kim Hyon-hui|PRK"
+    }
+   }
+  },
+  {
+   "year": "2002",
+   "city": "Jinan",
+   "champions": {
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Zhang Yining|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kong Linghui|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Li Nan|CHN"
+    }
+   }
+  },
+  {
+   "year": "2003",
+   "city": "Jiangyin",
+   "champions": {
+    "Men's singles": "Ma Lin|CHN",
+    "Women's singles": "Wang Nan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kalinikos Kreanga|GRE"
+    },
+    "Women's singles": {
+     "runner_up": "Niu Jianfeng|CHN"
+    }
+   }
+  },
+  {
+   "year": "2004",
+   "city": "Hangzhou",
+   "champions": {
+    "Men's singles": "Ma Lin|CHN",
+    "Women's singles": "Zhang Yining|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kalinikos Kreanga|GRE"
+    },
+    "Women's singles": {
+     "runner_up": "Wang Nan|CHN"
+    }
+   }
+  },
+  {
+   "year": "2005",
+   "city": "Liège",
+   "champions": {
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Zhang Yining|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Hao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Guo Yan|CHN"
+    }
+   }
+  },
+  {
+   "year": "2006",
+   "city": "Paris",
+   "champions": {
+    "Men's singles": "Ma Lin|CHN",
+    "Women's singles": "Guo Yan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Hao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Zhang Yining|CHN"
+    }
+   }
+  },
+  {
+   "year": "2007",
+   "city": "Barcelona",
+   "champions": {
+    "Men's singles": "Wang Hao|CHN",
+    "Women's singles": "Wang Nan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ryu Seung-min|KOR"
+    },
+    "Women's singles": {
+     "runner_up": "Zhang Yining|CHN"
+    }
+   }
+  },
+  {
+   "year": "2008",
+   "city": "Liège",
+   "champions": {
+    "Men's singles": "Wang Hao|CHN",
+    "Women's singles": "Li Xiaoxia|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Timo Boll|GER"
+    },
+    "Women's singles": {
+     "runner_up": "Tie Ya Na|HKG"
+    }
+   }
+  },
+  {
+   "year": "2009",
+   "city": "Moscow",
+   "champions": {
+    "Men's singles": "Vladimir Samsonov|BLR",
+    "Women's singles": "Liu Shiwen|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Chen Qi|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Guo Yue|CHN"
+    }
+   }
+  },
+  {
+   "year": "2010",
+   "city": "Magdeburg",
+   "champions": {
+    "Men's singles": "Wang Hao|CHN",
+    "Women's singles": "Guo Yan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Zhang Jike|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Jiang Huajun|HKG"
+    }
+   }
+  },
+  {
+   "year": "2011",
+   "city": "Paris",
+   "champions": {
+    "Men's singles": "Zhang Jike|CHN",
+    "Women's singles": "Ding Ning|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Hao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Li Xiaoxia|CHN"
+    }
+   }
+  },
+  {
+   "year": "2012",
+   "city": "Liverpool",
+   "champions": {
+    "Men's singles": "Ma Long|CHN",
+    "Women's singles": "Liu Shiwen|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Timo Boll|GER"
+    },
+    "Women's singles": {
+     "runner_up": "Elizabeta Samara|ROU"
+    }
+   }
+  },
+  {
+   "year": "2013",
+   "city": "Verviers",
+   "champions": {
+    "Men's singles": "Xu Xin|CHN",
+    "Women's singles": "Liu Shiwen|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Vladimir Samsonov|BLR"
+    },
+    "Women's singles": {
+     "runner_up": "Wu Yang|CHN"
+    }
+   }
+  },
+  {
+   "year": "2014",
+   "city": "Düsseldorf",
+   "champions": {
+    "Men's singles": "Zhang Jike|CHN",
+    "Women's singles": "Ding Ning|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ma Long|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Li Xiaoxia|CHN"
+    }
+   }
+  },
+  {
+   "year": "2015",
+   "city": "Halmstad",
+   "champions": {
+    "Men's singles": "Ma Long|CHN",
+    "Women's singles": "Liu Shiwen|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Fan Zhendong|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Kasumi Ishikawa|JPN"
+    }
+   }
+  },
+  {
+   "year": "2016",
+   "city": "Saarbrücken",
+   "champions": {
+    "Men's singles": "Fan Zhendong|CHN",
+    "Women's singles": "Miu Hirano|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Xu Xin|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Cheng I-ching|TPE"
+    }
+   }
+  },
+  {
+   "year": "2017",
+   "city": "Liège",
+   "champions": {
+    "Men's singles": "Dimitrij Ovtcharov|GER",
+    "Women's singles": "Zhu Yuling|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Timo Boll|GER"
+    },
+    "Women's singles": {
+     "runner_up": "Liu Shiwen|CHN"
+    }
+   }
+  },
+  {
+   "year": "2018",
+   "city": "Paris",
+   "champions": {
+    "Men's singles": "Fan Zhendong|CHN",
+    "Women's singles": "Ding Ning|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Timo Boll|GER"
+    },
+    "Women's singles": {
+     "runner_up": "Zhu Yuling|CHN"
+    }
+   }
+  },
+  {
+   "year": "2019",
+   "city": "Chengdu",
+   "champions": {
+    "Men's singles": "Fan Zhendong|CHN",
+    "Women's singles": "Liu Shiwen|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Tomokazu Harimoto|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Zhu Yuling|CHN"
+    }
+   }
+  },
+  {
+   "year": "2020",
+   "city": "Weihai",
+   "champions": {
+    "Men's singles": "Fan Zhendong|CHN",
+    "Women's singles": "Chen Meng|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ma Long|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Sun Yingsha|CHN"
+    }
+   }
+  },
+  {
+   "year": "2024",
+   "city": "Macao",
+   "champions": {
+    "Men's singles": "Ma Long|CHN",
+    "Women's singles": "Sun Yingsha|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Lin Gaoyuan|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Wang Manyu|CHN"
+    }
+   }
+  },
+  {
+   "year": "2025",
+   "city": "Macao",
+   "champions": {
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Sun Yingsha|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Lin Shidong|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Kuai Man|CHN"
+    }
+   }
+  },
+  {
+   "year": "2026",
+   "city": "Macao",
+   "champions": {
+    "Men's singles": "Wang Chuqin|CHN",
+    "Women's singles": "Sun Yingsha|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Sora Matsushima|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Wang Manyu|CHN"
+    }
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: Table Tennis World Cup (winners, playing system)",
+   "url": "https://en.wikipedia.org/wiki/Table_Tennis_World_Cup"
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "slug": "team-world-cup",
+ "name": "ITTF Team World Cup",
+ "short": "Team World Cup",
+ "kicker": "Majors",
+ "tier": "world",
+ "organiser": "ITTF",
+ "founded": "1990",
+ "frequency": "Twelve editions between 1990 and 2019",
+ "tagline": "Men's and women's teams, 1990 to 2019",
+ "columns": [
+  "Men's team",
+  "Women's team"
+ ],
+ "summary": [
+  "The Team World Cup for men's and women's national teams was held twelve times between 1990 and 2019: four times in the early 1990s, then from 2007 to 2019. China's men won it ten times. Its place in the calendar has since gone to the [Mixed Team World Cup](/competitions/mixed-team-world-cup.html)."
+ ],
+ "editions": [
+  {
+   "year": "1990",
+   "city": "Chiba",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "China|CHN"
+    },
+    "Women's team": {
+     "runner_up": "North Korea|PRK"
+    }
+   }
+  },
+  {
+   "year": "1991",
+   "city": "Kuala Lumpur",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Sweden|SWE"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1994",
+   "city": "Taipei",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "Russia|RUS"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Sweden|SWE"
+    },
+    "Women's team": {
+     "runner_up": "Germany|GER"
+    }
+   }
+  },
+  {
+   "year": "1995",
+   "city": "Nimes",
+   "champions": {
+    "Men's team": "South Korea|KOR",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Germany|GER"
+    },
+    "Women's team": {
+     "runner_up": "Romania|ROU"
+    }
+   }
+  },
+  {
+   "year": "2007",
+   "city": "Barcelona",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Hong Kong|HKG"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "2009",
+   "city": "Moscow",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Singapore|SIN"
+    }
+   }
+  },
+  {
+   "year": "2010",
+   "city": "Magdeburg",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Singapore|SIN"
+    }
+   }
+  },
+  {
+   "year": "2011",
+   "city": "Paris",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2013",
+   "city": "Verviers",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Chinese Taipei|TPE"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2015",
+   "city": "Halmstad",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Austria|AUT"
+    },
+    "Women's team": {
+     "runner_up": "North Korea|PRK"
+    }
+   }
+  },
+  {
+   "year": "2018",
+   "city": "Paris",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2019",
+   "city": "Chengdu",
+   "champions": {
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: Table Tennis World Cup (winners, playing system)",
+   "url": "https://en.wikipedia.org/wiki/Table_Tennis_World_Cup"
+  }
+ ]
+}
