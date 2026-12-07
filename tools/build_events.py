@@ -533,7 +533,10 @@ def hub(ev, items, schedule, today, news):
         '<section class="scoreboard" aria-label="Results"><div class="sb-more">' + "".join(components._compact(m) for m in matches) + "</div></section>")
     # Live scores straight from WTT while the event is on (refreshed in the browser by /live.js)
     live_sec = ""
-    if ev.get("wtt_id") and st != "past":
+    # only from the day before the first day (Asian events start the previous evening UK time), never weeks ahead
+    import datetime as _dt
+    _eve = (_dt.date.fromisoformat(ev["start"]) - _dt.timedelta(days=1)).isoformat() if ev.get("start") else "9999"
+    if ev.get("wtt_id") and st != "past" and today >= _eve:
         live_sec = (f'<section class="hub-sec lv" id="live" data-wtt-live="{e(ev["wtt_id"])}" hidden>'
                     f'<div id="stream" class="hub-stream" data-stream-q="{e(ev.get("stream_q") or ev["city"] + " " + ev["year"])}" hidden></div>'
                     '<h2 class="section-title"><span class="lv-dot"></span>Live now</h2><div class="lv-now"></div><p class="small lv-note"></p></section>')
@@ -582,7 +585,7 @@ def hub(ev, items, schedule, today, news):
     rules = rules_sec(ev)
     prizes, rankings, pheads = prize_sec(ev, _all_events())
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
-    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads" if "id=\"squads\"" in squads else "players", "Squads" if "id=\"squads\"" in squads else "Players", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("ranking-points", "Ranking Points", rankings),
+    jump = "".join(f'<a href="#{k}"' + (' data-live-link hidden' if k == "live" else "") + f'>{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads" if "id=\"squads\"" in squads else "players", "Squads" if "id=\"squads\"" in squads else "Players", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("ranking-points", "Ranking Points", rankings),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
     try:   # the competition this edition belongs to (data/competitions): its winners, history and records
         import build_competitions

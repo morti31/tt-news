@@ -104,6 +104,7 @@
         overlay(d, id);
         note.textContent = `Updated ${time(d.updated)}. Live data from World Table Tennis.`;
         el.hidden = done ? !(d.live.length || d.results.length) : !d.live.length;   // "Live now" only while a match is on
+        document.querySelectorAll("[data-live-link]").forEach((a) => (a.hidden = el.hidden));   // the "Live" jump link follows the section
       } catch (e) {
         note.textContent = "Live scores are unavailable at the moment. They will return automatically.";
       }
