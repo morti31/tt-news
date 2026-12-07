@@ -303,7 +303,7 @@ def page(c, comps, events, items, today):
     src = "".join(f'<li><a href="{e(s["url"])}" rel="nofollow">{e(s["name"])}</a></li>' for s in c.get("sources", []))
     src = f'<section class="hub-sec" id="sources"><h2 class="section-title">Sources</h2><ul class="cp-src">{src}</ul></section>' if src else ""
 
-    facts = [("Status", "No longer held" if c.get("ended") else ""), ("Organiser", c.get("organiser")), ("First held", c.get("founded") or first), ("Held", c.get("frequency")),
+    facts = [("Status", "No longer held" if c.get("ended") else ""), ("How often", c.get("how_often") if not c.get("ended") else ""), ("Organiser", c.get("organiser")), ("First held", c.get("founded") or first), ("Held", c.get("frequency")),
              ("Editions", f"{len(past)} played" if past else "")]
     facts += [tuple(x) for x in c.get("facts", [])]
     if latest:
@@ -358,7 +358,7 @@ def index(comps, events, today):
                       f'{f"<img src={chr(34)}{img}{chr(34)} alt={chr(34)}{chr(34)} loading=lazy width=1600 height=900>" if img else "<span class=ev-noimg></span>"}'
                       f'<span class="ev-txt"><span class="ev-kicker">{e(g)}{" · No longer held" if c.get("ended") else ""}</span><span class="ev-name">{e(c["name"])}</span>'
                       f'<span class="ev-city">{e(c.get("tagline", ""))}</span></span>'
-                      f'<span class="ev-when"><span class="ev-dates">{"Since " + e(c.get("founded", "")) if c.get("founded") else ""}{" · " + str(len(eds)) + " editions" if eds else ""}</span></span></a></li>')
+                      f'<span class="ev-when"><span class="ev-often">{e(c.get("how_often", ""))}</span><span class="ev-dates">{"Since " + e(c.get("founded", "")) if c.get("founded") and not c.get("ended") else ""}{" · " if c.get("founded") and not c.get("ended") and eds else ""}{str(len(eds)) + (" editions" if len(eds) != 1 else " edition") if eds else ""}</span></span></a></li>')
         out.append(f'<div class="ev-month"><h3 class="ev-month-h">{e(g)}</h3><ul class="ev-rows">{"".join(li)}</ul></div>')
     return f"""<main class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/events/">Tournaments</a> / Competitions</nav>
 <section class="sched-head"><div><h1>Competitions</h1><p class="lede">The sport's recurring titles, from the World Championships to the Grand Smashes: every winner, host and record, and links to each edition on Eleven.</p></div></section>

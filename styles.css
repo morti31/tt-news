@@ -1850,3 +1850,4 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 /* Historical flags not in flag-icons (img/flags) */
 .fi-x-yug{background-image:url(/img/flags/yug.svg)}.fi-x-urs{background-image:url(/img/flags/urs.svg)}.fi-x-gdr{background-image:url(/img/flags/gdr.svg)}.fi-x-cor{background-image:url(/img/flags/cor.svg)}
 .cp-ended{background:var(--panel,rgba(128,128,128,.08));border-left:4px solid var(--muted);padding:10px 14px;margin:0 0 16px}
+.ev-often{display:block;font-weight:700;font-size:14px}

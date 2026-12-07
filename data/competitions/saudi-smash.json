@@ -6,7 +6,7 @@
  "organiser": "World Table Tennis (WTT)",
  "founded": "2024",
  "frequency": "No longer held",
- "tagline": "Held once, in 2024",
+ "tagline": "Jeddah's Grand Smash",
  "match": "^saudi-smash-\\d{4}$",
  "parent": "wtt-grand-smash",
  "columns": [
@@ -43,5 +43,6 @@
  "link_names": [
   "Saudi Smash"
  ],
- "ended": "Saudi Smash was held once, in Jeddah in May 2024, after Saudi Arabia agreed a multi-year deal with WTT to stage a Grand Smash. It has not been on the WTT calendar since, and no further edition has been announced."
+ "ended": "Saudi Smash was held once, in Jeddah in May 2024, after Saudi Arabia agreed a multi-year deal with WTT to stage a Grand Smash. It has not been on the WTT calendar since, and no further edition has been announced.",
+ "how_often": "Held in 2024"
 }
