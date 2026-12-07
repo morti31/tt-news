@@ -14,10 +14,6 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 - [2026-12-06] ITTF Executive Board and Council met as the centenary year nears its close. Source: ITTF headline only, 6 December, 09:16 UTC (https://www.ittf.com/2026/12/06/ittf-executive-board-and-council-meet-as-centenary-year-nears-its-close/). Checked: the page could not be fetched in this run and the web search returned no text. Would confirm it: the ITTF page itself (through the probe workflow) or Inside The Games coverage; publish a quick update only if decisions are named. Last checked: 2026-12-07 20:15 UTC (scan at 18:21; nothing official; ITTF page still not fetchable). Previously 2026-12-07 16:30 UTC (scan at 15:21; searches found nothing official). Previously 2026-12-06 23:21 UTC.
 
-## Put to Tom
-
-- [2026-12-07] Bernadette Szocs (ROU) said at the CSA Steaua gala that she and other Romanian medallists have not been paid the state prize money (National Agency for Sport) owed for the past two years, calling it "painful", while praising Steaua. Sources: Agerpres (https://agerpres.ro/sport/2026/12/07/tenis-de-masa-bernadette-szocs---nu-am-primit-banii-este-un-subiect-dureros--1620092), Digi Sport. Reason held back: sports-funding administration rather than results; a quick update would name a top-50 player. Publish only if Tom says yes.
-
 ## Waiting on events (will confirm themselves)
 
 
