@@ -200,9 +200,10 @@ def records(eds, cols):
                 out.append(f'<div class="cp-rec"><h3>Most {e(k.lower())} titles</h3><ol>' + "".join(
                     f'<li>{components.flag(natof.get(n, ""))}{e(n)} <b>{x}</b></li>' for n, x in best) + "</ol></div>")
     if nations:
-        names = components.NAT_NAMES if hasattr(components, "NAT_NAMES") else {}
+        import teams
+        nm = lambda n: {"YUG": "Yugoslavia", "URS": "Soviet Union", "TCH": "Czechoslovakia", "FRG": "West Germany", "GDR": "East Germany"}.get(n) or teams.team_name(n)
         out.append('<div class="cp-rec"><h3>Titles by country</h3><ol>' + "".join(
-            f'<li>{components.flag(n)}{e(names.get(n, n))} <b>{k}</b></li>' for n, k in nations.most_common(10)) + "</ol></div>")
+            f'<li>{components.flag(n)}{e(nm(n))} <b>{k}</b></li>' for n, k in nations.most_common(10)) + "</ol></div>")
     return f'<div class="cp-recs">{"".join(out)}</div>' if out else ""
 
 

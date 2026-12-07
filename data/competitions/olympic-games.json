@@ -1,0 +1,270 @@
+{
+ "slug": "olympic-games",
+ "name": "Table tennis at the Olympic Games",
+ "short": "Olympic Games",
+ "poster_title": "Olympic Games",
+ "kicker": "Majors",
+ "tier": "world",
+ "organiser": "International Olympic Committee, with the ITTF",
+ "founded": "1988",
+ "frequency": "Every four years",
+ "tagline": "On the Olympic programme since Seoul 1988",
+ "match": "^olympic-games-\\d{4}$",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles",
+  "Men's team",
+  "Women's team"
+ ],
+ "facts": [
+  [
+   "Events at Paris 2024",
+   "Men's and women's singles, mixed doubles, men's and women's team"
+  ],
+  [
+   "Los Angeles 2028",
+   "Six events: singles, men's and women's doubles (restored), mixed doubles and a new mixed team event; the men's and women's team events are dropped"
+  ],
+  [
+   "Most golds",
+   "China, 37 of the 42 awarded (1988 to 2024)"
+  ]
+ ],
+ "summary": [
+  "Table tennis has been an Olympic sport since the Seoul Games of 1988. Singles and doubles made up the programme until 2004; men's and women's team events replaced doubles from Beijing 2008, and mixed doubles was added at Tokyo 2020.",
+  "China have won 37 of the 42 gold medals awarded. The other five went to South Korea (Yoo Nam-kyu and the women's doubles pair Hyun Jung-hwa and Yang Young-ja in 1988, Ryu Seung-min in 2004), Sweden (Jan-Ove Waldner in 1992) and Japan (Jun Mizutani and Mima Ito in the mixed doubles in 2020)."
+ ],
+ "editions": [
+  {
+   "year": "1988",
+   "city": "Seoul",
+   "country": "South Korea",
+   "champions": {
+    "Men's singles": "Yoo Nam-kyu|KOR",
+    "Women's singles": "Chen Jing|CHN",
+    "Men's doubles": "Chen Longcan|CHN / Wei Qingguang|CHN",
+    "Women's doubles": "Hyun Jung-hwa|KOR / Yang Young-ja|KOR"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kim Ki-taik|KOR"
+    },
+    "Women's singles": {
+     "runner_up": "Li Huifen|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Ilija Lupulesku|YUG / Zoran Primorac|YUG"
+    },
+    "Women's doubles": {
+     "runner_up": "Chen Jing|CHN / Jiao Zhimin|CHN"
+    }
+   }
+  },
+  {
+   "year": "1992",
+   "city": "Barcelona",
+   "country": "Spain",
+   "champions": {
+    "Men's singles": "Jan-Ove Waldner|SWE",
+    "Women's singles": "Deng Yaping|CHN",
+    "Men's doubles": "Lü Lin|CHN / Wang Tao|CHN",
+    "Women's doubles": "Deng Yaping|CHN / Qiao Hong|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jean-Philippe Gatien|FRA"
+    },
+    "Women's singles": {
+     "runner_up": "Qiao Hong|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Steffen Fetzner|GER / Jörg Roßkopf|GER"
+    },
+    "Women's doubles": {
+     "runner_up": "Chen Zihe|CHN / Gao Jun|CHN"
+    }
+   }
+  },
+  {
+   "year": "1996",
+   "city": "Atlanta",
+   "country": "United States",
+   "champions": {
+    "Men's singles": "Liu Guoliang|CHN",
+    "Women's singles": "Deng Yaping|CHN",
+    "Men's doubles": "Liu Guoliang|CHN / Kong Linghui|CHN",
+    "Women's doubles": "Deng Yaping|CHN / Qiao Hong|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Tao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Chen Jing|TPE"
+    },
+    "Men's doubles": {
+     "runner_up": "Lü Lin|CHN / Wang Tao|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Liu Wei|CHN / Qiao Yunping|CHN"
+    }
+   }
+  },
+  {
+   "year": "2000",
+   "city": "Sydney",
+   "country": "Australia",
+   "champions": {
+    "Men's singles": "Kong Linghui|CHN",
+    "Women's singles": "Wang Nan|CHN",
+    "Men's doubles": "Wang Liqin|CHN / Yan Sen|CHN",
+    "Women's doubles": "Li Ju|CHN / Wang Nan|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jan-Ove Waldner|SWE"
+    },
+    "Women's singles": {
+     "runner_up": "Li Ju|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Liu Guoliang|CHN / Kong Linghui|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Sun Jin|CHN / Yang Ying|CHN"
+    }
+   }
+  },
+  {
+   "year": "2004",
+   "city": "Athens",
+   "country": "Greece",
+   "champions": {
+    "Men's singles": "Ryu Seung-min|KOR",
+    "Women's singles": "Zhang Yining|CHN",
+    "Men's doubles": "Chen Qi|CHN / Ma Lin|CHN",
+    "Women's doubles": "Wang Nan|CHN / Zhang Yining|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Hao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Kim Hyang-mi|PRK"
+    },
+    "Men's doubles": {
+     "runner_up": "Ko Lai Chak|HKG / Li Ching|HKG"
+    },
+    "Women's doubles": {
+     "runner_up": "Lee Eun-sil|KOR / Seok Eun-mi|KOR"
+    }
+   }
+  },
+  {
+   "year": "2008",
+   "city": "Beijing",
+   "country": "China",
+   "champions": {
+    "Men's singles": "Ma Lin|CHN",
+    "Women's singles": "Zhang Yining|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Hao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Wang Nan|CHN"
+    },
+    "Men's team": {
+     "runner_up": "Germany|GER"
+    },
+    "Women's team": {
+     "runner_up": "Singapore|SGP"
+    }
+   }
+  },
+  {
+   "year": "2012",
+   "city": "London",
+   "country": "Great Britain",
+   "champions": {
+    "Men's singles": "Zhang Jike|CHN",
+    "Women's singles": "Li Xiaoxia|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Hao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Ding Ning|CHN"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2016",
+   "city": "Rio de Janeiro",
+   "country": "Brazil",
+   "champions": {
+    "Men's singles": "Ma Long|CHN",
+    "Women's singles": "Ding Ning|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Zhang Jike|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Li Xiaoxia|CHN"
+    },
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "Germany|GER"
+    }
+   }
+  }
+ ],
+ "history": [
+  {
+   "h": "Doubles out, teams in",
+   "p": [
+    "After Athens 2004 the doubles events were replaced by team events, which have three players a side and include a doubles match. China won every team gold from 2008 to 2024, men's and women's."
+   ]
+  },
+  {
+   "h": "Los Angeles 2028",
+   "p": [
+    "The programme changes again at Los Angeles 2028: a mixed team event is added, men's and women's doubles return, and the separate men's and women's team events are dropped. The mixed team format follows the [ITTF Mixed Team World Cup](/competitions/mixed-team-world-cup.html)."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: List of Olympic medalists in table tennis",
+   "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_table_tennis"
+  },
+  {
+   "name": "Wikipedia: Table tennis at the Summer Olympics (medal table, LA 2028 programme)",
+   "url": "https://en.wikipedia.org/wiki/Table_tennis_at_the_Summer_Olympics"
+  },
+  {
+   "name": "WTT: Olympic Games Paris 2024 results",
+   "url": "https://www.worldtabletennis.com/"
+  }
+ ]
+}

@@ -379,7 +379,7 @@ def prize_sec(ev, all_events=None):
         rnotes.append("At team events, ranking points are shared among each team's players under the ITTF's ranking regulations, so they differ from player to player.")
     money_sec = (f'<section class="hub-sec" id="prize-money"><h2 class="section-title">Prize money</h2>{lead}{tables("prize") if show_prize else ""}'
                  f'<p class="small">{" ".join(mnotes)}</p></section>') if (total or show_prize) else ""
-    rank_sec = (f'<section class="hub-sec" id="rankings"><h2 class="section-title">Ranking Points</h2>{tables("points")}'
+    rank_sec = (f'<section class="hub-sec" id="ranking-points"><h2 class="section-title">Ranking Points</h2>{tables("points")}'
                 f'<p class="small">{" ".join(rnotes)} See how <a href="/guide/how-table-tennis-world-rankings-work.html">the world rankings work</a>.</p></section>') if (rounds or team) else ""
     def mini(col):
         grp = next((rs for n, rs in by.items() if "ingles" in n), None) or next(iter(by.values()), [])
@@ -557,7 +557,7 @@ def hub(ev, items, schedule, today, news):
     rules = rules_sec(ev)
     prizes, rankings, pheads = prize_sec(ev, _all_events())
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
-    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads" if "id=\"squads\"" in squads else "players", "Squads" if "id=\"squads\"" in squads else "Players", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("rankings", "Ranking Points", rankings),
+    jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads" if "id=\"squads\"" in squads else "players", "Squads" if "id=\"squads\"" in squads else "Players", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("ranking-points", "Ranking Points", rankings),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
     try:   # the competition this edition belongs to (data/competitions): its winners, history and records
         import build_competitions
