@@ -338,10 +338,16 @@ def make_tags(arts):
         full[key] = tagmod.footer(tg, sc)
         kind = LABEL.get(a.get("kind") or a["category"], a.get("kind") or a["category"])
         if a.get("day") and kind in ("Preview", "Review"):
-            kind = f"Day {a['day']} {kind.lower()}"
+            kind = day_label(a, kind, ev)
         items.append({"id": key, "url": f"/news/{slug}.html", "title": title, "summary": stand, "published": a.get("published") or a["date"] + "T09:00:00Z",
                       "when": pub_time(a), "category": a["category"], "kind": kind, "event": ev["id"] if ev else None, "tags": disp, "all": list(sc)})
     return tg, tagmap, items, full
+
+
+def day_label(a, kind, ev):
+    """"Day 3 review", or "Finals day review" when the piece covers the event's last day."""
+    last = ev and ev.get("end") and a.get("date") == ev["end"]
+    return f"Finals day {kind.lower()}" if last else f"Day {a['day']} {kind.lower()}"
 
 
 STORIES = []
@@ -811,7 +817,7 @@ def article_page(a, others, brief=False):
     words = sum(len(p.split()) for p in a["body"])
     kind = LABEL.get(a.get("kind") or a["category"], a.get("kind") or a["category"])
     if a.get("day") and kind in ("Preview", "Review"):   # daily tournament coverage: "Day 2 preview"
-        kind = f"Day {a['day']} {kind.lower()}"
+        kind = day_label(a, kind, event_of(a))
     if kind == "Update":   # short story, indexed like the rest (see UPDATE.md)
         kind = "Quick update"
     tag = f'<span class="tag" style="color:var(--{e(a["category"])}, var(--ink))">{e(kind)}'
