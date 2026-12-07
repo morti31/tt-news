@@ -17,6 +17,8 @@ jobs:
       - name: Read WTT's channel
         run: python3 tools/highlights_sync.py
       - name: Read WTT's finished streams and when each went on air (replay links from the first serve)
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python3 tools/streams_sync.py || true
       - name: Commit changes
         run: |

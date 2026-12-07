@@ -42,6 +42,26 @@ def tab_streams(channel):
     return out
 
 
+KEY = os.environ.get("YOUTUBE_API_KEY", "")
+
+
+def api_times(ids):
+    """{id: (start, end)} from the YouTube Data API (videos.list, liveStreamingDetails): 1 quota unit per 50 streams.
+    YouTube asks GitHub's runners to sign in on the player and watch pages, so the API key is the reliable way."""
+    out = {}
+    for i in range(0, len(ids), 50):
+        url = "https://www.googleapis.com/youtube/v3/videos?part=liveStreamingDetails&id=" + ",".join(ids[i:i + 50]) + "&key=" + KEY
+        try:
+            with urllib.request.urlopen(url, timeout=30) as r:
+                for it in json.loads(r.read().decode()).get("items", []):
+                    d = it.get("liveStreamingDetails") or {}
+                    if d.get("actualStartTime") and d.get("actualEndTime"):
+                        out[it["id"]] = (d["actualStartTime"], d["actualEndTime"])
+        except Exception as e:
+            print("YouTube Data API failed:", e)
+    return out
+
+
 def times(vid):
     """(start, end) in UTC ISO for a finished stream, or (None, None)."""
     body = json.dumps({"videoId": vid, "context": {"client": {"clientName": "WEB", "clientVersion": "2.20241126.01.00", "hl": "en", "gl": "GB"}}}).encode()
@@ -93,27 +113,33 @@ def main():
     except Exception:
         old = []
     known = {s["id"]: s for s in old}
-    rows, fetched = [], 0
+    rows, fetched, todo = [], 0, []
     for name, channel, _ in CHANNELS:
         for v in tab_streams(channel):
             if v["id"] in known:
                 rows.append(known[v["id"]])
                 continue
             p = parse(v["title"])
-            if not p or fetched >= 40:
-                continue
+            if p:
+                todo.append((name, v, p))
+    got = api_times([v["id"] for _, v, _ in todo]) if KEY and todo else {}
+    if not KEY:
+        print("no YOUTUBE_API_KEY: trying YouTube's pages, which often ask GitHub to sign in")
+    for name, v, p in todo:
+        s, e = got.get(v["id"], (None, None))
+        if not (s and e) and not KEY and fetched < 10:
             fetched += 1
             s, e = times(v["id"])
-            if not (s and e):   # upcoming, still live, or unreadable: try again next run
-                continue
-            rows.append({"id": v["id"], "title": v["title"], **p, "start": iso(s), "end": iso(e), "channel": name})
+        if not (s and e):   # upcoming, still live, or unreadable: try again next run
+            continue
+        rows.append({"id": v["id"], "title": v["title"], **p, "start": iso(s), "end": iso(e), "channel": name})
     seen, out = set(), []
     for s in sorted(rows + old, key=lambda s: s["start"], reverse=True):
         if s["id"] not in seen:
             seen.add(s["id"])
             out.append(s)
     out = out[:KEEP]
-    print(f"streams: {len(out)} saved, {fetched} looked up")
+    print(f"streams: {len(out)} saved, {len(todo)} new to look up, {len(got)} found through the API")
     if out == old:
         print("no change")
         return 0
