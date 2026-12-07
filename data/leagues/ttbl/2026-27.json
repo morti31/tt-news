@@ -1,7 +1,7 @@
 {
  "league": "ttbl",
  "season": "2026-27",
- "updated": "2026-12-07T08:20:00Z",
+ "updated": "2026-12-07T13:52:04Z",
  "ties": [
   {
    "id": "0c9590e2-c913-4572-b526-0ef82d28443d",
@@ -5259,21 +5259,6 @@
    "r": []
   },
   {
-   "id": "7d2ba05a-7973-4da6-a3d6-af3718cff5e1",
-   "d": "2027-02-07T13:00:00Z",
-   "g": "M",
-   "rd": "Matchday 15",
-   "home": "51a2bbfe-4158-447c-8515-53c830df44a8",
-   "away": "368d37d9-46a2-43a3-9d29-eb783e0de592",
-   "s": [
-    0,
-    0
-   ],
-   "st": "due",
-   "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/15/7d2ba05a-7973-4da6-a3d6-af3718cff5e1",
-   "r": []
-  },
-  {
    "id": "ad3b9a9e-4a83-4b9a-be35-3f79b833d273",
    "d": "2027-02-07T14:00:00Z",
    "g": "M",
@@ -5301,6 +5286,21 @@
    ],
    "st": "due",
    "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/15/8ecf234a-97a2-49eb-947b-c37fc3007bf0",
+   "r": []
+  },
+  {
+   "id": "7d2ba05a-7973-4da6-a3d6-af3718cff5e1",
+   "d": "2027-02-07T15:00:00Z",
+   "g": "M",
+   "rd": "Matchday 15",
+   "home": "51a2bbfe-4158-447c-8515-53c830df44a8",
+   "away": "368d37d9-46a2-43a3-9d29-eb783e0de592",
+   "s": [
+    0,
+    0
+   ],
+   "st": "due",
+   "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/15/7d2ba05a-7973-4da6-a3d6-af3718cff5e1",
    "r": []
   },
   {
@@ -5361,21 +5361,6 @@
    ],
    "st": "due",
    "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/16/8cb552f2-dab3-4655-97e0-8b9784a5b17d",
-   "r": []
-  },
-  {
-   "id": "eefff1b1-7dd8-444d-ab64-d9308b81d680",
-   "d": "2027-02-10T18:00:00Z",
-   "g": "M",
-   "rd": "Matchday 16",
-   "home": "0f6444ae-5f99-4ab3-bd1d-22fd80721530",
-   "away": "53d1dd63-865b-4d7e-aa62-49ea1c2d361b",
-   "s": [
-    0,
-    0
-   ],
-   "st": "due",
-   "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/16/eefff1b1-7dd8-444d-ab64-d9308b81d680",
    "r": []
   },
   {
@@ -5541,6 +5526,21 @@
    ],
    "st": "due",
    "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/18/e8f31b03-f5e5-4582-bcf9-ee7a0f7a6d39",
+   "r": []
+  },
+  {
+   "id": "eefff1b1-7dd8-444d-ab64-d9308b81d680",
+   "d": "2027-03-02T17:00:00Z",
+   "g": "M",
+   "rd": "Matchday 16",
+   "home": "0f6444ae-5f99-4ab3-bd1d-22fd80721530",
+   "away": "53d1dd63-865b-4d7e-aa62-49ea1c2d361b",
+   "s": [
+    0,
+    0
+   ],
+   "st": "due",
+   "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/16/eefff1b1-7dd8-444d-ab64-d9308b81d680",
    "r": []
   },
   {
