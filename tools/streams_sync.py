@@ -51,6 +51,9 @@ def times(vid):
         with urllib.request.urlopen(req, timeout=30) as r:
             d = json.loads(r.read().decode("utf-8", "ignore"))
         lb = ((d.get("microformat") or {}).get("playerMicroformatRenderer") or {}).get("liveBroadcastDetails") or {}
+        if not lb and not getattr(times, "said", False):   # say once why YouTube gave no times
+            times.said = True
+            print("player API:", vid, (d.get("playabilityStatus") or {}).get("status"), (d.get("playabilityStatus") or {}).get("reason"), sorted(d)[:12])
         if lb.get("startTimestamp") and lb.get("endTimestamp"):
             return lb["startTimestamp"], lb["endTimestamp"]
     except Exception as e:
@@ -58,6 +61,9 @@ def times(vid):
     try:   # the watch page carries the same details
         html = get(f"https://www.youtube.com/watch?v={vid}&hl=en")
         s = re.search(r'"startTimestamp":"([^"]+)"', html)
+        if not s and not getattr(times, "said2", False):
+            times.said2 = True
+            print("watch page:", vid, len(html), "playerResponse" in html, re.findall(r'"status":"([A-Z_]+)"', html)[:3])
         e = re.search(r'"endTimestamp":"([^"]+)"', html)
         if s and e:
             return s.group(1), e.group(1)
