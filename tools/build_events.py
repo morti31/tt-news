@@ -473,6 +473,13 @@ def groups_sec(ev):
             f'{h2h_grids(td["groups"], td["ties"], ev.get("start"))}</section>')
 
 
+def _comps():
+    if "c" not in _PZ:
+        import build_competitions
+        _PZ["c"] = build_competitions.load_all()
+    return _PZ["c"]
+
+
 def hub(ev, items, schedule, today, news):
     """items: list of (story_or_article dict, url, published, author name), newest first."""
     st = status(ev, today)
@@ -552,7 +559,13 @@ def hub(ev, items, schedule, today, news):
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
     jump = "".join(f'<a href="#{k}">{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads" if "id=\"squads\"" in squads else "players", "Squads" if "id=\"squads\"" in squads else "Players", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("rankings", "Ranking Points", rankings),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
-    facts = "".join(f"<dt>{k}</dt><dd>{v if k in ('Prize money', 'Ranking points') else e(v)}</dd>" for k, v in (("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
+    try:   # the competition this edition belongs to (data/competitions): its winners, history and records
+        import build_competitions
+        comp = build_competitions.competition_of(ev, _comps())
+    except Exception:
+        comp = None
+    comp_link = f'<a href="/competitions/{comp["slug"]}.html">{e(comp["name"])}: all editions</a>' if comp else ""
+    facts = "".join(f"<dt>{k}</dt><dd>{v if k in ('Prize money', 'Ranking points', 'Competition') else e(v)}</dd>" for k, v in (("Competition", comp_link), ("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
                                                                    ("Level", ev.get("level") or TIER_NAMES.get(ev["tier"], "")),
                                                                    ("Prize money", pheads.get("prize", "")), ("Ranking points", pheads.get("points", ""))) if v)
     # The sidebar sits beside the first sections only (live scores and results, or whatever comes first);

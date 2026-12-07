@@ -1,0 +1,75 @@
+{
+ "name": "WTT Finals",
+ "short": "WTT Finals",
+ "kicker": "WTT Series",
+ "tier": "champions",
+ "organiser": "World Table Tennis (WTT)",
+ "founded": "2021",
+ "frequency": "Every year, at the end of the season",
+ "tagline": "The season's top 16 men and women",
+ "match": "^wtt-(cup-)?finals-",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles"
+ ],
+ "facts": [
+  [
+   "Field",
+   "The top 16 men and women in the WTT Series Finals Race, plus doubles pairs (mixed doubles only from 2026)"
+  ],
+  [
+   "Predecessor",
+   "ITTF World Tour Grand Finals (1996 to 2019), ITTF Finals (2020)"
+  ],
+  [
+   "Hosts",
+   "Hong Kong (2025 to 2027)"
+  ]
+ ],
+ "summary": [
+  "The WTT Finals close the WTT Series each year. Entry is by the WTT Series Finals Race, which counts the ranking points a player earns through the season, so the field is the year's most successful players rather than the highest ranked.",
+  "The first edition, the WTT Cup Finals, was in Singapore in December 2021. The 2023 men's and women's events were split, the women in Nagoya and the men in Doha in January 2024, and Hong Kong hosts from 2025 to 2027."
+ ],
+ "history": [
+  {
+   "h": "Before WTT",
+   "p": [
+    "The Finals replaced the ITTF World Tour Grand Finals, held from 1996 to 2019 for the best players on the ITTF World Tour, and the ITTF Finals of 2020."
+   ]
+  },
+  {
+   "h": "The events",
+   "p": [
+    "Men's and women's doubles were part of the Finals in 2023 and 2024. Mixed doubles was added in 2025, and from 2026 the doubles events are mixed doubles only: seven pairs from the race and a host wild card."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: WTT Finals 2026 (field and prize fund)",
+   "url": "https://en.wikipedia.org/wiki/WTT_Finals_2026"
+  },
+  {
+   "name": "Wikipedia: ITTF World Tour Grand Finals",
+   "url": "https://en.wikipedia.org/wiki/ITTF_World_Tour_Grand_Finals"
+  },
+  {
+   "name": "WTT: WTT Finals Hong Kong 2026",
+   "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+  }
+ ],
+ "slug": "wtt-finals",
+ "editions": [
+  {
+   "year": "2023",
+   "city": "Nagoya and Doha",
+   "country": "Japan and Qatar",
+   "note": "Split in two: the women's events in Nagoya in December 2023, the men's in Doha in January 2024."
+  }
+ ],
+ "poster_title": "Season finale",
+ "poster_name": "World Table Tennis"
+}

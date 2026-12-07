@@ -1,0 +1,39 @@
+{
+ "name": "China Smash",
+ "short": "China Smash",
+ "kicker": "Grand Smashes",
+ "tier": "smash",
+ "organiser": "World Table Tennis (WTT)",
+ "founded": "2024",
+ "frequency": "Every year",
+ "tagline": "Beijing's Grand Smash",
+ "match": "^china-smash-\\d{4}$",
+ "parent": "wtt-grand-smash",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles"
+ ],
+ "facts": [
+  [
+   "Host",
+   "Beijing"
+  ],
+  [
+   "Level",
+   "Grand Smash, the top tier of the WTT Series"
+  ]
+ ],
+ "summary": [
+  "China Smash is one of the [WTT Grand Smashes](/competitions/wtt-grand-smash.html), the top tier of the WTT Series, with men's and women's singles, doubles and mixed doubles. It was first held in 2024."
+ ],
+ "sources": [
+  {
+   "name": "WTT: event pages and results",
+   "url": "https://www.worldtabletennis.com/"
+  }
+ ],
+ "slug": "china-smash"
+}

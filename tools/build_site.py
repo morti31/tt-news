@@ -1109,6 +1109,36 @@ def main():
         upsets.main()
     except Exception as ex:
         print("upsets: skipped,", ex)
+    try:   # Competition pages: /competitions/<slug> (tools/build_competitions.py, data/competitions)
+        import build_competitions as BC
+        comps = BC.load_all()
+        os.makedirs(os.path.join(ROOT, "competitions"), exist_ok=True)
+        today_c = dt.datetime.now(UK).date().isoformat()
+        with_art = {a.get("story_id") for a in arts}
+        for c in comps:
+            ids = {h["id"] for h in BC.hubs_for(c, EVENTS["events"])}
+            for k in c.get("children", []):
+                kc = next((x for x in comps if x["slug"] == k), None)
+                if kc:
+                    ids |= {h["id"] for h in BC.hubs_for(kc, EVENTS["events"])}
+            items = [(a, f"/news/{a['slug']}.html", a.get("published", a["date"]), f"By {author_of(a)['name']}, {pub_time(a)}") for a in arts if (event_of(a) or {}).get("id") in ids]
+            items += [(x, f"/news/{x['id']}.html", x.get("published", x["date"]), f"By {author_of(x)['name']}, {pub_time(x)}") for x in NEWS.get("stories", []) if x.get("event") in ids and x["id"] not in with_art]
+            items.sort(key=lambda x: x[2], reverse=True)
+            body = BC.page(c, comps, EVENTS["events"], items, today_c)
+            img = BC.header_img(c)
+            desc = c.get("description") or f'{c["name"]}: every winner and host since {c.get("founded", "the start")}, records, prize money, ranking points and news.'
+            open(os.path.join(ROOT, "competitions", c["slug"] + ".html"), "w", encoding="utf-8").write(
+                page(f'{c["name"]}: winners, history and records | Eleven', desc, f'{SITE}/competitions/{c["slug"]}.html', body, og_image=SITE + img if img else None))
+            urls.append((f'{SITE}/competitions/{c["slug"]}', today_c))
+        open(os.path.join(ROOT, "competitions", "index.html"), "w", encoding="utf-8").write(
+            page("Competitions: winners, history and records | Eleven", "The sport's recurring titles: every winner, host and record, from the World Championships to the Grand Smashes.",
+                 f"{SITE}/competitions/", BC.index(comps, EVENTS["events"], today_c)))
+        urls.append((f"{SITE}/competitions/", today_c))
+        print("competitions:", len(comps))
+    except Exception as ex:
+        import traceback
+        traceback.print_exc()
+        print("competitions: skipped,", ex)
     urls += build_guides.build(page, SITE, AUTHORS, avatar, linkify)
     # The schedule page is hand-written: its "Explained" block is filled in between markers
     sp = os.path.join(ROOT, "schedule.html")
@@ -1415,7 +1445,7 @@ def clean_url(text):
 def clean_urls():
     files = [os.path.join(ROOT, f) for f in ("sitemap.xml", "news-sitemap.xml", "feed.xml", "rankings.html", "about.html", "contact.html", "privacy.html",
                                              "corrections.html", "calendar.ics", "search.html", "index.html", "schedule.html", "404.html")]
-    for d in ("news", "events", "features", "guide", "tag", "players", "clubs"):
+    for d in ("news", "events", "features", "guide", "tag", "players", "clubs", "competitions"):
         files += glob.glob(os.path.join(ROOT, d, "*.html")) + glob.glob(os.path.join(ROOT, d, "*.ics"))
     files += [os.path.join(ROOT, "data", f) for f in ("article-index.json", "event-index.json", "top-stories.json", "lead.json", "features.json", "tags.json")]
     for f in files:
@@ -1469,7 +1499,7 @@ def version_assets():
     ver = {n: hashlib.md5(open(os.path.join(ROOT, n), "rb").read()).hexdigest()[:8] for n in names if os.path.exists(os.path.join(ROOT, n))}
     rx = re.compile(r'((?:src|href)=")(/?)(' + "|".join(re.escape(n) for n in ver) + r')(?:\?v=\w+)?(")')
     files = glob.glob(os.path.join(ROOT, "*.html"))
-    for d in ("news", "events", "features", "guide", "tag", "players", "clubs", "p0", "pt"):
+    for d in ("news", "events", "features", "guide", "tag", "players", "clubs", "competitions", "p0", "pt"):
         files += glob.glob(os.path.join(ROOT, d, "**", "*.html"), recursive=True)
     for f in files:
         t = open(f, encoding="utf-8").read()

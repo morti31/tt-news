@@ -1832,3 +1832,17 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 .en-rows{list-style:none;margin:8px 0 0;padding:0}.en-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:6px 0;border-bottom:1px solid var(--line,rgba(128,128,128,.2));font-size:15px}
 .en-n{width:1.6em;color:var(--muted);font-variant-numeric:tabular-nums}.en-who{flex:1;min-width:0}.en-pts{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
 .en-how{flex-basis:100%;padding-left:2.2em;font-size:13px;color:var(--muted)}.en-out .en-who{text-decoration:line-through;opacity:.6}.en-wd{font-size:14px}
+/* Competition pages (/competitions/, tools/build_competitions.py) */
+.cp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 8px}
+.cp-table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+.cp-table th,.cp-table td{padding:8px 10px;border-bottom:1px solid var(--line,rgba(128,128,128,.2));text-align:left;vertical-align:top}
+.cp-table thead th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+.cp-table tbody th{font-weight:700;white-space:nowrap}.cp-table tbody th a{color:inherit}
+.cp-where{white-space:nowrap}.cp-ctry{display:block;font-size:12px;color:var(--muted)}
+.cp-up{color:var(--muted);font-style:italic}.cp-note td{border-bottom:0;padding-top:0;font-size:13px;color:var(--muted)}
+.cp-narrow{min-width:0;max-width:560px}
+.cp-recs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.cp-rec h3{font-size:15px;margin:0 0 8px}.cp-rec ol{margin:0;padding-left:1.4em;font-size:14px;line-height:1.7}.cp-rec b{float:right;font-variant-numeric:tabular-nums}
+.cp-sub{font-size:18px;margin:24px 0 8px}.cp-lede{color:var(--muted);margin:-4px 0 12px}.cp-small{font-size:13px;color:var(--muted)}
+.cp-src{font-size:14px;line-height:1.7}.cp-none{color:var(--muted)}
+.cp-fin{display:block;font-size:12px;color:var(--muted);margin-top:2px}

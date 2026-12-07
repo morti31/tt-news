@@ -1,0 +1,135 @@
+{
+ "name": "ITTF Mixed Team World Cup",
+ "short": "Mixed Team World Cup",
+ "kicker": "Majors",
+ "tier": "world",
+ "organiser": "ITTF",
+ "founded": "2023",
+ "frequency": "Every year, in December",
+ "tagline": "Men and women in one team, first to eight games",
+ "match": "^mixed-team-world-cup-\\d{4}$",
+ "columns": [
+  "Mixed team",
+  "Third place"
+ ],
+ "facts": [
+  [
+   "Host",
+   "Chengdu, China (2023 to 2027)"
+  ],
+  [
+   "Trophy",
+   "The Guoliang-Sörling Trophy"
+  ],
+  [
+   "Teams",
+   "16 (2023 to 2025), 20 (2026)"
+  ],
+  [
+   "Format",
+   "Every match is best of three games; the first team to eight games wins the tie. Mixed doubles always opens"
+  ],
+  [
+   "Olympic link",
+   "The mixed team event joins the Olympic programme at Los Angeles 2028"
+  ]
+ ],
+ "summary": [
+  "The ITTF Mixed Team World Cup is the only world-level competition in which men and women play for the same team. The ITTF announced it in August 2023 as the return of the World Cup in a new form, and every edition so far has been played in Chengdu, which holds the hosting rights from 2023 to 2027.",
+  "A tie is a sequence of best-of-three matches, opening with mixed doubles and followed by singles and doubles, and every game counts: the first team to eight games wins. China have won every edition, each time without losing a tie."
+ ],
+ "editions": [
+  {
+   "year": "2023",
+   "champions": {
+    "Mixed team": "China|CHN",
+    "Third place": "Japan|JPN"
+   },
+   "finals": {
+    "Mixed team": {
+     "runner_up": "South Korea|KOR",
+     "score": "8-1"
+    }
+   },
+   "note": "The final stage was a round robin of eight teams; China beat South Korea 8-1 in the last tie to finish unbeaten."
+  },
+  {
+   "year": "2024",
+   "champions": {
+    "Mixed team": "China|CHN",
+    "Third place": "Hong Kong|HKG"
+   },
+   "finals": {
+    "Mixed team": {
+     "runner_up": "South Korea|KOR",
+     "score": "8-1"
+    }
+   }
+  },
+  {
+   "year": "2025",
+   "champions": {
+    "Third place": "Germany|GER"
+   }
+  },
+  {
+   "year": "2026",
+   "champions": {
+    "Mixed team": "China|CHN",
+    "Third place": "South Korea|KOR"
+   },
+   "finals": {
+    "Mixed team": {
+     "runner_up": "Japan|JPN",
+     "score": "8-1"
+    }
+   }
+  }
+ ],
+ "history": [
+  {
+   "h": "A World Cup reborn",
+   "p": [
+    "The ITTF's World Cup began in Hong Kong in 1980 as a singles event. In 2023 the federation revived the name for a mixed team competition, with men and women in one squad of three or four each, and a prize fund of US$800,000 at the first edition."
+   ]
+  },
+  {
+   "h": "China's run",
+   "p": [
+    "China beat South Korea 8-1 in the decisive tie of 2023 to finish unbeaten, beat them 8-1 again in the 2024 final, then beat Japan 8-1 in the finals of 2025 and 2026. In 2026 they won all 35 matches they played. Germany became the first European team on the podium in 2025, beating South Korea 8-7 for bronze; South Korea took the bronze back from Germany a year later ([Eleven's 2026 final report](/news/mixed-team-world-cup-2026-day-eight-review-results-highlights.html))."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "ITTF: ITTF unveils new Mixed Team World Cup in Chengdu (August 2023)",
+   "url": "https://ittf.com/2023/08/26/ittf-unveils-new-mixed-team-world-cup-in-chengdu"
+  },
+  {
+   "name": "ITTF: Dynamic playing system revealed (prize fund, 2023)",
+   "url": "https://www.ittf.com/2023/10/09/dynamic-playing-system-revealed-for-ittf-mixed-team-world-cup-2023"
+  },
+  {
+   "name": "Xinhua via People's Daily: China clinches inaugural Mixed Team World Cup (2023)",
+   "url": "https://en.people.cn/n3/2023/1211/c90000-20108191.html"
+  },
+  {
+   "name": "ITTF: China crowned Mixed Team World Cup 2024 champion",
+   "url": "https://ittf.com/2024/12/08/china-crowned-ittf-mixed-team-world-cup-2024-champion"
+  },
+  {
+   "name": "Butterfly: Mixed Team World Cup 2024, Hong Kong beat Romania for third",
+   "url": "https://butterflyonline.com/mixed-team-world-cup-china-wins-teamusa-finishes-8th/"
+  },
+  {
+   "name": "ETTU: China win the third Mixed Team World Cup, Germany take bronze (2025)",
+   "url": "https://www.ettu.org/2025/12/07"
+  },
+  {
+   "name": "WTT: Mixed Team World Cup 2026 results (event 3378)",
+   "url": "https://www.worldtabletennis.com/eventInfo?eventId=3378"
+  }
+ ],
+ "slug": "mixed-team-world-cup",
+ "poster_kicker": "ITTF"
+}
