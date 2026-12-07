@@ -1,7 +1,7 @@
 {
  "id": "bcl-men",
  "auto": true,
- "updated": "2026-12-07T16:51:00Z",
+ "updated": "2026-12-07T17:51:00Z",
  "season": "2026-27",
  "source": {
   "name": "Table Tennis England, British Clubs League",
@@ -23,14 +23,14 @@
      {
       "pos": 1,
       "team": "Ormesby TTC 1",
-      "p": 7,
-      "w": 7,
+      "p": 8,
+      "w": 8,
       "d": 0,
       "l": 0,
-      "for": 37,
-      "against": 12,
-      "diff": 25,
-      "pts": 21
+      "for": 42,
+      "against": 14,
+      "diff": 28,
+      "pts": 24
      },
      {
       "pos": 2,
@@ -47,17 +47,29 @@
      {
       "pos": 3,
       "team": "eBaTT 1",
-      "p": 7,
-      "w": 5,
+      "p": 8,
+      "w": 6,
       "d": 0,
       "l": 2,
-      "for": 30,
-      "against": 19,
-      "diff": 11,
-      "pts": 17
+      "for": 34,
+      "against": 22,
+      "diff": 12,
+      "pts": 20
      },
      {
       "pos": 4,
+      "team": "Ormeau 1",
+      "p": 8,
+      "w": 3,
+      "d": 0,
+      "l": 5,
+      "for": 27,
+      "against": 29,
+      "diff": -2,
+      "pts": 14
+     },
+     {
+      "pos": 5,
       "team": "North Ayrshire TT A",
       "p": 8,
       "w": 3,
@@ -69,7 +81,7 @@
       "pts": 14
      },
      {
-      "pos": 5,
+      "pos": 6,
       "team": "Fusion 1",
       "p": 8,
       "w": 3,
@@ -81,7 +93,7 @@
       "pts": 14
      },
      {
-      "pos": 6,
+      "pos": 7,
       "team": "DHS Hurricane Kingsway",
       "p": 8,
       "w": 3,
@@ -93,28 +105,16 @@
       "pts": 14
      },
      {
-      "pos": 7,
-      "team": "Ormeau 1",
-      "p": 5,
-      "w": 2,
-      "d": 0,
-      "l": 3,
-      "for": 15,
-      "against": 20,
-      "diff": -5,
-      "pts": 9
-     },
-     {
       "pos": 8,
       "team": "Nottingham 1",
-      "p": 7,
+      "p": 8,
       "w": 0,
       "d": 0,
-      "l": 7,
+      "l": 8,
       "for": 4,
-      "against": 45,
-      "diff": -41,
-      "pts": 7
+      "against": 52,
+      "diff": -48,
+      "pts": 8
      }
     ]
    }
@@ -346,8 +346,11 @@
    "when": "2026-12-05T14:30:00Z",
    "home": "Ormeau 1",
    "away": "Ormesby TTC 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    2,
+    5
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
@@ -398,8 +401,11 @@
    "when": "2026-12-06T09:30:00Z",
    "home": "Nottingham 1",
    "away": "Ormeau 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    0,
+    7
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
@@ -450,8 +456,11 @@
    "when": "2026-12-06T13:30:00Z",
    "home": "eBaTT 1",
    "away": "Ormeau 1",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    4,
+    3
+   ],
+   "status": "finished",
    "round": "Weekend 2"
   },
   {
