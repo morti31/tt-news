@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:34:00Z",
+ "updated": "2026-12-07T17:21:00Z",
  "events": {
   "2346": {
    "rounds": [
@@ -12297,7 +12297,63 @@
   },
   "3255": {
    "total": 1300000,
-   "currency": "US$"
+   "currency": "US$",
+   "rounds": [
+    {
+     "event": "Singles",
+     "place": "Champion",
+     "prize": 80000,
+     "points": 1500
+    },
+    {
+     "event": "Singles",
+     "place": "Finalist",
+     "prize": 44000,
+     "points": 1050
+    },
+    {
+     "event": "Singles",
+     "place": "Semifinals",
+     "prize": 26000,
+     "points": 680
+    },
+    {
+     "event": "Singles",
+     "place": "Quarterfinals",
+     "prize": 18000,
+     "points": 450
+    },
+    {
+     "event": "Singles",
+     "place": "Round of 16",
+     "prize": 14000,
+     "points": 100
+    },
+    {
+     "event": "Mixed Doubles",
+     "place": "Champion",
+     "prize": 14000,
+     "points": 1500
+    },
+    {
+     "event": "Mixed Doubles",
+     "place": "Finalist",
+     "prize": 11000,
+     "points": 1050
+    },
+    {
+     "event": "Mixed Doubles",
+     "place": "Semifinals",
+     "prize": 8000,
+     "points": 270
+    },
+    {
+     "event": "Mixed Doubles",
+     "place": "Quarterfinals",
+     "prize": 4750,
+     "points": 20
+    }
+   ]
   },
   "3256": {
    "total": 300000,
