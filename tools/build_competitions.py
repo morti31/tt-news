@@ -362,13 +362,21 @@ def page(c, comps, events, items, today):
 </main>"""
 
 
+# Index order: biggest titles first, within and across sections
+RANK = ["olympic-games", "world-championships", "world-team-championships", "world-cup", "mixed-team-world-cup",
+        "wtt-finals", "wtt-grand-smash", "china-smash", "singapore-smash", "europe-smash", "united-states-smash",
+        "asian-games", "asian-championships", "european-championships", "european-games", "pan-american-games",
+        "pan-american-championships", "african-championships", "oceania-championships", "team-world-cup", "saudi-smash"]
+GROUP_RANK = ["Majors", "WTT Series", "Grand Smashes", "Continental"]
+
+
 def index(comps, events, today):
-    groups = collections.OrderedDict()
+    comps = sorted(comps, key=lambda c: RANK.index(c["slug"]) if c["slug"] in RANK else len(RANK))
+    groups = collections.OrderedDict((g, []) for g in GROUP_RANK)
     for c in comps:
         if not c.get("ended"):
             groups.setdefault(c.get("kicker", "Competitions"), []).append(c)
-    if "Continental" in groups:
-        groups.move_to_end("Continental")   # continental titles after the world events, just above the retired ones
+    groups = collections.OrderedDict((g, cs) for g, cs in groups.items() if cs)
     gone = [c for c in comps if c.get("ended")]
     if gone:
         groups["No longer held"] = gone   # retired competitions sit together at the bottom
