@@ -278,6 +278,8 @@ def _row(r, wtt):
     if r.get("team"):   # a team tie: no point by point of its own; its matches open one by one below it
         attrs = f' data-key="{e(r["key"])}"' if r["key"] else ""
         attrs += f' data-tie="{e(str(wtt))}|{e(r["code"])}"' if r.get("code") else ""
+    nats = " ".join(sorted({n for p in ps if p for n in str(p.get("nat") or "").replace("/", " ").split() if n}))
+    attrs += f' data-nats="{e(nats)}"' if nats else ""
     row = f'''<li class="mc-row{" done" if played else ""}{" mc-team" if r.get("team") else ""}" data-g="{_gender(r["event"])}"{attrs}>
 <span class="mc-time"><time datetime="{e(r["when"])}" data-lt="hm">{status}</time></span>
 <span class="mc-main"><span class="mc-label">{e(label)}</span>{names}</span>
@@ -357,7 +359,13 @@ def section(ev, schedule, today_iso=None):
     if len(keys) > 1:
         filt = '<div class="toggle mc-filter" role="group" aria-label="Show">' + '<button type="button" data-g="all" aria-pressed="true">All</button>' + "".join(
             f'<button type="button" data-g="{g}" aria-pressed="false">{e(names[g])}</button>' for g in keys) + "</div>"
-    return f'''<section class="hub-sec mc" id="matches" aria-labelledby="matches-h"{f' data-wtt="{e(str(ev["wtt_id"]))}"' if ev.get("wtt_id") else ""}>
+    nat_set = sorted({n for r in matches for p in (r.get("players") or []) if p for n in str(p.get("nat") or "").replace("/", " ").split() if re.fullmatch(r"[A-Z]{3}", n)})
+    if len(matches) > 8:   # find a player or a country: filters every day's list as you type
+        filt += ('<div class="mc-find"><label class="sr-only" for="mc-q">Find a player</label><input id="mc-q" class="mc-q" type="search" placeholder="Find a player" autocomplete="off">'
+                 + (f'<label class="sr-only" for="mc-nat">Country</label><select id="mc-nat" class="mc-nat"><option value="">All countries</option>'
+                    + "".join(f'<option value="{n}">{e(nm)}</option>' for nm, n in sorted((teams.team_name(n) or n, n) for n in nat_set)) + "</select>" if len(nat_set) > 1 else "")
+                 + "</div>")
+    return f'''<section class="hub-sec mc" id="matches" aria-labelledby="matches-h"{f' data-wtt="{e(str(ev["wtt_id"]))}"' if ev.get("wtt_id") else ""} data-replay-q="{e(ev.get("stream_q") or (ev.get("city", "") + " " + str(ev.get("year", ""))).strip())}">
 <div class="mc-head"><h2 class="section-title" id="matches-h">Matches</h2>{filt}</div>
 <div class="mc-tabs" role="tablist" aria-label="Day">{"".join(tabs)}</div>
 {"".join(panels)}

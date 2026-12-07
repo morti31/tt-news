@@ -312,6 +312,37 @@ def social(posts):
 
 
 SCRIPT = """<script>
+// Match centre filters together: the event buttons, "Find a player" and the country list (remembered on this browser)
+function mcApply(box) {
+  var on = box.querySelector('.mc-filter button[aria-pressed="true"]'), g = on ? on.dataset.g : "all";
+  var q = ((box.querySelector(".mc-q") || {}).value || "").trim().toLowerCase(), c = (box.querySelector(".mc-nat") || {}).value || "";
+  box.querySelectorAll(".mc-row").forEach(function (r) {
+    var n = r.nextElementSibling, sub = n && n.classList.contains("mc-rubs-wrap") ? n.textContent : "";   // a tie's matches count too
+    var ok = (g === "all" || r.dataset.g === g) && (!q || (r.textContent + " " + sub).toLowerCase().indexOf(q) >= 0)
+      && (!c || (" " + (r.dataset.nats || "") + " ").indexOf(" " + c + " ") >= 0);
+    r.hidden = !ok;
+    if (sub || (n && n.classList.contains("mc-rubs-wrap"))) n.hidden = !ok;
+  });
+  box.querySelectorAll(".mc-day").forEach(function (p) {
+    var none = !p.querySelector(".mc-row:not([hidden])"), msg = p.querySelector(".mc-none");
+    if (none && !msg) p.insertAdjacentHTML("beforeend", '<p class="mc-none">No matches on this day for that search.</p>');
+    if (!none && msg) msg.remove();
+  });
+}
+document.addEventListener("input", function (ev) { var b = ev.target.closest(".mc-q"); if (b) mcApply(b.closest(".mc")); });
+document.addEventListener("change", function (ev) {
+  var s = ev.target.closest(".mc-nat");
+  if (!s) return;
+  try { localStorage.setItem("eleven-mc-nat", s.value); } catch (e) {}
+  mcApply(s.closest(".mc"));
+});
+document.addEventListener("DOMContentLoaded", function () {
+  var c = ""; try { c = localStorage.getItem("eleven-mc-nat") || ""; } catch (e) {}
+  if (!c) return;
+  document.querySelectorAll(".mc .mc-nat").forEach(function (s) {
+    if (s.querySelector('option[value="' + c + '"]')) { s.value = c; mcApply(s.closest(".mc")); }
+  });
+});
 document.addEventListener("click", function (ev) {
   var b = ev.target.closest(".yt");
   if (b) {
@@ -334,7 +365,7 @@ document.addEventListener("click", function (ev) {
   if (g) {   // match centre: all matches or one event
     var box = g.closest(".mc");
     box.querySelectorAll(".mc-filter button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === g)); });
-    box.querySelectorAll(".mc-row").forEach(function (r) { r.hidden = g.dataset.g !== "all" && r.dataset.g !== g.dataset.g; });
+    mcApply(box);
     return;
   }
   var t = ev.target.closest(".draw-toggle button");

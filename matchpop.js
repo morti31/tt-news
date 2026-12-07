@@ -160,6 +160,7 @@
 
   // Any card with data-match opens here, wherever it was drawn and however late
   document.addEventListener("click", (e) => {
+    if (e.target.closest(".rp-watch")) return;   // a replay link opens YouTube, not the point-by-point pop-up
     const a = e.target.closest("[data-match]");
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
     const [event, code] = a.dataset.match.split("|");

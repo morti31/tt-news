@@ -1853,3 +1853,45 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
 .cp-ended{background:var(--panel,rgba(128,128,128,.08));border-left:4px solid var(--muted);padding:10px 14px;margin:0 0 16px}
 .ev-often{display:block;font-weight:700;font-size:14px}
 .ev-next{display:block;margin-top:4px;color:var(--live);font-weight:700;font-size:14px}
+
+/* Display settings (prefs.js): the header button and panel */
+.dp-btn { display: inline-flex; align-items: center; gap: 6px; flex: none; color: inherit; background: none; cursor: pointer;
+  font: 600 14px "Figtree", system-ui, sans-serif; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(127, 127, 127, .35); }
+.dp-btn:hover, .dp-btn[aria-expanded="true"] { border-color: currentColor; }
+.dp-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.dp-pop { background: var(--card); border-bottom: 1px solid var(--rule); box-shadow: 0 10px 30px rgba(23, 40, 70, .12); position: relative; z-index: 49; }
+.dp-inner { display: flex; flex-wrap: wrap; gap: 14px 32px; padding-top: 16px; padding-bottom: 16px; }
+.dp-row { margin: 0; padding: 0; border: 0; display: flex; gap: 10px 16px; align-items: flex-start; flex-wrap: wrap; font-size: 15px; }
+.dp-row legend { font-weight: 700; padding: 0; margin-bottom: 6px; width: 100%; }
+.dp-row small { display: block; color: var(--muted); max-width: 46ch; margin-top: 2px; }
+.dp-row input { accent-color: var(--live); margin-top: 3px; }
+.dp-row label { display: inline-flex; gap: 6px; align-items: center; }
+@media (max-width: 640px) {
+  .masthead-inner .dp-btn { position: absolute; top: 12px; right: 62px; padding: 8px; }
+  .dp-btn span { display: none; }
+}
+
+/* Spoiler-free mode: results stay blurred, and winners unmarked, until the reader taps the match */
+html.spoil :is(.mc-row, .mc-rub, .lv-card, .br-match, .score-card, .champ, .cl-comp, .cl-m.done):not(.rv):not(.live-card) { cursor: pointer; }
+html.spoil :is(.mc-row, .mc-rub):not(.rv) :is(.mc-sets, .mc-games),
+html.spoil .lv-card:not(.rv) :is(.lv-sets, .lv-table td, .mc-rub-list),
+html.spoil .br-match:not(.rv) .sc,
+html.spoil .br-round:not(:first-child) .br-match:not(.rv) .br-p:not(.pending) :is(.nm, .nat),
+html.spoil .score-card:not(.rv):not(.live-card):has(.row b) .row,
+html.spoil .champ:not(.rv) :is(.champ-name, .champ-final),
+html.spoil .cl-comp:not(.rv) tbody,
+html.spoil .cl-m.done:not(.rv) .cl-sc { filter: blur(7px); user-select: none; }
+html.spoil :is(.mc-row, .mc-rub):not(.rv) .mc-p,
+html.spoil .br-match:not(.rv) .br-p,
+html.spoil .score-card:not(.rv) .row,
+html.spoil .cl-m.done:not(.rv) .cl-t { font-weight: 600; color: inherit; }
+html.spoil .lv-card:not(.rv) .lv-won th { font-weight: 600; }
+html.spoil .br-match:not(.rv) .br-p .sc { color: inherit; }
+html.spoil .champ:not(.rv)::after, html.spoil .cl-comp:not(.rv) caption::after { content: " · Tap to reveal"; font-size: 13px; color: var(--muted); }
+.lv-ctx{margin:8px 0 0;font-size:13px;line-height:1.4;color:var(--muted)}
+html.spoil .lv-card:not(.rv) .lv-ctx{display:none}
+.rp-watch{margin-left:6px;font-weight:700;color:var(--live);text-decoration:none;white-space:nowrap}.rp-watch::before{content:"\25B6\FE0E ";font-size:.8em}.rp-watch:hover{text-decoration:underline}
+.mc-find{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;width:100%}
+.mc-find input,.mc-find select{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink)}
+.mc-find input{flex:1 1 180px;min-width:0}
+.mc-none{padding:12px 10px;color:var(--muted);margin:0}

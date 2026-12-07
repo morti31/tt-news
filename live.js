@@ -39,8 +39,59 @@
         <td class="lv-sets">${m.score[i]}</td>${cells}</tr>`;
     };
     const meta = live ? `<span class="lv-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Final";
-    return `<article class="lv-card${live ? " is-live" : ""}"${event && m.code ? ` data-match="${esc(event)}|${esc(m.code)}" tabindex="0" role="button" aria-label="${esc(m.sides.map((x) => x.name).join(" v "))}: point by point"` : ""}><p class="lv-meta"><span>${meta}</span><span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
-      <table class="lv-table"><caption class="sr-only">${esc(m.sides.map((s) => s.name).join(" v "))}</caption><tbody>${row(0)}${row(1)}</tbody></table>${!live && m.end ? `<p class="done-at">${esc(new Date(m.end).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }))}, ${esc(new Date(m.end).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }))}</p>` : ""}</article>`;
+    return `<article class="lv-card${live ? " is-live" : ""}"${!live && m.start ? ` data-start="${esc(m.start)}" data-table="${esc(m.table || "")}"` : ""}${event && m.code ? ` data-match="${esc(event)}|${esc(m.code)}" tabindex="0" role="button" aria-label="${esc(m.sides.map((x) => x.name).join(" v "))}: point by point"` : ""}><p class="lv-meta"><span>${meta}</span><span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
+      <table class="lv-table"><caption class="sr-only">${esc(m.sides.map((s) => s.name).join(" v "))}</caption><tbody>${row(0)}${row(1)}</tbody></table>${context(m) ? `<p class="lv-ctx">${esc(context(m))}</p>` : ""}${!live && m.end ? `<p class="done-at">${esc(new Date(m.end).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }))}, ${esc(new Date(m.end).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }))}</p>` : ""}</article>`;
+  }
+
+  // A line of context under a live singles match, from figures worked out at build time (tools/live_stats.py, inlined
+  // on the page as data-stats), so this does a lookup and no sums: "Players 2-0 down win 6% of best-of-five matches".
+  let STATS;
+  const stats = () => {
+    if (STATS === undefined) { try { STATS = JSON.parse((document.querySelector("[data-stats]") || {}).dataset?.stats || "null"); } catch (e) { STATS = null; } }
+    return STATS;
+  };
+  function context(m) {
+    const S = stats();
+    if (!S || m.team || m.status !== "live" || !m.score || / \/ /.test(m.sides.map((x) => x.name).join(""))) return "";
+    const [a, b] = m.score.map(Number);
+    const best = m.best || (Math.max(a, b) >= 3 ? 7 : 5);
+    const T = S["bo" + best];
+    if (!T) return "";
+    const span = S.from && S.to ? `${S.from} to ${S.to}` : "recent seasons";
+    if (a === b) {
+      if (!a || !T.first_game) return "";
+      return `The winner of the first game has won ${Math.round(T.first_game)}% of best-of-${best === 7 ? "seven" : "five"} singles matches since ${S.from}.`;
+    }
+    const c = T.comeback[`${Math.max(a, b)}-${Math.min(a, b)}`];
+    if (!c) return "";
+    return `Players ${Math.min(a, b)}-${Math.max(a, b)} down have come back to win ${c.pct < 10 ? c.pct : Math.round(c.pct)}% of best-of-${best === 7 ? "seven" : "five"} singles matches (${c.n.toLocaleString("en-GB")} matches, ${span}).`;
+  }
+
+  // Replays from the first serve: a finished match links to its table's stream at the moment it started. The streams
+  // and the times they went on air come from data/wtt-streams.json (saved by GitHub, tools/streams_sync.py), so this is
+  // one small static file and a comparison of dates, with nothing worked out by the worker.
+  let STREAMS = null, streamsP = null;
+  const loadStreams = () => streamsP || (streamsP = fetch("/data/wtt-streams.json").then((r) => (r.ok ? r.json() : {})).then((d) => (STREAMS = d.streams || [])).catch(() => (STREAMS = [])));
+  const replayQ = () => { const q = document.querySelector("[data-replay-q], [data-stream-q]"); return q ? (q.dataset.replayQ || q.dataset.streamQ || "") : ""; };
+  function replayUrl(start, table) {
+    const t = Date.parse(start), words = replayQ().toLowerCase().split(/\s+/).filter(Boolean);
+    if (!STREAMS || !STREAMS.length || isNaN(t) || !words.length) return "";
+    const tb = table ? String(table).replace(/^table\s*/i, "T").replace(/\s+/g, "").toUpperCase() : "";
+    const hits = STREAMS.filter((s) => words.every((w) => s.tag.toLowerCase().includes(w)) && Date.parse(s.start) <= t && t < Date.parse(s.end));
+    const s = (tb && hits.find((x) => x.table && x.table.toUpperCase() === tb)) || (hits.length === 1 && (!tb || !hits[0].table) ? hits[0] : null);
+    if (!s) return "";
+    const off = Math.max(0, Math.round((t - Date.parse(s.start)) / 1000) - 20);   // a few seconds early, so the first serve isn't missed
+    return `https://www.youtube.com/watch?v=${encodeURIComponent(s.id)}&t=${off}s`;
+  }
+  function replays() {
+    const rows = document.querySelectorAll("[data-start]:not([data-rp])");
+    if (!rows.length) return;
+    loadStreams().then(() => rows.forEach((el) => {
+      el.dataset.rp = "1";
+      const u = replayUrl(el.dataset.start, el.dataset.table);
+      const at = u && el.querySelector(".mc-label, .lv-meta > span:last-child");
+      if (at) at.insertAdjacentHTML("beforeend", ` <a class="rp-watch" href="${esc(u)}" target="_blank" rel="noopener">Replay</a>`);
+    }));
   }
 
   // The match centre's rows (data-key = the two players' names): live scores and fresh results go straight in
@@ -60,6 +111,7 @@
       const won = live ? -1 : (sc[0] > sc[1] ? 0 : 1);
       r.classList.toggle("is-live", live);
       r.classList.toggle("done", !live);
+      if (!live && m.start) { r.dataset.start = m.start; r.dataset.table = m.table || ""; }
       r.querySelector(".mc-time time").textContent = live ? "Live" : "Result";
       r.querySelectorAll(".mc-p").forEach((p, i) => p.classList.toggle("won", won === i));
       r.querySelector(".mc-sets").innerHTML = sc.map((v, i) => `<b class="${won === i ? "won" : ""}">${v}</b>`).join("");
@@ -102,6 +154,7 @@
         now.innerHTML = d.live.length ? d.live.map((m) => card(m, id)).join("") : '<p class="lv-empty">No match in play right now. Scores appear here as soon as the next one starts.</p>';
         if (done) done.innerHTML = d.results.slice(0, 12).map((m) => card(m, id)).join("");
         overlay(d, id);
+        replays();
         note.textContent = `Updated ${time(d.updated)}. Live data from World Table Tennis.`;
         el.hidden = done ? !(d.live.length || d.results.length) : !d.live.length;   // "Live now" only while a match is on
         document.querySelectorAll("[data-live-link]").forEach((a) => (a.hidden = el.hidden));   // the "Live" jump link follows the section
@@ -116,7 +169,7 @@
 
   // Event pages without live scores (finished events): fill in the match centre once, so every played match
   // has its result and opens point by point
-  if (!document.querySelector("[data-wtt-live]")) document.querySelectorAll(".mc[data-wtt]").forEach((el) => get(el.dataset.wtt, true).then((d) => overlay(d, el.dataset.wtt)).catch(() => {}));
+  if (!document.querySelector("[data-wtt-live]")) document.querySelectorAll(".mc[data-wtt]").forEach((el) => get(el.dataset.wtt, true).then((d) => { overlay(d, el.dataset.wtt); replays(); }).catch(() => {}));
 
   document.querySelectorAll("[data-stream-q]").forEach((el) => { if (window.ElevenStream && !el.closest(".onnow")) window.ElevenStream(el); });
 

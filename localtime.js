@@ -8,12 +8,14 @@
   function run(root) {
     (root || document).querySelectorAll("time[data-lt]").forEach((t) => {
       const d = new Date(t.getAttribute("datetime"));
-      if (isNaN(d) || !/^(\d{2}:\d{2}|\w{3} \d+ \w{3}, \d{2}:\d{2})$/.test(t.textContent.trim())) return;   // leave "Live" and "Result" alone
+      if (isNaN(d) || !/^(\d{1,2}:\d{2}( [ap]m)?|\w{3} \d+ \w{3}, \d{1,2}:\d{2}( [ap]m)?)$/.test(t.textContent.trim())) return;   // leave "Live" and "Result" alone
       const o = t.dataset.lt === "dhm" ? dhm : hm;
       t.textContent = d.toLocaleString("en-GB", o).replace(/^(\w{3}),? /, "$1 ");
       t.title = `${d.toLocaleString("en-GB", { ...dhm, timeZone: "Europe/London" })} UK time`;
     });
     document.querySelectorAll("[data-tz-note]").forEach((n) => {
+      const P = window.ElevenPrefs || {};
+      if (P.tz === "uk") { n.textContent = "Times are in UK time."; return; }
       if (!zone) return;
       const city = zone.split("/").pop().replace(/_/g, " ");
       n.textContent = `Times are in your local time (${city}${name(new Date()) ? ", " + name(new Date()) : ""}).`;

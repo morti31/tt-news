@@ -144,6 +144,7 @@ function match(card, ranks = {}, venue = false, td = null) {
     table: (venue && card.venueName) || card.tableName || null,
     status: live ? "live" : "final",
     game: Number(card.currentGameNumber) || null,
+    best: Number((card.matchConfig || {}).bestOfXGames) || null,   // best of 5 or 7, when WTT sends it (for live.js's context line)
     sides: comps.map((c) => {
       const players = c.players || [];
       const rank = players.length <= 1 ? ranks[String((players[0] && players[0].playerId) || c.competitiorId)] : undefined;

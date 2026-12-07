@@ -254,9 +254,11 @@ A story is never only a story. Before committing, apply what it changes everywhe
 
 Moved to UPDATE-REFERENCE.md (same heading). Read it there only when this run touches the subject.
 
-## Weekly rankings brief
+## Weekly rankings brief and roundup
 
-Every Tuesday morning `data/ranking-brief.json` is rewritten from WTT's ranking records: the biggest movers in the top 100 (three places or more) with the events that moved them (`why`, points gained or lost), and the points the top 20 men and women must defend in the next four weeks (`defending`). The first news run after it changes reads it. When the week has a real story (a new No. 1 or top-10 change, a big climb from a title, a leading player about to lose a big result), write a "World rankings" news article built from it, checking every figure against `data/rankings.json` and the player's breakdown; otherwise use it for context in other stories. Never invent a reason for a move that the brief does not give.
+Every Tuesday morning `data/ranking-brief.json` is rewritten from WTT's ranking records: the biggest movers in the top 100 (three places or more) with the events that moved them (`why`, points gained or lost), and the points the top 20 men and women must defend in the next four weeks (`defending`).
+
+**Weekly rankings roundup (Tom, 7 December 2026): publish one every week.** In the first news run after `data/rankings.json` changes week, run `python3 tools/rankings_roundup.py` (it compares the new list with last week's copy in git: No. 1 and the lead, the top 10 with points gained, new names in the top 10, 50 and 100, the biggest climbers and fallers, and every English, Scottish and Welsh player in the top 300) and read `data/ranking-brief.json` for the reasons. Publish "Weekly rankings roundup: <D Month YYYY>" with story `id` `rankings-roundup-<YYYY-MM-DD>` (the ranking's date), slug `world-rankings-roundup-<YYYY-MM-DD>`, category International, `"kind": "Rankings"`. Headline the week's main move ("Wang Chuqin takes third as Wang Manyu's lead narrows"), then: `## Men` and `## Women` (equal weight), each with No. 1 and the lead, top-10 changes and the biggest climbers with the event that moved them; `## British players`; and `## Points to defend` from `defending` (what the leaders could lose in the next four weeks). Link `/rankings.html` and player profiles. A full article when the week supports 400 words, otherwise a quick update; never pad a quiet week. Never invent a reason for a move that the brief does not give, and check every figure against `data/rankings.json`. Use the brief for context in other stories too.
 
 ## Doubles rankings
 

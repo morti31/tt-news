@@ -505,6 +505,20 @@ def updated_line(ev, st):
             f'{t.day} {t:%B %Y}, {t:%H:%M}</time> UK time.</p>')
 
 
+_STATS = None
+def live_stats_attr():
+    """The live context figures (tools/live_stats.py), inlined so the live scores fetch nothing extra."""
+    global _STATS
+    if _STATS is None:
+        try:
+            import live_stats
+            d = live_stats.build()
+            _STATS = json.dumps({k: d[k] for k in ("from", "to", "bo5", "bo7")}, separators=(",", ":"))
+        except Exception:
+            _STATS = ""
+    return _STATS
+
+
 def hub(ev, items, schedule, today, news):
     """items: list of (story_or_article dict, url, published, author name), newest first."""
     st = status(ev, today)
@@ -537,7 +551,7 @@ def hub(ev, items, schedule, today, news):
     import datetime as _dt
     _eve = (_dt.date.fromisoformat(ev["start"]) - _dt.timedelta(days=1)).isoformat() if ev.get("start") else "9999"
     if ev.get("wtt_id") and st != "past" and today >= _eve:
-        live_sec = (f'<section class="hub-sec lv" id="live" data-wtt-live="{e(ev["wtt_id"])}" hidden>'
+        live_sec = (f'<section class="hub-sec lv" id="live" data-wtt-live="{e(ev["wtt_id"])}" data-stats="{e(live_stats_attr())}" hidden>'
                     f'<div id="stream" class="hub-stream" data-stream-q="{e(ev.get("stream_q") or ev["city"] + " " + ev["year"])}" hidden></div>'
                     '<h2 class="section-title"><span class="lv-dot"></span>Live now</h2><div class="lv-now"></div><p class="small lv-note"></p></section>')
     champs = (components.champions(ev.get("draw")) or ev.get("champions") or []) if st == "past" else []
