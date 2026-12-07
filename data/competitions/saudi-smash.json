@@ -5,8 +5,8 @@
  "tier": "smash",
  "organiser": "World Table Tennis (WTT)",
  "founded": "2024",
- "frequency": "Held in 2024",
- "tagline": "Jeddah's Grand Smash",
+ "frequency": "No longer held",
+ "tagline": "Held once, in 2024",
  "match": "^saudi-smash-\\d{4}$",
  "parent": "wtt-grand-smash",
  "columns": [
@@ -27,16 +27,21 @@
   ]
  ],
  "summary": [
-  "Saudi Smash is one of the [WTT Grand Smashes](/competitions/wtt-grand-smash.html), the top tier of the WTT Series, with men's and women's singles, doubles and mixed doubles. It was first held in 2024."
+  "Saudi Smash was one of the [WTT Grand Smashes](/competitions/wtt-grand-smash.html), the top tier of the WTT Series, with men's and women's singles, doubles and mixed doubles."
  ],
  "sources": [
   {
    "name": "WTT: event pages and results",
    "url": "https://www.worldtabletennis.com/"
+  },
+  {
+   "name": "SportBusiness: WTT nets Saudi Arabia as long-term host of elite Grand Smash",
+   "url": "https://sportbusiness.com/news/wtt-nets-saudi-arabia-as-long-term-host-of-elite-grand-smash"
   }
  ],
  "slug": "saudi-smash",
  "link_names": [
   "Saudi Smash"
- ]
+ ],
+ "ended": "Saudi Smash was held once, in Jeddah in May 2024, after Saudi Arabia agreed a multi-year deal with WTT to stage a Grand Smash. It has not been on the WTT calendar since, and no further edition has been announced."
 }

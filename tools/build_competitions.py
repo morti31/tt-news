@@ -253,9 +253,10 @@ def page(c, comps, events, items, today):
         cards = "".join(f'''<div class="champ"><span class="champ-ev">{e(k)}</span><p class="champ-name">{who(latest["champions"][k])}</p></div>'''
                         for k in cols if latest["champions"].get(k))
         lk = f'<a href="/events/{latest["hubs"][0]["id"]}.html">{e(latest["year"])} {e(latest.get("city", ""))}</a>' if latest["hubs"] else f'{e(latest["year"])} {e(latest.get("city", ""))}'
-        cur = (f'<section class="hub-sec champs-sec" id="champions"><h2 class="section-title">Current champions</h2>'
+        cur = (f'<section class="hub-sec champs-sec" id="champions"><h2 class="section-title">{"Last champions" if c.get("ended") else "Current champions"}</h2>'
                f'<p class="cp-lede">From the {lk} edition.</p><div class="champs" style="--tier:{build_events.TIERS.get(c.get("tier"), "#17202b")}">{cards}</div></section>')
-    about = f'<section class="hub-sec hub-story" id="about"><h2 class="section-title">About</h2>{summary}</section>' if summary else ""
+    ended = f'<p class="cp-ended"><b>No longer held.</b> {_md(c["ended"])}</p>' if c.get("ended") else ""
+    about = f'<section class="hub-sec hub-story" id="about"><h2 class="section-title">About</h2>{ended}{summary}</section>' if (summary or ended) else ""
 
     kids = ""
     if c.get("children"):
@@ -267,7 +268,7 @@ def page(c, comps, events, items, today):
                 ke = editions(k, events, today)
                 kp = [d for d in ke if d["champions"]]
                 li.append(f'<li class="archive-item"><a href="/competitions/{s}.html"><h3>{e(k["name"])}</h3>'
-                          f'<p>{e(k.get("tagline", ""))}</p><time>{len(kp)} edition{"s" if len(kp) != 1 else ""} played'
+                          f'<p>{e(k.get("tagline", ""))}{" · No longer held" if k.get("ended") else ""}</p><time>{len(kp)} edition{"s" if len(kp) != 1 else ""} played'
                           f'{", latest " + e(kp[0]["year"]) if kp else ""}</time></a></li>')
         kids = f'<section class="hub-sec" id="members"><h2 class="section-title">{e(c.get("children_title", "The events"))}</h2><ul class="archive hub-news">{"".join(li)}</ul></section>'
 
@@ -302,7 +303,7 @@ def page(c, comps, events, items, today):
     src = "".join(f'<li><a href="{e(s["url"])}" rel="nofollow">{e(s["name"])}</a></li>' for s in c.get("sources", []))
     src = f'<section class="hub-sec" id="sources"><h2 class="section-title">Sources</h2><ul class="cp-src">{src}</ul></section>' if src else ""
 
-    facts = [("Organiser", c.get("organiser")), ("First held", c.get("founded") or first), ("Held", c.get("frequency")),
+    facts = [("Status", "No longer held" if c.get("ended") else ""), ("Organiser", c.get("organiser")), ("First held", c.get("founded") or first), ("Held", c.get("frequency")),
              ("Editions", f"{len(past)} played" if past else "")]
     facts += [tuple(x) for x in c.get("facts", [])]
     if latest:
@@ -326,7 +327,7 @@ def page(c, comps, events, items, today):
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/events/">Tournaments</a> / <a href="/competitions/">Competitions</a></nav>
 <div class="hub-top{" has-poster" if hero else ""}">{hero}
 <header class="hub-head" style="--tier:{build_events.TIERS.get(c.get("tier"), "#17202b")}">
-  <div><p class="hub-kicker"><span>{e(c.get("kicker", "Competition"))}</span></p>
+  <div><p class="hub-kicker">{'<span class="hub-status past">No longer held</span>' if c.get("ended") else ""}<span>{e(c.get("kicker", "Competition"))}</span></p>
   <h1>{e(c["name"])}</h1>
   <p class="hub-meta">{e(meta)}</p></div>
   <div class="hub-actions">{nxt_btn}</div>
@@ -355,7 +356,7 @@ def index(comps, events, today):
             img = header_img(c)
             li.append(f'<li class="evl-row ev-big ev-item"><a href="/competitions/{c["slug"]}.html">'
                       f'{f"<img src={chr(34)}{img}{chr(34)} alt={chr(34)}{chr(34)} loading=lazy width=1600 height=900>" if img else "<span class=ev-noimg></span>"}'
-                      f'<span class="ev-txt"><span class="ev-kicker">{e(g)}</span><span class="ev-name">{e(c["name"])}</span>'
+                      f'<span class="ev-txt"><span class="ev-kicker">{e(g)}{" · No longer held" if c.get("ended") else ""}</span><span class="ev-name">{e(c["name"])}</span>'
                       f'<span class="ev-city">{e(c.get("tagline", ""))}</span></span>'
                       f'<span class="ev-when"><span class="ev-dates">{"Since " + e(c.get("founded", "")) if c.get("founded") else ""}{" · " + str(len(eds)) + " editions" if eds else ""}</span></span></a></li>')
         out.append(f'<div class="ev-month"><h3 class="ev-month-h">{e(g)}</h3><ul class="ev-rows">{"".join(li)}</ul></div>')
