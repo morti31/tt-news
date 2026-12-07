@@ -347,7 +347,11 @@ def page(c, comps, events, items, today):
 def index(comps, events, today):
     groups = collections.OrderedDict()
     for c in comps:
-        groups.setdefault(c.get("kicker", "Competitions"), []).append(c)
+        if not c.get("ended"):
+            groups.setdefault(c.get("kicker", "Competitions"), []).append(c)
+    gone = [c for c in comps if c.get("ended")]
+    if gone:
+        groups["No longer held"] = gone   # retired competitions sit together at the bottom
     out = []
     for g, cs in groups.items():
         li = []
@@ -356,7 +360,7 @@ def index(comps, events, today):
             img = header_img(c)
             li.append(f'<li class="evl-row ev-big ev-item"><a href="/competitions/{c["slug"]}.html">'
                       f'{f"<img src={chr(34)}{img}{chr(34)} alt={chr(34)}{chr(34)} loading=lazy width=1600 height=900>" if img else "<span class=ev-noimg></span>"}'
-                      f'<span class="ev-txt"><span class="ev-kicker">{e(g)}{" · No longer held" if c.get("ended") else ""}</span><span class="ev-name">{e(c["name"])}</span>'
+                      f'<span class="ev-txt"><span class="ev-kicker">{e(c.get("kicker", "Competitions"))}</span><span class="ev-name">{e(c["name"])}</span>'
                       f'<span class="ev-city">{e(c.get("tagline", ""))}</span></span>'
                       f'<span class="ev-when"><span class="ev-often">{e(c.get("how_often", ""))}</span><span class="ev-dates">{"Since " + e(c.get("founded", "")) if c.get("founded") and not c.get("ended") else ""}{" · " if c.get("founded") and not c.get("ended") and eds else ""}{str(len(eds)) + (" editions" if len(eds) != 1 else " edition") if eds else ""}</span></span></a></li>')
         out.append(f'<div class="ev-month"><h3 class="ev-month-h">{e(g)}</h3><ul class="ev-rows">{"".join(li)}</ul></div>')
