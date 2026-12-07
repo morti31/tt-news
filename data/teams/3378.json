@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-07T10:50:00Z",
+ "updated": "2026-12-07T12:20:00Z",
  "format": "games",
  "teams": {
   "CHN": {
@@ -35,12 +35,10 @@
   },
   "FRA": {
    "name": "France",
-   "seed": 6,
    "group": "Group 1"
   },
   "RUS": {
    "name": "Russia",
-   "seed": 12,
    "group": "Group 2"
   },
   "SVK": {
@@ -1133,7 +1131,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100070001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Charlotte Lutz / Alexis Lebrun",
@@ -1166,7 +1164,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100070002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Prithika Pavade",
@@ -1199,7 +1197,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100070003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Félix Lebrun",
@@ -2007,7 +2005,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200090001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Mariia Tailakova / Nikita Artemenko",
@@ -2040,7 +2038,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200090002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Elizabet Abraamian",
@@ -2073,7 +2071,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200090003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Vladimir Sidorenko",
@@ -2106,7 +2104,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200090004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Elizabet Abraamian / Vlada Voronina",
@@ -3072,7 +3070,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100050001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Charlotte Lutz / Alexis Lebrun",
@@ -3105,7 +3103,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100050002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Félix Lebrun",
@@ -3138,7 +3136,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100050003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Prithika Pavade",
@@ -3171,7 +3169,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100050004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Simon Gauzy / Alexis Lebrun",
@@ -3453,7 +3451,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200110001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Mariia Tailakova / Nikita Artemenko",
@@ -3486,7 +3484,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200110002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Vladimir Sidorenko",
@@ -3519,7 +3517,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200110003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Elizabet Abraamian",
@@ -3552,7 +3550,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200110004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Vladimir Sidorenko / Evgeny Tikhonov",
@@ -4468,7 +4466,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100140001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Charlotte Lutz / Alexis Lebrun",
@@ -4501,7 +4499,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100140002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Félix Lebrun",
@@ -4534,7 +4532,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100140003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Jia Nan Yuan",
@@ -5727,7 +5725,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200250001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Maria Panfilova / Evgeny Tikhonov",
@@ -5760,7 +5758,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200250002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Vladimir Sidorenko",
@@ -5793,7 +5791,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200250003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Elizabet Abraamian",
@@ -5826,7 +5824,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200250004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Nikita Artemenko / Evgeny Tikhonov",
@@ -5868,7 +5866,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100200001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Charlotte Lutz / Alexis Lebrun",
@@ -5901,7 +5899,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100200002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Flavien Coton",
@@ -5934,7 +5932,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100200003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Nina Guo Zheng",
@@ -5967,7 +5965,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100200004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Simon Gauzy / Alexis Lebrun",
@@ -6958,7 +6956,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100240001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Charlotte Lutz / Alexis Lebrun",
@@ -6991,7 +6989,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100240002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Félix Lebrun",
@@ -7024,7 +7022,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100240003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Prithika Pavade",
@@ -7057,7 +7055,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100240004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Alexis Lebrun / Simon Gauzy",
@@ -7770,7 +7768,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200280001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Alaa Yehia / Omar Bedair",
@@ -7803,7 +7801,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200280002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Hend Fathy",
@@ -7836,7 +7834,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200280003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Shady Magdy",
@@ -8520,7 +8518,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200350001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Mariia Tailakova / Nikita Artemenko",
@@ -8553,7 +8551,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200350002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Elizabet Abraamian",
@@ -8586,7 +8584,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200350003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Vladimir Sidorenko",
@@ -8619,7 +8617,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200350004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Elizabet Abraamian / Vlada Voronina",
@@ -8652,7 +8650,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200350005--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Vladimir Sidorenko / Evgeny Tikhonov",
@@ -9121,7 +9119,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100320001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Charlotte Lutz / Alexis Lebrun",
@@ -9154,7 +9152,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100320002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Félix Lebrun",
@@ -9187,7 +9185,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100320003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Jia Nan Yuan",
@@ -9220,7 +9218,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100320004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Alexis Lebrun / Simon Gauzy",
@@ -9253,7 +9251,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100320005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Charlotte Lutz / Prithika Pavade",
@@ -11499,7 +11497,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200430001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Elena Zaharia / Darius Movileanu",
@@ -11532,7 +11530,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200430002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Iulian Chirita",
@@ -11565,7 +11563,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200430003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Bernadette Szőcs",
@@ -11598,7 +11596,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200430004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Eduard Ionescu / Darius Movileanu",
@@ -11631,7 +11629,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200430005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Bernadette Szőcs / Elizabeta Samara",
@@ -14845,7 +14843,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------56--00010001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Charlotte Lutz / Alexis Lebrun",
@@ -14878,7 +14876,7 @@
     },
     {
      "code": "TTEXTEAM--------------56--00010002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Flavien Coton",
@@ -14911,7 +14909,7 @@
     },
     {
      "code": "TTEXTEAM--------------56--00010003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Prithika Pavade",
@@ -14944,7 +14942,7 @@
     },
     {
      "code": "TTEXTEAM--------------56--00010004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Alexis Lebrun / Félix Lebrun",
@@ -14977,7 +14975,7 @@
     },
     {
      "code": "TTEXTEAM--------------56--00010005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Prithika Pavade / Nina Guo Zheng",
