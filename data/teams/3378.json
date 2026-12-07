@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-07T04:18:00Z",
+ "updated": "2026-12-07T05:18:00Z",
  "format": "games",
  "teams": {
   "CHN": {
@@ -287,11 +287,111 @@
     "BRA"
    ],
    "score": [
-    0,
-    0
+    8,
+    1
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kuai Man / Lin Shidong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Giulia Takahashi / Guilherme Teodoro",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Wang Chuqin",
+       "nat": "CHN"
+      },
+      {
+       "name": "Leonardo Iizuka",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Sun Yingsha",
+       "nat": "CHN"
+      },
+      {
+       "name": "Laura Watanabe",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200020000--------",
@@ -419,11 +519,107 @@
     "SVK"
    ],
    "score": [
-    0,
+    8,
     0
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200030001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Sabine Winter / Dang Qiu",
+       "nat": "GER"
+      },
+      {
+       "name": "Tatiana Kukulkova / Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200030002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Patrick Franziska",
+       "nat": "GER"
+      },
+      {
+       "name": "Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200030003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Han Ying",
+       "nat": "GER"
+      },
+      {
+       "name": "Ema Labosova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200010000--------",
@@ -435,11 +631,136 @@
     "RUS"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Shunsuke Togami",
+       "nat": "JPN"
+      },
+      {
+       "name": "Maria Panfilova / Evgeny Tikhonov",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       13,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200010002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Miwa Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Elizabet Abraamian",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       13,
+       11
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200010003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Tomokazu Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Vladimir Sidorenko",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200010004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Hina Hayata / Miwa Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Elizabet Abraamian / Vlada Voronina",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100060000--------",
@@ -807,11 +1128,111 @@
     "SGP"
    ],
    "score": [
-    0,
-    0
+    8,
+    1
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100070001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Lin Qian Ser / Koen Pang",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100070002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Prithika Pavade",
+       "nat": "FRA"
+      },
+      {
+       "name": "Zeng Jian",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100070003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Félix Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200060000--------",
@@ -823,11 +1244,169 @@
     "AUS"
    ],
    "score": [
-    0,
-    0
+    5,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200060001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Hend Fathy / Shady Magdy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Jiamuwa Wu / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200060002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Omar Assar",
+       "nat": "EGY"
+      },
+      {
+       "name": "Hwan Bae",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200060003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Alaa Yehia",
+       "nat": "EGY"
+      },
+      {
+       "name": "Yangzi Liu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200060004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Omar Bedair / Shady Magdy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Finn Luu / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200060005--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Yousra Helmy / Hend Fathy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Constantina Psihogios / Yangzi Liu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      1
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200080000--------",
@@ -1013,11 +1592,144 @@
     "GBR"
    ],
    "score": [
-    0,
-    0
+    4,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100090001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Laura Watanabe / Leonardo Iizuka",
+       "nat": "BRA"
+      },
+      {
+       "name": "Tianer Yu / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100090002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Victoria Strassburger",
+       "nat": "BRA"
+      },
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100090003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Guilherme Teodoro",
+       "nat": "BRA"
+      },
+      {
+       "name": "Liam Pitchford",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100090004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Beatriz Kanashiro / Victoria Strassburger",
+       "nat": "BRA"
+      },
+      {
+       "name": "Charlotte Carey / Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200070000--------",
@@ -1145,11 +1857,140 @@
     "ROU"
    ],
    "score": [
-    0,
-    0
+    8,
+    3
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200100001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Shunsuke Togami",
+       "nat": "JPN"
+      },
+      {
+       "name": "Bernadette Szőcs / Eduard Ionescu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200100002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Miwa Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Andreea Dragoman",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200100003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Tomokazu Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200100004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Hina Hayata / Miwa Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Bernadette Szőcs / Elizabeta Samara",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      1,
+      1
+     ],
+     "winner": null
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200090000--------",
@@ -1306,11 +2147,136 @@
     "CRO"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100020001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Wong Chun Ting",
+       "nat": "HKG"
+      },
+      {
+       "name": "Hana Arapovic / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100020002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Tomislav Pucar",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100020003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Doo Hoi Kem",
+       "nat": "HKG"
+      },
+      {
+       "name": "Lea Rakovac",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100020004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lam Siu Hang / Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Andrej Gacina / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100100000--------",
@@ -1322,11 +2288,111 @@
     "IND"
    ],
    "score": [
-    0,
-    0
+    8,
+    1
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100100001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Sun Yingsha / Wang Chuqin",
+       "nat": "CHN"
+      },
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100100002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Wang Manyu",
+       "nat": "CHN"
+      },
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100100003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Lin Shidong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Manav Thakkar",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100040000--------",
@@ -1338,11 +2404,136 @@
     "SGP"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100040001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Filippa Bergand / Elias Ranefur",
+       "nat": "SWE"
+      },
+      {
+       "name": "Lin Qian Ser / Koen Pang",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100040002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Anton Källberg",
+       "nat": "SWE"
+      },
+      {
+       "name": "Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100040003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Christina Kallberg",
+       "nat": "SWE"
+      },
+      {
+       "name": "Ming Ying Loy",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       2,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100040004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Mattias Karlsson / Anton Källberg",
+       "nat": "SWE"
+      },
+      {
+       "name": "Josh Chua / Koen Pang",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200130000--------",
@@ -1354,11 +2545,136 @@
     "AUS"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200130001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Sabine Winter / Dang Qiu",
+       "nat": "GER"
+      },
+      {
+       "name": "Constantina Psihogios / Aditya Sareen",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200130002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Annett Kaufmann",
+       "nat": "GER"
+      },
+      {
+       "name": "Yangzi Liu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200130003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Patrick Franziska",
+       "nat": "GER"
+      },
+      {
+       "name": "Finn Luu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200130004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Han Ying / Sabine Winter",
+       "nat": "GER"
+      },
+      {
+       "name": "Jiamuwa Wu / Yangzi Liu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200240000--------",
@@ -1486,11 +2802,111 @@
     "GBR"
    ],
    "score": [
-    0,
-    0
+    8,
+    1
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100030001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kim Nayeong / Park Ganghyeon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Tianer Yu / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100030002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Shin Yubin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100030003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Jang Woojin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200150000--------",
@@ -1651,11 +3067,144 @@
     "IND"
    ],
    "score": [
-    0,
-    0
+    8,
+    4
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100050001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Syndrela Das / Payas Jain",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100050002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Félix Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Manush Shah",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100050003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Prithika Pavade",
+       "nat": "FRA"
+      },
+      {
+       "name": "Diya Chitale",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100050004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Simon Gauzy / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Manush Shah / Manav Thakkar",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200120000--------",
@@ -1667,11 +3216,111 @@
     "EGY"
    ],
    "score": [
-    0,
-    0
+    8,
+    1
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200120001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Shunsuke Togami",
+       "nat": "JPN"
+      },
+      {
+       "name": "Yousra Helmy / Badr Mostafa",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       11,
+       1
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200120002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Sora Matsushima",
+       "nat": "JPN"
+      },
+      {
+       "name": "Shady Magdy",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200120003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Hina Hayata",
+       "nat": "JPN"
+      },
+      {
+       "name": "Hend Fathy",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100110000--------",
@@ -1948,11 +3597,136 @@
     "SWE"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100130001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Shin Yubin / Lim Jonghoon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Christina Kallberg / Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100130002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Jang Woojin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Elias Ranefur",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100130003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Kim Nayeong",
+       "nat": "KOR"
+      },
+      {
+       "name": "Filippa Bergand",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100130004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lim Jonghoon / Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Mattias Karlsson / Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200140000--------",
@@ -1964,11 +3738,136 @@
     "SVK"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200140001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Yeh Yi-Tian / Kuo Guan-Hong",
+       "nat": "TPE"
+      },
+      {
+       "name": "Ema Labosova / Jakub Zelinka",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200140002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Peng Yu-han",
+       "nat": "TPE"
+      },
+      {
+       "name": "Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200140003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Feng Yi-hsin",
+       "nat": "TPE"
+      },
+      {
+       "name": "Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200140004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Huang Yu-Jie / Yeh Yi-Tian",
+       "nat": "TPE"
+      },
+      {
+       "name": "Dominika Wiltschkova / Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100120000--------",
@@ -2096,11 +3995,169 @@
     "ROU"
    ],
    "score": [
-    0,
-    0
+    5,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200180001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Hend Fathy / Shady Magdy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Bernadette Szőcs / Eduard Ionescu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200180002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Omar Assar",
+       "nat": "EGY"
+      },
+      {
+       "name": "Ovidiu Ionescu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200180003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Alaa Yehia",
+       "nat": "EGY"
+      },
+      {
+       "name": "Elena Zaharia",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       3,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200180004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Omar Assar / Badr Mostafa",
+       "nat": "EGY"
+      },
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200180005--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Yousra Helmy / Hend Fathy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Bernadette Szőcs / Elizabeta Samara",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      1
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100150000--------",
@@ -2112,11 +4169,140 @@
     "SGP"
    ],
    "score": [
-    0,
-    0
+    8,
+    3
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100150001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      },
+      {
+       "name": "Lin Qian Ser / Clarence Chew",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100150002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Payas Jain",
+       "nat": "IND"
+      },
+      {
+       "name": "Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100150003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      },
+      {
+       "name": "Ming Ying Loy",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100150004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Manush Shah / Manav Thakkar",
+       "nat": "IND"
+      },
+      {
+       "name": "Koen Pang / Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200170000--------",
@@ -2277,11 +4463,107 @@
     "GBR"
    ],
    "score": [
-    0,
+    8,
     0
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100140001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Charlotte Lutz / Alexis Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Tin-Tin Ho / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100140002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Félix Lebrun",
+       "nat": "FRA"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100140003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Jia Nan Yuan",
+       "nat": "FRA"
+      },
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200200000--------",
@@ -2475,11 +4757,144 @@
     "POL"
    ],
    "score": [
-    0,
-    0
+    4,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200160001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Jiamuwa Wu / Nicholas Lum",
+       "nat": "AUS"
+      },
+      {
+       "name": "Zuzanna Wielgos / Maciej Kubik",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200160002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Yangzi Liu",
+       "nat": "AUS"
+      },
+      {
+       "name": "Natalia Bajor",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200160003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Aditya Sareen",
+       "nat": "AUS"
+      },
+      {
+       "name": "Mateusz Zalewski",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       13,
+       11
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200160004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Constantina Psihogios / Yangzi Liu",
+       "nat": "AUS"
+      },
+      {
+       "name": "Anna Brzyska / Zuzanna Wielgos",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100160000--------",
@@ -2491,11 +4906,140 @@
     "CRO"
    ],
    "score": [
-    0,
-    0
+    3,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100160001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Filippa Bergand / Elias Ranefur",
+       "nat": "SWE"
+      },
+      {
+       "name": "Hana Arapovic / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100160002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Anton Källberg",
+       "nat": "SWE"
+      },
+      {
+       "name": "Tomislav Pucar",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100160003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Christina Kallberg",
+       "nat": "SWE"
+      },
+      {
+       "name": "Lea Rakovac",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100160004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Mattias Karlsson / Anton Källberg",
+       "nat": "SWE"
+      },
+      {
+       "name": "Andrej Gacina / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      0,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200190000--------",
@@ -2507,11 +5051,140 @@
     "SVK"
    ],
    "score": [
-    0,
-    0
+    3,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200190001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Sally Moyland / Jishan Liang",
+       "nat": "USA"
+      },
+      {
+       "name": "Tatiana Kukulkova / Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200190002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Kanak Jha",
+       "nat": "USA"
+      },
+      {
+       "name": "Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200190003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Lily Zhang",
+       "nat": "USA"
+      },
+      {
+       "name": "Ema Labosova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       14,
+       12
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200190004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Nandan Naresh / Jishan Liang",
+       "nat": "USA"
+      },
+      {
+       "name": "Lubomir Pistej / Jakub Zelinka",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100180000--------",
@@ -2523,11 +5196,144 @@
     "IND"
    ],
    "score": [
-    0,
-    0
+    8,
+    4
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100180001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Wong Chun Ting",
+       "nat": "HKG"
+      },
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100180002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Payas Jain",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       11,
+       0
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100180003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Su Tsz Tung",
+       "nat": "HKG"
+      },
+      {
+       "name": "Syndrela Das",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100180004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lam Siu Hang / Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Manush Shah / Manav Thakkar",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       13,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100170000--------",
@@ -2655,11 +5461,140 @@
     "ROU"
    ],
    "score": [
-    0,
-    0
+    8,
+    3
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200230001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Nina Mittelham / Benedikt Duda",
+       "nat": "GER"
+      },
+      {
+       "name": "Bernadette Szőcs / Ovidiu Ionescu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200230002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Patrick Franziska",
+       "nat": "GER"
+      },
+      {
+       "name": "Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200230003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Sabine Winter",
+       "nat": "GER"
+      },
+      {
+       "name": "Elizabeta Samara",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200230004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Dang Qiu / Benedikt Duda",
+       "nat": "GER"
+      },
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100190000--------",
@@ -2787,11 +5722,136 @@
     "AUS"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200250001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Maria Panfilova / Evgeny Tikhonov",
+       "nat": "RUS"
+      },
+      {
+       "name": "Yangzi Liu / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200250002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Vladimir Sidorenko",
+       "nat": "RUS"
+      },
+      {
+       "name": "Aditya Sareen",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200250003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Elizabet Abraamian",
+       "nat": "RUS"
+      },
+      {
+       "name": "Constantina Psihogios",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200250004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Nikita Artemenko / Evgeny Tikhonov",
+       "nat": "RUS"
+      },
+      {
+       "name": "Finn Luu / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100200000--------",
@@ -3172,11 +6232,169 @@
     "IND"
    ],
    "score": [
-    0,
-    0
+    8,
+    5
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100230001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Shin Yubin / Lim Jonghoon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Diya Chitale / Payas Jain",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100230002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Lee Eunhye",
+       "nat": "KOR"
+      },
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100230003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Jang Woojin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Manav Thakkar",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100230004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lee Eunhye / Kim Nayeong",
+       "nat": "KOR"
+      },
+      {
+       "name": "Yashaswini Ghorpade / Syndrela Das",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100230005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lim Jonghoon / Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Manav Thakkar / Manush Shah",
+       "nat": "IND"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200050000--------",
@@ -3329,11 +6547,111 @@
     "SGP"
    ],
    "score": [
-    0,
-    0
+    8,
+    1
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100220001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Wong Chun Ting",
+       "nat": "HKG"
+      },
+      {
+       "name": "Ming Ying Loy / Koen Pang",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100220002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100220003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Su Tsz Tung",
+       "nat": "HKG"
+      },
+      {
+       "name": "Zeng Jian",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100210000--------",
@@ -3345,11 +6663,107 @@
     "GBR"
    ],
    "score": [
-    0,
+    8,
     0
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100210001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Chen Yi / Huang Youzheng",
+       "nat": "CHN"
+      },
+      {
+       "name": "Charlotte Carey / Samuel Walker",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100210002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Lin Shidong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100210003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Kuai Man",
+       "nat": "CHN"
+      },
+      {
+       "name": "Tin-Tin Ho",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200300000--------",
@@ -3361,11 +6775,173 @@
     "SVK"
    ],
    "score": [
-    0,
-    0
+    6,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200300001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Zuzanna Wielgos / Maciej Kubik",
+       "nat": "POL"
+      },
+      {
+       "name": "Ema Labosova / Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200300002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Natalia Bajor",
+       "nat": "POL"
+      },
+      {
+       "name": "Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200300003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Milosz Redzimski",
+       "nat": "POL"
+      },
+      {
+       "name": "Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200300004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Anna Brzyska / Zuzanna Wielgos",
+       "nat": "POL"
+      },
+      {
+       "name": "Dominika Wiltschkova / Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200300005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Mateusz Zalewski / Milosz Redzimski",
+       "nat": "POL"
+      },
+      {
+       "name": "Lubomir Pistej / Jakub Zelinka",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100240000--------",
@@ -3750,11 +7326,173 @@
     "SGP"
    ],
    "score": [
-    0,
-    0
+    8,
+    6
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100260001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kim Nayeong / Park Ganghyeon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Ming Ying Loy / Koen Pang",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100260002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yoo Yerin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Lin Qian Ser",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100260003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Josh Chua",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       15,
+       13
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       1
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100260004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lee Eunhye / Kim Nayeong",
+       "nat": "KOR"
+      },
+      {
+       "name": "Chloe Lai / Zeng Jian",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       2,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100260005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Lim Jonghoon / Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Clarence Chew / Izaac Quek",
+       "nat": "SGP"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200270000--------",
@@ -3766,11 +7504,107 @@
     "TPE"
    ],
    "score": [
-    0,
+    8,
     0
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200270001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Sora Matsushima",
+       "nat": "JPN"
+      },
+      {
+       "name": "Huang Yu-Jie / Hsu Hsien-Chia",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200270002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Miwa Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Wu Ying Syuan",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200270003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Tomokazu Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Hung Jing-Kai",
+       "nat": "TPE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200290000--------",
@@ -3782,11 +7616,144 @@
     "AUS"
    ],
    "score": [
-    0,
-    0
+    8,
+    4
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200290001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Eduard Ionescu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Yangzi Liu / Aditya Sareen",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200290002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      },
+      {
+       "name": "Hwan Bae",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200290003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Andreea Dragoman",
+       "nat": "ROU"
+      },
+      {
+       "name": "Constantina Psihogios",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200290004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Aditya Sareen / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200280000--------",
@@ -3798,11 +7765,111 @@
     "RUS"
    ],
    "score": [
-    0,
-    0
+    1,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200280001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Alaa Yehia / Omar Bedair",
+       "nat": "EGY"
+      },
+      {
+       "name": "Mariia Tailakova / Nikita Artemenko",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200280002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Hend Fathy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Vlada Voronina",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200280003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Shady Magdy",
+       "nat": "EGY"
+      },
+      {
+       "name": "Evgeny Tikhonov",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100300000--------",
@@ -3814,11 +7881,173 @@
     "GBR"
    ],
    "score": [
-    0,
-    0
+    6,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100300001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Hana Arapovic / Ivor Ban",
+       "nat": "CRO"
+      },
+      {
+       "name": "Tin-Tin Ho / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100300002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Lea Rakovac",
+       "nat": "CRO"
+      },
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       18,
+       20
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100300003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Tomislav Pucar",
+       "nat": "CRO"
+      },
+      {
+       "name": "Liam Pitchford",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100300004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lea Rakovac / Dora Cosic",
+       "nat": "CRO"
+      },
+      {
+       "name": "Tianer Yu / Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100300005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Andrej Gacina / Ivor Ban",
+       "nat": "CRO"
+      },
+      {
+       "name": "Tom Jarvis / Liam Pitchford",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      1
+     ],
+     "winner": null
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100290000--------",
@@ -3830,11 +8059,169 @@
     "SWE"
    ],
    "score": [
-    0,
-    0
+    8,
+    5
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100290001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      },
+      {
+       "name": "Filippa Bergand / Elias Ranefur",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100290002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Payas Jain",
+       "nat": "IND"
+      },
+      {
+       "name": "Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100290003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      },
+      {
+       "name": "Christina Kallberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       13,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100290004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Manush Shah / Manav Thakkar",
+       "nat": "IND"
+      },
+      {
+       "name": "Mattias Karlsson / Anton Källberg",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       16,
+       14
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100290005--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade / Syndrela Das",
+       "nat": "IND"
+      },
+      {
+       "name": "Christina Kallberg / Nomin Baasan",
+       "nat": "SWE"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100270000--------",
@@ -4128,11 +8515,169 @@
     "USA"
    ],
    "score": [
-    0,
-    0
+    8,
+    5
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200350001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Mariia Tailakova / Nikita Artemenko",
+       "nat": "RUS"
+      },
+      {
+       "name": "Amy Wang / Jishan Liang",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200350002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Elizabet Abraamian",
+       "nat": "RUS"
+      },
+      {
+       "name": "Lily Zhang",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200350003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Vladimir Sidorenko",
+       "nat": "RUS"
+      },
+      {
+       "name": "Kanak Jha",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200350004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Elizabet Abraamian / Vlada Voronina",
+       "nat": "RUS"
+      },
+      {
+       "name": "Lily Zhang / Sally Moyland",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200350005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Vladimir Sidorenko / Evgeny Tikhonov",
+       "nat": "RUS"
+      },
+      {
+       "name": "Jishan Liang / Nandan Naresh",
+       "nat": "USA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200330000--------",
@@ -4144,11 +8689,136 @@
     "SVK"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200330001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Eduard Ionescu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Tatiana Kukulkova / Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200330002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Andreea Dragoman",
+       "nat": "ROU"
+      },
+      {
+       "name": "Ema Labosova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200330003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Ovidiu Ionescu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200330004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Elizabeta Samara",
+       "nat": "ROU"
+      },
+      {
+       "name": "Dominika Wiltschkova / Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200320000--------",
@@ -4305,11 +8975,136 @@
     "POL"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200340001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Hina Hayata / Tomokazu Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Zuzanna Wielgos / Maciej Kubik",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200340002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Miwa Harimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Katarzyna Wegrzyn",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200340003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Sora Matsushima",
+       "nat": "JPN"
+      },
+      {
+       "name": "Milosz Redzimski",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200340004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Miwa Harimoto / Satsuki Odo",
+       "nat": "JPN"
+      },
+      {
+       "name": "Anna Brzyska / Zuzanna Wielgos",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100320000--------",
@@ -4503,11 +9298,140 @@
     "GBR"
    ],
    "score": [
-    0,
-    0
+    3,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100330001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      },
+      {
+       "name": "Tin-Tin Ho / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100330002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      },
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100330003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Payas Jain",
+       "nat": "IND"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100330004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Syndrela Das / Yashaswini Ghorpade",
+       "nat": "IND"
+      },
+      {
+       "name": "Tianer Yu / Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      1
+     ],
+     "winner": null
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100310000--------",
@@ -4664,11 +9588,107 @@
     "EGY"
    ],
    "score": [
-    0,
+    8,
     0
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200310001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Sabine Winter / Dang Qiu",
+       "nat": "GER"
+      },
+      {
+       "name": "Yousra Helmy / Omar Bedair",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200310002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Benedikt Duda",
+       "nat": "GER"
+      },
+      {
+       "name": "Badr Mostafa",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200310003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Han Ying",
+       "nat": "GER"
+      },
+      {
+       "name": "Habiba Elbasoumy",
+       "nat": "EGY"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200370000--------",
@@ -4680,11 +9700,169 @@
     "SVK"
    ],
    "score": [
-    0,
-    0
+    5,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200370001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Jiamuwa Wu / Nicholas Lum",
+       "nat": "AUS"
+      },
+      {
+       "name": "Ema Labosova / Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200370002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yangzi Liu",
+       "nat": "AUS"
+      },
+      {
+       "name": "Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       1
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200370003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Aditya Sareen",
+       "nat": "AUS"
+      },
+      {
+       "name": "Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200370004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Constantina Psihogios / Yangzi Liu",
+       "nat": "AUS"
+      },
+      {
+       "name": "Dominika Wiltschkova / Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200370005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Finn Luu / Nicholas Lum",
+       "nat": "AUS"
+      },
+      {
+       "name": "Lubomir Pistej / Jakub Zelinka",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      1
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200390000--------",
@@ -4870,11 +10048,107 @@
     "CRO"
    ],
    "score": [
-    0,
+    8,
     0
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100340001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kuai Man / Lin Shidong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Dora Cosic / Tomislav Pucar",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100340002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Huang Youzheng",
+       "nat": "CHN"
+      },
+      {
+       "name": "Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100340003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Wang Manyu",
+       "nat": "CHN"
+      },
+      {
+       "name": "Hana Arapovic",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "score": [
+      2,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100350000--------",
@@ -5002,11 +10276,169 @@
     "GBR"
    ],
    "score": [
-    0,
-    0
+    5,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100370001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Filippa Bergand / Mattias Karlsson",
+       "nat": "SWE"
+      },
+      {
+       "name": "Tin-Tin Ho / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100370002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Elias Ranefur",
+       "nat": "SWE"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       4,
+       11
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100370003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Christina Kallberg",
+       "nat": "SWE"
+      },
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100370004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Mattias Karlsson / Anton Källberg",
+       "nat": "SWE"
+      },
+      {
+       "name": "Samuel Walker / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100370005--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Nomin Baasan / Filippa Bergand",
+       "nat": "SWE"
+      },
+      {
+       "name": "Anna Hursey / Tianer Yu",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      1
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100360000--------",
@@ -5457,11 +10889,177 @@
     "CRO"
    ],
    "score": [
-    0,
-    0
+    7,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100390001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Diya Chitale / Manush Shah",
+       "nat": "IND"
+      },
+      {
+       "name": "Hana Arapovic / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100390002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade",
+       "nat": "IND"
+      },
+      {
+       "name": "Lea Rakovac",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100390003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Manav Thakkar",
+       "nat": "IND"
+      },
+      {
+       "name": "Tomislav Pucar",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100390004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Yashaswini Ghorpade / Syndrela Das",
+       "nat": "IND"
+      },
+      {
+       "name": "Lea Rakovac / Dora Cosic",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100390005--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Payas Jain / Manav Thakkar",
+       "nat": "IND"
+      },
+      {
+       "name": "Andrej Gacina / Ivor Ban",
+       "nat": "CRO"
+      }
+     ],
+     "games": [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100400000--------",
@@ -5473,11 +11071,136 @@
     "BRA"
    ],
    "score": [
-    0,
-    0
+    8,
+    2
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100400001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Kim Nayeong / Park Ganghyeon",
+       "nat": "KOR"
+      },
+      {
+       "name": "Giulia Takahashi / Guilherme Teodoro",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100400002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Yoo Yerin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Laura Watanabe",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100400003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Oh Junsung",
+       "nat": "KOR"
+      },
+      {
+       "name": "Felipe Arado",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100400004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Lee Eunhye / Yoo Yerin",
+       "nat": "KOR"
+      },
+      {
+       "name": "Victoria Strassburger / Giulia Takahashi",
+       "nat": "BRA"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      1,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200380000--------",
@@ -5771,11 +11494,169 @@
     "RUS"
    ],
    "score": [
-    0,
-    0
+    5,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200430001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Elena Zaharia / Darius Movileanu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Mariia Tailakova / Nikita Artemenko",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200430002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Iulian Chirita",
+       "nat": "ROU"
+      },
+      {
+       "name": "Vladimir Sidorenko",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       15,
+       13
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200430003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs",
+       "nat": "ROU"
+      },
+      {
+       "name": "Elizabet Abraamian",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200430004--------",
+     "kind": "Men's doubles",
+     "sides": [
+      {
+       "name": "Eduard Ionescu / Darius Movileanu",
+       "nat": "ROU"
+      },
+      {
+       "name": "Vladimir Sidorenko / Evgeny Tikhonov",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200430005--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Bernadette Szőcs / Elizabeta Samara",
+       "nat": "ROU"
+      },
+      {
+       "name": "Elizabet Abraamian / Vlada Voronina",
+       "nat": "RUS"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      1
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100410000--------",
@@ -5787,11 +11668,144 @@
     "GBR"
    ],
    "score": [
-    0,
-    0
+    8,
+    4
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0100410001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Wong Chun Ting",
+       "nat": "HKG"
+      },
+      {
+       "name": "Tin-Tin Ho / Connor Green",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100410002--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Su Tsz Tung",
+       "nat": "HKG"
+      },
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100410003--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Chan Baldwin",
+       "nat": "HKG"
+      },
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0100410004--------",
+     "kind": "Women's doubles",
+     "sides": [
+      {
+       "name": "Ng Wing Lam / Doo Hoi Kem",
+       "nat": "HKG"
+      },
+      {
+       "name": "Tianer Yu / Anna Hursey",
+       "nat": "GBR"
+      }
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0200410000--------",
@@ -5915,11 +11929,177 @@
     "POL"
    ],
    "score": [
-    0,
-    0
+    8,
+    7
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200440001--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Sally Moyland / Jishan Liang",
+       "nat": "USA"
+      },
+      {
+       "name": "Zuzanna Wielgos / Maciej Kubik",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200440002--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Nandan Naresh",
+       "nat": "USA"
+      },
+      {
+       "name": "Milosz Redzimski",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       13,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200440003--------",
+     "kind": "Singles",
+     "sides": [
+      {
+       "name": "Amy Wang",
+       "nat": "USA"
+      },
+      {
+       "name": "Natalia Bajor",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200440004--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Kanak Jha / Jishan Liang",
+       "nat": "USA"
+      },
+      {
+       "name": "Mateusz Zalewski / Maciej Kubik",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200440005--------",
+     "kind": "Doubles",
+     "sides": [
+      {
+       "name": "Lily Zhang / Sally Moyland",
+       "nat": "USA"
+      },
+      {
+       "name": "Anna Brzyska / Zuzanna Wielgos",
+       "nat": "POL"
+      }
+     ],
+     "games": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100420000--------",
@@ -6337,11 +12517,111 @@
     "AUS"
    ],
    "score": [
-    0,
-    0
+    8,
+    1
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 0,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------GP0200420001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Satsuki Odo / Sora Matsushima",
+       "nat": "JPN"
+      },
+      {
+       "name": "Yangzi Liu / Nicholas Lum",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200420002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Ryuusei Kawakami",
+       "nat": "JPN"
+      },
+      {
+       "name": "Finn Luu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "score": [
+      2,
+      1
+     ],
+     "winner": 0
+    },
+    {
+     "code": "TTEXTEAM--------------GP0200420003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Honoka Hashimoto",
+       "nat": "JPN"
+      },
+      {
+       "name": "Jiamuwa Wu",
+       "nat": "AUS"
+      }
+     ],
+     "games": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "winner": 0
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------GP0100450000--------",
@@ -7359,11 +13639,111 @@
     "SVK"
    ],
    "score": [
-    0,
-    0
+    1,
+    8
    ],
-   "winner": null,
-   "rubbers": []
+   "winner": 1,
+   "rubbers": [
+    {
+     "code": "TTEXTEAM--------------912-00010001--------",
+     "kind": "Mixed doubles",
+     "sides": [
+      {
+       "name": "Tin-Tin Ho / Connor Green",
+       "nat": "GBR"
+      },
+      {
+       "name": "Ema Labosova / Lubomir Pistej",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       6,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------912-00010002--------",
+     "kind": "Men's singles",
+     "sides": [
+      {
+       "name": "Tom Jarvis",
+       "nat": "GBR"
+      },
+      {
+       "name": "Wang Yang",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       14,
+       16
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "winner": 1
+    },
+    {
+     "code": "TTEXTEAM--------------912-00010003--------",
+     "kind": "Women's singles",
+     "sides": [
+      {
+       "name": "Anna Hursey",
+       "nat": "GBR"
+      },
+      {
+       "name": "Tatiana Kukulkova",
+       "nat": "SVK"
+      }
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "score": [
+      1,
+      2
+     ],
+     "winner": 1
+    }
+   ]
   },
   {
    "code": "TTEXTEAM--------------58--00020000--------",
@@ -9075,102 +15455,102 @@
     {
      "nat": "CHN",
      "name": "China",
-     "p": 5,
-     "w": 5,
+     "p": 9,
+     "w": 9,
      "l": 0,
-     "pts": 10,
-     "gf": 40,
-     "ga": 7
-    },
-    {
-     "nat": "FRA",
-     "name": "France",
-     "p": 6,
-     "w": 4,
-     "l": 2,
-     "pts": 10,
-     "gf": 39,
-     "ga": 31
+     "pts": 18,
+     "gf": 72,
+     "ga": 9
     },
     {
      "nat": "KOR",
      "name": "South Korea",
-     "p": 4,
-     "w": 3,
+     "p": 9,
+     "w": 8,
      "l": 1,
-     "pts": 7,
-     "gf": 25,
-     "ga": 22
+     "pts": 17,
+     "gf": 65,
+     "ga": 38
+    },
+    {
+     "nat": "FRA",
+     "name": "France",
+     "p": 9,
+     "w": 7,
+     "l": 2,
+     "pts": 16,
+     "gf": 63,
+     "ga": 36
     },
     {
      "nat": "HKG",
      "name": "Hong Kong",
-     "p": 5,
-     "w": 2,
+     "p": 9,
+     "w": 6,
      "l": 3,
-     "pts": 7,
-     "gf": 24,
-     "ga": 32
-    },
-    {
-     "nat": "SGP",
-     "name": "Singapore",
-     "p": 4,
-     "w": 2,
-     "l": 2,
-     "pts": 6,
-     "gf": 22,
-     "ga": 18
-    },
-    {
-     "nat": "CRO",
-     "name": "Croatia",
-     "p": 4,
-     "w": 2,
-     "l": 2,
-     "pts": 6,
-     "gf": 24,
-     "ga": 21
-    },
-    {
-     "nat": "BRA",
-     "name": "Brazil",
-     "p": 6,
-     "w": 0,
-     "l": 6,
-     "pts": 6,
-     "gf": 9,
-     "ga": 48
-    },
-    {
-     "nat": "SWE",
-     "name": "Sweden",
-     "p": 4,
-     "w": 1,
-     "l": 3,
-     "pts": 5,
-     "gf": 22,
-     "ga": 25
-    },
-    {
-     "nat": "IND",
-     "name": "India",
-     "p": 1,
-     "w": 1,
-     "l": 0,
-     "pts": 2,
-     "gf": 8,
-     "ga": 2
+     "pts": 15,
+     "gf": 56,
+     "ga": 43
     },
     {
      "nat": "GBR",
      "name": "Great Britain",
-     "p": 1,
+     "p": 9,
+     "w": 4,
+     "l": 5,
+     "pts": 13,
+     "gf": 38,
+     "ga": 58
+    },
+    {
+     "nat": "CRO",
+     "name": "Croatia",
+     "p": 9,
+     "w": 4,
+     "l": 5,
+     "pts": 13,
+     "gf": 48,
+     "ga": 55
+    },
+    {
+     "nat": "IND",
+     "name": "India",
+     "p": 9,
+     "w": 3,
+     "l": 6,
+     "pts": 12,
+     "gf": 48,
+     "ga": 58
+    },
+    {
+     "nat": "SWE",
+     "name": "Sweden",
+     "p": 9,
+     "w": 2,
+     "l": 7,
+     "pts": 11,
+     "gf": 45,
+     "ga": 59
+    },
+    {
+     "nat": "SGP",
+     "name": "Singapore",
+     "p": 9,
+     "w": 2,
+     "l": 7,
+     "pts": 11,
+     "gf": 35,
+     "ga": 58
+    },
+    {
+     "nat": "BRA",
+     "name": "Brazil",
+     "p": 9,
      "w": 0,
-     "l": 1,
-     "pts": 1,
-     "gf": 1,
-     "ga": 8
+     "l": 9,
+     "pts": 9,
+     "gf": 16,
+     "ga": 72
     }
    ]
   },
@@ -9178,104 +15558,104 @@
    "name": "Group 2",
    "rows": [
     {
-     "nat": "TPE",
-     "name": "Taiwan",
-     "p": 7,
-     "w": 5,
-     "l": 2,
-     "pts": 12,
-     "gf": 51,
-     "ga": 25
+     "nat": "JPN",
+     "name": "Japan",
+     "p": 9,
+     "w": 9,
+     "l": 0,
+     "pts": 18,
+     "gf": 72,
+     "ga": 15
     },
     {
      "nat": "GER",
      "name": "Germany",
-     "p": 5,
-     "w": 4,
+     "p": 9,
+     "w": 8,
      "l": 1,
-     "pts": 9,
-     "gf": 36,
-     "ga": 22
-    },
-    {
-     "nat": "USA",
-     "name": "United States",
-     "p": 6,
-     "w": 2,
-     "l": 4,
-     "pts": 8,
-     "gf": 24,
-     "ga": 40
+     "pts": 17,
+     "gf": 68,
+     "ga": 27
     },
     {
      "nat": "RUS",
      "name": "Russia",
-     "p": 4,
-     "w": 3,
-     "l": 1,
-     "pts": 7,
-     "gf": 28,
-     "ga": 22
+     "p": 9,
+     "w": 7,
+     "l": 2,
+     "pts": 16,
+     "gf": 62,
+     "ga": 43
     },
     {
-     "nat": "JPN",
-     "name": "Japan",
-     "p": 3,
-     "w": 3,
-     "l": 0,
-     "pts": 6,
-     "gf": 24,
-     "ga": 6
-    },
-    {
-     "nat": "POL",
-     "name": "Poland",
-     "p": 5,
-     "w": 1,
-     "l": 4,
-     "pts": 6,
-     "gf": 23,
-     "ga": 33
+     "nat": "TPE",
+     "name": "Taiwan",
+     "p": 9,
+     "w": 6,
+     "l": 3,
+     "pts": 15,
+     "gf": 59,
+     "ga": 35
     },
     {
      "nat": "ROU",
      "name": "Romania",
-     "p": 3,
-     "w": 2,
-     "l": 1,
-     "pts": 5,
-     "gf": 18,
-     "ga": 17
+     "p": 9,
+     "w": 5,
+     "l": 4,
+     "pts": 14,
+     "gf": 53,
+     "ga": 52
     },
     {
      "nat": "SVK",
      "name": "Slovakia",
-     "p": 3,
-     "w": 1,
-     "l": 2,
-     "pts": 4,
-     "gf": 11,
-     "ga": 16
+     "p": 9,
+     "w": 4,
+     "l": 5,
+     "pts": 13,
+     "gf": 39,
+     "ga": 54
     },
     {
-     "nat": "EGY",
-     "name": "Egypt",
-     "p": 4,
-     "w": 0,
-     "l": 4,
-     "pts": 4,
-     "gf": 4,
-     "ga": 32
+     "nat": "USA",
+     "name": "United States",
+     "p": 9,
+     "w": 3,
+     "l": 6,
+     "pts": 12,
+     "gf": 40,
+     "ga": 63
+    },
+    {
+     "nat": "POL",
+     "name": "Poland",
+     "p": 9,
+     "w": 2,
+     "l": 7,
+     "pts": 11,
+     "gf": 46,
+     "ga": 61
     },
     {
      "nat": "AUS",
      "name": "Australia",
-     "p": 2,
+     "p": 9,
+     "w": 1,
+     "l": 8,
+     "pts": 10,
+     "gf": 36,
+     "ga": 69
+    },
+    {
+     "nat": "EGY",
+     "name": "Egypt",
+     "p": 9,
      "w": 0,
-     "l": 2,
-     "pts": 2,
-     "gf": 10,
-     "ga": 16
+     "l": 9,
+     "pts": 9,
+     "gf": 16,
+     "ga": 72
     }
    ]
   }
