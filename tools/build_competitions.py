@@ -24,6 +24,7 @@ Champion strings: "Name|NAT", doubles "Name|NAT / Name|NAT". Text fields take **
 Header images: img/posters/comp-<slug>.jpg, drawn in the livery of the competition's latest edition with no dates,
 venue or year (python3 tools/build_competitions.py --posters; needs Playwright, run locally or in an update run).
 """
+import datetime
 import collections, glob, html, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -57,6 +58,23 @@ def hubs_for(c, events):
     else:
         hs = []
     return sorted(hs, key=lambda ev: ev.get("start") or ev.get("end") or str(ev.get("year")))
+
+
+def next_edition(c, comps, events, today):
+    """The next (or current) edition with an Eleven page: (label, event), or None."""
+    hs = list(hubs_for(c, events))
+    for k in c.get("children") or []:
+        hs += hubs_for(next((x for x in comps if x["slug"] == k), {}), events)
+    hs = sorted((ev for ev in hs if (ev.get("end") or ev.get("start") or "") >= today and ev.get("start")), key=lambda ev: ev["start"])
+    if not hs:
+        return ("Next edition: " + c["next"], None) if c.get("next") else None
+    ev = hs[0]
+    d = datetime.date.fromisoformat(ev["start"])
+    place = ev.get("city") or ""
+    if ev.get("country") == "To be announced" or place in ("Europe", "United States", ""):
+        place = "host city TBC"   # placeholder pages carry a country or region, not a city
+    when = f"{d.strftime('%B %Y')}, {place}" if place == "host city TBC" else f"{place}, {d.strftime('%B %Y')}"
+    return ("On now: " if ev["start"] <= today else "Next edition: ") + when, ev
 
 
 def parse_champ(s):
@@ -363,7 +381,8 @@ def index(comps, events, today):
             li.append(f'<li class="evl-row ev-big ev-item"><a href="/competitions/{c["slug"]}.html">'
                       f'{f"<img src={chr(34)}{img}{chr(34)} alt={chr(34)}{chr(34)} loading=lazy width=1600 height=900>" if img else "<span class=ev-noimg></span>"}'
                       f'<span class="ev-txt"><span class="ev-kicker">{e(c.get("kicker", "Competitions"))}</span><span class="ev-name">{e(c["name"])}</span>'
-                      f'<span class="ev-city">{e(c.get("tagline", ""))}</span></span>'
+                      f'<span class="ev-city">{e(c.get("tagline", ""))}</span>'
+                      f'{(lambda n: f"<span class=ev-next>{e(n[0])}</span>" if n else "")(None if c.get("ended") else next_edition(c, comps, events, today))}</span>'
                       f'<span class="ev-when"><span class="ev-often">{e(c.get("how_often", ""))}</span><span class="ev-dates">{"Since " + e(c.get("founded", "")) if c.get("founded") and not c.get("ended") else ""}{" · " if c.get("founded") and not c.get("ended") and eds else ""}{str(len(eds)) + (" editions" if len(eds) != 1 else " edition") if eds else ""}</span></span></a></li>')
         out.append(f'<div class="ev-month"><h3 class="ev-month-h">{e(g)}</h3><ul class="ev-rows">{"".join(li)}</ul></div>')
     return f"""<main class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/events/">Tournaments</a> / Competitions</nav>
