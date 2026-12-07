@@ -375,6 +375,8 @@ def build():
             sr = x.get("series")
             if x["id"] in drawn_ev or str(x.get("wtt_id")) in played_ev.get(p.get("ittf_id"), set()):
                 continue   # draw out and they're not in it, or already played there (out in qualifying)
+            if x["start"] < today:
+                continue   # already under way and they're not in a draw we have: too late to be their next event
             if sr in played and (not r or r["rank"] <= ENTRY.get(sr, 9999)) and x["start"] <= (now + dt.timedelta(days=150)).date().isoformat():
                 n = len(played[sr])
                 return {"kind": "likely", "event": f'{x["name"]} {x["year"]}', "url": f"{ELEVEN}/events/{x['id']}.html", "eid": x["id"], "start": x["start"], "end": x["end"],

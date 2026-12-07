@@ -1,7 +1,7 @@
 {
   "id": "proa-women",
   "auto": false,
-  "updated": "2026-12-02T08:40:00Z",
+  "updated": "2026-12-07T08:32:34Z",
   "season": "2026-27",
   "status": "Regular season, matchday 4 played on 8 November; matchday 5 on 11 December",
   "source": {
@@ -473,6 +473,102 @@
       "score": null,
       "status": "scheduled",
       "round": "Matchday 6"
+    },
+    {
+      "when": null,
+      "home": "Metz TT",
+      "away": "Poitiers",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 7"
+    },
+    {
+      "when": null,
+      "home": "Étival",
+      "away": "Alliance Nîmes/Montpellier",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 7"
+    },
+    {
+      "when": null,
+      "home": "Saint-Quentin",
+      "away": "Saint-Denis",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 7"
+    },
+    {
+      "when": "2027-01-22T17:00:00Z",
+      "home": "Quimper",
+      "away": "Le Mans",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 7"
+    },
+    {
+      "when": null,
+      "home": "Joué-lès-Tours",
+      "away": "Grand-Quevilly",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 7"
+    },
+    {
+      "when": null,
+      "home": "Lys Lille Métropole",
+      "away": "Entente Saint-Pierraise",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 7"
+    },
+    {
+      "when": null,
+      "home": "Alliance Nîmes/Montpellier",
+      "away": "Metz TT",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 8"
+    },
+    {
+      "when": null,
+      "home": "Saint-Denis",
+      "away": "Étival",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 8"
+    },
+    {
+      "when": null,
+      "home": "Saint-Quentin",
+      "away": "Lys Lille Métropole",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 8"
+    },
+    {
+      "when": null,
+      "home": "Poitiers",
+      "away": "Joué-lès-Tours",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 8"
+    },
+    {
+      "when": null,
+      "home": "Grand-Quevilly",
+      "away": "Quimper",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 8"
+    },
+    {
+      "when": "2027-01-26T18:30:00Z",
+      "home": "Le Mans",
+      "away": "Entente Saint-Pierraise",
+      "score": null,
+      "status": "scheduled",
+      "round": "Matchday 8"
     }
   ],
   "sources": [
@@ -511,6 +607,14 @@
     {
       "name": "FFTT: Pro A women, matchday 4",
       "url": "https://www.fftt.com/actualites/pro-a-pro-b/la-4e-journee-redistribue-les-cartes-en-pro-a-dames/"
+    },
+    {
+      "name": "FFTT: Pro A women's calendar 2026-27 (v2)",
+      "url": "https://www.fftt.com/wp-content/uploads/2026/07/copie-de-calendrier-pro-a-dames-2026-2027-v2.pdf"
+    },
+    {
+      "name": "Le Mans Sarthe TT: Pro A Dames calendar 2026-27",
+      "url": "https://lemanssarthetennisdetable.net/pro-a-dames-tennis-de-table/"
     }
   ]
 }

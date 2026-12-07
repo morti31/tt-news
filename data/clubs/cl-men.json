@@ -1,7 +1,7 @@
 {
  "id": "cl-men",
  "auto": false,
- "updated": "2026-11-14T20:40:00Z",
+ "updated": "2026-12-07T08:32:34Z",
  "season": "2026-27",
  "status": "Stage 2 first legs played 12 to 14 November; return legs in December",
  "source": {
@@ -635,12 +635,23 @@
    "venue": "ARAG CenterCourt, Düsseldorf"
   },
   {
-   "when": null,
+   "when": "2026-12-18T17:00:00Z",
    "home": "KS Bogoria Grodzisk Mazowiecki",
    "away": "ASD TT Santa Tecla Nulvi",
    "score": null,
    "status": "scheduled",
-   "round": "Stage 2, second leg"
+   "round": "Stage 2, second leg",
+   "venue": "Grodzisk Mazowiecki"
+  },
+  {
+   "when": "2026-12-20T12:00:00Z",
+   "home": "KS Orlicz Suchedniów",
+   "away": "KS Dojlidy Białystok",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, second leg",
+   "date_only": true,
+   "venue": "Suchedniów"
   }
  ],
  "sources": [
@@ -671,6 +682,14 @@
   {
    "name": "ETTU: KS Bogoria Grodzisk Mazowiecki come from behind to defeat Santa Tecla Nulvi",
    "url": "https://www.ettu.org/bogoria-come-from-behind-to-defeat-santa-tecla-nulvi/"
+  },
+  {
+   "name": "LOTTO Superliga: Bogoria win in Sardinia, return leg 18 December",
+   "url": "https://superliga.com.pl/2026/11/liga-mistrzow-bogoria-zwyciezyla-na-sardynii-powrot-do-gry-redzimskiego/"
+  },
+  {
+   "name": "proSkarżysko: Orlicz Suchedniów beat Dojlidy, return leg 20 December",
+   "url": "https://proskarzysko.pl/orlicz-1924-suchedniow-liga-mistrzow-2026-27-dojlidy-bialystok-1-mecz/"
   }
  ]
 }

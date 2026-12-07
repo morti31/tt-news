@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T08:49:00Z",
-  "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027 checked 11 November 2026. Organisers may amend dates.",
+  "updated": "2026-12-07T08:51:00Z",
+  "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027, and the 2027 Feeders, checked 7 December 2026. Organisers may amend dates.",
   "events": [
     {
       "id": "wtt-champions-montpellier-2026",
@@ -301,6 +301,17 @@
       "prestige": 3
     },
     {
+      "id": "wtt-feeder-vadodara-2027",
+      "name": "WTT Feeder Vadodara",
+      "start": "2027-01-08",
+      "end": "2027-01-12",
+      "city": "Vadodara",
+      "country": "India",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "tleague-runin-2027",
       "name": "Japan T.League regular-season run-in",
       "start": "2027-01-09",
@@ -335,6 +346,39 @@
       "venue": "Shanghai Oriental Sports Center"
     },
     {
+      "id": "wtt-feeder-cappadocia-2027",
+      "name": "WTT Feeder Cappadocia",
+      "start": "2027-01-20",
+      "end": "2027-01-24",
+      "city": "Cappadocia",
+      "country": "Türkiye",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
+      "id": "wtt-feeder-doha-2027",
+      "name": "WTT Feeder Doha",
+      "start": "2027-01-26",
+      "end": "2027-01-30",
+      "city": "Doha",
+      "country": "Qatar",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
+      "id": "americas-cup-2027",
+      "name": "Americas Cup",
+      "start": "2027-01-26",
+      "end": "2027-01-30",
+      "city": "San Francisco",
+      "country": "United States",
+      "series": "Continental",
+      "type": "Continental cup",
+      "prestige": 2
+    },
+    {
       "id": "europe-top16-2027",
       "name": "Europe Top 16 Cup",
       "start": "2027-01-28",
@@ -344,6 +388,17 @@
       "series": "Continental",
       "type": "European elite",
       "prestige": 2.5
+    },
+    {
+      "id": "oceania-cup-2027",
+      "name": "Oceania Cup",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "city": "Adelaide",
+      "country": "Australia",
+      "series": "Continental",
+      "type": "Continental cup",
+      "prestige": 1.5
     },
     {
       "id": "wtt-contender-france-2027",
@@ -379,6 +434,17 @@
       "prestige": 4
     },
     {
+      "id": "wtt-feeder-dusseldorf-2027",
+      "name": "WTT Feeder Düsseldorf",
+      "start": "2027-02-24",
+      "end": "2027-02-28",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "wtt-contender-taiyuan-2027",
       "name": "WTT Contender Taiyuan",
       "start": "2027-03-02",
@@ -388,6 +454,17 @@
       "series": "WTT",
       "type": "WTT Contender",
       "prestige": 1.5
+    },
+    {
+      "id": "wtt-feeder-lagos-2027",
+      "name": "WTT Feeder Lagos",
+      "start": "2027-03-03",
+      "end": "2027-03-07",
+      "city": "Lagos",
+      "country": "Nigeria",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
     },
     {
       "id": "ettu-cl-men-qf-2-2027",
@@ -412,6 +489,28 @@
       "prestige": 3
     },
     {
+      "id": "wtt-feeder-tashkent-2027",
+      "name": "WTT Feeder Tashkent",
+      "start": "2027-03-16",
+      "end": "2027-03-20",
+      "city": "Tashkent",
+      "country": "Uzbekistan",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
+      "id": "wtt-feeder-ljubljana-2027",
+      "name": "WTT Feeder Ljubljana",
+      "start": "2027-03-23",
+      "end": "2027-03-27",
+      "city": "Ljubljana",
+      "country": "Slovenia",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "singles-world-cup-2027",
       "name": "Singles World Cup",
       "start": "2027-03-29",
@@ -421,6 +520,17 @@
       "series": "Majors",
       "type": "World Cup",
       "prestige": 5
+    },
+    {
+      "id": "wtt-feeder-senec-2027",
+      "name": "WTT Feeder Senec",
+      "start": "2027-04-13",
+      "end": "2027-04-17",
+      "city": "Senec",
+      "country": "Slovakia",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
     },
     {
       "id": "doubles-world-cup-2027",
@@ -434,6 +544,17 @@
       "prestige": 4
     },
     {
+      "id": "wtt-feeder-havirov-2027",
+      "name": "WTT Feeder Havirov",
+      "start": "2027-04-19",
+      "end": "2027-04-23",
+      "city": "Havirov",
+      "country": "Czechia",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "ettu-cl-women-final4-2027",
       "name": "ETTU Champions League Women Final 4",
       "start": "2027-05-01",
@@ -445,6 +566,17 @@
       "prestige": 4
     },
     {
+      "id": "wtt-feeder-prishtina-2027",
+      "name": "WTT Feeder Prishtina",
+      "start": "2027-05-05",
+      "end": "2027-05-09",
+      "city": "Prishtina",
+      "country": "Kosovo",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "ettu-cl-men-final4-2027",
       "name": "ETTU Champions League Men Final 4",
       "start": "2027-05-08",
@@ -454,6 +586,17 @@
       "series": "Clubs",
       "type": "European club final",
       "prestige": 4
+    },
+    {
+      "id": "wtt-feeder-istanbul-2027",
+      "name": "WTT Feeder Istanbul",
+      "start": "2027-05-12",
+      "end": "2027-05-16",
+      "city": "Istanbul",
+      "country": "Türkiye",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
     },
     {
       "id": "world-championships-2027",
@@ -500,6 +643,17 @@
       "prestige": 3.5
     },
     {
+      "id": "wtt-feeder-montreal-2027",
+      "name": "WTT Feeder Montreal",
+      "start": "2027-06-16",
+      "end": "2027-06-20",
+      "city": "Montreal",
+      "country": "Canada",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "us-smash-2027",
       "name": "United States Smash",
       "start": "2027-06-25",
@@ -509,6 +663,28 @@
       "series": "Majors",
       "type": "Grand Smash",
       "prestige": 4
+    },
+    {
+      "id": "wtt-feeder-hennebont-2027",
+      "name": "WTT Feeder Hennebont",
+      "start": "2027-06-30",
+      "end": "2027-07-04",
+      "city": "Hennebont",
+      "country": "France",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
+      "id": "wtt-feeder-asuncion-2027",
+      "name": "WTT Feeder Asunción",
+      "start": "2027-06-30",
+      "end": "2027-07-04",
+      "city": "Asunción",
+      "country": "Paraguay",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
     },
     {
       "id": "wtt-star-contender-s-o-jos-dos-campos-2027",
@@ -522,6 +698,28 @@
       "prestige": 2
     },
     {
+      "id": "wtt-feeder-cappadocia-ii-2027",
+      "name": "WTT Feeder Cappadocia II",
+      "start": "2027-07-06",
+      "end": "2027-07-10",
+      "city": "Cappadocia",
+      "country": "Türkiye",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
+      "id": "wtt-feeder-bangkok-2027",
+      "name": "WTT Feeder Bangkok",
+      "start": "2027-07-13",
+      "end": "2027-07-17",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "wtt-contender-lagos-2027",
       "name": "WTT Contender Lagos",
       "start": "2027-07-20",
@@ -531,6 +729,29 @@
       "series": "WTT",
       "type": "WTT Contender",
       "prestige": 1.5
+    },
+    {
+      "id": "wtt-feeder-tashkent-ii-2027",
+      "name": "WTT Feeder Tashkent II",
+      "start": "2027-07-21",
+      "end": "2027-07-25",
+      "city": "Tashkent",
+      "country": "Uzbekistan",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
+      "id": "pan-american-games-2027",
+      "name": "Pan American Games",
+      "start": "2027-07-24",
+      "end": "2027-07-31",
+      "city": "Lima",
+      "country": "Peru",
+      "venue": "Videna",
+      "series": "Continental",
+      "type": "Continental games",
+      "prestige": 2.5
     },
     {
       "id": "europe-smash-2027",
@@ -544,6 +765,17 @@
       "prestige": 4
     },
     {
+      "id": "wtt-feeder-klagenfurt-2027",
+      "name": "WTT Feeder Klagenfurt",
+      "start": "2027-08-11",
+      "end": "2027-08-15",
+      "city": "Klagenfurt",
+      "country": "Austria",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "wtt-contender-zagreb-2027",
       "name": "WTT Contender Zagreb",
       "start": "2027-08-17",
@@ -553,6 +785,17 @@
       "series": "WTT",
       "type": "WTT Contender",
       "prestige": 1.5
+    },
+    {
+      "id": "wtt-feeder-olomouc-2027",
+      "name": "WTT Feeder Olomouc",
+      "start": "2027-08-23",
+      "end": "2027-08-27",
+      "city": "Olomouc",
+      "country": "Czechia",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
     },
     {
       "id": "wtt-champions-astana-2027",
@@ -599,6 +842,28 @@
       "prestige": 1.5
     },
     {
+      "id": "wtt-feeder-caracas-2027",
+      "name": "WTT Feeder Caracas",
+      "start": "2027-09-07",
+      "end": "2027-09-11",
+      "city": "Caracas",
+      "country": "Venezuela",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
+      "id": "wtt-feeder-puerto-princesa-2027",
+      "name": "WTT Feeder Puerto Princesa",
+      "start": "2027-09-13",
+      "end": "2027-09-17",
+      "city": "Puerto Princesa",
+      "country": "Philippines",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "wtt-champions-asia-2027",
       "name": "WTT Champions Asia",
       "start": "2027-09-14",
@@ -610,15 +875,48 @@
       "prestige": 3
     },
     {
+      "id": "wtt-feeder-haguenau-2027",
+      "name": "WTT Feeder Haguenau",
+      "start": "2027-09-15",
+      "end": "2027-09-19",
+      "city": "Haguenau",
+      "country": "France",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
+      "id": "wtt-feeder-istanbul-ii-2027",
+      "name": "WTT Feeder Istanbul II",
+      "start": "2027-09-21",
+      "end": "2027-09-25",
+      "city": "Istanbul",
+      "country": "Türkiye",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "china-smash-2027",
       "name": "China Smash",
       "start": "2027-09-30",
       "end": "2027-10-10",
-      "city": "China",
+      "city": "Beijing",
       "country": "China",
       "series": "Majors",
       "type": "Grand Smash",
       "prestige": 4
+    },
+    {
+      "id": "wtt-feeder-doha-ii-2027",
+      "name": "WTT Feeder Doha II",
+      "start": "2027-10-06",
+      "end": "2027-10-10",
+      "city": "Doha",
+      "country": "Qatar",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
     },
     {
       "id": "european-team-championships-2027",
@@ -632,11 +930,11 @@
       "prestige": 4
     },
     {
-      "id": "wtt-star-contender-2027",
-      "name": "WTT Star Contender",
+      "id": "wtt-star-contender-asia-2027",
+      "name": "WTT Star Contender Asia",
       "start": "2027-10-26",
       "end": "2027-10-31",
-      "city": "Host to be announced",
+      "city": "Asia",
       "country": "",
       "series": "WTT",
       "type": "WTT Star Contender",
@@ -654,6 +952,17 @@
       "prestige": 3
     },
     {
+      "id": "wtt-feeder-vila-nova-de-gaia-2027",
+      "name": "WTT Feeder Vila Nova de Gaia",
+      "start": "2027-11-03",
+      "end": "2027-11-07",
+      "city": "Vila Nova de Gaia",
+      "country": "Portugal",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "wtt-star-contender-germany-2027",
       "name": "WTT Star Contender Germany",
       "start": "2027-11-09",
@@ -663,6 +972,17 @@
       "series": "WTT",
       "type": "WTT Star Contender",
       "prestige": 2
+    },
+    {
+      "id": "wtt-feeder-chennai-2027",
+      "name": "WTT Feeder Chennai",
+      "start": "2027-11-09",
+      "end": "2027-11-13",
+      "city": "Chennai",
+      "country": "India",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
     },
     {
       "id": "wtt-contender-istanbul-2027",
@@ -676,6 +996,17 @@
       "prestige": 1.5
     },
     {
+      "id": "wtt-feeder-dusseldorf-ii-2027",
+      "name": "WTT Feeder Düsseldorf II",
+      "start": "2027-11-22",
+      "end": "2027-11-26",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
+    },
+    {
       "id": "mixed-team-world-cup-2027",
       "name": "Mixed Team World Cup",
       "start": "2027-11-28",
@@ -685,6 +1016,17 @@
       "series": "Majors",
       "type": "Mixed team world event",
       "prestige": 4
+    },
+    {
+      "id": "wtt-feeder-gdansk-2027",
+      "name": "WTT Feeder Gdansk",
+      "start": "2027-11-28",
+      "end": "2027-12-02",
+      "city": "Gdansk",
+      "country": "Poland",
+      "series": "WTT",
+      "type": "WTT Feeder",
+      "prestige": 1
     },
     {
       "id": "wtt-finals-hong-kong-2027",
@@ -725,14 +1067,19 @@
       "series": "Clubs"
     },
     {
-      "name": "WTT Feeder events from mid-November 2026 (dates being added)",
-      "year": 2026,
-      "series": "WTT"
+      "name": "Pacific Games (Tahiti, 24 July to 7 August; table tennis dates to be confirmed)",
+      "year": 2027,
+      "series": "Continental"
     },
     {
-      "name": "WTT Feeder series (dates being added)",
+      "name": "African Championships (Algeria)",
       "year": 2027,
-      "series": "WTT"
+      "series": "Continental"
+    },
+    {
+      "name": "Africa Cup (Libya)",
+      "year": 2027,
+      "series": "Continental"
     }
   ],
   "fixtures": [

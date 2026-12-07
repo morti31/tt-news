@@ -1,7 +1,7 @@
 {
  "id": "proa-men",
  "auto": false,
- "updated": "2026-11-26T16:15:00Z",
+ "updated": "2026-12-07T08:32:34Z",
  "season": "2026-27",
  "status": "Regular season, matchday 7 played on 24 November (Chartres were docked their 3-2 win over Roanne and their matchday 6 result after fielding John Oyebode, who has been excluded for the season); matchday 8 on 14 December",
  "source": {
@@ -500,13 +500,124 @@
    "round": "Matchday 7"
   },
   {
-   "when": "2026-12-14T12:00:00Z",
+   "when": "2026-12-14T18:30:00Z",
    "home": "Bruille",
    "away": "SPO Rouen",
    "score": null,
    "status": "scheduled",
-   "round": "Matchday 8",
-   "date_only": true
+   "round": "Matchday 8"
+  },
+  {
+   "when": "2026-12-14T18:30:00Z",
+   "home": "GV Hennebont",
+   "away": "TT Saint-Denis",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 8"
+  },
+  {
+   "when": "2026-12-14T18:30:00Z",
+   "home": "Alliance Nîmes/Montpellier",
+   "away": "Chartres",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 8"
+  },
+  {
+   "when": "2026-12-14T18:30:00Z",
+   "home": "Loire Nord TT (Roanne)",
+   "away": "La Romagne",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 8"
+  },
+  {
+   "when": "2026-12-14T18:30:00Z",
+   "home": "TFTT Thorigné-Fouillard",
+   "away": "Loups d'Angers",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 8"
+  },
+  {
+   "when": null,
+   "home": "SPO Rouen",
+   "away": "GV Hennebont",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 9"
+  },
+  {
+   "when": "2027-01-05T18:00:00Z",
+   "home": "Chartres",
+   "away": "Bruille",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 9"
+  },
+  {
+   "when": null,
+   "home": "La Romagne",
+   "away": "Alliance Nîmes/Montpellier",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 9"
+  },
+  {
+   "when": null,
+   "home": "Loups d'Angers",
+   "away": "Loire Nord TT (Roanne)",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 9"
+  },
+  {
+   "when": null,
+   "home": "TT Saint-Denis",
+   "away": "TFTT Thorigné-Fouillard",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 9"
+  },
+  {
+   "when": null,
+   "home": "TT Saint-Denis",
+   "away": "SPO Rouen",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 10"
+  },
+  {
+   "when": "2027-01-08T18:00:00Z",
+   "home": "Chartres",
+   "away": "GV Hennebont",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 10"
+  },
+  {
+   "when": null,
+   "home": "La Romagne",
+   "away": "Bruille",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 10"
+  },
+  {
+   "when": null,
+   "home": "Loups d'Angers",
+   "away": "Alliance Nîmes/Montpellier",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 10"
+  },
+  {
+   "when": null,
+   "home": "TFTT Thorigné-Fouillard",
+   "away": "Loire Nord TT (Roanne)",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 10"
   }
  ],
  "sources": [
@@ -573,6 +684,14 @@
   {
    "name": "FFTT: Pro A men table and results after matchday 7",
    "url": "https://www.fftt.com/championnats-pro-a-pro-b/"
+  },
+  {
+   "name": "FFTT: Pro A men's calendar 2026-27 (v2)",
+   "url": "https://www.fftt.com/wp-content/uploads/2026/07/calendrier-pro-a-messieurs-2026-2027-v2.pdf"
+  },
+  {
+   "name": "Radio Intensité: C'Chartres Pro A calendar for 2027",
+   "url": "https://www.intensite.net/pro-a-le-calendrier-2027-du-c-chartres-tennis-de-table-devoile"
   }
  ]
 }

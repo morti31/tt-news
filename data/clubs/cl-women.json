@@ -1,7 +1,7 @@
 {
  "id": "cl-women",
  "auto": false,
- "updated": "2026-11-15T18:08:00Z",
+ "updated": "2026-12-07T08:32:34Z",
  "season": "2026-27",
  "status": "Stage 2 (single group of eight): two rounds played; rounds 3 and 4 on 15-16 and 19-20 December",
  "source": {
@@ -446,6 +446,46 @@
    ],
    "status": "finished",
    "round": "Stage 2, round 2"
+  },
+  {
+   "when": null,
+   "home": "Saint-Quentin TT",
+   "away": "KTS Enea Siarkopol Tarnobrzeg",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, round 3 (15 or 16 December)"
+  },
+  {
+   "when": "2026-12-19T17:00:00Z",
+   "home": "KTS Enea Siarkopol Tarnobrzeg",
+   "away": "TTC Berlin eastside",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, round 4"
+  },
+  {
+   "when": "2027-01-09T17:00:00Z",
+   "home": "KTS Enea Siarkopol Tarnobrzeg",
+   "away": "SKST Plus Hodonín",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, round 5"
+  },
+  {
+   "when": null,
+   "home": "Linz AG Froschberg",
+   "away": "KTS Enea Siarkopol Tarnobrzeg",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, round 6 (12 or 13 January)"
+  },
+  {
+   "when": "2027-01-16T18:00:00Z",
+   "home": "KTS Enea Siarkopol Tarnobrzeg",
+   "away": "Metz TT",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, round 7"
   }
  ],
  "sources": [
@@ -480,6 +520,10 @@
   {
    "name": "ETTU: Linz AG Froschberg overpower ttc berlin eastside",
    "url": "https://www.ettu.org/linz-ag-froschberg-overpower-ttc-berlin-eastside/"
+  },
+  {
+   "name": "PZTS: Tarnobrzeg's Champions League dates",
+   "url": "https://www.pzts.pl/aktualnosci/liga-mistrzyn-terminy-domowy-meczow-enei-siarkopolu-tarnobrzeg/"
   }
  ]
 }
