@@ -349,6 +349,8 @@ def index(comps, events, today):
     for c in comps:
         if not c.get("ended"):
             groups.setdefault(c.get("kicker", "Competitions"), []).append(c)
+    if "Continental" in groups:
+        groups.move_to_end("Continental")   # continental titles after the world events, just above the retired ones
     gone = [c for c in comps if c.get("ended")]
     if gone:
         groups["No longer held"] = gone   # retired competitions sit together at the bottom
