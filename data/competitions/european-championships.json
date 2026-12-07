@@ -1,0 +1,562 @@
+{
+ "slug": "european-championships",
+ "name": "European Table Tennis Championships",
+ "short": "European Championships",
+ "kicker": "Continental",
+ "tier": "continental",
+ "organiser": "ETTU (European Table Tennis Union)",
+ "founded": "1958",
+ "frequency": "Every year: team and individual events in alternate years",
+ "how_often": "Every year",
+ "tagline": "Europe's continental title",
+ "match": "^european-(team-)?championships-\\d{4}$",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles",
+  "Men's team",
+  "Women's team"
+ ],
+ "summary": [
+  "The European Championships are the ETTU's top event, first held in Budapest in 1958 with men's and women's team, singles and doubles events. Since the late 2010s the team and individual championships have been held in alternate years: the team events in odd years, the individual events in even years.",
+  "Mixed doubles was held at separate European mixed doubles championships from 2009 to 2013. The winners below come from the ETTU's records as compiled on Wikipedia; editions with an Eleven event page fill in from its draw."
+ ],
+ "editions": [
+  {
+   "year": "1958",
+   "city": "Budapest",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "England|ENG",
+    "Men's singles": "Zoltán Berczik|HUN",
+    "Women's singles": "Éva Kóczián|HUN",
+    "Men's doubles": "Ladislav Štípek|TCH / Ludvik Vyhnanovsky|TCH",
+    "Women's doubles": "Angelica Rozeanu|ROU / Ella Zeller|ROU",
+    "Mixed doubles": "Zoltán Berczik|HUN / Gizi Farkas-Lantos|HUN"
+   }
+  },
+  {
+   "year": "1960",
+   "city": "Zagreb",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "Hungary|HUN",
+    "Men's singles": "Zoltán Berczik|HUN",
+    "Women's singles": "Éva Kóczián|HUN",
+    "Men's doubles": "Zoltán Berczik|HUN / Ferenc Sido|HUN",
+    "Women's doubles": "Angelica Rozeanu|ROU / Maria Alexandru|ROU",
+    "Mixed doubles": "Gheorghe Cobirzan|ROU / Maria Alexandru|ROU"
+   }
+  },
+  {
+   "year": "1962",
+   "city": "Berlin",
+   "champions": {
+    "Men's team": "Yugoslavia|YUG",
+    "Women's team": "West Germany|FRG",
+    "Men's singles": "Hans Alsér|SWE",
+    "Women's singles": "Agnes Simon|FRG",
+    "Men's doubles": "Vojislav Marković|YUG / Janez Teran|YUG",
+    "Women's doubles": "Mary Shannon|ENG / Diane Rowe|ENG",
+    "Mixed doubles": "Hans Alsér|SWE / Inge Harst|FRG"
+   }
+  },
+  {
+   "year": "1964",
+   "city": "Malmö",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "England|ENG",
+    "Men's singles": "Kjell Johansson|SWE",
+    "Women's singles": "Eva Koczian|HUN",
+    "Men's doubles": "Jaroslav Stanek|TCH / Vladimir Miko|TCH",
+    "Women's doubles": "Mary Shannon|ENG / Diane Rowe|ENG",
+    "Mixed doubles": "Péter Rózsás|HUN / Sarolta Lukacs|HUN"
+   }
+  },
+  {
+   "year": "1966",
+   "city": "London",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Hungary|HUN",
+    "Men's singles": "Kjell Johansson|SWE",
+    "Women's singles": "Maria Alexandru|ROU",
+    "Men's doubles": "Hans Alsér|SWE / Kjell Johansson|SWE",
+    "Women's doubles": "Éva Kóczián|HUN / Erzsebet Jurik-Heirits|HUN",
+    "Mixed doubles": "Vladimir Miko|TCH / Marta Luzová|TCH"
+   }
+  },
+  {
+   "year": "1968",
+   "city": "Lyon",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "West Germany|FRG",
+    "Men's singles": "Dragutin Šurbek|YUG",
+    "Women's singles": "Ilona Uhlikova-Vostova|TCH",
+    "Men's doubles": "Antun Stipančić|YUG / Edvard Vecko|YUG",
+    "Women's doubles": "Marta Luzová|TCH / Jitka Karliková|TCH",
+    "Mixed doubles": "Stanislav Gomozkov|URS / Zoja Rudnova|URS"
+   }
+  },
+  {
+   "year": "1970",
+   "city": "Moscow",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Soviet Union|URS",
+    "Men's singles": "Hans Alsér|SWE",
+    "Women's singles": "Zoja Rudnova|URS",
+    "Men's doubles": "Dragutin Šurbek|YUG / Antun Stipančić|YUG",
+    "Women's doubles": "Zoja Rudnova|URS / Svetlana Grinberg|URS",
+    "Mixed doubles": "Stanislav Gomozkov|URS / Zoja Rudnova|URS"
+   }
+  },
+  {
+   "year": "1972",
+   "city": "Rotterdam",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Hungary|HUN",
+    "Men's singles": "Stellan Bengtsson|SWE",
+    "Women's singles": "Zoja Rudnova|URS",
+    "Men's doubles": "István Jónyer|HUN / Péter Rózsás|HUN",
+    "Women's doubles": "Judit Magos-Havas|HUN / Henriette Lotaller|HUN",
+    "Mixed doubles": "Stanislav Gomozkov|URS / Zoja Rudnova|URS"
+   }
+  },
+  {
+   "year": "1974",
+   "city": "Novi Sad",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Soviet Union|URS",
+    "Men's singles": "Milan Orlowski|TCH",
+    "Women's singles": "Judit Magos-Havas|HUN",
+    "Men's doubles": "István Jónyer|HUN / Tibor Klampár|HUN",
+    "Women's doubles": "Judit Magos-Havas|HUN / Henriette Lotaller|HUN",
+    "Mixed doubles": "Stanislav Gomozkov|URS / Zoja Rudnova|URS"
+   }
+  },
+  {
+   "year": "1976",
+   "city": "Prague",
+   "champions": {
+    "Men's team": "Yugoslavia|YUG",
+    "Women's team": "Soviet Union|URS",
+    "Men's singles": "Jacques Secrétin|FRA",
+    "Women's singles": "Jill Parker-Hammersley-Shirley|ENG",
+    "Men's doubles": "Stellan Bengtsson|SWE / Kjell Johansson|SWE",
+    "Women's doubles": "Jill Parker-Hammersley-Shirley|ENG / Linda Jarvis-Howard|ENG",
+    "Mixed doubles": "Antun Stipančić|YUG / Erzebet Palatinus|YUG"
+   }
+  },
+  {
+   "year": "1978",
+   "city": "Duisburg",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "Hungary|HUN",
+    "Men's singles": "Gábor Gergely|HUN",
+    "Women's singles": "Judit Magos-Havas|HUN",
+    "Men's doubles": "Milan Orlowski|TCH / Gábor Gergely|HUN",
+    "Women's doubles": "Maria Alexandru|ROU / Liana Mihut|ROU",
+    "Mixed doubles": "Wilfried Lieck|FRG / Wiebke Hendriksen|FRG"
+   }
+  },
+  {
+   "year": "1980",
+   "city": "Bern",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Soviet Union|URS",
+    "Men's singles": "John Hilton|ENG",
+    "Women's singles": "Valentina Popova|URS",
+    "Men's doubles": "Jacques Secrétin|FRA / Patrick Birocheau|FRA",
+    "Women's doubles": "Valentina Popova|URS / Narine Antonian|URS",
+    "Mixed doubles": "Milan Orlowski|TCH / Ilona Uhlíková|TCH"
+   }
+  },
+  {
+   "year": "1982",
+   "city": "Budapest",
+   "champions": {
+    "Men's team": "Hungary|HUN",
+    "Women's team": "Hungary|HUN",
+    "Men's singles": "Mikael Appelgren|SWE",
+    "Women's singles": "Bettine Vriesekoop|NED",
+    "Men's doubles": "Zoran Kalinić|YUG / Dragutin Šurbek|YUG",
+    "Women's doubles": "Fliura Abbate-Bulatova|URS / Inna Kovalenko|URS",
+    "Mixed doubles": "Andrzej Grubba|POL / Bettine Vriesekoop|NED"
+   }
+  },
+  {
+   "year": "1984",
+   "city": "Moscow",
+   "champions": {
+    "Men's team": "France|FRA",
+    "Women's team": "Soviet Union|URS",
+    "Men's singles": "Ulf Bengtsson|SWE",
+    "Women's singles": "Valentina Popova|URS",
+    "Men's doubles": "Zoran Kalinić|YUG / Dragutin Šurbek|YUG",
+    "Women's doubles": "Valentina Popova|URS / Narine Antonian|URS",
+    "Mixed doubles": "Jacques Secrétin|FRA / Valentina Popova|URS"
+   }
+  },
+  {
+   "year": "1986",
+   "city": "Prague",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Hungary|HUN",
+    "Men's singles": "Jörgen Persson|SWE",
+    "Women's singles": "Csilla Bátorfi|HUN",
+    "Men's doubles": "Erik Lindh|SWE / Jan-Ove Waldner|SWE",
+    "Women's doubles": "Fliura Abbate-Bulatova|URS / Elena Kovtun|URS",
+    "Mixed doubles": "Jindřich Panský|TCH / Marie Hrachová|TCH"
+   }
+  },
+  {
+   "year": "1988",
+   "city": "Paris",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Soviet Union|URS",
+    "Men's singles": "Mikael Appelgren|SWE",
+    "Women's singles": "Fliura Abbate-Bulatova|URS",
+    "Men's doubles": "Mikael Appelgren|SWE / Jan-Ove Waldner|SWE",
+    "Women's doubles": "Csilla Bátorfi|HUN / Edit Urban|HUN",
+    "Mixed doubles": "Ilija Lupulesku|YUG / Jasna Fazlić|YUG"
+   }
+  },
+  {
+   "year": "1990",
+   "city": "Gothenburg",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Hungary|HUN",
+    "Men's singles": "Mikael Appelgren|SWE",
+    "Women's singles": "Daniela Guergueltcheva|BUL",
+    "Men's doubles": "Ilija Lupulesku|YUG / Zoran Primorac|YUG",
+    "Women's doubles": "Csilla Bátorfi|HUN / Gabriella Wirth|HUN",
+    "Mixed doubles": "Jean-Philippe Gatien|FRA / Xiaoming Wang-Dréchou|FRA"
+   }
+  },
+  {
+   "year": "1992",
+   "city": "Stuttgart",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Romania|ROU",
+    "Men's singles": "Jörg Roßkopf|GER",
+    "Women's singles": "Bettine Vriesekoop|NED",
+    "Men's doubles": "Jörgen Persson|SWE / Erik Lindh|SWE",
+    "Women's doubles": "Jasna Fazlic|YUG / Gordana Perkucin|YUG",
+    "Mixed doubles": "Kalinikos Kreanga|GRE / Otilia Badescu|ROU"
+   }
+  },
+  {
+   "year": "1994",
+   "city": "Birmingham",
+   "champions": {
+    "Men's team": "France|FRA",
+    "Women's team": "Russia|RUS",
+    "Men's singles": "Jean-Michel Saive|BEL",
+    "Women's singles": "Marie Svensson|SWE",
+    "Men's doubles": "Kalinikos Kreanga|GRE / Zoran Kalinić|YUG",
+    "Women's doubles": "Csilla Bátorfi|HUN / Krisztina Tóth|HUN",
+    "Mixed doubles": "Zoran Primorac|CRO / Csilla Bátorfi|HUN"
+   }
+  },
+  {
+   "year": "1996",
+   "city": "Bratislava",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Germany|GER",
+    "Men's singles": "Jan-Ove Waldner|SWE",
+    "Women's singles": "Nicole Struse|GER",
+    "Men's doubles": "Jan-Ove Waldner|SWE / Jörgen Persson|SWE",
+    "Women's doubles": "Nicole Struse|GER / Elke Schall|GER",
+    "Mixed doubles": "Vladimir Samsonov|BLR / Krisztina Tóth|HUN"
+   }
+  },
+  {
+   "year": "1998",
+   "city": "Eindhoven",
+   "champions": {
+    "Men's team": "France|FRA",
+    "Women's team": "Germany|GER",
+    "Men's singles": "Vladimir Samsonov|BLR",
+    "Women's singles": "Ni Xialian|LUX",
+    "Men's doubles": "Vladimir Samsonov|BLR / Jörg Roßkopf|GER",
+    "Women's doubles": "Nicole Struse|GER / Elke Schall|GER",
+    "Mixed doubles": "Ilija Lupulesku|SCG / Otilia Badescu|ROU"
+   }
+  },
+  {
+   "year": "2000",
+   "city": "Bremen",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Hungary|HUN",
+    "Men's singles": "Peter Karlsson|SWE",
+    "Women's singles": "Qianhong Gotsch-He|GER",
+    "Men's doubles": "Patrick Chila|FRA / Jean-Philippe Gatien|FRA",
+    "Women's doubles": "Csilla Bátorfi|HUN / Krisztina Tóth|HUN",
+    "Mixed doubles": "Aleksandar Karakašević|SCG / Rūta Paškauskienė|LTU"
+   }
+  },
+  {
+   "year": "2002",
+   "city": "Zagreb",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Romania|ROU",
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Ni Xialian|LUX",
+    "Men's doubles": "Zoltan Fejer-Konnerth|GER / Timo Boll|GER",
+    "Women's doubles": "Tamara Boroš|CRO / Mihaela Steff|ROU",
+    "Mixed doubles": "Lucjan Blaszczyk|POL / Ni Xialian|LUX"
+   }
+  },
+  {
+   "year": "2003",
+   "city": "Courmayeur",
+   "champions": {
+    "Men's team": "Belarus|BLR",
+    "Women's team": "Italy|ITA",
+    "Men's singles": "Vladimir Samsonov|BLR",
+    "Women's singles": "Otilia Badescu|ROU",
+    "Men's doubles": "Chen Weixing|AUT / Evgueni Chtchetinine|BLR",
+    "Women's doubles": "Tamara Boroš|CRO / Mihaela Steff|ROU",
+    "Mixed doubles": "Werner Schlager|AUT / Krisztina Tóth|HUN"
+   }
+  },
+  {
+   "year": "2005",
+   "city": "Aarhus",
+   "champions": {
+    "Men's team": "Denmark|DEN",
+    "Women's team": "Romania|ROU",
+    "Men's singles": "Vladimir Samsonov|BLR",
+    "Women's singles": "Liu Jia|AUT",
+    "Men's doubles": "Werner Schlager|AUT / Karl Jindrak|AUT",
+    "Women's doubles": "Tamara Boroš|CRO / Mihaela Steff|ROU",
+    "Mixed doubles": "Aleksandar Karakašević|SCG / Rūta Paškauskienė|LTU"
+   }
+  },
+  {
+   "year": "2007",
+   "city": "Belgrade",
+   "champions": {
+    "Men's team": "Germany|GER",
+    "Women's team": "Hungary|HUN",
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Li Jiao|NED",
+    "Men's doubles": "Timo Boll|GER / Christian Süß|GER",
+    "Women's doubles": "Viktoria Pavlovich|BLR / Svetlana Ganina|RUS",
+    "Mixed doubles": "Aleksandar Karakašević|SRB / Rūta Paškauskienė|LTU"
+   }
+  },
+  {
+   "year": "2008",
+   "city": "Saint Petersburg",
+   "champions": {
+    "Men's team": "Germany|GER",
+    "Women's team": "Netherlands|NED",
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Rūta Paškauskienė|LTU",
+    "Men's doubles": "Timo Boll|GER / Christian Süß|GER",
+    "Women's doubles": "Krisztina Tóth|HUN / Georgina Póta|HUN"
+   }
+  },
+  {
+   "year": "2009",
+   "city": "Stuttgart",
+   "champions": {
+    "Men's team": "Germany|GER",
+    "Women's team": "Netherlands|NED",
+    "Men's singles": "Michael Maze|DEN",
+    "Women's singles": "Wu Jiaduo|GER",
+    "Men's doubles": "Timo Boll|GER / Christian Süß|GER",
+    "Women's doubles": "Elizabeta Samara|ROU / Daniela Dodean|ROU"
+   }
+  },
+  {
+   "year": "2010",
+   "city": "Ostrava",
+   "champions": {
+    "Men's team": "Germany|GER",
+    "Women's team": "Netherlands|NED",
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Viktoria Pavlovich|BLR",
+    "Men's doubles": "Timo Boll|GER / Christian Süß|GER",
+    "Women's doubles": "Rūta Paškauskienė|LTU / Oksana Fadeyeva|RUS"
+   }
+  },
+  {
+   "year": "2011",
+   "city": "Gdańsk–Sopot",
+   "champions": {
+    "Men's team": "Germany|GER",
+    "Women's team": "Netherlands|NED",
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Li Jiao|NED",
+    "Men's doubles": "Marcos Freitas|POR / Andrej Gacina|CRO",
+    "Women's doubles": "Rūta Paškauskienė|LTU / Oksana Fadeyeva|RUS"
+   }
+  },
+  {
+   "year": "2012",
+   "city": "Herning",
+   "champions": {
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Viktoria Pavlovich|BLR",
+    "Men's doubles": "Robert Gardos|AUT / Daniel Habesohn|AUT",
+    "Women's doubles": "Elizabeta Samara|ROU / Daniela Dodean|ROU"
+   }
+  },
+  {
+   "year": "2013",
+   "city": "Schwechat",
+   "champions": {
+    "Men's team": "Germany|GER",
+    "Women's team": "Germany|GER",
+    "Men's singles": "Dimitrij Ovtcharov|GER",
+    "Women's singles": "Li Fen|SWE",
+    "Men's doubles": "Wang Zengyi|POL / Tan Ruiwu|CRO",
+    "Women's doubles": "Petrissa Solja|GER / Sabine Winter|GER"
+   }
+  },
+  {
+   "year": "2014",
+   "city": "Lisbon",
+   "champions": {
+    "Men's team": "Portugal|POR",
+    "Women's team": "Germany|GER"
+   }
+  },
+  {
+   "year": "2015",
+   "city": "Yekaterinburg",
+   "champions": {
+    "Men's team": "Austria|AUT",
+    "Women's team": "Germany|GER",
+    "Men's singles": "Dimitrij Ovtcharov|GER",
+    "Women's singles": "Elizabeta Samara|ROU",
+    "Men's doubles": "Stefan Fegerl|AUT / João Monteiro|POR",
+    "Women's doubles": "Melek Hu|TUR / Shen Yanfei|ESP"
+   }
+  },
+  {
+   "year": "2016",
+   "city": "Budapest",
+   "champions": {
+    "Men's singles": "Emmanuel Lebesson|FRA",
+    "Women's singles": "Melek Hu|TUR",
+    "Men's doubles": "Jonathan Groth|DEN / Patrick Franziska|GER",
+    "Women's doubles": "Kristin Silbereisen|GER / Sabine Winter|GER",
+    "Mixed doubles": "João Monteiro|POR / Daniela Monteiro Dodean|ROU"
+   }
+  },
+  {
+   "year": "2017",
+   "city": "Luxembourg",
+   "champions": {
+    "Men's team": "Germany|GER",
+    "Women's team": "Romania|ROU"
+   }
+  },
+  {
+   "year": "2018",
+   "city": "Alicante",
+   "champions": {
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Li Qian|POL",
+    "Men's doubles": "Robert Gardos|AUT / Daniel Habesohn|AUT",
+    "Women's doubles": "Nina Mittelham|GER / Kristin Lang|GER",
+    "Mixed doubles": "Han Ying|GER / Ruwen Filus|GER"
+   }
+  },
+  {
+   "year": "2019",
+   "city": "Nantes",
+   "champions": {
+    "Men's team": "Germany|GER",
+    "Women's team": "Romania|ROU"
+   }
+  },
+  {
+   "year": "2020",
+   "city": "Warsaw",
+   "champions": {
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Petrissa Solja|GER",
+    "Men's doubles": "Lev Katsman|RUS / Maksim Grebnev|RUS",
+    "Women's doubles": "Petrissa Solja|GER / Shan Xiaona|GER",
+    "Mixed doubles": "Dang Qiu|GER / Nina Mittelham|GER"
+   }
+  },
+  {
+   "year": "2021",
+   "city": "Cluj Napoca",
+   "champions": {
+    "Men's team": "Germany|GER",
+    "Women's team": "Germany|GER"
+   }
+  },
+  {
+   "year": "2022",
+   "city": "Munich",
+   "champions": {
+    "Men's singles": "Dang Qiu|GER",
+    "Women's singles": "Sofia Polcanova|AUT",
+    "Men's doubles": "Mattias Falck|SWE / Kristian Karlsson|SWE",
+    "Women's doubles": "Sofia Polcanova|AUT / Bernadette Szőcs|ROU",
+    "Mixed doubles": "Emmanuel Lebesson|FRA / Jia Nan Yuan|FRA"
+   }
+  },
+  {
+   "year": "2023",
+   "city": "Malmö",
+   "champions": {
+    "Men's team": "Sweden|SWE",
+    "Women's team": "Germany|GER"
+   }
+  },
+  {
+   "year": "2024",
+   "city": "Linz",
+   "champions": {
+    "Men's singles": "Alexis Lebrun|FRA",
+    "Women's singles": "Sofia Polcanova|AUT",
+    "Men's doubles": "Alexis Lebrun|FRA / Félix Lebrun|FRA",
+    "Women's doubles": "Hana Matelová|CZE / Barbora Balážová|SVK",
+    "Mixed doubles": "María Xiao|ESP / Álvaro Robles|ESP"
+   }
+  },
+  {
+   "year": "2025",
+   "city": "Zagreb",
+   "champions": {
+    "Men's team": "France|FRA",
+    "Women's team": "Germany|GER"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: European Table Tennis Championships",
+   "url": "https://en.wikipedia.org/wiki/European_Table_Tennis_Championships"
+  }
+ ],
+ "link_names": [
+  "European Table Tennis Championships",
+  "European Championships"
+ ],
+ "poster_kicker": "ETTU"
+}

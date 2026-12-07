@@ -1,0 +1,118 @@
+{
+ "slug": "european-games",
+ "name": "Table tennis at the European Games",
+ "short": "European Games",
+ "kicker": "Continental",
+ "tier": "continental",
+ "organiser": "European Olympic Committees, with the ETTU",
+ "founded": "2015",
+ "frequency": "Every four years",
+ "how_often": "Every four years",
+ "tagline": "Europe's multi-sport Games",
+ "match": "^european-games-\\d{4}$",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles",
+  "Men's team",
+  "Women's team"
+ ],
+ "summary": [
+  "Table tennis has been part of the European Games since the first edition in Baku in 2015, with singles and team events, and mixed doubles from 2019."
+ ],
+ "editions": [
+  {
+   "year": "2015",
+   "city": "Baku",
+   "champions": {
+    "Men's singles": "Dimitrij Ovtcharov|GER",
+    "Women's singles": "Li Jiao|NED",
+    "Men's team": "Portugal|POR",
+    "Women's team": "Germany|GER"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Vladimir Samsonov|BLR"
+    },
+    "Women's singles": {
+     "runner_up": "Li Jie|NED"
+    },
+    "Men's team": {
+     "runner_up": "France|FRA"
+    },
+    "Women's team": {
+     "runner_up": "Netherlands|NED"
+    }
+   }
+  },
+  {
+   "year": "2019",
+   "city": "Minsk",
+   "champions": {
+    "Men's singles": "Timo Boll|GER",
+    "Women's singles": "Fu Yu|POR",
+    "Mixed doubles": "Patrick Franziska|GER / Petrissa Solja|GER",
+    "Men's team": "Germany|GER",
+    "Women's team": "Germany|GER"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jonathan Groth|DEN"
+    },
+    "Women's singles": {
+     "runner_up": "Han Ying|GER"
+    },
+    "Mixed doubles": {
+     "runner_up": "Ovidiu Ionescu|ROU / Bernadette Szőcs|ROU"
+    },
+    "Men's team": {
+     "runner_up": "Sweden|SWE"
+    },
+    "Women's team": {
+     "runner_up": "Romania|ROU"
+    }
+   }
+  },
+  {
+   "year": "2023",
+   "city": "Kraków-Małopolska",
+   "champions": {
+    "Men's singles": "Félix Lebrun|FRA",
+    "Women's singles": "Bernadette Szőcs|ROU",
+    "Mixed doubles": "Dang Qiu|GER / Nina Mittelham|GER",
+    "Men's team": "Germany|GER",
+    "Women's team": "Romania|ROU"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Marcos Freitas|POR"
+    },
+    "Women's singles": {
+     "runner_up": "Xiaoxin Yang|MON"
+    },
+    "Mixed doubles": {
+     "runner_up": "Nándor Ecseki|HUN / Dóra Madarász|HUN"
+    },
+    "Men's team": {
+     "runner_up": "Sweden|SWE"
+    },
+    "Women's team": {
+     "runner_up": "Germany|GER"
+    }
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: Table tennis at the European Games",
+   "url": "https://en.wikipedia.org/wiki/Table_tennis_at_the_European_Games"
+  }
+ ],
+ "link_names": [
+  "Table tennis at the European Games",
+  "European Games"
+ ],
+ "poster_kicker": "European Olympic Committees"
+}

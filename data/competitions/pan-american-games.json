@@ -1,0 +1,402 @@
+{
+ "slug": "pan-american-games",
+ "name": "Table tennis at the Pan American Games",
+ "short": "Pan American Games",
+ "kicker": "Continental",
+ "tier": "continental",
+ "organiser": "Panam Sports, with ITTF Americas",
+ "founded": "1979",
+ "frequency": "Every four years",
+ "how_often": "Every four years",
+ "tagline": "The Americas' multi-sport Games",
+ "match": "^pan-american-games-\\d{4}$",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles",
+  "Men's team",
+  "Women's team"
+ ],
+ "summary": [
+  "Table tennis has been on the Pan American Games programme since San Juan 1979."
+ ],
+ "editions": [
+  {
+   "year": "1979",
+   "city": "San Juan",
+   "champions": {
+    "Men's singles": "Eddie Lo|CAN",
+    "Women's singles": "Mariann Domonkos|CAN",
+    "Men's doubles": "Eddie Lo|CAN / Alex Polisois|CAN",
+    "Women's doubles": "Mariann Domonkos|CAN / Biurte Plucas|CAN",
+    "Mixed doubles": "Alex Polisois|CAN / Mariann Domonkos|CAN",
+    "Men's team": "Dominican Republic|DOM",
+    "Women's team": "Canada|CAN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Mario Álvarez|DOM"
+    },
+    "Women's singles": {
+     "runner_up": "Faan Yeen Liu|USA"
+    },
+    "Men's doubles": {
+     "runner_up": "Mario Álvarez|DOM / Esteban Ortiz Gonzalo|DOM"
+    },
+    "Women's doubles": {
+     "runner_up": "Judy Bochenski|USA / Connie Sweeris|USA"
+    },
+    "Mixed doubles": {
+     "runner_up": "Sergio Sanchez|MEX / Diana Guillen|MEX"
+    },
+    "Men's team": {
+     "runner_up": "United States|USA"
+    },
+    "Women's team": {
+     "runner_up": "United States|USA"
+    }
+   }
+  },
+  {
+   "year": "1983",
+   "city": "Caracas",
+   "champions": {
+    "Men's singles": "Brian Masters|USA",
+    "Women's singles": "Insook Bhushan|USA",
+    "Men's doubles": "Ricardo Inokuchi|BRA / Cláudio Kano|BRA",
+    "Women's doubles": "Insook Bhushan|USA / Diana Gee|USA",
+    "Mixed doubles": "Sean O'Neill|USA / Insook Bhushan|USA",
+    "Men's team": "Brazil|BRA",
+    "Women's team": "United States|USA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ricardo Inokuchi|BRA"
+    },
+    "Women's singles": {
+     "runner_up": "Madeleine Armas|CUB"
+    },
+    "Men's doubles": {
+     "runner_up": "Raymundo Fermín|DOM / Juan Vila|DOM"
+    },
+    "Women's doubles": {
+     "runner_up": "Madeleine Armas|CUB / Marta Báez|CUB"
+    },
+    "Mixed doubles": {
+     "runner_up": "Horatio Pintea|CAN / Mariann Domonkos|CAN"
+    },
+    "Men's team": {
+     "runner_up": "Canada|CAN"
+    },
+    "Women's team": {
+     "runner_up": "Cuba|CUB"
+    }
+   }
+  },
+  {
+   "year": "1987",
+   "city": "Indianapolis",
+   "champions": {
+    "Men's singles": "Joe Ng|CAN",
+    "Women's singles": "Insook Bhushan|USA",
+    "Men's doubles": "Joe Ng|CAN / Horatio Pintea|CAN",
+    "Women's doubles": "Carmen Miranda Yera|CUB / Marisel Ramírez|CUB",
+    "Mixed doubles": "Khoa Nguyen|USA / Insook Bhushan|USA",
+    "Men's team": "Brazil|BRA",
+    "Women's team": "United States|USA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Sean O'Neill|USA"
+    },
+    "Women's singles": {
+     "runner_up": "Mariann Domonkos|CAN"
+    },
+    "Men's doubles": {
+     "runner_up": "Cláudio Kano|BRA / Hugo Hoyama|BRA"
+    },
+    "Women's doubles": {
+     "runner_up": "Mariann Domonkos|CAN / Thanh Mach|CAN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Sean O'Neill|USA / Diana Gee|USA"
+    },
+    "Men's team": {
+     "runner_up": "United States|USA"
+    },
+    "Women's team": {
+     "runner_up": "Cuba|CUB"
+    }
+   }
+  },
+  {
+   "year": "1991",
+   "city": "Havana",
+   "champions": {
+    "Men's singles": "Hugo Hoyama|BRA",
+    "Women's singles": "Insook Bhushan|USA",
+    "Men's doubles": "Cláudio Kano|BRA / Hugo Hoyama|BRA",
+    "Women's doubles": "Lily Yip|USA / Li Ai|USA",
+    "Mixed doubles": "Sean O'Neill|USA / Diana Gee|USA",
+    "Men's team": "Brazil|BRA",
+    "Women's team": "United States|USA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Cláudio Kano|BRA"
+    },
+    "Women's singles": {
+     "runner_up": "Lily Yip|USA"
+    },
+    "Men's doubles": {
+     "runner_up": "Joe Ng|CAN / Horatio Pintea|CAN"
+    },
+    "Women's doubles": {
+     "runner_up": "Insook Bhushan|USA / Diana Gee|USA"
+    },
+    "Mixed doubles": {
+     "runner_up": "Elizabeth Popper|VEN / Nestor Pérez|VEN"
+    },
+    "Men's team": {
+     "runner_up": "United States|USA"
+    },
+    "Women's team": {
+     "runner_up": "Cuba|CUB"
+    }
+   }
+  },
+  {
+   "year": "1995",
+   "city": "Mar del Plata",
+   "champions": {
+    "Men's singles": "Hugo Hoyama|BRA",
+    "Women's singles": "Geng Lijuan|CAN",
+    "Men's doubles": "Cláudio Kano|BRA / Hugo Hoyama|BRA",
+    "Women's doubles": "Geng Lijuan|CAN / Barbara Chiu|CAN",
+    "Mixed doubles": "Horatio Pintea|CAN / Geng Lijuan|CAN",
+    "Men's team": "Brazil|BRA",
+    "Women's team": "Canada|CAN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Cláudio Kano|BRA"
+    },
+    "Women's singles": {
+     "runner_up": "Lily Yip|USA"
+    },
+    "Men's doubles": {
+     "runner_up": "Pablo Tabachnik|ARG / Martin Paradela|ARG"
+    },
+    "Women's doubles": {
+     "runner_up": "Sofija Tepes|CHI / Jacqueline Díaz|CHI"
+    },
+    "Mixed doubles": {
+     "runner_up": "Francisco Arado|CUB / Madeleine Armas|CUB"
+    },
+    "Men's team": {
+     "runner_up": "United States|USA"
+    },
+    "Women's team": {
+     "runner_up": "United States|USA"
+    }
+   }
+  },
+  {
+   "year": "1999",
+   "city": "Winnipeg",
+   "champions": {
+    "Men's singles": "David Zhuang|USA",
+    "Women's singles": "Gao Jun|USA",
+    "Men's team": "United States|USA",
+    "Women's team": "United States|USA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Liu Song|ARG"
+    },
+    "Women's singles": {
+     "runner_up": "Geng Lijuan|CAN"
+    },
+    "Men's team": {
+     "runner_up": "Argentina|ARG"
+    },
+    "Women's team": {
+     "runner_up": "Canada|CAN"
+    }
+   }
+  },
+  {
+   "year": "2003",
+   "city": "Santo Domingo",
+   "champions": {
+    "Men's singles": "Lin Ju|DOM",
+    "Women's singles": "Gao Jun|USA",
+    "Men's doubles": "Hugo Hoyama|BRA / Thiago Monteiro|BRA",
+    "Women's doubles": "Gao Jun|USA / Jasna Fazlić|USA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Thiago Monteiro|BRA"
+    },
+    "Women's singles": {
+     "runner_up": "Wu Xue|DOM"
+    },
+    "Men's doubles": {
+     "runner_up": "Gustavo Tsuboi|BRA / Bruno Anjos|BRA"
+    },
+    "Women's doubles": {
+     "runner_up": "Lily Yip|USA / Tawny Banh|USA"
+    }
+   }
+  },
+  {
+   "year": "2007",
+   "city": "Rio de Janeiro",
+   "champions": {
+    "Men's singles": "Lin Ju|DOM",
+    "Women's singles": "Gao Jun|USA",
+    "Men's team": "Brazil|BRA",
+    "Women's team": "United States|USA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Liu Song|ARG"
+    },
+    "Women's singles": {
+     "runner_up": "Wu Xue|DOM"
+    },
+    "Men's team": {
+     "runner_up": "Argentina|ARG"
+    },
+    "Women's team": {
+     "runner_up": "Canada|CAN"
+    }
+   }
+  },
+  {
+   "year": "2011",
+   "city": "Guadalajara",
+   "champions": {
+    "Men's singles": "Liu Song|ARG",
+    "Women's singles": "Zhang Mo|CAN",
+    "Men's team": "Brazil|BRA",
+    "Women's team": "Dominican Republic|DOM"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Marcos Madrid|MEX"
+    },
+    "Women's singles": {
+     "runner_up": "Wu Xue|DOM"
+    },
+    "Men's team": {
+     "runner_up": "Argentina|ARG"
+    },
+    "Women's team": {
+     "runner_up": "Venezuela|VEN"
+    }
+   }
+  },
+  {
+   "year": "2015",
+   "city": "Toronto",
+   "champions": {
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Jennifer Wu|USA",
+    "Men's team": "Brazil|BRA",
+    "Women's team": "United States|USA"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Gustavo Tsuboi|BRA"
+    },
+    "Women's singles": {
+     "runner_up": "Gui Lin|BRA"
+    },
+    "Men's team": {
+     "runner_up": "Paraguay|PAR"
+    },
+    "Women's team": {
+     "runner_up": "Brazil|BRA"
+    }
+   }
+  },
+  {
+   "year": "2019",
+   "city": "Lima",
+   "champions": {
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Adriana Díaz|PUR",
+    "Men's doubles": "Hugo Calderano|BRA / Gustavo Tsuboi|BRA",
+    "Women's doubles": "Adriana Díaz|PUR / Melanie Díaz|PUR",
+    "Mixed doubles": "Eugene Wang|CAN / Zhang Mo|CAN",
+    "Men's team": "United States|USA",
+    "Women's team": "Puerto Rico|PUR"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Jiaji Wu|DOM"
+    },
+    "Women's singles": {
+     "runner_up": "Jennifer Wu|USA"
+    },
+    "Men's doubles": {
+     "runner_up": "Gastón Alto|ARG / Horacio Cifuentes|ARG"
+    },
+    "Women's doubles": {
+     "runner_up": "Jennifer Wu|USA / Lily Zhang|USA"
+    },
+    "Mixed doubles": {
+     "runner_up": "Gustavo Tsuboi|BRA / Bruna Takahashi|BRA"
+    },
+    "Men's team": {
+     "runner_up": "Argentina|ARG"
+    },
+    "Women's team": {
+     "runner_up": "Brazil|BRA"
+    }
+   }
+  },
+  {
+   "year": "2023",
+   "city": "Santiago",
+   "champions": {
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Adriana Díaz|PUR",
+    "Men's doubles": "Jorge Campos|CUB / Andy Pereira|CUB",
+    "Women's doubles": "Amy Wang|USA / Rachel Sung|USA",
+    "Mixed doubles": "Daniela Fonseca|CUB / Jorge Campos|CUB"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Andy Pereira|CUB"
+    },
+    "Women's singles": {
+     "runner_up": "Bruna Takahashi|BRA"
+    },
+    "Men's doubles": {
+     "runner_up": "Hugo Calderano|BRA / Vitor Ishiy|BRA"
+    },
+    "Women's doubles": {
+     "runner_up": "Giulia Takahashi|BRA / Bruna Takahashi|BRA"
+    },
+    "Mixed doubles": {
+     "runner_up": "Bruna Takahashi|BRA / Vitor Ishiy|BRA"
+    }
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: List of Pan American Games medalists in table tennis",
+   "url": "https://en.wikipedia.org/wiki/List_of_Pan_American_Games_medalists_in_table_tennis"
+  }
+ ],
+ "link_names": [
+  "Table tennis at the Pan American Games",
+  "Pan American Games"
+ ],
+ "poster_kicker": "Panam Sports"
+}

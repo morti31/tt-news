@@ -1,0 +1,336 @@
+{
+ "slug": "oceania-championships",
+ "name": "Oceania Table Tennis Championships",
+ "short": "Oceania Championships",
+ "kicker": "Continental",
+ "tier": "continental",
+ "organiser": "ITTF Oceania",
+ "founded": "1978",
+ "frequency": "Every year in recent seasons",
+ "how_often": "Every year",
+ "tagline": "Oceania's continental title",
+ "match": "^oceania-championships-\\d{4}$",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles",
+  "Men's team",
+  "Women's team"
+ ],
+ "summary": [
+  "The Oceania Championships were first held in Auckland in 1978. Australia and New Zealand have won almost every title."
+ ],
+ "editions": [
+  {
+   "year": "1978",
+   "city": "Auckland",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "New Zealand|NZL",
+    "Men's singles": "Paul Pinkewich|AUS",
+    "Women's singles": "Christine Lee-Little|NZL",
+    "Men's doubles": "Robert Javor|AUS / Stephen Knapp|AUS",
+    "Women's doubles": "Angela Brackenridge|NZL / Jan Morris|NZL"
+   }
+  },
+  {
+   "year": "1982",
+   "city": "Sydney",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "New Zealand|NZL",
+    "Men's singles": "Paul Pinkewich|AUS",
+    "Women's singles": "Christine Lee-Little|NZL",
+    "Men's doubles": "Tommy Danielsson|AUS / Glenn Tepper|AUS",
+    "Women's doubles": "Christine Lee-Little|NZL / Jan Morris|NZL"
+   }
+  },
+  {
+   "year": "1986",
+   "city": "Ballarat",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Tommy Danielsson|AUS",
+    "Women's singles": "Kerri Tepper|AUS",
+    "Men's doubles": "Barry John Griffiths|NZL / Peter Stuart Jackson|NZL",
+    "Women's doubles": "Nadia Bisiach|AUS / Kerri Tepper|AUS"
+   }
+  },
+  {
+   "year": "1988",
+   "city": "Noumea",
+   "champions": {
+    "Men's team": "New Zealand|NZL",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Barry John Griffiths|NZL",
+    "Women's singles": "Kerri Tepper|AUS",
+    "Men's doubles": "Barry John Griffiths|NZL / Peter Stuart Jackson|NZL",
+    "Women's doubles": "Nadia Bisiach|AUS / Kerri Tepper|AUS"
+   }
+  },
+  {
+   "year": "1990",
+   "city": "Palmerston North",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Peter Stuart Jackson|NZL",
+    "Women's singles": "Li Chunli|NZL",
+    "Men's doubles": "Peng Huy Quach|AUS / Glenn Tepper|AUS",
+    "Women's doubles": "Ying Catherine Kwok|AUS / Kerri Tepper|AUS"
+   }
+  },
+  {
+   "year": "1993",
+   "city": "Croydon",
+   "champions": {
+    "Men's team": "New Zealand|NZL",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Dennis Makaling|AUS",
+    "Women's singles": "Kerri Tepper|AUS",
+    "Men's doubles": "Brett Clarke|AUS / Russ Lavale|AUS",
+    "Women's doubles": "Kerri Tepper|AUS / Shirley Zhou|AUS"
+   }
+  },
+  {
+   "year": "1994",
+   "city": "Papeete",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Paul Langley|AUS",
+    "Women's singles": "Shirley Zhou|AUS",
+    "Men's doubles": "Dennis Makaling|AUS / Jamie Perry|AUS",
+    "Women's doubles": "Kerri Tepper|AUS / Shirley Zhou|AUS"
+   }
+  },
+  {
+   "year": "1996",
+   "city": "Auckland",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Peter Stuart Jackson|NZL",
+    "Women's singles": "Li Chunli|NZL",
+    "Men's doubles": "Paul Langley|AUS / Russ Lavale|AUS",
+    "Women's doubles": "Li Chunli|NZL / Li Karen Jinli|NZL"
+   }
+  },
+  {
+   "year": "1998",
+   "city": "Bendigo",
+   "champions": {
+    "Men's team": "New Zealand|NZL",
+    "Women's team": "New Zealand|NZL",
+    "Women's singles": "Li Chunli|NZL",
+    "Men's doubles": "Trevor Brown|AUS / Russ Lavale|AUS",
+    "Women's doubles": "Li Chunli|NZL / Li Karen Jinli|NZL"
+   }
+  },
+  {
+   "year": "2000",
+   "city": "Koumac",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Simon Gerada|AUS",
+    "Women's singles": "Li Chunli|NZL",
+    "Men's doubles": "Trevor Brown|AUS / Russ Lavale|AUS",
+    "Women's doubles": "Li Chunli|NZL / Li Karen Jinli|NZL"
+   }
+  },
+  {
+   "year": "2002",
+   "city": "Suva",
+   "champions": {
+    "Men's team": "New Zealand|NZL",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Russ Lavale|AUS",
+    "Women's singles": "Jian Fang Lay|AUS",
+    "Men's doubles": "Jian Fang Lay|AUS / Miao Miao|AUS",
+    "Women's doubles": "Jian Fang Lay|AUS / Miao Miao|AUS"
+   }
+  },
+  {
+   "year": "2004",
+   "city": "Whangārei",
+   "champions": {
+    "Men's team": "New Zealand|NZL",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "William Henzell|AUS",
+    "Women's singles": "Miao Miao|AUS",
+    "Men's doubles": "William Henzell|AUS / David Zalcberg|AUS",
+    "Women's doubles": "Li Chunli|NZL / Li Karen Jinli|NZL"
+   }
+  },
+  {
+   "year": "2006",
+   "city": "Geelong",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "William Henzell|AUS",
+    "Women's singles": "Li Karen Jinli|NZL",
+    "Men's doubles": "Kiet Song Tran|AUS / Chi Ho George Tang|AUS",
+    "Women's doubles": "Miao Miao|AUS / Stephanie Sang Xu|AUS",
+    "Mixed doubles": "William Henzell|AUS / Miao Miao|AUS"
+   }
+  },
+  {
+   "year": "2008",
+   "city": "Papeete",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Trent Carter|AUS",
+    "Women's singles": "Miao Miao|AUS",
+    "Men's doubles": "Chamara Fernando|AUS / Scott Houston|AUS",
+    "Women's doubles": "Miao Miao|AUS / Melissa Tapper|AUS"
+   }
+  },
+  {
+   "year": "2010",
+   "city": "Auckland",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "William Henzell|AUS",
+    "Women's singles": "Li Karen Jinli|NZL",
+    "Men's doubles": "William Henzell|AUS / Jiapeng Justin Han|AUS",
+    "Women's doubles": "Jian Fang Lay|AUS / Miao Miao|AUS",
+    "Mixed doubles": "William Henzell|AUS / Miao Miao|AUS"
+   }
+  },
+  {
+   "year": "2012",
+   "city": "Suva",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "William Henzell|AUS",
+    "Women's singles": "Li Chunli|NZL",
+    "Men's doubles": "David Powell|AUS / Kane Townsend|AUS",
+    "Women's doubles": "Jian Fang Lay|AUS / Miao Miao|AUS",
+    "Mixed doubles": "Frank Robert|AUS / Jian Fang Lay|AUS"
+   }
+  },
+  {
+   "year": "2014",
+   "city": "Bendigo",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "William Henzell|AUS",
+    "Women's singles": "Jian Fang Lay|AUS",
+    "Men's doubles": "David Powell|AUS / Kane Townsend|AUS",
+    "Women's doubles": "Zhenhua Dederko|AUS / Melissa Tapper|AUS",
+    "Mixed doubles": "David Powell|AUS / Miao Miao|AUS"
+   }
+  },
+  {
+   "year": "2016",
+   "city": "Bendigo",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Yan Xin|AUS",
+    "Women's singles": "Jian Fang Lay|AUS",
+    "Men's doubles": "Choy Freddy|KIR / Yoshua Shing|VAN",
+    "Women's doubles": "Natalie Paterson|NZL / Ruofei Rao|NZL",
+    "Mixed doubles": "Lin Yi-sien|NZL / Ruofei Rao|NZL"
+   }
+  },
+  {
+   "year": "2018",
+   "city": "Gold Coast",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Chris Yan|AUS",
+    "Women's singles": "Jian Fang Lay|AUS",
+    "Men's doubles": "Hu Heming|AUS / Chris Yan|AUS",
+    "Women's doubles": "Michelle Bromley|AUS / Melissa Tapper|AUS",
+    "Mixed doubles": "Chris Yan|AUS / Jian Fang Lay|AUS"
+   }
+  },
+  {
+   "year": "2022",
+   "city": "Melbourne",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Nicholas Lum|AUS",
+    "Women's singles": "Yangzi Liu|AUS",
+    "Men's doubles": "Nicholas Lum|AUS / Finn Luu|AUS",
+    "Women's doubles": "Yangzi Liu|AUS / Chunyi Feng|AUS",
+    "Mixed doubles": "Nicholas Lum|AUS / Minhyung Jee|AUS"
+   }
+  },
+  {
+   "year": "2023",
+   "city": "Townsville",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Aditya Sareen|AUS",
+    "Women's singles": "Yangzi Liu|AUS",
+    "Men's doubles": "Nicholas Lum|AUS / Finn Luu|AUS",
+    "Women's doubles": "Minhyung Jee|AUS / Jian Fang Lay|AUS",
+    "Mixed doubles": "Aditya Sareen|AUS / Yangzi Liu|AUS"
+   }
+  },
+  {
+   "year": "2024",
+   "city": "Auckland",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Hwan Bae|AUS",
+    "Women's singles": "Min Hyung Jee|AUS",
+    "Men's doubles": "Finn Luu|AUS / Nicholas Lum|AUS",
+    "Women's doubles": "Yangzi Liu|AUS / Min Hyung Jee|AUS",
+    "Mixed doubles": "Nicholas Lum|AUS / Yangzi Liu|AUS"
+   }
+  },
+  {
+   "year": "2025",
+   "city": "Christchurch",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Nicholas Lum|AUS",
+    "Women's singles": "Yangzi Liu|AUS",
+    "Men's doubles": "Finn Luu|AUS / Nicholas Lum|AUS",
+    "Women's doubles": "Yangzi Liu|AUS / Min Hyung Jee|AUS",
+    "Mixed doubles": "Nicholas Lum|AUS / Yangzi Liu|AUS"
+   }
+  },
+  {
+   "year": "2026",
+   "city": "Ballarat",
+   "champions": {
+    "Men's team": "Australia|AUS",
+    "Women's team": "Australia|AUS",
+    "Men's singles": "Finn Luu|AUS",
+    "Women's singles": "Yangzi Liu|AUS",
+    "Men's doubles": "Finn Luu|AUS / Nicholas Lum|AUS",
+    "Women's doubles": "Yangzi Liu|AUS / Constantina Psihogios|AUS",
+    "Mixed doubles": "Nicholas Lum|AUS / Yangzi Liu|AUS"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: Oceania Table Tennis Championships",
+   "url": "https://en.wikipedia.org/wiki/Oceania_Table_Tennis_Championships"
+  }
+ ],
+ "link_names": [
+  "Oceania Table Tennis Championships",
+  "Oceania Championships"
+ ],
+ "poster_kicker": "ITTF Oceania"
+}

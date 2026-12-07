@@ -1,0 +1,142 @@
+{
+ "slug": "pan-american-championships",
+ "name": "Pan American Table Tennis Championships",
+ "short": "Pan American Championships",
+ "kicker": "Continental",
+ "tier": "continental",
+ "organiser": "ITTF Americas",
+ "founded": "2017",
+ "frequency": "Every year",
+ "how_often": "Every year",
+ "tagline": "The Americas' continental title",
+ "match": "^(pan-american|americas)-championships-\\d{4}$",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles",
+  "Men's team",
+  "Women's team"
+ ],
+ "summary": [
+  "The Pan American Championships bring together North, Central and South America and the Caribbean, with team, singles and doubles events. The winners list below starts with the 2017 edition in Cartagena."
+ ],
+ "editions": [
+  {
+   "year": "2017",
+   "city": "Cartagena de Indias",
+   "champions": {
+    "Men's team": "Brazil|BRA",
+    "Women's team": "Brazil|BRA",
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Adriana Díaz|PUR",
+    "Men's doubles": "Vitor Ishiy|BRA / Eric Jouti|BRA",
+    "Women's doubles": "Alicia Côté|CAN / Zhang Mo|CAN",
+    "Mixed doubles": "Vitor Ishiy|BRA / Bruna Takahashi|BRA"
+   }
+  },
+  {
+   "year": "2018",
+   "city": "Santiago",
+   "champions": {
+    "Men's team": "Brazil|BRA",
+    "Women's team": "Brazil|BRA",
+    "Men's singles": "Kanak Jha|USA",
+    "Women's singles": "Adriana Díaz|PUR",
+    "Men's doubles": "Vitor Ishiy|BRA / Eric Jouti|BRA",
+    "Women's doubles": "Alicia Côté|CAN / Zhang Mo|CAN",
+    "Mixed doubles": "Brian Afanador|PUR / Adriana Díaz|PUR"
+   }
+  },
+  {
+   "year": "2019",
+   "city": "Asunción",
+   "champions": {
+    "Men's team": "Brazil|BRA",
+    "Women's team": "United States|USA",
+    "Men's singles": "Vitor Ishiy|BRA",
+    "Women's singles": "Lily Zhang|USA",
+    "Men's doubles": "Gastón Alto|ARG / Horacio Cifuentes|ARG",
+    "Women's doubles": "Jennifer Wu|USA / Lily Zhang|USA",
+    "Mixed doubles": "Kai Zhang|USA / Lily Zhang|USA"
+   }
+  },
+  {
+   "year": "2021",
+   "city": "Lima",
+   "champions": {
+    "Men's team": "Brazil|BRA",
+    "Women's team": "Brazil|BRA",
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Adriana Díaz|PUR",
+    "Men's doubles": "Gastón Alto|ARG / Horacio Cifuentes|ARG",
+    "Women's doubles": "Adriana Díaz|PUR / Melanie Díaz|PUR",
+    "Mixed doubles": "Vitor Ishiy|BRA / Bruna Takahashi|BRA"
+   }
+  },
+  {
+   "year": "2022",
+   "city": "Santiago",
+   "champions": {
+    "Men's team": "Brazil|BRA",
+    "Women's team": "Brazil|BRA",
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Adriana Díaz|PUR",
+    "Men's doubles": "Gastón Alto|ARG / Horacio Cifuentes|ARG",
+    "Women's doubles": "Amy Wang|USA / Rachel Sung|USA",
+    "Mixed doubles": "Vitor Ishiy|BRA / Bruna Takahashi|BRA"
+   }
+  },
+  {
+   "year": "2023",
+   "city": "Havana",
+   "champions": {
+    "Men's team": "Brazil|BRA",
+    "Women's team": "United States|USA",
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Amy Wang|USA",
+    "Men's doubles": "Gustavo Gómez|CHI / Nicolas Burgos|CHI",
+    "Women's doubles": "Adriana Díaz|PUR / Melanie Díaz|PUR",
+    "Mixed doubles": "María Paulina Vega|CHI / Nicolas Burgos|CHI"
+   }
+  },
+  {
+   "year": "2024",
+   "city": "San Salvador",
+   "champions": {
+    "Men's team": "United States|USA",
+    "Women's team": "Cuba|CUB",
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Adriana Diaz|PUR",
+    "Men's doubles": "Horacio Cifuentes|ARG / Santiago Lorenzo|ARG",
+    "Women's doubles": "Giulia Takahashi|BRA / Laura Watanabe|BRA",
+    "Mixed doubles": "Giulia Takahashi|BRA / Guilherme Teodoro|BRA"
+   }
+  },
+  {
+   "year": "2025",
+   "city": "Rock Hill",
+   "champions": {
+    "Men's team": "Argentina|ARG",
+    "Women's team": "Puerto Rico|PUR",
+    "Men's singles": "Hugo Calderano|BRA",
+    "Women's singles": "Adriana Diaz|PUR",
+    "Men's doubles": "Leonardo Iizuka|BRA / Guilherme Teodoro|BRA",
+    "Women's doubles": "Lucía Cordero|GUA / Hidalynn Zapata|GUA",
+    "Mixed doubles": "Hugo Calderano|BRA / Bruna Takahashi|BRA"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: Pan American Table Tennis Championships",
+   "url": "https://en.wikipedia.org/wiki/Pan_American_Table_Tennis_Championships"
+  }
+ ],
+ "link_names": [
+  "Pan American Table Tennis Championships",
+  "Pan American Championships"
+ ],
+ "poster_kicker": "ITTF Americas"
+}

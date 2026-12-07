@@ -1,0 +1,415 @@
+{
+ "slug": "african-championships",
+ "name": "African Table Tennis Championships",
+ "short": "African Championships",
+ "kicker": "Continental",
+ "tier": "continental",
+ "organiser": "ITTF Africa",
+ "founded": "1962",
+ "frequency": "Every year in recent seasons",
+ "how_often": "Every year",
+ "tagline": "Africa's continental title",
+ "match": "^african-championships-\\d{4}$",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles",
+  "Men's team",
+  "Women's team"
+ ],
+ "summary": [
+  "The African Championships were first held in Alexandria in 1962, with men's and women's team, singles and doubles and mixed doubles. Egypt and Nigeria have been the strongest nations."
+ ],
+ "editions": [
+  {
+   "year": "1962",
+   "city": "Alexandria",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Emmanuel Quaye|GHA",
+    "Women's singles": "Ines El-Darwish|EGY",
+    "Men's doubles": "Fawzi El-Abrashy|EGY / Adel Fahmy|EGY",
+    "Women's doubles": "Perihan El-Bakri|EGY / Ines El-Darwish|EGY",
+    "Mixed doubles": "Mamdouh Salama|EGY / Naila Naser|EGY"
+   }
+  },
+  {
+   "year": "1964",
+   "city": "Accra",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Galal Ezz|EGY",
+    "Women's singles": "Ethel Jacks|GHA",
+    "Men's doubles": "Fawzi El-Abrashy|EGY / Monir El-Kirdani|EGY",
+    "Women's doubles": "Ernestina Akuetteh|GHA / Ethel Jacks|GHA",
+    "Mixed doubles": "Galal Ezz|EGY / Ines El-Darwish|EGY"
+   }
+  },
+  {
+   "year": "1968",
+   "city": "Lagos",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Emmanuel Quaye|GHA",
+    "Women's singles": "Ethel Jacks|GHA",
+    "Men's doubles": "Waidi Dawodou|NGR / Muyiwa Oni|NGR",
+    "Women's doubles": "Ernestina Akuetteh|GHA / Ethel Jacks|GHA",
+    "Mixed doubles": "Hosni Sonbol|EGY / Ines El-Darwish|EGY"
+   }
+  },
+  {
+   "year": "1974",
+   "city": "Alexandria",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Nigeria|NGR",
+    "Men's singles": "Farouk El-Kabbany|EGY",
+    "Women's singles": "Ethel Jacks|GHA",
+    "Men's doubles": "Galal Ezz|EGY / Hosni Sonbol|EGY",
+    "Women's doubles": "Nahed Kamal|EGY / Randa Tawfic|EGY",
+    "Mixed doubles": "Ahmed Dawlatly|EGY / Ingi Fahmy|EGY"
+   }
+  },
+  {
+   "year": "1976",
+   "city": "Cotonou",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Nigeria|NGR",
+    "Men's singles": "Kasali Lasis|NGR",
+    "Women's singles": "Olawunmi Majekodunmi|NGR",
+    "Men's doubles": "Galal Ezz|EGY / Hosni Sonbol|EGY",
+    "Women's doubles": "Ethel Jacks|GHA / Olawunmi Majekodunmi|NGR",
+    "Mixed doubles": "Kasali Lasisi|NGR / Olawunmi Majekodunmi|NGR"
+   }
+  },
+  {
+   "year": "1980",
+   "city": "Dakar",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Nigeria|NGR",
+    "Men's singles": "Sunday Eboh|NGR",
+    "Women's singles": "Esther Lamptey|GHA",
+    "Men's doubles": "Sunday Eboh|NGR / Francis Sule|NGR",
+    "Women's doubles": "Mojisola Kuye|NGR / Olawunmi Majekodunmi|NGR",
+    "Mixed doubles": "Sunday Eboh|NGR / Mojisola Kuye|NGR"
+   }
+  },
+  {
+   "year": "1985",
+   "city": "Alexandria",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Nigeria|NGR",
+    "Men's singles": "Atanda Musa|NGR",
+    "Women's singles": "Olawunmi Majekodunmi|NGR",
+    "Men's doubles": "Abiono|NGR / Thomas Ogunrinde|NGR",
+    "Women's doubles": "Olawunmi Majekodunmi|NGR / Kubrat Owolabi|NGR",
+    "Mixed doubles": "Atanda Musa|NGR / Olawunmi Majekodunmi|NGR"
+   }
+  },
+  {
+   "year": "1988",
+   "city": "Lagos",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Nigeria|NGR",
+    "Men's singles": "Atanda Musa|NGR",
+    "Women's singles": "Kubrat Owolabi|NGR",
+    "Men's doubles": "Gbenga Akinola|NGR / Sule Olaleye|NGR",
+    "Women's doubles": "Bose Kaffo|NGR / Kubrat Owolabi|NGR",
+    "Mixed doubles": "Titus Omotara|NGR / Bose Kaffo|NGR"
+   }
+  },
+  {
+   "year": "1990",
+   "city": "Casablanca",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Adel Massaad|EGY",
+    "Women's singles": "Bose Kaffo|NGR",
+    "Men's doubles": "Atanda Musa|NGR / Ahmed Wahab|NGR",
+    "Women's doubles": "Abiola Odumosu|NGR / Olufunke Oshonaike|NGR",
+    "Mixed doubles": "Ashraf Helmy|EGY / Nihal Meshref|EGY"
+   }
+  },
+  {
+   "year": "1992",
+   "city": "Lagos",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Nigeria|NGR",
+    "Men's singles": "Ashraf Helmy|EGY",
+    "Women's singles": "Olufunke Oshonaike|NGR",
+    "Men's doubles": "Kazeem Nosiru|NGR / Segun Toriola|NGR",
+    "Women's doubles": "Iyabo Akanmu|NGR / Kehinde Okenla|NGR",
+    "Mixed doubles": "Segun Toriola|NGR / Abiola Odumosu|NGR"
+   }
+  },
+  {
+   "year": "1994",
+   "city": "Cairo",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Nigeria|NGR",
+    "Men's singles": "Sule Olaleye|NGR",
+    "Women's singles": "Bose Kaffo|NGR",
+    "Men's doubles": "Adeyemo Fatai|NGR / Segun Toriola|NGR",
+    "Women's doubles": "Gihan El-Sayed|EGY / Nihal Meshref|EGY",
+    "Mixed doubles": "Sule Olaleye|NGR / Bose Kaffo|NGR"
+   }
+  },
+  {
+   "year": "1996",
+   "city": "Nairobi",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Kazeem Nosiru|NGR",
+    "Women's singles": "Bimbo Owopetu|NGR",
+    "Men's doubles": "Sherif Diaa|EGY / Ashraf Sobhy|EGY",
+    "Women's doubles": "Shaimaa Abdul-Aziz|EGY / Bacent Osman|EGY",
+    "Mixed doubles": "Ufo Obiomo|NGR / Atisi Owoh|NGR"
+   }
+  },
+  {
+   "year": "1998",
+   "city": "Port Louis",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Segun Toriola|NGR",
+    "Women's singles": "Bose Kaffo|NGR",
+    "Men's doubles": "Ashraf Helmy|EGY / Ahmed Saleh|EGY",
+    "Women's doubles": "Bose Kaffo|NGR / Atisi Owoh|NGR",
+    "Mixed doubles": "Ahmed Saleh|EGY / Gihan El-Sayed|EGY"
+   }
+  },
+  {
+   "year": "2000",
+   "city": "Addis Ababa",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Ahmed Saleh|EGY",
+    "Women's singles": "Shahira El-Alfy|EGY",
+    "Men's doubles": "Emad Moselhy|EGY / Ahmed Saleh|EGY",
+    "Women's doubles": "Ahmed Nebiyat|ETH / Alem Tadesse|ETH",
+    "Mixed doubles": "Ahmed Saleh|EGY / Shaimaa Abdul-Aziz|EGY"
+   }
+  },
+  {
+   "year": "2002",
+   "city": "Bizerte",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Segun Toriola|NGR",
+    "Women's singles": "Olufunke Oshonaike|NGR",
+    "Men's doubles": "El-sayed Lashin|EGY / Ahmed Saleh|EGY",
+    "Women's doubles": "Shaimaa Abdul-Aziz|EGY / Bacent Osman|EGY",
+    "Mixed doubles": "Segun Toriola|NGR / Olufunke Oshonaike|NGR"
+   }
+  },
+  {
+   "year": "2004",
+   "city": "Port Louis",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Emad Moselhy|EGY",
+    "Women's singles": "Bacent Osman|EGY",
+    "Men's doubles": "El-sayed Lashin|EGY / Amr Reda|EGY",
+    "Women's doubles": "Ayatollah Ashraf|EGY / Bacent Osman|EGY",
+    "Mixed doubles": "Emad Moselhy|EGY / Roaa Magdy|EGY"
+   }
+  },
+  {
+   "year": "2007",
+   "city": "Brazzaville",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Nigeria|NGR",
+    "Men's singles": "Ahmed Saleh|EGY",
+    "Women's singles": "Yang Fen|CGO",
+    "Men's doubles": "El-sayed Lashin|EGY / Ahmed Saleh|EGY",
+    "Women's doubles": "Cecilia Offiong|NGR / Offiong Edem|NGR",
+    "Mixed doubles": "Suraju Saka|CGO / Yang Fen|CGO"
+   }
+  },
+  {
+   "year": "2008",
+   "city": "Kinshasa",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Congo|CGO",
+    "Men's singles": "Suraju Saka|CGO",
+    "Women's singles": "Yang Fen|CGO",
+    "Men's doubles": "Theo Cogill|RSA / Shane Overmeyer|RSA",
+    "Women's doubles": "Han Xing|CGO / Yang Fen|CGO",
+    "Mixed doubles": "Saheed Idowu|CGO / Han Xing|CGO"
+   }
+  },
+  {
+   "year": "2010",
+   "city": "Yaoundé",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Nigeria|NGR",
+    "Men's singles": "Ahmed Saleh|EGY",
+    "Women's singles": "Sarah Hanffou|CMR",
+    "Men's doubles": "Omar Assar|EGY / Emad Moselhy|EGY",
+    "Women's doubles": "Nadeen El-Dawlatly|EGY / Sara El-Sokary|EGY",
+    "Mixed doubles": "Suraju Saka|CGO / Han Xing|CGO"
+   }
+  },
+  {
+   "year": "2012",
+   "city": "Cairo",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "El-sayed Lashin|EGY",
+    "Women's singles": "Han Xing|CGO",
+    "Men's doubles": "El-sayed Lashin|EGY / Ahmed Saleh|EGY",
+    "Women's doubles": "Nadeen El-Dawlatly|EGY / Dina Meshref|EGY",
+    "Mixed doubles": "Omar Assar|EGY / Dina Meshref|EGY"
+   }
+  },
+  {
+   "year": "2015",
+   "city": "Cairo",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Omar Assar|EGY",
+    "Women's singles": "Dina Meshref|EGY",
+    "Men's doubles": "Quadri Aruna|NGR / Makanjuola Kazeem|NGR",
+    "Women's doubles": "Han Xing|CGO / Onyinyechi Nwachukwu|CGO",
+    "Mixed doubles": "Omar Assar|EGY / Dina Meshref|EGY"
+   }
+  },
+  {
+   "year": "2016",
+   "city": "Agadir",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Omar Assar|EGY",
+    "Women's singles": "Olufunke Oshonaike|NGR",
+    "Men's doubles": "Quadri Aruna|NGR / Segun Toriola|NGR",
+    "Women's doubles": "Yousra Abdel Razek|EGY / Dina Meshref|EGY",
+    "Mixed doubles": "Omar Assar|EGY / Dina Meshref|EGY"
+   }
+  },
+  {
+   "year": "2018",
+   "city": "Port Louis",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Quadri Aruna|NGR",
+    "Women's singles": "Dina Meshref|EGY",
+    "Men's doubles": "Assar Khalid|EGY / Youssef Abdel-Aziz|EGY",
+    "Women's doubles": "Farah Abdel-Aziz|EGY / Reem El-Eraky|EGY",
+    "Mixed doubles": "Ahmed Saleh|EGY / Dina Meshref|EGY"
+   }
+  },
+  {
+   "year": "2021",
+   "city": "Yaoundé",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Omar Assar|EGY",
+    "Women's singles": "Mariam Alhodaby|EGY",
+    "Men's doubles": "Quadri Aruna|NGR / Bode Abiodun|NGR",
+    "Women's doubles": "Yousra Abdel Razek|EGY / Farah Abdelaziz|EGY",
+    "Mixed doubles": "Omar Assar|EGY / Dina Meshref|EGY"
+   }
+  },
+  {
+   "year": "2022",
+   "city": "Algiers",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Quadri Aruna|NGR",
+    "Women's singles": "Dina Meshref|EGY",
+    "Men's doubles": "Mohamed Shouman|EGY / Mohamed El-Beiali|EGY",
+    "Women's doubles": "Alaa Yehia|EGY / Hana Goda|EGY",
+    "Mixed doubles": "Mohamed El-Beiali|EGY / Hana Goda|EGY"
+   }
+  },
+  {
+   "year": "2023",
+   "city": "Rades",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Quadri Aruna|NGR",
+    "Women's singles": "Hana Goda|EGY",
+    "Men's doubles": "Antoine Razafinarivo|MAD / Fabio Rakotoarimanana|MAD",
+    "Women's doubles": "Fatimo Bello|NGR / Olufunke Oshonaike|NGR",
+    "Mixed doubles": "Omar Assar|EGY / Dina Meshref|EGY"
+   }
+  },
+  {
+   "year": "2024",
+   "city": "Addis Ababa",
+   "champions": {
+    "Men's team": "Nigeria|NGR",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Omar Assar|EGY",
+    "Women's singles": "Hana Goda|EGY",
+    "Men's doubles": "Muizz Adegoke|NGR / Abdulbasit Abdulfatai|NGR",
+    "Women's doubles": "Hend Fathy|EGY / Hana Goda|EGY",
+    "Mixed doubles": "Youssef Abdel-Aziz|EGY / Mariam Alhodaby|EGY"
+   }
+  },
+  {
+   "year": "2025",
+   "city": "Tunis",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Omar Assar|EGY",
+    "Women's singles": "Hana Goda|EGY",
+    "Men's doubles": "Youssef Abdel-Aziz|EGY / Mohamed El-Beiali|EGY",
+    "Women's doubles": "Hana Goda|EGY / Dina Meshref|EGY",
+    "Mixed doubles": "Youssef Abdel-Aziz|EGY / Mariam Alhodaby|EGY"
+   }
+  },
+  {
+   "year": "2026",
+   "city": "Tangier",
+   "champions": {
+    "Men's team": "Egypt|EGY",
+    "Women's team": "Egypt|EGY",
+    "Men's singles": "Youssef Abdel-Aziz|EGY",
+    "Women's singles": "Hana Goda|EGY",
+    "Men's doubles": "Youssef Abdel-Aziz|EGY / Mohamed El-Beiali|EGY",
+    "Women's doubles": "Hana Goda|EGY / Dina Meshref|EGY",
+    "Mixed doubles": "Youssef Abdel-Aziz|EGY / Mariam Alhodaby|EGY"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: African Table Tennis Championships",
+   "url": "https://en.wikipedia.org/wiki/African_Table_Tennis_Championships"
+  }
+ ],
+ "link_names": [
+  "African Table Tennis Championships",
+  "African Championships"
+ ],
+ "poster_kicker": "ITTF Africa"
+}

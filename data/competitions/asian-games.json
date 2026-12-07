@@ -1,0 +1,642 @@
+{
+ "slug": "asian-games",
+ "name": "Table tennis at the Asian Games",
+ "short": "Asian Games",
+ "kicker": "Continental",
+ "tier": "continental",
+ "organiser": "Olympic Council of Asia, with the ATTU",
+ "founded": "1958",
+ "frequency": "Every four years",
+ "how_often": "Every four years",
+ "tagline": "Asia's multi-sport Games",
+ "match": "^asian-games-\\d{4}$",
+ "columns": [
+  "Men's singles",
+  "Women's singles",
+  "Men's doubles",
+  "Women's doubles",
+  "Mixed doubles",
+  "Men's team",
+  "Women's team"
+ ],
+ "summary": [
+  "Table tennis has been part of the Asian Games since Tokyo 1958, with men's and women's singles, doubles and team events and mixed doubles."
+ ],
+ "editions": [
+  {
+   "year": "1958",
+   "city": "Tokyo",
+   "champions": {
+    "Men's singles": "Li Kou-tin|TPE",
+    "Women's singles": "Taeko Namba|JPN",
+    "Men's doubles": "Mai Văn Hòa|RVN / Trần Cảnh Được|RVN",
+    "Women's doubles": "Fujie Eguchi|JPN / Kazuko Yamaizumi|JPN",
+    "Mixed doubles": "Ichiro Ogimura|JPN / Fujie Eguchi|JPN",
+    "Men's team": "South Vietnam|RVN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Keisuke Tsunoda|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Kazuko Yamaizumi|JPN"
+    },
+    "Men's doubles": {
+     "runner_up": "Li Kou-tin|TPE / Sou Ying-chen|TPE"
+    },
+    "Women's doubles": {
+     "runner_up": "Baguio Wong|HKG / Ng Yuk Chun|HKG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Toshiaki Tanaka|JPN / Kazuko Yamaizumi|JPN"
+    },
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1962",
+   "city": "Jakarta",
+   "champions": {
+    "Men's singles": "Keiichi Miki|JPN",
+    "Women's singles": "Kimiyo Matsuzaki|JPN",
+    "Men's doubles": "Keiichi Miki|JPN / Ken Konaka|JPN",
+    "Women's doubles": "Masako Seki|JPN / Noriko Yamanaka|JPN",
+    "Mixed doubles": "Ichiro Ogimura|JPN / Kimiyo Matsuzaki|JPN",
+    "Men's team": "Japan|JPN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ichiro Ogimura|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Kazuko Ito|JPN"
+    },
+    "Men's doubles": {
+     "runner_up": "Ichiro Ogimura|JPN / Koji Kimura|JPN"
+    },
+    "Women's doubles": {
+     "runner_up": "Hwang Yool-ja|KOR / Lee Yung-mi|KOR"
+    },
+    "Mixed doubles": {
+     "runner_up": "Koji Kimura|JPN / Kazuko Ito|JPN"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Hong Kong|HKG"
+    }
+   }
+  },
+  {
+   "year": "1966",
+   "city": "Bangkok",
+   "champions": {
+    "Men's singles": "Kim Chung-yong|KOR",
+    "Women's singles": "Naoko Fukatsu|JPN",
+    "Men's doubles": "Hiroshi Takahashi|JPN / Keiichi Miki|JPN",
+    "Women's doubles": "Noriko Yamanaka|JPN / Naoko Fukatsu|JPN",
+    "Mixed doubles": "Koji Kimura|JPN / Naoko Fukatsu|JPN",
+    "Men's team": "Japan|JPN",
+    "Women's team": "Japan|JPN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Nobuhiko Hasegawa|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Noriko Yamanaka|JPN"
+    },
+    "Men's doubles": {
+     "runner_up": "Koji Kimura|JPN / Nobuhiko Hasegawa|JPN"
+    },
+    "Women's doubles": {
+     "runner_up": "Choi Jung-sook|KOR / Noh Hwa-ja|KOR"
+    },
+    "Mixed doubles": {
+     "runner_up": "Kim Chung-yong|KOR / Yoon Ki-sook|KOR"
+    },
+    "Men's team": {
+     "runner_up": "Taiwan|TPE"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1974",
+   "city": "Tehran",
+   "champions": {
+    "Men's singles": "Liang Geliang|CHN",
+    "Women's singles": "Zhang Li|CHN",
+    "Men's doubles": "Nobuhiko Hasegawa|JPN / Mitsuru Kono|JPN",
+    "Women's doubles": "Zhang Li|CHN / Zheng Huaiying|CHN",
+    "Mixed doubles": "Liang Geliang|CHN / Zheng Huaiying|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Mitsuru Kono|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Chung Hyun-sook|KOR"
+    },
+    "Men's doubles": {
+     "runner_up": "Li Zhenshi|CHN / Liang Geliang|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Tomie Edano|JPN / Yukie Ozeki|JPN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Kang Moon-soo|KOR / Kim Soon-ok|KOR"
+    },
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1978",
+   "city": "Bangkok",
+   "champions": {
+    "Men's singles": "Liang Geliang|CHN",
+    "Women's singles": "Zhang Li|CHN",
+    "Men's doubles": "Guo Yuehua|CHN / Huang Tongsheng|CHN",
+    "Women's doubles": "Zhang Li|CHN / Zhang Deying|CHN",
+    "Mixed doubles": "Guo Yuehua|CHN / Zhang Li|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Guo Yuehua|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Zhang Deying|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Empie Wuisan|INA / Sinyo Supit|INA"
+    },
+    "Women's doubles": {
+     "runner_up": "Hui So Hung|HKG / Chang Siu Ying|HKG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Liang Geliang|CHN / Zhang Deying|CHN"
+    },
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1982",
+   "city": "New Delhi",
+   "champions": {
+    "Men's singles": "Xie Saike|CHN",
+    "Women's singles": "Cao Yanhua|CHN",
+    "Men's doubles": "Seiji Ono|JPN / Hiroyuki Abe|JPN",
+    "Women's doubles": "Cao Yanhua|CHN / Dai Lili|CHN",
+    "Mixed doubles": "Xie Saike|CHN / Cao Yanhua|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Kiyoshi Saito|JPN"
+    },
+    "Women's singles": {
+     "runner_up": "Tong Ling|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Kim Wan|KOR / Kim Ki-taik|KOR"
+    },
+    "Women's doubles": {
+     "runner_up": "Pu Qijuan|CHN / Tong Ling|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Chen Xinhua|CHN / Tong Ling|CHN"
+    },
+    "Men's team": {
+     "runner_up": "Japan|JPN"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1986",
+   "city": "Seoul",
+   "champions": {
+    "Men's singles": "Yoo Nam-kyu|KOR",
+    "Women's singles": "Jiao Zhimin|CHN",
+    "Men's doubles": "Teng Yi|CHN / Hui Jun|CHN",
+    "Women's doubles": "Dai Lili|CHN / Geng Lijuan|CHN",
+    "Mixed doubles": "Teng Yi|CHN / Dai Lili|CHN",
+    "Men's team": "South Korea|KOR",
+    "Women's team": "South Korea|KOR"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Hui Jun|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "He Zhili|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Kim Wan|KOR / Yoo Nam-kyu|KOR"
+    },
+    "Women's doubles": {
+     "runner_up": "Jiao Zhimin|CHN / He Zhili|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Hui Jun|CHN / Geng Lijuan|CHN"
+    },
+    "Men's team": {
+     "runner_up": "China|CHN"
+    },
+    "Women's team": {
+     "runner_up": "China|CHN"
+    }
+   }
+  },
+  {
+   "year": "1990",
+   "city": "Beijing",
+   "champions": {
+    "Men's singles": "Ma Wenge|CHN",
+    "Women's singles": "Deng Yaping|CHN",
+    "Men's doubles": "Ma Wenge|CHN / Chen Zhibin|CHN",
+    "Women's doubles": "Hyun Jung-hwa|KOR / Hong Cha-ok|KOR",
+    "Mixed doubles": "Wei Qingguang|CHN / Deng Yaping|CHN",
+    "Men's team": "South Korea|KOR",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wei Qingguang|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Gao Jun|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Chen Longcan|CHN / Wei Qingguang|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Qiao Hong|CHN / Deng Yaping|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Yoo Nam-kyu|KOR / Hyun Jung-hwa|KOR"
+    },
+    "Men's team": {
+     "runner_up": "North Korea|PRK"
+    },
+    "Women's team": {
+     "runner_up": "South Korea|KOR"
+    }
+   }
+  },
+  {
+   "year": "1994",
+   "city": "Hiroshima",
+   "champions": {
+    "Men's singles": "Wang Tao|CHN",
+    "Women's singles": "Chire Koyama|JPN",
+    "Men's doubles": "Chu Kyo-sung|KOR / Lee Chul-seung|KOR",
+    "Women's doubles": "Liu Wei|CHN / Qiao Yunping|CHN",
+    "Mixed doubles": "Kong Linghui|CHN / Deng Yaping|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Yoo Nam-kyu|KOR"
+    },
+    "Women's singles": {
+     "runner_up": "Deng Yaping|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Kim Taek-soo|KOR / Yoo Nam-kyu|KOR"
+    },
+    "Women's doubles": {
+     "runner_up": "Deng Yaping|CHN / Qiao Hong|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Chiang Peng-lung|TPE / Xu Jing|TPE"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Hong Kong|HKG"
+    }
+   }
+  },
+  {
+   "year": "1998",
+   "city": "Bangkok",
+   "champions": {
+    "Men's singles": "Kim Taek-soo|KOR",
+    "Women's singles": "Wang Nan|CHN",
+    "Men's doubles": "Kong Linghui|CHN / Liu Guoliang|CHN",
+    "Women's doubles": "Li Ju|CHN / Wang Nan|CHN",
+    "Mixed doubles": "Wang Liqin|CHN / Wang Nan|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Liu Guoliang|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Li Ju|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Lee Chul-seung|KOR / Oh Sang-eun|KOR"
+    },
+    "Women's doubles": {
+     "runner_up": "Chan Tan Lui|HKG / Song Ah Sim|HKG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Oh Sang-eun|KOR / Kim Moo-kyo|KOR"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "North Korea|PRK"
+    }
+   }
+  },
+  {
+   "year": "2002",
+   "city": "Busan",
+   "champions": {
+    "Men's singles": "Wang Liqin|CHN",
+    "Women's singles": "Zhang Yining|CHN",
+    "Men's doubles": "Lee Chul-seung|KOR / Ryu Seung-min|KOR",
+    "Women's doubles": "Lee Eun-sil|KOR / Seok Eun-mi|KOR",
+    "Mixed doubles": "Cheung Yuk|HKG / Tie Ya Na|HKG",
+    "Men's team": "China|CHN",
+    "Women's team": "North Korea|PRK"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Chuang Chih-yuan|TPE"
+    },
+    "Women's singles": {
+     "runner_up": "Wang Nan|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Kim Taek-soo|KOR / Oh Sang-eun|KOR"
+    },
+    "Women's doubles": {
+     "runner_up": "Zhang Yining|CHN / Li Nan|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Ryu Seung-min|KOR / Ryu Ji-hye|KOR"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "China|CHN"
+    }
+   }
+  },
+  {
+   "year": "2006",
+   "city": "Doha",
+   "champions": {
+    "Men's singles": "Wang Hao|CHN",
+    "Women's singles": "Guo Yue|CHN",
+    "Men's doubles": "Ko Lai Chak|HKG / Li Ching|HKG",
+    "Women's doubles": "Guo Yue|CHN / Li Xiaoxia|CHN",
+    "Mixed doubles": "Ma Lin|CHN / Wang Nan|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Ma Lin|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Tie Ya Na|HKG"
+    },
+    "Men's doubles": {
+     "runner_up": "Chen Qi|CHN / Ma Lin|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Tie Ya Na|HKG / Zhang Rui|HKG"
+    },
+    "Mixed doubles": {
+     "runner_up": "Lee Jung-woo|KOR / Lee Eun-hee|KOR"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Singapore|SGP"
+    }
+   }
+  },
+  {
+   "year": "2010",
+   "city": "Guangzhou",
+   "champions": {
+    "Men's singles": "Ma Long|CHN",
+    "Women's singles": "Li Xiaoxia|CHN",
+    "Men's doubles": "Wang Hao|CHN / Zhang Jike|CHN",
+    "Women's doubles": "Guo Yue|CHN / Li Xiaoxia|CHN",
+    "Mixed doubles": "Xu Xin|CHN / Guo Yan|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Hao|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Guo Yue|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Ma Lin|CHN / Xu Xin|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Ding Ning|CHN / Liu Shiwen|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Cheung Yuk|HKG / Jiang Huajun|HKG"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Singapore|SGP"
+    }
+   }
+  },
+  {
+   "year": "2014",
+   "city": "Incheon",
+   "champions": {
+    "Men's singles": "Xu Xin|CHN",
+    "Women's singles": "Liu Shiwen|CHN",
+    "Men's doubles": "Ma Long|CHN / Zhang Jike|CHN",
+    "Women's doubles": "Zhu Yuling|CHN / Chen Meng|CHN",
+    "Mixed doubles": "Kim Hyok-bong|PRK / Kim Jong|PRK",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Fan Zhendong|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Zhu Yuling|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Xu Xin|CHN / Fan Zhendong|CHN"
+    },
+    "Women's doubles": {
+     "runner_up": "Liu Shiwen|CHN / Wu Yang|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Jiang Tianyi|HKG / Lee Ho Ching|HKG"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2018",
+   "city": "Jakarta–Palembang",
+   "champions": {
+    "Men's singles": "Fan Zhendong|CHN",
+    "Women's singles": "Wang Manyu|CHN",
+    "Mixed doubles": "Wang Chuqin|CHN / Sun Yingsha|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Lin Gaoyuan|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Chen Meng|CHN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Lin Gaoyuan|CHN / Wang Manyu|CHN"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "North Korea|PRK"
+    }
+   }
+  },
+  {
+   "year": "2022",
+   "city": "Hangzhou",
+   "champions": {
+    "Men's singles": "Wang Chuqin|CHN",
+    "Women's singles": "Sun Yingsha|CHN",
+    "Men's doubles": "Fan Zhendong|CHN / Wang Chuqin|CHN",
+    "Women's doubles": "Jeon Ji-hee|KOR / Shin Yu-bin|KOR",
+    "Mixed doubles": "Wang Chuqin|CHN / Sun Yingsha|CHN",
+    "Men's team": "China|CHN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Fan Zhendong|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Hina Hayata|JPN"
+    },
+    "Men's doubles": {
+     "runner_up": "Jang Woo-jin|KOR / Lim Jong-hoon|KOR"
+    },
+    "Women's doubles": {
+     "runner_up": "Cha Su-yong|PRK / Pak Su-gyong|PRK"
+    },
+    "Mixed doubles": {
+     "runner_up": "Lin Gaoyuan|CHN / Wang Yidi|CHN"
+    },
+    "Men's team": {
+     "runner_up": "South Korea|KOR"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  },
+  {
+   "year": "2026",
+   "city": "Aichi-Nagoya",
+   "champions": {
+    "Men's singles": "Lin Shidong|CHN",
+    "Women's singles": "Wang Manyu|CHN",
+    "Men's doubles": "Lin Shidong|CHN / Huang Youzheng|CHN",
+    "Women's doubles": "Kuai Man|CHN / Wang Manyu|CHN",
+    "Mixed doubles": "Lin Shidong|CHN / Kuai Man|CHN",
+    "Men's team": "Japan|JPN",
+    "Women's team": "China|CHN"
+   },
+   "finals": {
+    "Men's singles": {
+     "runner_up": "Wang Chuqin|CHN"
+    },
+    "Women's singles": {
+     "runner_up": "Sun Yingsha|CHN"
+    },
+    "Men's doubles": {
+     "runner_up": "Tomokazu Harimoto|JPN / Hiroto Shinozuka|JPN"
+    },
+    "Women's doubles": {
+     "runner_up": "Miwa Harimoto|JPN / Hina Hayata|JPN"
+    },
+    "Mixed doubles": {
+     "runner_up": "Wang Chuqin|CHN / Sun Yingsha|CHN"
+    },
+    "Men's team": {
+     "runner_up": "China|CHN"
+    },
+    "Women's team": {
+     "runner_up": "Japan|JPN"
+    }
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Wikipedia: List of Asian Games medalists in table tennis",
+   "url": "https://en.wikipedia.org/wiki/List_of_Asian_Games_medalists_in_table_tennis"
+  }
+ ],
+ "link_names": [
+  "Table tennis at the Asian Games",
+  "Asian Games"
+ ],
+ "poster_kicker": "Olympic Council of Asia"
+}
