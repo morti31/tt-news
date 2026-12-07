@@ -7,7 +7,7 @@ A daily scheduled run writes one feature (analysis, opinion or original data), a
 ## Each run
 
 1. Pull `main`.
-2. Pick the topic. **Timeliness comes first: every feature should feel like it belongs to this week in table tennis.** Before choosing, check what is happening now and in the next week or so: the WTT events and championships on the calendar (`data/schedule.json`, `data/events.json`), the latest stories on the site (`data/news.json`, recent files in `data/articles`), the club season (the TTBL, Champions League, Pro A, T.League, Super League and UTT tables and fixtures in `data/clubs`), the newest world ranking and any big moves in it, and the week's news on the web (results, injuries, transfers, retirements, rule changes, anniversaries). Then:
+2. Pick the topic (fallow periods run the Tactics or Top 100 series under **Up next**). **Timeliness comes first: every feature should feel like it belongs to this week in table tennis.** Before choosing, check what is happening now and in the next week or so: the WTT events and championships on the calendar (`data/schedule.json`, `data/events.json`), the latest stories on the site (`data/news.json`, recent files in `data/articles`), the club season (the TTBL, Champions League, Pro A, T.League, Super League and UTT tables and fixtures in `data/clubs`), the newest world ranking and any big moves in it, and the week's news on the web (results, injuries, transfers, retirements, rule changes, anniversaries). Then:
    - A topic requested by Tom still comes first.
    - An **Up next** item marked "date-pinned" runs on its date and takes priority over everything else that day; before then it is skipped.
    - Otherwise take the backlog idea that best connects to what is happening now (for example, a feature on club economics while the Bundesliga and Champions League are in full swing, a serve-rules piece during a major where a serve was faulted, a history of an event in the week it is played). Use the news as the way in: open on this week's moment where possible and say in the first three or four paragraphs why the subject matters now.
@@ -135,6 +135,22 @@ Recurring formats (use when no calendar piece is due, and after events):
 - [Expert] (talking-points) Tactics room: one big match broken down from the point-by-point data, after any Grand Smash or Champions final worth it
 - [Both] (previews) Head-to-head: the deep record of one rivalry, when the two are drawn to meet or meet in a final
 - [Both] (lookbacks) On this day: short lookbacks on the anniversary of a famous final (check `data/events.json` and history for anniversaries in the coming week)
+
+Fallow-period series (Tom, 7 December 2026). When no date-pinned piece is due and nothing in the news is clearly more timely (the quiet weeks between events and over the summer), run the next instalment of one of these two series instead of a general-list item, alternating between them and never running two instalments on consecutive days. Name them "<Series>, part N: ..." (STYLE: lower-case words after the colon) and add `"series"` to the file; link the previous instalment in the first paragraph and the next one in the last. Each instalment still needs a news way in where one exists (a player's result this week, a rule change), original Eleven data where possible and the history rule above. Keep going until the list is finished, adding new instalments at the end rather than stopping.
+
+*Tactics series: how the game is played.* Ten parts, [New] and [Both] early, [Expert] later:
+1. [New] The rally in four shots: serve, receive, third ball, then everything after (what each does, who has the advantage and why the first four shots decide most points; use Eleven's point-by-point data for the share of points ended by shot four)
+2. [New] The serve: spin, deception, the 2002 hidden-serve ban and the rules an umpire checks
+3. [New] Receiving: short, long, flick and push, and why the banana flip changed the game
+4. [Both] Topspin, backspin and sidespin: what the ball does and how a bat's rubber makes it
+5. [Both] Attackers, defenders and all-rounders: the playing styles, from the choppers to Ma Long
+6. [Both] Footwork: why the best players are rarely out of position, and how China trains it
+7. [Both] Forehand against backhand: where points are won and lost, with data from Eleven's results by wing
+8. [Expert] Playing the left-hander, the penholder and the chopper: matchups and the coaching behind them
+9. [Expert] Timeouts, the towel rule and in-match coaching: what changes in a final game
+10. [Expert] Doubles tactics and the mixed team: partnering, serving order and the Mixed Team World Cup rules
+
+*Top 100 players of all time.* Ten instalments counting down in tens (100 to 91, then 90 to 81 and so on to the top ten, which gets two parts), [Both] throughout. Method first: publish part one with a "How we ranked them" section naming the criteria (world titles, Olympic medals, years at number one, team titles, era-adjusted dominance, longevity), the sources (ITTF records, Wikipedia lists as a starting point checked against the ITTF and federation pages) and the data Eleven holds, men and women ranked together in one list as Tom asked for "players of all time", with each entry in a few sentences naming titles with years. Never invent a ranking position or title count: verify every title against the competition pages on Eleven (/competitions/) and the ITTF, and say so where a source disagrees. Publish the full list on a final page or in the last part, and link the winners tables on the competition pages from each entry. Avoid ranking living players inside the top ten until their careers have settled; say where that makes a close call.
 
 General list:
 
