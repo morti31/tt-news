@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:28:00Z",
+  "updated": "2026-12-07T11:50:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027, and the 2027 Feeders, checked 7 December 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1463,6 +1463,206 @@
       "end": "2026-12-06T14:00:00Z",
       "source": "https://www.worldtabletennis.com/eventInfo?eventId=3378",
       "code": "TTEXTEAM--------------FNL-00010000--------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttexdoublesqfnl000100",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Lim Jonghoon / Shin Yubin v Hugo Calderano / Bruna Takahashi, mixed doubles, quarterfinal",
+      "start": "2026-12-09T04:00:00Z",
+      "end": "2026-12-09T04:40:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEXDOUBLES-----------QFNL000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttemsingles8fnl000700",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Lin Shidong v Shunsuke Togami, men's singles, last 16",
+      "start": "2026-12-09T04:40:00Z",
+      "end": "2026-12-09T05:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEMSINGLES-----------8FNL000700----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttewsingles8fnl000400",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Hitomi Sato v Shi Xunyao, women's singles, last 16",
+      "start": "2026-12-09T05:30:00Z",
+      "end": "2026-12-09T06:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEWSINGLES-----------8FNL000400----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttexdoublesqfnl000200",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Dang Qiu / Sabine Winter v Wang Chuqin / Sun Yingsha, mixed doubles, quarterfinal",
+      "start": "2026-12-09T10:00:00Z",
+      "end": "2026-12-09T10:40:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEXDOUBLES-----------QFNL000200----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttewsingles8fnl000300",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Miwa Harimoto v Satsuki Odo, women's singles, last 16",
+      "start": "2026-12-09T10:40:00Z",
+      "end": "2026-12-09T11:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEWSINGLES-----------8FNL000300----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttemsingles8fnl000800",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Lin Yun-Ju v Tomokazu Harimoto, men's singles, last 16",
+      "start": "2026-12-09T11:30:00Z",
+      "end": "2026-12-09T12:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEMSINGLES-----------8FNL000800----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttexdoublesqfnl000300",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Alvaro Robles / Maria Xiao v Lin Yun-Ju / Cheng I-Ching, mixed doubles, quarterfinal",
+      "start": "2026-12-10T04:00:00Z",
+      "end": "2026-12-10T04:40:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEXDOUBLES-----------QFNL000300----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttemsingles8fnl000200",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Zhou Qihao v Hugo Calderano, men's singles, last 16",
+      "start": "2026-12-10T04:40:00Z",
+      "end": "2026-12-10T05:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEMSINGLES-----------8FNL000200----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttewsingles8fnl000600",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Shin Yubin v Kuai Man, women's singles, last 16",
+      "start": "2026-12-10T05:30:00Z",
+      "end": "2026-12-10T06:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEWSINGLES-----------8FNL000600----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttemsingles8fnl000400",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Patrick Franziska v Dang Qiu, men's singles, last 16",
+      "start": "2026-12-10T06:20:00Z",
+      "end": "2026-12-10T07:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEMSINGLES-----------8FNL000400----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttexdoublesqfnl000400",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Manush Shah / Diya Chitale v Wong Chun Ting / Doo Hoi Kem, mixed doubles, quarterfinal",
+      "start": "2026-12-10T10:00:00Z",
+      "end": "2026-12-10T10:40:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEXDOUBLES-----------QFNL000400----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttewsingles8fnl000700",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Honoka Hashimoto v Sabine Winter, women's singles, last 16",
+      "start": "2026-12-10T10:40:00Z",
+      "end": "2026-12-10T11:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEWSINGLES-----------8FNL000700----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttemsingles8fnl000600",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Truls Moregard v Félix Lebrun, men's singles, last 16",
+      "start": "2026-12-10T11:30:00Z",
+      "end": "2026-12-10T12:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEMSINGLES-----------8FNL000600----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttewsingles8fnl000800",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Chen Xingtong v Sun Yingsha, women's singles, last 16",
+      "start": "2026-12-10T12:20:00Z",
+      "end": "2026-12-10T13:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEWSINGLES-----------8FNL000800----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttewsingles8fnl000100",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Wang Manyu v Hina Hayata, women's singles, last 16",
+      "start": "2026-12-11T04:40:00Z",
+      "end": "2026-12-11T05:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEWSINGLES-----------8FNL000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttemsingles8fnl000500",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Wen Ruibo v Jang Woojin, men's singles, last 16",
+      "start": "2026-12-11T05:30:00Z",
+      "end": "2026-12-11T06:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEMSINGLES-----------8FNL000500----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttewsingles8fnl000200",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Joo Cheonhui v Wang Yidi, women's singles, last 16",
+      "start": "2026-12-11T06:20:00Z",
+      "end": "2026-12-11T07:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEWSINGLES-----------8FNL000200----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttemsingles8fnl000100",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Sora Matsushima v Darko Jorgic, men's singles, last 16",
+      "start": "2026-12-11T10:40:00Z",
+      "end": "2026-12-11T11:30:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEMSINGLES-----------8FNL000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttewsingles8fnl000500",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Chen Yi v Zhu Yuling, women's singles, last 16",
+      "start": "2026-12-11T11:30:00Z",
+      "end": "2026-12-11T12:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEWSINGLES-----------8FNL000500----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3255-ttemsingles8fnl000300",
+      "event_id": "wtt-finals-hong-kong-2026",
+      "name": "WTT Finals Hong Kong: Wang Chuqin v Alexis Lebrun, men's singles, last 16",
+      "start": "2026-12-11T12:20:00Z",
+      "end": "2026-12-11T13:10:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+      "code": "TTEMSINGLES-----------8FNL000300----------",
       "detail": "Table 1"
     }
   ]
