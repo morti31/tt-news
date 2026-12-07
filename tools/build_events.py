@@ -480,6 +480,31 @@ def _comps():
     return _PZ["c"]
 
 
+def updated_stamp(ev):
+    """When this event's official data (draw, team results) last changed, as an ISO time, or None."""
+    stamps = []
+    if ev.get("draw"):
+        path = os.path.join(components.ROOT, "data", "draws", f'{ev["draw"]}.json')
+        if os.path.exists(path):
+            stamps.append(json.load(open(path, encoding="utf-8")).get("updated"))
+    td = teams.load(ev.get("wtt_id")) if ev.get("wtt_id") else None
+    if td:
+        stamps.append(td.get("updated"))
+    stamps = [s for s in stamps if s]
+    return max(stamps) if stamps else None
+
+
+def updated_line(ev, st):
+    """'Results updated 6 December 2026, 14:13 UK time' for the top of an event page (readers and AI assistants both check freshness)."""
+    s = updated_stamp(ev)
+    if not s:
+        return ""
+    t = dt.datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(components.UK)
+    label = "Final results" if st == "past" else "Results and schedule"
+    return (f'<p class="hub-updated">{label} updated <time datetime="{t.isoformat(timespec="minutes")}">'
+            f'{t.day} {t:%B %Y}, {t:%H:%M}</time> UK time.</p>')
+
+
 def hub(ev, items, schedule, today, news):
     """items: list of (story_or_article dict, url, published, author name), newest first."""
     st = status(ev, today)
@@ -583,7 +608,8 @@ def hub(ev, items, schedule, today, news):
 <header class="hub-head" style="--tier:{TIERS.get(ev["tier"], "#17202b")}">
   <div><p class="hub-kicker">{pill}<span>{e(ev["group"])}</span></p>
   <h1>{e(ev["name"])} {e(ev["year"])}</h1>
-  <p class="hub-meta">{e(dates(ev))}<span aria-hidden="true"> · </span>{e(place)}</p></div>
+  <p class="hub-meta">{e(dates(ev))}<span aria-hidden="true"> · </span>{e(place)}</p>
+  {updated_line(ev, st)}</div>
   <div class="hub-actions">{live}{cal}</div>
 </header></div>
 {f'<nav class="hub-jump" aria-label="On this page">{jump}</nav>' if jump else ""}
