@@ -104,7 +104,6 @@ These calendar pieces take priority over the general list on their dates: when a
 ## Up next
 
 Date-pinned calendar pieces (run on or near the date given):
-- [Both] (analysis) China's dominance at the Mixed Team World Cup in Chengdu (publish 7 December 2026; requested by Tom, so it comes first). China won the 2026 edition without losing a match: 11 ties, 35 matches from 35, 88 games to 11, beating Japan 8-1 in the final as in 2025, a fourth title in four editions. Explain how: depth (eight players used, Wang Manyu rested for the final, Kuai Man in all three disciplines), the mixed doubles that open every tie (Lin Shidong and Kuai Man 7-0), Sun Yingsha's 18 singles games out of 18, and the team format (first to eight games) that rewards a side with no weak link. Give real history: China's record in team table tennis (Swaythling and Corbillon Cups, World Team Championships, the Olympic team events) and every Mixed Team World Cup since 2023, with what the rivals have managed against them. Include what opponents said (Matsushima on China's mixed pairs, Japan's "need to take two or three games") and what it means for LA 2028, where the mixed team event is on the Olympic programme. Original data, with a chart and the method stated: China's games won and lost per tie or per edition, from data/teams/3378.json and the 2023 to 2025 draws or WTT results. Link the day eight review (`mixed-team-world-cup-2026-day-eight-review-results-highlights`) and the Fan Zhendong feature (`fan-zhendong-career-china-mens-dominance`) and don't repeat either: this piece is about the system and the team, not a match report.
 - [Both] (previews) WTT Finals Hong Kong 2026: women's and mixed doubles ones to watch (publish 9 December, the first day of the event, before play; moved from 7 December for Tom's China piece; link the men's preview)
 - [Both] (lookbacks) Five WTT Finals matches worth rewatching (publish 11 December; moved from 9 December; link the season-finale history feature)
 - [Both] (talking-points) WTT Finals Hong Kong 2026: what we learned (publish 14 or 15 December)
@@ -170,6 +169,7 @@ General list:
 - 2026-12-01: Thirty years of table tennis's season finale, and why it lets outsiders in (`table-tennis-season-finale-wtt-finals-history`) [Both] (new topic, tied to WTT Finals Hong Kong, 9 to 13 December)
 - 2026-12-03: Fan Zhendong left the world stage at his peak. China's men have not been the same since (`fan-zhendong-career-china-mens-dominance`) [Both] (backlog item, tied to the Mixed Team World Cup and WTT Finals Hong Kong and Fan's first Bundesliga defeat)
 - 2026-12-05: WTT Finals Hong Kong men's preview: why the 13th man in the race is the one to avoid (`wtt-finals-hong-kong-2026-mens-preview-form-guide`) [Both] (date-pinned preview)
+- 2026-12-07: Eight players, no defeats: how China made mixed team table tennis their own (`china-mixed-team-world-cup-dominance`) [Both] (date-pinned; requested by Tom)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
