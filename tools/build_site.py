@@ -625,6 +625,21 @@ def chop_note(a):
             f'{f"<p class=chop-note-l>{who}</p>" if who else ""}</div></aside>')
 
 
+_COMPS = {}
+
+
+def _comp_of(h):
+    """The competition page an event belongs to, if any (a bare "World Championships" then links there, not to one edition)."""
+    if "c" not in _COMPS:
+        try:
+            import build_competitions as _BC
+            _COMPS["c"] = (_BC, _BC.load_all())
+        except Exception:
+            _COMPS["c"] = (None, [])
+    bc, cs = _COMPS["c"]
+    return bc.competition_of(h, cs) if bc else None
+
+
 def autolink(blocks, a):
     """Internal links for SEO: the first mention in a story of each event page (by name, name and year, or host
     city) and of the world rankings becomes a link. Text already inside a link, headings and quotes stay as they are."""
@@ -642,9 +657,16 @@ def autolink(blocks, a):
         if not h.get("start"):
             continue
         # the bare name ("Mixed Team World Cup") only for the story's own event; a city only when it isn't a country
-        names = [f'{h["name"]} {h["year"]}'] + ([h["name"]] if h["id"] == own or not own else []) \
+        names = [f'{h["name"]} {h["year"]}'] + ([h["name"]] if h["id"] == own or (not own and not _comp_of(h)) else []) \
             + ([h["city"]] if h.get("city") and cities[h["city"]] == 1 and h["city"] not in countries else [])
         targets.append((f'/events/{h["id"]}.html', names))
+    # competition pages (/competitions/<slug>): the competition named on its own, not an edition of it
+    try:
+        import build_competitions as _BC
+        for c in _BC.load_all():
+            targets.append((f'/competitions/{c["slug"]}.html', c.get("link_names") or [c["name"], c.get("short", c["name"])]))
+    except Exception:
+        pass
     targets.append(("/rankings.html", ["world rankings", "world ranking", "world number one", "world No 1"]))
     targets.append((CHOP + "/", ["choppers", "chopper", "defensive players", "defensive style"]))
     targets += [(u, [n]) for n, u in PROFILES.items()]
@@ -671,7 +693,11 @@ def autolink(blocks, a):
                         continue
                     # not "Los Angeles 2028" or "Brisbane Olympics": a host city followed by another year or the Olympics
                     tail = "" if re.search(r"\d{4}$", n) else r"(?!\s+(?:19|20)\d\d)(?!\s+Olympic)"
-                    m = re.search(r"(?<![\w-])" + re.escape(html.escape(n)) + r"(?![\w-])" + tail, t)
+                    if url.startswith("/competitions/"):
+                        tail += r"(?!\s+[A-Z0-9])"   # "WTT Finals Hong Kong" or "World Championships 2025" is an edition, not the competition
+                    # first match outside a link already added in this run of text, and never "Team World Cup" inside "Mixed Team World Cup"
+                    m = next((x for x in re.finditer(r"(?<![\w-])(?<!Mixed )" + re.escape(html.escape(n)) + r"(?![\w-])" + tail, t)
+                              if t[:x.start()].count("<a ") == t[:x.start()].count("</a>")), None)
                     if m:
                         used.add(n)
                         t = t[:m.start()] + f'<a href="{url}">{m.group(0)}</a>' + t[m.end():]

@@ -719,7 +719,7 @@ def index_page(data, today):
     present = {ev.get("series") for ev in data["events"] if ev["group"] == "WTT Series"}
     levels = "".join(f'<button data-s="{e(x)}" aria-pressed="false">{e(x.replace("WTT ", "", 1))}</button>' for x in order if x in present)
     return f"""<main class="wrap">
-<section class="sched-head"><div><h1>Tournaments</h1><p class="lede">Draws, results, schedules and news for every tournament.</p>
+<section class="sched-head"><div><h1>Tournaments</h1><p class="lede">Draws, results, schedules and news for every tournament. For every winner, host and record of the recurring titles, from the World Championships to the Grand Smashes, see <a href="/competitions/">Competitions</a>.</p>
 <p class="ev-intro">Listed below are the international tournaments: the majors (Grand Smashes, the World Championships, World Cups, World Youth Championships and the Olympic Games), the rest of the WTT Series (WTT Champions, Star Contenders, Contenders, Feeders and the WTT Finals) and the continental championships. Club fixtures and results are in the <a href="#clubs" data-tab-link="clubs">Club fixtures</a> tab, and each league's tables, results and fixtures are in <a href="/clubs/">Club game</a>.</p></div></section>
 {explainers.block(explainers.pick(["events"]), "top")}
 {components.tour_tabs("upcoming")}
