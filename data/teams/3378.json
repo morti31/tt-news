@@ -1,6 +1,6 @@
 {
  "event": "3378",
- "updated": "2026-12-07T12:20:00Z",
+ "updated": "2026-12-07T13:50:00Z",
  "format": "games",
  "teams": {
   "CHN": {
@@ -25,12 +25,10 @@
   },
   "GER": {
    "name": "Germany",
-   "seed": 4,
    "group": "Group 2"
   },
   "KOR": {
    "name": "South Korea",
-   "seed": 3,
    "group": "Group 1"
   },
   "FRA": {
@@ -522,7 +520,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200030001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Sabine Winter / Dang Qiu",
@@ -555,7 +553,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200030002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Patrick Franziska",
@@ -588,7 +586,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200030003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Han Ying",
@@ -953,7 +951,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100080001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Kim Nayeong / Lim Jonghoon",
@@ -986,7 +984,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100080002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Oh Junsung",
@@ -1019,7 +1017,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100080003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Shin Yubin",
@@ -1052,7 +1050,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100080004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lim Jonghoon / Jang Woojin",
@@ -1085,7 +1083,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100080005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lee Eunhye / Kim Nayeong",
@@ -1421,7 +1419,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200080001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Annett Kaufmann / Patrick Franziska",
@@ -1454,7 +1452,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200080002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Dang Qiu",
@@ -1487,7 +1485,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200080003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Sabine Winter",
@@ -1520,7 +1518,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200080004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Patrick Franziska / Benedikt Duda",
@@ -1553,7 +1551,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200080005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Han Ying / Sabine Winter",
@@ -2548,7 +2546,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200130001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Sabine Winter / Dang Qiu",
@@ -2581,7 +2579,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200130002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Annett Kaufmann",
@@ -2614,7 +2612,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200130003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Patrick Franziska",
@@ -2647,7 +2645,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200130004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Han Ying / Sabine Winter",
@@ -2805,7 +2803,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100030001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Kim Nayeong / Park Ganghyeon",
@@ -2838,7 +2836,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100030002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Shin Yubin",
@@ -2871,7 +2869,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100030003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Jang Woojin",
@@ -3600,7 +3598,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100130001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Shin Yubin / Lim Jonghoon",
@@ -3633,7 +3631,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100130002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Jang Woojin",
@@ -3666,7 +3664,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100130003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Kim Nayeong",
@@ -3699,7 +3697,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100130004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lim Jonghoon / Oh Junsung",
@@ -5464,7 +5462,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200230001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Nina Mittelham / Benedikt Duda",
@@ -5497,7 +5495,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200230002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Patrick Franziska",
@@ -5530,7 +5528,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200230003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Sabine Winter",
@@ -5563,7 +5561,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200230004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Dang Qiu / Benedikt Duda",
@@ -6235,7 +6233,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100230001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Shin Yubin / Lim Jonghoon",
@@ -6268,7 +6266,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100230002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Lee Eunhye",
@@ -6301,7 +6299,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100230003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Jang Woojin",
@@ -6334,7 +6332,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100230004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lee Eunhye / Kim Nayeong",
@@ -6367,7 +6365,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100230005--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lim Jonghoon / Oh Junsung",
@@ -7213,7 +7211,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200260001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Nina Mittelham / Benedikt Duda",
@@ -7246,7 +7244,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200260002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Annett Kaufmann",
@@ -7279,7 +7277,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200260003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Dang Qiu",
@@ -7329,7 +7327,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100260001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Kim Nayeong / Park Ganghyeon",
@@ -7362,7 +7360,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100260002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yoo Yerin",
@@ -7395,7 +7393,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100260003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Oh Junsung",
@@ -7428,7 +7426,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100260004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lee Eunhye / Kim Nayeong",
@@ -7461,7 +7459,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100260005--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lim Jonghoon / Oh Junsung",
@@ -9591,7 +9589,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200310001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Sabine Winter / Dang Qiu",
@@ -9624,7 +9622,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200310002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Benedikt Duda",
@@ -9657,7 +9655,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200310003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Han Ying",
@@ -10602,7 +10600,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0200400001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Nina Mittelham / Benedikt Duda",
@@ -10635,7 +10633,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200400002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Patrick Franziska",
@@ -10668,7 +10666,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200400003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Sabine Winter",
@@ -10701,7 +10699,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0200400004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Dang Qiu / Benedikt Duda",
@@ -11074,7 +11072,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100400001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Kim Nayeong / Park Ganghyeon",
@@ -11107,7 +11105,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100400002--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Yoo Yerin",
@@ -11140,7 +11138,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100400003--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Oh Junsung",
@@ -11173,7 +11171,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100400004--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lee Eunhye / Yoo Yerin",
@@ -12636,7 +12634,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------GP0100450001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Yoo Yerin / Lim Jonghoon",
@@ -12669,7 +12667,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100450002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Jang Woojin",
@@ -12702,7 +12700,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100450003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Shin Yubin",
@@ -12735,7 +12733,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100450004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lim Jonghoon / Oh Junsung",
@@ -12768,7 +12766,7 @@
     },
     {
      "code": "TTEXTEAM--------------GP0100450005--------",
-     "kind": "Women's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Lee Eunhye / Yoo Yerin",
@@ -15025,7 +15023,7 @@
    "rubbers": [
     {
      "code": "TTEXTEAM--------------34--00010001--------",
-     "kind": "Mixed doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Nina Mittelham / Benedikt Duda",
@@ -15058,7 +15056,7 @@
     },
     {
      "code": "TTEXTEAM--------------34--00010002--------",
-     "kind": "Men's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Patrick Franziska",
@@ -15091,7 +15089,7 @@
     },
     {
      "code": "TTEXTEAM--------------34--00010003--------",
-     "kind": "Women's singles",
+     "kind": "Singles",
      "sides": [
       {
        "name": "Annett Kaufmann",
@@ -15124,7 +15122,7 @@
     },
     {
      "code": "TTEXTEAM--------------34--00010004--------",
-     "kind": "Men's doubles",
+     "kind": "Doubles",
      "sides": [
       {
        "name": "Dang Qiu / Benedikt Duda",
