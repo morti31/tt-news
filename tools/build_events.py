@@ -275,7 +275,7 @@ def entries_sec(ev, st):
             pts = f'<span class="en-pts">{p["points"]:,} pts</span>' if isinstance(p.get("points"), int) else ""
             rows.append(f'<li class="en-row{gone}"><span class="en-n">{i}</span><span class="en-who">{" / ".join(cells)}</span>{pts}{how}</li>')
         basis = f'<p class="small">{_md(L["basis"])}</p>' if L.get("basis") else ""
-        lists.append(f'<div class="en-list"><h3>{e(L["event"])}</h3>{basis}<ol class="en-rows">{"".join(rows)}</ol></div>')
+        lists.append(f'<div class="en-list"><h3>{e(L["event"])}</h3>{basis}<ul class="en-rows">{"".join(rows)}</ul></div>')
     wd = "".join(f'<li>{e(w["name"])} ({e(w.get("event", ""))}){", replaced by " + e(w["replaced_by"]) if w.get("replaced_by") else ""}'
                  f'{" on " + e(w["date"]) if w.get("date") else ""}{(": " + e(w["note"])) if w.get("note") else ""}</li>'
                  for w in en.get("withdrawn", []))
