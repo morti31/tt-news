@@ -1,0 +1,37 @@
+name: Continental sync
+# Continental championship results (ITTF results system and ETTU) for player profiles. Runs on GitHub usage.
+on:
+  schedule:
+    - cron: "20 5 * * *"
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "yes to reload every event, not only those not yet finished"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: continental-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync continental results
+        env:
+          BACKFILL: ${{ inputs.backfill }}
+        run: |
+          B=""; [ "$BACKFILL" = "yes" ] && B="--backfill"
+          python3 tools/continental_sync.py $B
+      - name: Commit changes
+        run: |
+          git config user.name "Tom Mortimer"
+          git config user.email "tommorti@gmail.com"
+          git add data/matches/continental
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "Continental sync $(date -u +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 15; done
+          exit 1
