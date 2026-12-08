@@ -545,23 +545,17 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         def mtable(rows_):
             return (f'<div class="table-scroll"><table class="pl-table pl-matches"><thead><tr><th scope="col">Date</th><th scope="col">Event</th>'
                     f'<th scope="col">Opponent</th><th scope="col">Result</th></tr></thead><tbody>{"".join(mrow(m) for m in rows_)}</tbody></table></div>')
-        recent = ms[:20]
+        cm_ = [m for m in continental_matches().get(pid, []) if not m.get("wo")]
+        allm = sorted(ms + cm_, key=lambda m: m.get("d") or "", reverse=True) if cm_ else ms
+        recent = allm[:20]
         recent_sec = (f'<section class="hub-sec" id="recent"><h2 class="section-title">Recent matches</h2>{mtable(recent)}'
-                      f'<p class="small">Official results from World Table Tennis. Times are UK dates.</p></section>') if recent else ""
-        latest_sec = (f'<section class="hub-sec"><h2 class="section-title">Latest results</h2>{mtable(ms[:5])}{entity.tab_link("results", "All results")}</section>') if ms else ""
+                      f'<p class="small">Official results from World Table Tennis, plus continental championships and cups (ITTF and ETTU) since 2022. Times are UK dates.</p></section>') if recent else ""
+        latest_sec = (f'<section class="hub-sec"><h2 class="section-title">Latest results</h2>{mtable(allm[:5])}{entity.tab_link("results", "All results")}</section>') if allm else ""
         # ---- youth events (tools/youth_sync.py: U17 and older), kept apart from the senior record
         yms = youth_matches().get(pid, [])[:15]
         youth_sec = (f'<section class="hub-sec" id="youth"><h2 class="section-title">Youth events</h2>{mtable(yms)}'
                      f'<p class="small">Under-17, under-19 and under-21 matches at WTT Youth and junior events since 2025, from World Table Tennis. '
                      f'Youth events can carry world ranking points; they are not counted in the senior records above.</p></section>') if yms else ""
-
-        # ---- continental championships (tools/continental_sync.py), kept apart from the senior record
-        cms = [m for m in continental_matches().get(pid, []) if not m.get("wo")]
-        cs = [m for m in cms if len(m["p"][0]) == 1]
-        crec = f' Singles record at these events: {sum(won(m) for m in cs)}-{len(cs) - sum(won(m) for m in cs)}.' if cs else ""
-        cont_sec = (f'<section class="hub-sec" id="continental"><h2 class="section-title">Continental events</h2>{mtable(cms[:20])}'
-                    f'<p class="small">Continental championships and cups since 2022, from the ITTF results system and the European Table Tennis Union. '
-                    f'Walkovers left out; team ties are not listed.{e(crec)} Counted separately from the senior record above.</p></section>') if cms else ""
 
         # ---- club matches, from the leagues' own results
         club = sorted(db.club_by_player.get(pid, []) + kttp_by_pid.get(pid, []), key=lambda c: c["tie"].get("d") or "", reverse=True)
@@ -1002,7 +996,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             sents.append(f"The last match on record was at the {ev_link(ms[0]['e'])} in {last_:%B %Y}.")
         summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p></section>'
         overview = glance_sec + summary_sec + (f'<section class="hub-sec pl-notes">{notes}</section>' if notes else "") + latest_sec + vid_over + news_over + hon_over
-        results_tab = recent_sec + youth_sec + cont_sec + season + h2h_sec + rank_sec
+        results_tab = recent_sec + youth_sec + season + h2h_sec + rank_sec
         rank_tab = rank_sec if (rank_sec or rk) else ""
         if rk and not rank_sec:
             rank_tab = f'<p>World No. {rk["rank"]} with {rk["points"]:,} points.</p>'
