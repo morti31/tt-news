@@ -34,6 +34,7 @@ ETTU = [  # code, name, continent, years it ran
     ("et16c2022", "Europe Top 16 Cup", 2022), ("et16c2023", "Europe Top 16 Cup", 2023), ("et16c2024", "Europe Top 16 Cup", 2024),
     ("et16c2025", "Europe Top 16 Cup", 2025), ("et16c2026", "Europe Top 16 Cup", 2026),
 ]
+SKIP_TTE = {"TTE3265", "TTE02896"}   # duplicate listings of TTE3104 and TTE2896
 KIND = {"M.SINGLES": "MS", "W.SINGLES": "WS", "M.DOUBLES": "MD", "W.DOUBLES": "WD", "X.DOUBLES": "XD"}
 PHASE = {"FNL": "FNL", "SFL": "SFNL", "QFL": "QFNL", "R16": "R16", "R32": "R32", "R64": "R64", "R128": "R128", "BRZ": "BRNZ", "3RD": "BRNZ"}
 CONT = [("Africa", r"Africa"), ("Asia", r"Asia"), ("Pan America", r"Pan Am"), ("Oceania", r"Ocean|Pacific"), ("Europe", r"Europe")]
@@ -137,7 +138,7 @@ def sync_ittf(evs, matches, players, backfill):
         for t in json.loads(idx):
             name = (t.get("Desc") or "").strip()
             tte = t.get("Champ") or ""
-            if not tte.startswith("TTE") or not ITTF_KEEP.search(name) or ITTF_SKIP.search(name):
+            if not tte.startswith("TTE") or tte in SKIP_TTE or not ITTF_KEEP.search(name) or ITTF_SKIP.search(name):
                 continue
             eid = "c-" + tte
             if evs.get(eid, {}).get("done") and not backfill:
@@ -277,7 +278,8 @@ def main():
             fn(*args)
         except Exception as err:
             print("failed", fn.__name__, repr(err))
-    allm = {**old, **matches}
+    allm = {k: v for k, v in {**old, **matches}.items() if k[2:] not in SKIP_TTE}
+    evs = {k: v for k, v in evs.items() if k[2:] not in SKIP_TTE}
     years = {}
     for eid, ms in allm.items():
         for m in ms:
