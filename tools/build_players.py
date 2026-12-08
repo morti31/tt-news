@@ -407,7 +407,8 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         v_.sort(key=lambda v: v["date"], reverse=True)
 
     for pid, p in profiles.items():
-        ms = sorted(db.by_player.get(pid, []), key=lambda m: m.get("d") or "", reverse=True)
+        ms = sorted(db.by_player.get(pid, []) + [m for m in continental_matches().get(pid, []) if not m.get("wo")],
+                    key=lambda m: m.get("d") or "", reverse=True)
 
         def side_of(m):
             return 0 if pid in m["p"][0] else 1
@@ -519,7 +520,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         senior = (f'<div class="pl-bars" aria-label="Singles win percentage by year">{bars}</div>'
                   f'<div class="table-scroll"><table class="pl-table"><thead><tr><th scope="col">Year</th><th scope="col">Singles</th><th scope="col">Won-lost</th><th scope="col">Win %</th>'
                   f'<th scope="col">Titles</th><th scope="col">Finals</th><th scope="col">Doubles</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
-                  f'<p class="small">WTT and ITTF events from {min(years) if years else ""}, main draw and qualifying, walkovers left out. Team-event matches are listed under recent matches but not counted here.</p>') if rows else ""
+                  f'<p class="small">WTT events and continental championships and cups from {min(years) if years else ""}, main draw and qualifying, walkovers left out. Team-event matches are listed under recent matches but not counted here.</p>') if rows else ""
         season = (f'<section class="hub-sec" id="seasons"><h2 class="section-title">Season by season</h2>'
                   + (f'<h3 class="pl-sub">Senior events</h3>' if senior and ytable else "") + senior + ytable + '</section>') if (senior or ytable) else ""
 
@@ -545,8 +546,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         def mtable(rows_):
             return (f'<div class="table-scroll"><table class="pl-table pl-matches"><thead><tr><th scope="col">Date</th><th scope="col">Event</th>'
                     f'<th scope="col">Opponent</th><th scope="col">Result</th></tr></thead><tbody>{"".join(mrow(m) for m in rows_)}</tbody></table></div>')
-        cm_ = [m for m in continental_matches().get(pid, []) if not m.get("wo")]
-        allm = sorted(ms + cm_, key=lambda m: m.get("d") or "", reverse=True) if cm_ else ms
+        allm = ms
         recent = allm[:20]
         recent_sec = (f'<section class="hub-sec" id="recent"><h2 class="section-title">Recent matches</h2>{mtable(recent)}'
                       f'<p class="small">Official results from World Table Tennis, plus continental championships and cups (ITTF and ETTU) since 2022. Times are UK dates.</p></section>') if recent else ""
