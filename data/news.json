@@ -1,7 +1,58 @@
 {
-  "updated": "2026-12-07T16:30:00Z",
+  "updated": "2026-12-08T13:00:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "rankings-roundup-2026-12-07",
+      "kind": "Rankings",
+      "category": "International",
+      "date": "2026-12-08",
+      "published": "2026-12-08T12:45:00Z",
+      "headline": "Weekly rankings roundup: Sun Yingsha closes on Wang Manyu as Wang Chuqin returns to third",
+      "summary": "Sun Yingsha gained 211 points to sit 381 behind Wang Manyu in the week 50 world ranking, and Lee Daeun climbed 18 places to 82nd after winning WTT Feeder Gdansk.",
+      "sources": [
+        {
+          "name": "ITTF world ranking, week 50 (WTT)",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ]
+    },
+    {
+      "id": "ttbl-bastian-steger-returns-borussia-dusseldorf-2027-28",
+      "kind": "Update",
+      "category": "Clubs",
+      "league": "bundesliga",
+      "lang": "German",
+      "date": "2026-12-08",
+      "published": "2026-12-08T10:15:00Z",
+      "headline": "Bastian Steger, 45, returns to Borussia Düsseldorf from Bad Königshofen for the 2027-28 Bundesliga season",
+      "summary": "The two-time Olympic team bronze medallist will rejoin the club where he won the 2003 German title, becoming Düsseldorf's second signing for next season after Andre Bertelsmeier.",
+      "tags": [
+        "Bastian Steger",
+        "Borussia Düsseldorf",
+        "TSV Bad Königshofen"
+      ],
+      "body": [
+        "Bastian Steger will leave TSV Bad Königshofen at the end of the season and return to Borussia Düsseldorf, the club where his Bundesliga career began, both clubs announced on Tuesday. The 45-year-old is the second player signed by the 34-time German champions for 2027-28, after his Bad Königshofen teammate [Andre Bertelsmeier](/news/ttbl-andre-bertelsmeier-signs-borussia-dusseldorf-2027-28.html).",
+        "Steger played for Düsseldorf from 2000 to 2006 and was part of the young side, with Michael Maze, Lars Hielscher and Christian Süß, that won the German title in 2003. He went on to win Olympic team bronze with Germany in London in 2012 and Rio in 2016, two national singles titles (2011 and 2012) and European singles bronze in 2012 and 2013, and played for Frickenhausen, Saarbrücken and Werder Bremen before joining Bad Königshofen in 2019.",
+        "\"After more than 20 years I'm going back to my first club. That's quite extraordinary and another new challenge,\" Steger said (translated from German). \"The chance to play for a title here once more is very appealing.\" Andreas Preuß, Düsseldorf's manager, said Steger no longer plays international tournaments but would be available for every match and could pass on his experience to younger players.",
+        "Düsseldorf, unbeaten at the top of the Bundesliga after nine matches, will be coached next season by [Kilian Ort](/news/kilian-ort-borussia-dusseldorf-head-coach-danny-heister-2027.html), who is 15 years younger than Steger. Bad Königshofen are 11th of 12 and play at Werder Bremen on Sunday 13 December. The table is on Eleven's [Bundesliga page](/clubs/bundesliga.html)."
+      ],
+      "sources": [
+        {
+          "name": "Tischtennis Bundesliga (German): Bastian Steger kehrt zu Borussia zurück",
+          "url": "https://www.ttbl.de/news/post/bastian-steger-kehrt-zu-borussia-zurueck"
+        },
+        {
+          "name": "SPORT1 (German)",
+          "url": "https://www.sport1.de/news/tischtennis/2026/12/ttbl-duesseldorf-holt-steger-zurueck"
+        },
+        {
+          "name": "Main-Post (German)",
+          "url": "https://www.mainpost.de/rhoengrabfeld/sport/tischtennis-bundesliga-der-naechste-abgang-nach-duesseldorf-auch-bastian-steger-verlaesst-den-tsv-bad-koenigshofen-am-saisonende-115848164"
+        }
+      ]
+    },
     {
       "id": "world-rankings-2026-week-50-wang-chuqin-third-lebrun-fourth",
       "kind": "Update",
@@ -64,7 +115,8 @@
         }
       ],
       "lang": "Japanese",
-      "draw": "3255"
+      "draw": "3255",
+      "top": true
     },
     {
       "id": "mixed-team-world-cup-2026-day8-review",
@@ -74,7 +126,6 @@
       "event": "mixed-team-world-cup-2026",
       "date": "2026-12-06",
       "published": "2026-12-06T13:55:00Z",
-      "top": true,
       "headline": "Mixed Team World Cup day eight: China beat Japan 8-1 for a fourth title without losing a match",
       "summary": "China beat Japan 8-1 in the final for a fourth Mixed Team World Cup title, winning all 35 matches they played in Chengdu, while South Korea beat Germany 8-3 for bronze.",
       "sources": [
