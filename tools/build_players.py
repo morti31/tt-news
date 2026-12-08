@@ -147,6 +147,9 @@ class DB:
                     self.by_player.setdefault(pid, []).append(m)
 
         self.club_by_player = self.load_leagues()
+        cp = load(os.path.join(mdir, "continental", "players.json"), {})
+        for k, v in cp.items():
+            self.players.setdefault(k, v)
 
     LEAGUES = {"ttbl": "Bundesliga", "tleague": "T.League"}
 
@@ -248,6 +251,27 @@ def youth_matches():
     return _YOUTH
 
 
+_CONT = None
+CONT_EVENTS = {}
+
+
+def continental_matches():
+    """{player id: [continental match, newest first]} from data/matches/continental (tools/continental_sync.py)."""
+    global _CONT
+    if _CONT is None:
+        _CONT = {}
+        cdir = os.path.join(ROOT, "data", "matches", "continental")
+        CONT_EVENTS.update(load(os.path.join(cdir, "events.json"), {}))
+        for f in sorted(glob.glob(os.path.join(cdir, "[0-9]*.json"))):
+            for m in json.load(open(f, encoding="utf-8")):
+                for side in m.get("p") or []:
+                    for pid_ in side:
+                        _CONT.setdefault(pid_, []).append(m)
+        for v in _CONT.values():
+            v.sort(key=lambda m: m.get("d") or "", reverse=True)
+    return _CONT
+
+
 def database():
     global _DB
     if _DB is None:
@@ -290,7 +314,8 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         return f'{f}<a href="{urls[pid]}">{e(n)}</a>' if pid in urls else f'{f}{e(n)}'
 
     def ev_link(eid):
-        ev = db.events.get(eid) or {}
+        continental_matches()
+        ev = db.events.get(eid) or CONT_EVENTS.get(eid) or {}
         nm = clean_event(ev.get("name") or f"Event {eid}")
         h = hub_by_wtt.get(eid)
         return f'<a href="/events/{h["id"]}.html">{e(nm)}</a>' if h else e(nm)
@@ -529,6 +554,14 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         youth_sec = (f'<section class="hub-sec" id="youth"><h2 class="section-title">Youth events</h2>{mtable(yms)}'
                      f'<p class="small">Under-17, under-19 and under-21 matches at WTT Youth and junior events since 2025, from World Table Tennis. '
                      f'Youth events can carry world ranking points; they are not counted in the senior records above.</p></section>') if yms else ""
+
+        # ---- continental championships (tools/continental_sync.py), kept apart from the senior record
+        cms = [m for m in continental_matches().get(pid, []) if not m.get("wo")]
+        cs = [m for m in cms if len(m["p"][0]) == 1]
+        crec = f' Singles record at these events: {sum(won(m) for m in cs)}-{len(cs) - sum(won(m) for m in cs)}.' if cs else ""
+        cont_sec = (f'<section class="hub-sec" id="continental"><h2 class="section-title">Continental events</h2>{mtable(cms[:20])}'
+                    f'<p class="small">Continental championships and cups since 2022, from the ITTF results system and the European Table Tennis Union. '
+                    f'Walkovers left out; team ties are not listed.{e(crec)} Counted separately from the senior record above.</p></section>') if cms else ""
 
         # ---- club matches, from the leagues' own results
         club = sorted(db.club_by_player.get(pid, []) + kttp_by_pid.get(pid, []), key=lambda c: c["tie"].get("d") or "", reverse=True)
@@ -969,7 +1002,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             sents.append(f"The last match on record was at the {ev_link(ms[0]['e'])} in {last_:%B %Y}.")
         summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p></section>'
         overview = glance_sec + summary_sec + (f'<section class="hub-sec pl-notes">{notes}</section>' if notes else "") + latest_sec + vid_over + news_over + hon_over
-        results_tab = recent_sec + youth_sec + season + h2h_sec + rank_sec
+        results_tab = recent_sec + youth_sec + cont_sec + season + h2h_sec + rank_sec
         rank_tab = rank_sec if (rank_sec or rk) else ""
         if rk and not rank_sec:
             rank_tab = f'<p>World No. {rk["rank"]} with {rk["points"]:,} points.</p>'

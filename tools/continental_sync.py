@@ -149,9 +149,9 @@ def sync_ittf(evs, matches, players, backfill):
                 champ = json.loads(cj)
             except ValueError:
                 continue
-            days = sorted({eve_date(x) for x in (champ.get("dates") or champ.get("Dates") or []) if eve_date(x)})
+            days = sorted(set(re.findall(r"\d{4}-\d\d-\d\d", json.dumps(champ.get("dates") or champ.get("Dates") or []))))
             if not days:
-                days = sorted({eve_date(x) for x in re.findall(r"\d{4}-\d\d-\d\d", cj)})
+                days = sorted(set(re.findall(r"\d{4}-\d\d-\d\d", cj)))
             n = tm = 0
             got = []
             for day in days:
@@ -272,8 +272,11 @@ def main():
             for m in load(os.path.join(CDIR, f), []):
                 old.setdefault(m["e"], []).append(m)
     matches = {}
-    sync_ittf(evs, matches, players, backfill)
-    sync_ettu(evs, matches, players, by_name, backfill)
+    for fn, args in ((sync_ittf, (evs, matches, players, backfill)), (sync_ettu, (evs, matches, players, by_name, backfill))):
+        try:
+            fn(*args)
+        except Exception as err:
+            print("failed", fn.__name__, repr(err))
     allm = {**old, **matches}
     years = {}
     for eid, ms in allm.items():
