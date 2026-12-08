@@ -996,7 +996,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             sents.append(f"The last match on record was at the {ev_link(ms[0]['e'])} in {last_:%B %Y}.")
         summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p></section>'
         overview = glance_sec + summary_sec + (f'<section class="hub-sec pl-notes">{notes}</section>' if notes else "") + latest_sec + vid_over + news_over + hon_over
-        results_tab = recent_sec + youth_sec + season + h2h_sec + rank_sec
+        results_tab = recent_sec + youth_sec + season + rank_sec
         rank_tab = rank_sec if (rank_sec or rk) else ""
         if rk and not rank_sec:
             rank_tab = f'<p>World No. {rk["rank"]} with {rk["points"]:,} points.</p>'
