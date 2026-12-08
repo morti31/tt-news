@@ -1,7 +1,338 @@
 {
-  "updated": "2026-12-08T16:15:00Z",
+  "updated": "2026-12-08T20:15:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "british-clubs-league-premier-2026-27-weekend-two-ormesby-lead",
+      "kind": "Update",
+      "category": "Clubs",
+      "league": "british-league",
+      "date": "2026-12-08",
+      "published": "2026-12-08T20:15:00Z",
+      "headline": "Ormesby win all four ties to lead the British Clubs League Premier Division by four points at halfway",
+      "summary": "The reigning champions beat BATTS 6-1 at North Ayrshire and are unbeaten after eight rounds, four points clear of BATTS and eBaTT, while Nottingham are still without a win.",
+      "tags": [
+        "British Clubs League",
+        "Ormesby TTC"
+      ],
+      "body": [
+        "Ormesby won all four of their ties at the second weekend of the Senior British Clubs League Premier Division, at North Ayrshire TTC on 5 and 6 December, and lead the table by four points at the halfway stage. The reigning champions have 24 points from eight straight wins, with BATTS and eBaTT level on 20.",
+        "The tie that shaped the title race was Ormesby's 6-1 win over BATTS, who had arrived unbeaten. Ben Piggott won two five-game matches and Enio Mendes another, and BATTS' only point was a walkover after Ormesby's David McBeath withdrew injured. BATTS had already lost for the first time that weekend, 4-3 to Ormeau, who played with two players and won through two victories for Paul McCreery, one for Peadar Sheridan and the doubles.",
+        "eBaTT, from north London, also won all four ties. Max Radiven ended Guillerme Alcayde's unbeaten season in a 5-2 win over DHS Hurricane Kingsway, and Nahom Asgedom beat Sheridan 11-9 in the fifth in the last match of a 4-3 win over Ormeau.",
+        "Four teams, Ormeau, North Ayrshire, Fusion and DHS Hurricane Kingsway, are level on 14 points from fourth to seventh, and Nottingham are bottom after eight defeats. The men's Premier Division resumes on Saturday 6 February, when Ormesby play Nottingham and BATTS meet eBaTT; the women's Premier Division plays its second weekend on 30 January. Tables and results are on Eleven's [British League page](/clubs/british-league.html)."
+      ],
+      "sources": [
+        {
+          "name": "Table Tennis England: Huge results at both ends of the table as Premier Division reaches halfway stage",
+          "url": "https://www.tabletennisengland.co.uk/news/2026/huge-results-at-both-ends-of-the-table-as-premier-division-reaches-halfway-stage/"
+        },
+        {
+          "name": "TT Leagues: British Clubs League",
+          "url": "https://british.ttleagues.com/"
+        }
+      ],
+      "league_table": {
+        "comp": "bcl-men",
+        "label": "British League men's table",
+        "as_of": "As at 8 December 2026, after eight rounds",
+        "page": "/clubs/british-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "d",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": "Premier Division",
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Ormesby TTC 1",
+                  "p": 8,
+                  "w": 8,
+                  "d": 0,
+                  "l": 0,
+                  "for": 42,
+                  "against": 14,
+                  "diff": 28,
+                  "pts": 24
+                },
+                {
+                  "pos": 2,
+                  "team": "BATTS 1",
+                  "p": 8,
+                  "w": 6,
+                  "d": 0,
+                  "l": 2,
+                  "for": 41,
+                  "against": 15,
+                  "diff": 26,
+                  "pts": 20
+                },
+                {
+                  "pos": 3,
+                  "team": "eBaTT 1",
+                  "p": 8,
+                  "w": 6,
+                  "d": 0,
+                  "l": 2,
+                  "for": 34,
+                  "against": 22,
+                  "diff": 12,
+                  "pts": 20
+                },
+                {
+                  "pos": 4,
+                  "team": "Ormeau 1",
+                  "p": 8,
+                  "w": 3,
+                  "d": 0,
+                  "l": 5,
+                  "for": 27,
+                  "against": 29,
+                  "diff": -2,
+                  "pts": 14
+                },
+                {
+                  "pos": 5,
+                  "team": "North Ayrshire TT A",
+                  "p": 8,
+                  "w": 3,
+                  "d": 0,
+                  "l": 5,
+                  "for": 26,
+                  "against": 30,
+                  "diff": -4,
+                  "pts": 14
+                },
+                {
+                  "pos": 6,
+                  "team": "Fusion 1",
+                  "p": 8,
+                  "w": 3,
+                  "d": 0,
+                  "l": 5,
+                  "for": 25,
+                  "against": 31,
+                  "diff": -6,
+                  "pts": 14
+                },
+                {
+                  "pos": 7,
+                  "team": "DHS Hurricane Kingsway",
+                  "p": 8,
+                  "w": 3,
+                  "d": 0,
+                  "l": 5,
+                  "for": 25,
+                  "against": 31,
+                  "diff": -6,
+                  "pts": 14
+                },
+                {
+                  "pos": 8,
+                  "team": "Nottingham 1",
+                  "p": 8,
+                  "w": 0,
+                  "d": 0,
+                  "l": 8,
+                  "for": 4,
+                  "against": 52,
+                  "diff": -48,
+                  "pts": 8
+                }
+              ]
+            }
+          ],
+          "note": "Points as published by the league."
+        },
+        "round": {
+          "name": "Weekend 2",
+          "matches": [
+            {
+              "when": "2026-12-05T10:30:00Z",
+              "home": "Ormesby TTC 1",
+              "away": "Fusion 1",
+              "score": [
+                4,
+                3
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-05T10:30:00Z",
+              "home": "BATTS 1",
+              "away": "Ormeau 1",
+              "score": [
+                3,
+                4
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-05T10:30:00Z",
+              "home": "Nottingham 1",
+              "away": "North Ayrshire TT A",
+              "score": [
+                1,
+                6
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-05T10:30:00Z",
+              "home": "DHS Hurricane Kingsway",
+              "away": "eBaTT 1",
+              "score": [
+                2,
+                5
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-05T14:30:00Z",
+              "home": "Ormeau 1",
+              "away": "Ormesby TTC 1",
+              "score": [
+                2,
+                5
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-05T14:30:00Z",
+              "home": "BATTS 1",
+              "away": "DHS Hurricane Kingsway",
+              "score": [
+                5,
+                2
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-05T14:30:00Z",
+              "home": "Fusion 1",
+              "away": "Nottingham 1",
+              "score": [
+                5,
+                2
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-05T14:30:00Z",
+              "home": "North Ayrshire TT A",
+              "away": "eBaTT 1",
+              "score": [
+                3,
+                4
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-06T09:30:00Z",
+              "home": "Ormesby TTC 1",
+              "away": "BATTS 1",
+              "score": [
+                6,
+                1
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-06T09:30:00Z",
+              "home": "Nottingham 1",
+              "away": "Ormeau 1",
+              "score": [
+                0,
+                7
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-06T09:30:00Z",
+              "home": "eBaTT 1",
+              "away": "Fusion 1",
+              "score": [
+                6,
+                1
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-06T09:30:00Z",
+              "home": "DHS Hurricane Kingsway",
+              "away": "North Ayrshire TT A",
+              "score": [
+                2,
+                5
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-06T13:30:00Z",
+              "home": "DHS Hurricane Kingsway",
+              "away": "Ormesby TTC 1",
+              "score": [
+                2,
+                5
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-06T13:30:00Z",
+              "home": "Nottingham 1",
+              "away": "BATTS 1",
+              "score": [
+                0,
+                7
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-06T13:30:00Z",
+              "home": "eBaTT 1",
+              "away": "Ormeau 1",
+              "score": [
+                4,
+                3
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            },
+            {
+              "when": "2026-12-06T13:30:00Z",
+              "home": "North Ayrshire TT A",
+              "away": "Fusion 1",
+              "score": [
+                4,
+                3
+              ],
+              "status": "finished",
+              "round": "Weekend 2"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "national-championships-2027-entries-open-nottingham-ho-jarvis",
       "kind": "Update",
