@@ -6,6 +6,7 @@ import html, json, os
 import datetime as dt
 import explainers
 import components
+import teams
 import ranking_moves
 import doubles as doubles_data
 
@@ -46,7 +47,7 @@ def body(R, items, links=None):
     def table(key, title):
         top = R[key][0]["points"] or 1
         rows = "".join(
-            f'<tr data-q="{e((p["name"] + " " + p["nat"]).lower())}"><td class="rk-pos">{p["rank"]}</td><td class="rk-mv">{move(p)}</td>'
+            f'<tr data-q="{e((p["name"] + " " + p["nat"] + " " + teams.team_name(p["nat"])).lower())}"><td class="rk-pos">{p["rank"]}</td><td class="rk-mv">{move(p)}</td>'
             f'<td><span class="rk-player">{who(p)}</span></td><td class="rk-pts">{p["points"]:,}<span class="rk-bar" style="width:{100 * p["points"] / top:.1f}%"></span></td></tr>'
             for p in R[key])
         return (f'<section class="panel rk-list" data-g="{key}"><h3 class="panel-title">{title}</h3>'
@@ -101,7 +102,7 @@ def body(R, items, links=None):
     def dtable(key, title):
         top = D[key][0]["points"] or 1
         rows = "".join(
-            f'<tr data-q="{e(" ".join(p["name"] + " " + p["nat"] for p in pr["players"]).lower())}"><td class="rk-pos">{pr["rank"]}</td><td class="rk-mv">{move(pr)}</td>'
+            f'<tr data-q="{e(" ".join(p["name"] + " " + p["nat"] + " " + teams.team_name(p["nat"]) for p in pr["players"]).lower())}"><td class="rk-pos">{pr["rank"]}</td><td class="rk-mv">{move(pr)}</td>'
             f'<td>{pair_who(pr)}</td><td class="rk-pts">{pr["points"]:,}<span class="rk-bar" style="width:{100 * pr["points"] / top:.1f}%"></span></td></tr>'
             for pr in D[key])
         return (f'<section class="panel rk-list" data-g="{key}"><h3 class="panel-title">{title}</h3>'
@@ -146,7 +147,7 @@ def body(R, items, links=None):
 {explainers.block(explainers.pick(["rankings"]), "top").replace('class="xp ', 'data-xk="s" class="xp ', 1)}{explainers.block(explainers.pick(["rankings-doubles", "rankings"]), "top").replace('class="xp ', 'data-xk="d" hidden class="xp ', 1).replace('id="xp-top-h"', 'id="xp-top-hd"').replace('"xp-top-h"', '"xp-top-hd"') if D.get("men") else ""}
 <div class="rk-bar-top">
   <div class="pl-tabs" role="tablist" aria-label="Rankings"><button role="tab" data-g="women" aria-selected="true">Women</button><button role="tab" data-g="men" aria-selected="false">Men</button>{'<button role="tab" data-g="mixed" aria-selected="false">Mixed doubles</button>' if D.get("mixed") else ""}</div>
-  <label class="rk-search"><span class="sr-only">Find a player or country</span><input id="rk-q" type="search" placeholder="Find a player or country, e.g. ENG" autocomplete="off"></label>
+  <label class="rk-search"><span class="sr-only">Find a player or country</span><input id="rk-q" type="search" placeholder="Find a player or country, e.g. England" autocomplete="off"></label>
 </div>
 {'<div class="toggle sched-filter rk-kind" role="group" aria-label="Singles or doubles"><button data-k="s" aria-pressed="true">Singles</button><button data-k="d" aria-pressed="false">Doubles</button></div>' if D.get("men") else ""}
 {panel("women", "Women's", "Women's singles")}

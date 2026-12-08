@@ -25,7 +25,7 @@
   let index = null, loading = null;
   function load() {
     if (!loading) loading = fetch("/search-index.json").then((r) => r.json())
-      .then((d) => { index = d.map((x) => { const f = fold(x[0]); return { t: x[0], u: x[1], k: x[2], d: x[3], r: x[4] || 0, f, w: f.split(" ") }; }); })
+      .then((d) => { index = d.map((x) => { const f = fold(x[0]); return { t: x[0], u: x[1], k: x[2], d: x[3], r: x[4] || 0, f, w: f.split(" "), c: x[5] ? fold(x[5]).split(" ") : [] }; }); })
       .catch(() => { index = []; });
     return loading;
   }
@@ -39,6 +39,7 @@
       if (x.f.startsWith(qf)) s = 3;
       else if (qw.every((w) => x.w.some((t) => t.startsWith(w)))) s = 2;
       else if (qf.length >= 4 && x.f.includes(qf)) s = 1;
+      else if (x.c.length && qw.every((w) => x.w.some((t) => t.startsWith(w)) || x.c.some((t) => t.startsWith(w)))) s = 1;   // players by country: "england", "eng", "wang china"
       if (s) hits.push([s, x]);
     }
     hits.sort((a, b) => b[0] - a[0] || ORDER[a[1].k] - ORDER[b[1].k] || b[1].r - a[1].r || a[1].t.localeCompare(b[1].t));

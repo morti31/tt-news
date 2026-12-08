@@ -11,6 +11,7 @@ Pages opt in to the full-text index through build_site.page(): it marks the main
 and adds a "section" filter (News, Analysis, Players, Tournaments, Club game, Guide, The Chop).
 """
 import json, os, re, glob, datetime as dt
+import teams
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 CHOP = "https://defensive.eleventabletennis.com"
@@ -42,7 +43,7 @@ def index(arts, events, leagues):
             ranked[r["name"]] = (r["rank"], r.get("nat", ""))
     for name, url in sorted(_load("data/profiles.json", {}).items()):
         rk, nat = ranked.get(name, (None, ""))
-        out.append([name, url, "p", (f"World No {rk}" if rk else "Player"), (1000 - rk if rk else 0), nat])
+        out.append([name, url, "p", (f"World No {rk}" if rk else "Player"), (1000 - rk if rk else 0), (f"{nat} {teams.team_name(nat)}" if nat else "")])
     day0 = dt.date.today()
     today = day0.isoformat()
     for ev in events:
