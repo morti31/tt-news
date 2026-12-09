@@ -1271,10 +1271,12 @@ def build_hubs(arts):
         items.sort(key=lambda x: x[2], reverse=True)
         body = build_events.hub(ev, items, schedule, today, NEWS)
         place = ev.get("venue") or ev["city"]
-        desc = event_summary(ev)
+        import event_guide
+        g = event_guide.load(ev["id"]) or {}
+        desc = g.get("seo_desc") or event_summary(ev)
         poster = build_events.poster(ev)
         open(os.path.join(ROOT, "events", ev["id"] + ".html"), "w", encoding="utf-8").write(
-            page(f'{ev["name"]} {ev["year"]}: results, draw and schedule | Eleven', desc, f'{SITE}/events/{ev["id"]}.html', body,
+            page(f'{g["seo_title"]} | Eleven' if g.get("seo_title") else f'{ev["name"]} {ev["year"]}: results, draw and schedule | Eleven', desc, f'{SITE}/events/{ev["id"]}.html', body,
                  event_ld(ev, poster), og_image=SITE + poster if poster else None))
         if ev.get("start"):
             open(os.path.join(ROOT, "events", ev["id"] + ".ics"), "w", encoding="utf-8", newline="").write(build_events.calendar(ev, schedule, SITE, stamp))

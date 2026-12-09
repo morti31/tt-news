@@ -1895,3 +1895,12 @@ html.spoil .lv-card:not(.rv) .lv-ctx{display:none}
 .mc-find input,.mc-find select{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink)}
 .mc-find input{flex:1 1 180px;min-width:0}
 .mc-none{padding:12px 10px;color:var(--muted);margin:0}
+/* Event guides (tools/event_guide.py): long reference pages for big future events */
+.eg-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1px;background:var(--line,rgba(128,128,128,.25));border-radius:10px;overflow:hidden;margin:0 0 20px}
+.eg-strip>div{background:var(--card,#fff);padding:14px 16px}.eg-strip b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums;color:#d4213d}.eg-strip span{font-size:13px;color:var(--muted)}
+.eg-lead p{font-size:17px;line-height:1.6;max-width:46rem}.eg-sec p{max-width:46rem;line-height:1.55}
+.eg-sub{margin:20px 0 8px;font-size:17px}.eg-note{margin-top:10px}
+.eg-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}.eg-cols h3{margin:0 0 6px;font-size:16px}
+.eg-list{list-style:none;margin:0;padding:0}.eg-list li{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line,rgba(128,128,128,.2));font-size:15px}
+.eg-rk{width:1.8em;color:var(--muted);font-variant-numeric:tabular-nums}.eg-who{flex:1;min-width:0}.eg-pts{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.eg-table td,.eg-table tbody th{white-space:normal}

@@ -599,8 +599,14 @@ def hub(ev, items, schedule, today, news):
     rules = rules_sec(ev)
     prizes, rankings, pheads = prize_sec(ev, _all_events())
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
+    import event_guide
+    guide = event_guide.render(ev, st)
+    if guide and st == "next":
+        rankings, pheads = "", {}   # the guide explains the event itself; the generic team-event points note does not apply
     jump = "".join(f'<a href="#{k}"' + (' data-live-link hidden' if k == "live" else "") + f'>{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads" if "id=\"squads\"" in squads else "players", "Squads" if "id=\"squads\"" in squads else "Players", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("ranking-points", "Ranking Points", rankings),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
+    if guide:
+        jump = "".join(f'<a href="#{k}">{e(v)}</a>' for k, v in guide["jump"]) + jump
     try:   # the competition this edition belongs to (data/competitions): its winners, history and records
         import build_competitions
         comp = build_competitions.competition_of(ev, _comps())
@@ -610,21 +616,25 @@ def hub(ev, items, schedule, today, news):
     facts = "".join(f"<dt>{k}</dt><dd>{v if k in ('Prize money', 'Ranking points', 'Competition') else e(v)}</dd>" for k, v in (("Competition", comp_link), ("Dates", dates(ev)), ("Venue", place), ("Events", ev.get("events", "")),
                                                                    ("Level", ev.get("level") or TIER_NAMES.get(ev["tier"], "")),
                                                                    ("Prize money", pheads.get("prize", "")), ("Ranking points", pheads.get("points", ""))) if v)
+    if guide:
+        facts += "".join(f"<dt>{e(k)}</dt><dd>{v}</dd>" for k, v in guide["facts"])
     # The sidebar sits beside the first sections only (live scores and results, or whatever comes first);
     # the long sections (draw, schedule, highlights, news) run full width below it, so there is no
     # empty column on the right.
     # Squads sit high before play starts (the reader's first question) and after the matches once it has
     order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, rules, results, squads, draw, fixtures, prizes, rankings, watch, news_sec) if st != "next" else
                          (squads, champ_sec, story_sec, live_sec, mc, groups, rules, results, draw, fixtures, prizes, rankings, watch, news_sec)) if x]
-    top = [x for x in (champ_sec, story_sec, live_sec, mc, results) if x] or order[:1]
-    top_html = empty + "".join(top)
-    below_html = "".join(x for x in order if x not in top)
+    top = [x for x in (champ_sec, story_sec, live_sec, mc, results) if x] or ([] if guide else order[:1])
+    if guide:
+        empty = ""
+    top_html = (guide["top"] if guide else "") + empty + "".join(top)
+    below_html = "".join(x for x in order if x not in top and x not in (watch, news_sec)) + (guide["below"] if guide else "") + "".join(x for x in (watch, news_sec) if x in order and x not in top)
     body = f"""<main class="wrap hub">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/events/">Tournaments</a> / {e(ev["group"])}</nav>
 <div class="hub-top{" has-poster" if hero else ""}">{hero}
 <header class="hub-head" style="--tier:{TIERS.get(ev["tier"], "#17202b")}">
   <div><p class="hub-kicker">{pill}<span>{e(ev["group"])}</span></p>
-  <h1>{e(ev["name"])} {e(ev["year"])}</h1>
+  <h1>{e(guide["h1"]) if guide and guide.get("h1") else e(ev["name"]) + " " + e(ev["year"])}</h1>
   <p class="hub-meta">{e(dates(ev))}<span aria-hidden="true"> · </span>{e(place)}</p>
   {updated_line(ev, st)}</div>
   <div class="hub-actions">{live}{cal}</div>
