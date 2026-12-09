@@ -104,7 +104,6 @@ These calendar pieces take priority over the general list on their dates: when a
 ## Up next
 
 Date-pinned calendar pieces (run on or near the date given):
-- [Both] (previews) WTT Finals Hong Kong 2026: women's and mixed doubles ones to watch (publish 9 December, the first day of the event, before play; moved from 7 December for Tom's China piece; link the men's preview)
 - [Both] (lookbacks) Five WTT Finals matches worth rewatching (publish 11 December; moved from 9 December; link the season-finale history feature)
 - [Both] (talking-points) WTT Finals Hong Kong 2026: what we learned (publish 14 or 15 December)
 - [Expert] (talking-points) Tactics room: one WTT Finals final broken down rally by rally from Eleven's point-by-point data (publish 16 December)
@@ -186,6 +185,7 @@ General list:
 - 2026-12-03: Fan Zhendong left the world stage at his peak. China's men have not been the same since (`fan-zhendong-career-china-mens-dominance`) [Both] (backlog item, tied to the Mixed Team World Cup and WTT Finals Hong Kong and Fan's first Bundesliga defeat)
 - 2026-12-05: WTT Finals Hong Kong men's preview: why the 13th man in the race is the one to avoid (`wtt-finals-hong-kong-2026-mens-preview-form-guide`) [Both] (date-pinned preview)
 - 2026-12-07: Eight players, no defeats: how China made mixed team table tennis their own (`china-mixed-team-world-cup-dominance`) [Both] (date-pinned; requested by Tom)
+- 2026-12-09: WTT Finals Hong Kong women's and mixed preview: Sun Yingsha's 17-1, and the rest chasing her (`wtt-finals-hong-kong-2026-womens-mixed-doubles-preview`) [Both] (date-pinned preview; published after the first morning session, so it takes in Calderano and Takahashi's win over the defending mixed champions)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
