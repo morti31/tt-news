@@ -3,6 +3,291 @@
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
+      "id": "wtt-finals-hong-kong-2026-day1-review",
+      "category": "International",
+      "kind": "Review",
+      "day": 1,
+      "event": "wtt-finals-hong-kong-2026",
+      "date": "2026-12-09",
+      "published": "2026-12-09T13:20:00Z",
+      "headline": "WTT Finals Hong Kong day one: both Harimotos win in seven games as Brazil beat the mixed champions",
+      "summary": "Tomokazu Harimoto won an 18-16 decider against Lin Yun-Ju and sister Miwa came back from 3-1 down against Satsuki Odo, while Brazil's Hugo Calderano and Bruna Takahashi knocked out the top-seeded mixed pair.",
+      "top": true,
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, schedule, draw and official results (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "TV Tokyo via Yahoo! Japan (Japanese): Togami on beating Lin Shidong",
+          "url": "https://news.yahoo.co.jp/articles/0385f1850af0f2b2bfaf444555e0986960b18a9f"
+        },
+        {
+          "name": "TV Tokyo via Yahoo! Japan (Japanese): Calderano and Takahashi on beating the world No 1 pair",
+          "url": "https://news.yahoo.co.jp/articles/255125abe02b0ec80046df2497d82dde9543dcc3"
+        },
+        {
+          "name": "South China Morning Post: Togami upsets Lin Shidong in under 41 minutes",
+          "url": "https://amp.scmp.com/sport/china/article/3377441/japans-shunsuke-togami-upsets-lin-shidong-under-41-minutes-wtt-finals-hong-kong"
+        },
+        {
+          "name": "Sporting News Japan (Japanese): Togami beats Lin Shidong",
+          "url": "https://www.sportingnews.com/jp/tsn/news/20261209-wtt-finals-togami-beats-lin-shidong/e7782d902caf70189a08f5ba"
+        },
+        {
+          "name": "ETtoday (Chinese): Calderano and Takahashi beat the world No 1 Korean pair",
+          "url": "https://sports.ettoday.net/news/3286147"
+        },
+        {
+          "name": "Sohu (Chinese): Wang Chuqin and Sun Yingsha beat Qiu and Winter",
+          "url": "https://m.sohu.com/a/1112525273_801690"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Men's singles, last 16",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Tomokazu Harimoto",
+              "nat": "JPN"
+            },
+            {
+              "name": "Lin Yun-Ju",
+              "nat": "TPE"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ],
+          "games": [
+            [
+              8,
+              11
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              5,
+              11
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              18,
+              16
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, last 16",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Miwa Harimoto",
+              "nat": "JPN"
+            },
+            {
+              "name": "Satsuki Odo",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ],
+          "games": [
+            [
+              7,
+              11
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              4
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, last 16",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Shunsuke Togami",
+              "nat": "JPN"
+            },
+            {
+              "name": "Lin Shidong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "games": [
+            [
+              12,
+              10
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              11,
+              9
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, last 16",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Shi Xunyao",
+              "nat": "CHN"
+            },
+            {
+              "name": "Hitomi Sato",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            4,
+            2
+          ],
+          "games": [
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              7
+            ]
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "gGE9gWt7eFY",
+          "title": "Miwa Harimoto v Satsuki Odo, women's singles last 16",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "3uPoTeyjmOU",
+          "title": "Lin Shidong v Shunsuke Togami, men's singles last 16",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "qTz3uF8Q35M",
+          "title": "Hitomi Sato v Shi Xunyao, women's singles last 16",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "m1elHZ6ESGU",
+          "title": "Lim/Shin v Calderano/Takahashi, mixed doubles quarter-final",
+          "channel": "World Table Tennis"
+        }
+      ]
+    },
+    {
+      "id": "t-league-top-nagoya-transfer-dr-yang-board-asks-more-documents",
+      "kind": "Update",
+      "category": "Clubs",
+      "league": "t-league",
+      "lang": "Japanese",
+      "date": "2026-12-09",
+      "published": "2026-12-09T13:05:00Z",
+      "headline": "T.League board holds back approval of Top Nagoya's transfer to Dr. Yang and asks for more documents",
+      "summary": "The Nojima T.League's board discussed the sale of its women's leaders Top Otome Pingpongs Nagoya on 9 December without approving it, and the chairman said the transfer is certain to go ahead.",
+      "tags": [
+        "Top Otome Pingpongs Nagoya",
+        "T.League"
+      ],
+      "body": [
+        "The Nojima T.League board met online on Wednesday 9 December and discussed the transfer of Top Otome Pingpongs Nagoya, the women's league leaders, to a new owner, but did not approve it. It asked the incoming company to submit further documents because of procedural points, the league's chairman, Sakai, told reporters afterwards, according to Sports Hochi.",
+        "Sakai said the transfer was certain to proceed. If the documents arrive, the league's membership procedure could be finished by the end of the year or early in 2027. It would be the first transfer of a team to a new owner in the league's history.",
+        "Sports Hochi and Chunichi Shimbun reported on 8 December that the buyer is Dr. Yang, an Aichi-based importer of sports goods, and that the team would move from Nagoya to Ama, also in Aichi, from next season. Top, an office-equipment company, has run the team since the league's first season in 2018-19. Hochi reports that Top told the team in June that it wanted to hand it over and that the two companies agreed a business transfer on 16 November.",
+        "Top Nagoya lead the women's table on 35 points from 15 matches, one point ahead of Nippon Paint Mallets, who have played one match fewer. The table is on Eleven's [T.League page](/clubs/t-league.html)."
+      ],
+      "sources": [
+        {
+          "name": "Sports Hochi (Japanese): T.League board discusses Top Nagoya transfer, chairman says it will proceed (via Yahoo! Japan)",
+          "url": "https://news.yahoo.co.jp/articles/7401e29e778a0e8b97f433eb2c1f170a9ec31964"
+        },
+        {
+          "name": "Sports Hochi (Japanese): Top Nagoya to be transferred to Dr. Yang (via Yahoo! Japan)",
+          "url": "https://news.yahoo.co.jp/articles/762543d089797671fd67d302a534f49cd4670922"
+        },
+        {
+          "name": "Chunichi Shimbun (Japanese): Top Otome Pingpongs Nagoya to move from Nagoya to Ama",
+          "url": "https://www.chunichi.co.jp/article/1350877"
+        },
+        {
+          "name": "Nojima T.League: women's standings",
+          "url": "https://tleague.jp/ranking/"
+        }
+      ]
+    },
+    {
       "id": "wtt-finals-hong-kong-2026-day1-preview",
       "category": "International",
       "kind": "Preview",
@@ -496,8 +781,7 @@
         }
       ],
       "lang": "Japanese",
-      "draw": "3255",
-      "top": true
+      "draw": "3255"
     },
     {
       "id": "mixed-team-world-cup-2026-day8-review",

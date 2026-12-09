@@ -8,10 +8,7 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 
 
-- [2026-12-08] Top Otome Pingpongs Nagoya, the T.League women's leaders, are to be transferred from their parent company Top to Dr. Yang, an Aichi sports-goods importer, from next season, moving their home from Nagoya to Ama; it would be the first team transfer in T.League history and goes to the league's board on 9 December. Sources: Sports Hochi via d-menu (https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20261208-OHT1T51304, citing several league officials), Chunichi Shimbun (https://www.chunichi.co.jp/article/1350877) and 47NEWS (https://www.47news.jp/15350563.html). Checked: no T.League or club announcement found. Would confirm it: a T.League or club statement after the 9 December board meeting. Quick update (Clubs, league t-league) once confirmed. Last checked: 2026-12-09 08:25 UTC (search still finds no league or club statement; board meets today).
-
-
-- [2026-12-09] PUT TO TOM (age rule): Lee Seung-su, 15 (born 2011), 'table tennis prodigy', skips high school to join Korean men's pro team Boram Hallelujah, with senior debut in 2027. Sources: Yonhap (연합뉴스), YTN, Hankyoreh, SBS, Chosun on 9 Dec 2026. Not published: needs Tom's yes. Last checked: 2026-12-09 08:25 UTC.
+- [2026-12-09] PUT TO TOM (age rule): Lee Seung-su, 15 (born 2011), 'table tennis prodigy', skips high school to join Korean men's pro team Boram Hallelujah, with senior debut in 2027. Sources: Yonhap (연합뉴스), YTN, Hankyoreh, SBS, Chosun on 9 Dec 2026. Kyunghyang (9 Dec) adds: world No 188 in men's singles, bronze at the Youth Olympic Games in Dakar, signed at Boram Group's Seoul headquarters, graduates from Daejeon Dongsan Middle School in February. Not published: needs Tom's yes. Last checked: 2026-12-09 12:25 UTC.
 
 ## Waiting on events (will confirm themselves)
 
