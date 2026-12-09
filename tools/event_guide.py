@@ -38,7 +38,22 @@ def _players(rows):
                    f'<span class="eg-pts">{r.get("points", "")}</span></li>' for r in rows)
 
 
+def _pairs(n=5):
+    import components
+    p = os.path.join(ROOT, "data", "doubles-rankings.json")
+    if not os.path.exists(p):
+        return ""
+    r = json.load(open(p, encoding="utf-8"))
+    def who(pl):
+        return " / ".join(f'{components.flag(x.get("nat"))}{components.player_link(x["name"])}' for x in pl)
+    cols = [(g, r.get(k, [])[:n]) for g, k in (("Men's doubles", "men"), ("Women's doubles", "women"), ("Mixed doubles", "mixed"))]
+    lists = "".join(f'<div><h3>{g}</h3><ol class="eg-list">' + "".join(f'<li><span class="eg-rk">{x["rank"]}</span><span class="eg-who">{who(x["players"])}</span><span class="eg-pts">{x.get("points", "")}</span></li>' for x in rows) + "</ol></div>" for g, rows in cols if rows)
+    return f'<div class="eg-cols">{lists}</div><p class="small">{e(r.get("label", ""))}. <a href="/rankings.html">Full rankings</a>.</p>' if lists else ""
+
+
 def _dynamic(kind, ev):
+    if kind == "doubles":
+        return _pairs()
     p = os.path.join(ROOT, "data", "rankings.json")
     if not os.path.exists(p):
         return ""
@@ -60,10 +75,33 @@ def _dynamic(kind, ev):
     return f'<div class="eg-cols">{lists}</div><p class="small">ITTF world ranking of {e(when)}. <a href="/rankings.html">Full rankings</a>.</p>'
 
 
+def _previous(ev):
+    """Champions of the last finished edition of the same tournament (same series, and the same name where the series has several)."""
+    import components
+    evs = json.load(open(os.path.join(ROOT, "data", "events.json"), encoding="utf-8"))["events"]
+    today = dt.date.today().isoformat()
+    past = [x for x in evs if x.get("series") == ev.get("series") and x["id"] != ev["id"] and (x.get("end") or x.get("start") or "9") < today]
+    same = [x for x in past if x["name"] == ev["name"]]
+    past = sorted(same or past, key=lambda x: x.get("start") or "")
+    for prev in reversed(past):
+        ch = components.champions(prev.get("draw")) or prev.get("champions") or []
+        if not ch:
+            continue
+        def who(p):
+            return f'{components.flag(p.get("nat"))}{components.player_link(p.get("name", ""))}'
+        rows = "".join(f'<tr><th scope="row">{e(c["event"])}</th><td>{who(c["champion"])}</td><td>{who(c.get("runner_up") or {})}</td>'
+                       f'<td>{e(c.get("score") or ("walkover" if c.get("walkover") else ""))}</td></tr>' for c in ch)
+        name = f'{prev["name"]} {prev.get("year", "")}'.strip()
+        return (f'<p>Last time, at the <a href="/events/{e(prev["id"])}.html">{e(name)}</a> in {e(prev.get("city") or "")}:</p>'
+                f'<div class="cp-scroll"><table class="cp-table eg-table"><thead><tr><th scope="col">Event</th><th scope="col">Champion</th>'
+                f'<th scope="col">Runner-up</th><th scope="col">Final</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    return ""
+
+
 def section(s, ev):
     body = "".join(f"<p>{_md(p)}</p>" for p in s.get("paras") or [])
     if s.get("dynamic"):
-        dyn = _dynamic(s["dynamic"], ev)
+        dyn = _previous(ev) if s["dynamic"] == "previous" else _dynamic(s["dynamic"], ev)
         if not dyn:
             return ""
         body += dyn
@@ -82,10 +120,13 @@ def render(ev, st):
     if not g:
         return None
     strip = ""
-    if g.get("countdown") and st == "next":
-        start = dt.datetime.fromisoformat(g["countdown"].replace("Z", "+00:00"))
-        days = max(0, (start.date() - dt.date.today()).days)
-        cells = [(f'<b data-countdown="{e(g["countdown"])}">{days:,}</b>', "days to go")] + [(f"<b>{e(a)}</b>", b) for a, b in g.get("strip") or []]
+    if st == "next" and (g.get("countdown") or g.get("strip")):
+        cells = []
+        if g.get("countdown"):
+            start = dt.datetime.fromisoformat(g["countdown"].replace("Z", "+00:00"))
+            days = max(0, (start.date() - dt.date.today()).days)
+            cells.append((f'<b data-countdown="{e(g["countdown"])}">{days:,}</b>', "days to go"))
+        cells += [(f"<b>{e(a)}</b>", b) for a, b in g.get("strip") or []]
         strip = '<div class="eg-strip">' + "".join(f"<div>{a}<span>{e(b)}</span></div>" for a, b in cells) + "</div>"
     lead = "".join(f"<p>{_md(p)}</p>" for p in g.get("lead") or [])
     lead = f'<section class="hub-sec eg-lead" id="about">{strip}{lead}</section>' if (lead or strip) else ""

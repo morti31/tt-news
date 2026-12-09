@@ -1,0 +1,88 @@
+{
+ "seo_title": "United States Smash 2027: dates, format, defending champions and contenders",
+ "seo_desc": "The United States Smash 2027, a WTT Grand Smash, from 25 June to 4 July 2027: the five events, prize money, ranking points, the defending champions and the contenders.",
+ "strip": [
+  [
+   "5",
+   "titles"
+  ],
+  [
+   "2,000",
+   "points to each singles winner"
+  ],
+  [
+   "64",
+   "players in each singles draw"
+  ]
+ ],
+ "lead": [
+  "The United States Smash 2027 runs from 25 June to 4 July 2027. It is one of the four WTT Grand Smashes, the top tier of the professional tour.",
+  "The host city has not been announced. The event was held in Las Vegas in 2025 and in the Los Angeles area in 2026, and the 2027 edition falls a year before the Los Angeles Olympics."
+ ],
+ "sections": [
+  {
+   "id": "format",
+   "title": "Format",
+   "top": true,
+   "paras": [
+    "Grand Smashes are the top tier of the WTT Series: four a year, each with the same five events and the most ranking points outside the Olympics and World Championships. Singles winners take 2,000 points."
+   ],
+   "table": {
+    "head": [
+     "Event",
+     "Main draw (2026)"
+    ],
+    "rows": [
+     [
+      "Men's singles",
+      "64 players"
+     ],
+     [
+      "Women's singles",
+      "64 players"
+     ],
+     [
+      "Men's doubles",
+      "32 pairs"
+     ],
+     [
+      "Women's doubles",
+      "32 pairs"
+     ],
+     [
+      "Mixed doubles",
+      "32 pairs"
+     ]
+    ]
+   },
+   "note": "Prize money at the 2026 edition: US$1.55 million. The figures for 2027 have not been published."
+  },
+  {
+   "id": "previous",
+   "title": "Defending champions",
+   "dynamic": "previous"
+  },
+  {
+   "id": "contenders",
+   "title": "Contenders",
+   "dynamic": "rankings",
+   "paras": [
+    "The current world top ten."
+   ]
+  },
+  {
+   "id": "history",
+   "title": "More",
+   "paras": [
+    "[All editions of the United States Smash](/competitions/us-smash.html) and [how the Grand Smashes work](/competitions/wtt-grand-smash.html)."
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "ITTF and WTT 2027 calendar, as reported by APA News (French)",
+   "https://fr.apanews.net/senegal/tennis-de-table-littf-devoile-le-calendrier-2027/"
+  ]
+ ],
+ "countdown": "2027-06-25T16:00:00Z"
+}
