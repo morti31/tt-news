@@ -2,7 +2,7 @@
  "event": "WTT Finals Hong Kong",
  "wtt_event_id": "3255",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255&selectedTab=Draws",
- "updated": "2026-12-09T04:56:00Z",
+ "updated": "2026-12-09T05:57:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -284,7 +284,9 @@
          "nat": "JPN"
         }
        ],
-       "when": "2026-12-09T04:40:00Z"
+       "when": "2026-12-09T04:40:00Z",
+       "score": "1-4 (10:12,3:11,8:11,11:8,9:11,0:0,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -326,7 +328,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Shunsuke Togami",
+         "nat": "JPN"
+        },
         null
        ]
       }
