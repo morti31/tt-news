@@ -7,7 +7,9 @@ Example: python3 tools/league_table.py ttbl-2026-27-matchday-9-ionescu-beats-fan
 
 The table and every match of the round (results so far, and the matches still to play with their times) are copied into the story ("league_table") so the page keeps showing it as it stood that day; the build
 shows it after the article text with a link to the league page for the latest one. Run it after updating the
-league's file, for every league result story (full article or quick update).
+league's file, for every league result story (full article or quick update). The table must include the
+story's own result: the tool refuses an "as of" line saying "before", and stops if the featured match is not yet a
+finished match in the league file.
 """
 import json, os, sys, glob
 
@@ -54,6 +56,30 @@ def snapshot(comp, as_of=None, rnd=None):
             "page": f"/clubs/{PAGE.get(comp, '')}.html" if PAGE.get(comp) else None, "table": tab, "round": round_of(d, rnd)}
 
 
+def check_includes(ident, comp):
+    """Stop if the story's featured match is not yet a finished match in the league file (so not in the table)."""
+    story = None
+    for f in glob.glob(os.path.join(ROOT, "data", "articles", "*.json")):
+        a = json.load(open(f, encoding="utf-8"))
+        if a.get("slug") == ident or a.get("story_id") == ident:
+            story = a
+    if not story:
+        for s in json.load(open(os.path.join(ROOT, "data", "news.json"), encoding="utf-8"))["stories"]:
+            if s["id"] == ident:
+                story = s
+    ms = (story or {}).get("matches") or []
+    if isinstance(ms, str):
+        return
+    d = json.load(open(os.path.join(ROOT, "data", "clubs", comp + ".json"), encoding="utf-8"))
+    norm = lambda x: "".join(ch for ch in str(x).lower() if ch.isalnum())
+    done = {frozenset((norm(m.get("home")), norm(m.get("away")))) for m in d.get("matches") or [] if m.get("status") == "finished"}
+    for m in ms:
+        sides = [norm(x.get("name")) for x in m.get("sides") or []]
+        if len(sides) == 2 and frozenset(sides) not in done:
+            raise SystemExit(f"{' v '.join(x.get('name') for x in m['sides'])} is not a finished match in data/clubs/{comp}.json yet, "
+                             "so the table would not include it. Update the league file first.")
+
+
 def main():
     if len(sys.argv) < 3:
         raise SystemExit(__doc__)
@@ -64,7 +90,12 @@ def main():
         rnd = args[i + 1]
         del args[i:i + 2]
     ident, comp = args[0], args[1]
-    lt = snapshot(comp, args[2] if len(args) > 2 else None, rnd)
+    as_of = args[2] if len(args) > 2 else None
+    # A league story's table always includes the result it reports: never "before this result"
+    if as_of and "before" in as_of.lower():
+        raise SystemExit("The table must include the story's result. Update the league file first, then give an 'After ...' line.")
+    lt = snapshot(comp, as_of, rnd)
+    check_includes(ident, comp)
     done = False
     for f in glob.glob(os.path.join(ROOT, "data", "articles", "*.json")):
         a = json.load(open(f, encoding="utf-8"))
