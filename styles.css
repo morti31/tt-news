@@ -1920,11 +1920,14 @@ html.spoil .lv-card:not(.rv) .lv-ctx{display:none}
   .onnow-box .lv-cols > .lv-grp:nth-child(2) { display: none; }
   .onnow-box .lv-cols > .lv-grp:first-child .lv-strip > :nth-child(n+2) { display: none; }
 }
-/* On now, desktop: the event name and day tabs beside the stream, the live scores across the full width beneath,
-   so no empty block is left under the day tabs */
+/* On now, desktop: the event name and day tabs with the live match under them, beside the stream; next up, results and
+   the knockout cards across the full width beneath, so no empty block is left under the day tabs */
 @media (min-width: 761px) {
-  .onnow-inner:has(.onnow-stream .stream) .onnow-live { display: contents; }
-  .onnow-inner:has(.onnow-stream .stream) .onnow-stream { grid-column: 2; grid-row: 1; margin: 22px 0 18px 28px; }
-  .onnow-inner:has(.onnow-stream .stream) .onnow-box { grid-column: 1 / -1; grid-row: 2; padding: 6px 0 24px; border-top: 1px solid var(--tint-rule); }
-  .onnow-inner:has(.onnow-stream .stream) .onnow-box .lv-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .onnow-inner:has(.onnow-stream .stream) .onnow-live, .onnow-inner:has(.onnow-stream .stream) .onnow-box { display: contents; }
+  .onnow-inner:has(.onnow-stream .stream) .onnow-title { grid-column: 1; grid-row: 1; border-right: 0; }
+  .onnow-inner:has(.onnow-stream .stream) .lv-wide { grid-column: 1; grid-row: 2; margin: 0 28px 18px 0; align-self: start; }
+  .onnow-inner:has(.onnow-stream .stream) .onnow-stream { grid-column: 2; grid-row: 1 / span 2; margin: 0; padding: 22px 0 18px 28px; border-left: 1px solid var(--tint-rule); }
+  .onnow-inner:has(.onnow-stream .stream) .lv-cols { grid-column: 1 / -1; grid-row: 3; grid-template-columns: repeat(2, minmax(0, 1fr)); padding-top: 14px; border-top: 1px solid var(--tint-rule); margin: 0 0 22px; }
+  .onnow-inner:has(.onnow-stream .stream) .lv-knock { grid-column: 1 / -1; grid-row: 4; margin-bottom: 22px; }
+  .onnow-inner:has(.onnow-stream .stream) .lv-wide .lv-strip { grid-template-columns: minmax(0, 1fr); }
 }
