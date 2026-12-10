@@ -1,7 +1,7 @@
 {
  "id": "tleague-women",
  "auto": true,
- "updated": "2026-11-14T14:21:00Z",
+ "updated": "2026-12-10T12:06:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -485,8 +485,11 @@
    "when": "2026-12-10T10:00:00Z",
    "home": "Kyoto Kaguya Rise",
    "away": "Kyushu Karina",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    0,
+    4
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-11T10:00:00Z",
