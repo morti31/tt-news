@@ -1572,7 +1572,7 @@ def version_assets():
     """Browsers keep styles.css and the scripts for a long time, so a fix could stay invisible to returning readers.
     Every page names each file with a short hash of its contents (/widgets.js?v=ab12cd34): a changed file gets a new address."""
     import hashlib
-    names = ("styles.css", "consent.js", "img/flags/flags.css", "fonts/fonts.css", "prefs.js", "widgets.js", "live.js", "app.js", "fixtures.js", "matchpop.js", "schedule.js", "localtime.js", "search.js", "search.css")
+    names = ("styles.css", "consent.js", "img/flags/flags.css", "fonts/fonts.css", "prefs.js", "widgets.js", "live.js", "livetext.js", "app.js", "fixtures.js", "matchpop.js", "schedule.js", "localtime.js", "search.js", "search.css")
     ver = {n: hashlib.md5(open(os.path.join(ROOT, n), "rb").read()).hexdigest()[:8] for n in names if os.path.exists(os.path.join(ROOT, n))}
     rx = re.compile(r'((?:src|href)=")(/?)(' + "|".join(re.escape(n) for n in ver) + r')(?:\?v=\w+)?(")')
     files = glob.glob(os.path.join(ROOT, "*.html"))

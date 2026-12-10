@@ -188,7 +188,8 @@
         const html = grp('<span class="live-dot"></span>Live now', live.map(scoreCard), "lv-wide")
           + `<div class="lv-cols">${grp("Next up", fx.next.map((x) => F.card(x, onHub)))}${grp("Latest results", done.map(scoreCard))}</div>`
           + (fx.knock.length ? `<div class="lv-grp lv-knock"><span class="lab">Semi-finals and finals</span><div class="lv-ko">${fx.knock.map((k) =>
-              `<div><h3>${esc(k.name)}</h3><div class="lv-strip one">${k.items.map((x) => F.card(x, onHub, { short: true })).join("")}</div></div>`).join("")}</div></div>` : "");
+              `<div><h3>${esc(k.name)}</h3><div class="lv-strip one">${k.items.map((x) => F.card(x, onHub, { short: true })).join("")}</div></div>`).join("")}</div></div>` : "")
+          + (!onHub.minor && window.ElevenText ? window.ElevenText.mini(onHub.wtt, d, onHub.url) : "");
         if (box.dataset.h !== html) { box.dataset.h = html; box.innerHTML = html; }   // redraw only when something changed, so nothing flickers or loses a tap
       } catch (e) { console.error("live panel", e); /* keep the last scores showing */ }
     };

@@ -353,3 +353,6 @@ Every news and analysis article has a comments section (discuss.js, section in b
 - **Redirects:** the worker turns Cloudflare's 307s for `/x.html` and `/x/` into 301s, so Google drops the old addresses.
 - **IndexNow:** each deploy sends Bing and the other IndexNow engines every sitemap address that is new or has a newer lastmod (tools/indexnow.py, GitHub usage). Sitemap lastmod dates are real change dates: players by their newest match or ranking week, finished events by their end date or newest story.
 - **Comments** accept the clean `/news/<slug>` address (the old `.html` pattern rejected every request from 24 November to 10 December).
+
+## Live text (December 2026)
+`livetext.js` writes a running account of a WTT event (results, upsets by world ranking, comebacks, deciding games, games won while the page is open, session start and summary) from the `/api/live` answer that live.js and the homepage already fetch. No extra requests, no stored data, no Claude or GitHub usage. Event pages show it in `#live-text`; the homepage's "On now" panel shows the newest three lines for events that are not Feeders or Contenders. Hide results mode hides outcomes until tapped. Thresholds (upset: a top-20 player losing to someone 15+ places lower; session gap: 90 minutes) are at the top of the file.

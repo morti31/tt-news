@@ -33,7 +33,7 @@
 
   // Spoiler-free: a match's score stays hidden until the reader taps it. Revealed matches are remembered for this visit,
   // so a live refresh that redraws a card doesn't hide it again.
-  const BOX = ".mc-row, .mc-rub, .lv-card, .br-match, .score-card, .champ, .cl-comp, .cl-m";
+  const BOX = ".mc-row, .mc-rub, .lv-card, .br-match, .score-card, .champ, .cl-comp, .cl-m, .lt-hide";
   let seen = new Set();
   try { seen = new Set(JSON.parse(sessionStorage.getItem("eleven-rv") || "[]")); } catch (e) { /* none */ }
   const key = (el) => el.dataset.match || el.dataset.key ||
