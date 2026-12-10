@@ -1955,7 +1955,7 @@ html.spoil .lt-hide:not(.rv) p.lt-alt { display: block; }
 html.spoil .lt-hide:not(.rv) { box-shadow: none; }
 html.spoil .lt-gdone:not(.rv) { display: none; }
 .lt-mini ul { list-style: none; margin: 0; padding: 0; }
-.lt-mini li { font-size: 14px; line-height: 1.45; padding: 4px 0; }
-.lt-mini time { color: var(--muted); font-size: 12px; margin-right: 4px; font-variant-numeric: tabular-nums; }
-.lt-follow { display: inline-block; margin-top: 6px; font-size: 14px; font-weight: 600; color: var(--ball); }
+.lt-mini li.lt-item { display: block; font-size: 14px; line-height: 1.45; padding: 4px 0; border: 0; box-shadow: none; }
+.lt-mini time { color: inherit; opacity: .75; font-size: 12px; margin-right: 4px; font-variant-numeric: tabular-nums; }
+.lt-follow { display: inline-block; margin-top: 6px; font-size: 14px; font-weight: 600; color: inherit; text-decoration: underline; }
 @media (prefers-color-scheme: dark) { .lt-upset .lt-tag.lt-out { color: #ff9a5c; } }
