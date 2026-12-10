@@ -97,7 +97,7 @@
     const cls = `lt-item lt-${x.kind}${x.alt ? " lt-hide" : ""}${x.kind === "game" && x.done ? " lt-gdone" : ""}`;
     const tag = x.alt && x.kind === "upset" ? `<span class="lt-tag lt-out">${esc(x.tag)}</span><span class="lt-tag lt-alt">Result</span>` : `<span class="lt-tag">${esc(x.tag)}</span>`;
     if (mini) return `<li class="${cls}"${reveal}><time>${hm(x.t)}</time> <span class="lt-out">${esc(x.text)}</span>${x.alt ? `<span class="lt-alt">${esc(x.alt)} Tap to reveal.</span>` : ""}</li>`;
-    return `<li class="${cls}"${reveal}${x.code ? ' tabindex="0" role="button"' : ""}><time datetime="${esc(x.t)}">${hm(x.t)}</time><div>${tag}`
+    return `<li class="${cls}"${reveal}${x.code ? ' tabindex="0" role="button"' : ""}><time data-lt="hm" datetime="${esc(x.t)}">${hm(x.t)}</time><div>${tag}`
       + `<p class="lt-x lt-out">${esc(x.text)}</p>${x.alt ? `<p class="lt-x lt-alt">${esc(x.alt)} Tap to reveal.</p>` : ""}`
       + `${x.sub ? `<p class="lt-sub${x.alt ? " lt-out" : ""}">${esc(x.sub)}</p>` : ""}</div></li>`;
   }
