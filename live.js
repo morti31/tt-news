@@ -22,7 +22,7 @@
     if (m.team) {   // a team tie: the two countries and the tie score, then its matches
       const live = m.status === "live", won = live ? null : m.score[0] > m.score[1] ? 0 : 1;
       const row = (i) => `<tr class="${won === i ? "lv-won" : ""}"><th scope="row">${flag(m.sides[i].nat)}<span class="lv-name">${esc(m.sides[i].name)}</span></th><td class="lv-sets">${m.score[i]}</td></tr>`;
-      return `<article class="lv-card lv-team${live ? " is-live" : ""}"><p class="lv-meta"><span>${live ? '<span class="lv-dot"></span>Live' : "Final"}</span><span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
+      return `<article class="lv-card lv-team${live ? " is-live" : ""}"><p class="lv-meta"><span>${live ? '<span class="lv-dot"></span>Live' : "Result"}</span><span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
         <table class="lv-table"><caption class="sr-only">${esc(m.sides.map((x) => x.name).join(" v "))}</caption><tbody>${row(0)}${row(1)}</tbody></table>
         <ol class="mc-rub-list">${(m.rubbers || []).map((x) => rubberLine(x, event)).join("")}</ol></article>`;
     }
@@ -38,7 +38,7 @@
       return `<tr class="${won === i ? "lv-won" : ""}"><th scope="row">${flag(s.nat)}<span class="lv-name">${esc(s.name)}</span>${wr(s)}<span class="lv-nat">${esc(s.nat)}</span>${live && m.server === i ? '<span class="lv-serve" title="Serving"></span>' : ""}</th>
         <td class="lv-sets">${m.score[i]}</td>${cells}</tr>`;
     };
-    const meta = live ? `<span class="lv-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Final";
+    const meta = live ? `<span class="lv-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Result";
     return `<article class="lv-card${live ? " is-live" : ""}"${!live && m.start ? ` data-start="${esc(m.start)}" data-table="${esc(m.table || "")}"` : ""}${event && m.code ? ` data-match="${esc(event)}|${esc(m.code)}" tabindex="0" role="button" aria-label="${esc(m.sides.map((x) => x.name).join(" v "))}: point by point"` : ""}><p class="lv-meta"><span>${meta}</span><span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
       <table class="lv-table"><caption class="sr-only">${esc(m.sides.map((s) => s.name).join(" v "))}</caption><tbody>${row(0)}${row(1)}</tbody></table>${context(m) ? `<p class="lv-ctx">${esc(context(m))}</p>` : ""}${!live && m.end ? `<p class="done-at">${esc(new Date(m.end).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }))}, ${esc(new Date(m.end).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }))}</p>` : ""}</article>`;
   }

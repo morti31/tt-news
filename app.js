@@ -7,8 +7,8 @@
 
   let data;
   try {
-    data = await fetch("data/news.json", { cache: "no-store" }).then((r) => r.json());
-    const opt = (u) => fetch(u, { cache: "no-store" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+    data = await fetch("data/news-lite.json", { cache: "no-cache" }).then((r) => r.json());
+    const opt = (u) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
     const [sch, arts, hubs, top, feats, tagmap, leadInfo] = await Promise.all([opt("data/schedule.json"), opt("data/article-index.json"), opt("data/event-index.json"), opt("data/top-stories.json"), opt("data/features.json"), opt("data/tags.json"), opt("data/lead.json")]);
     data.lead = (leadInfo && leadInfo.lead) || null;   // the build's choice: "top" story unless a newer one overtakes it
     data.tags = tagmap || {};
@@ -60,7 +60,8 @@
     const hub = s.event && hubs[s.event];
     if (hub && hub.poster && !seen.has(s.event)) {
       seen.add(s.event);
-      return `<div class="pic poster"><img src="${esc(hub.poster)}" alt="${esc(hub.name)} ${esc(hub.year)} poster" loading="lazy"></div>`;
+      const ws = hub.poster_w ? `<source type="image/webp" srcset="${esc(hub.poster_w)} 640w${hub.poster_w2 ? `, ${esc(hub.poster_w2)} 1280w` : ""}" sizes="${size === "big" ? "(max-width: 700px) 100vw, 760px" : "(max-width: 700px) 100vw, 360px"}">` : "";
+      return `<div class="pic poster"><picture>${ws}<img src="${esc(hub.poster)}" alt="${esc(hub.name)} ${esc(hub.year)} poster" loading="lazy"></picture></div>`;
     }
     const im = s.image;
     if (im && im.type === "photo") return `<div class="pic photo"><img src="${esc(im.url)}" alt="${esc(im.alt || "")}" loading="lazy"></div>`;
@@ -162,7 +163,7 @@
     const tick = async () => {
       if (document.hidden) return;
       try {
-        const d = await fetch(`/api/live?event=${encodeURIComponent(onHub.wtt)}`, { cache: "no-store" }).then((r) => r.json());
+        const d = await fetch(`/api/live?event=${encodeURIComponent(onHub.wtt)}`, { cache: "no-cache" }).then((r) => r.json());
         const scoreCard = (m) => {
           const live = m.status === "live";
           // A team tie has no games of its own: show the point score of the match being played inside it
@@ -173,7 +174,7 @@
           const won = live ? -1 : (m.score[0] > m.score[1] ? 0 : 1);
           const wr = (s) => (s && s.rank ? `<span class="wr" title="World No ${s.rank}">${s.rank}</span>` : "");
           const side = (i) => `<span class="row${won === i ? " won" : ""}"><span>${flagOf(m.sides[i].nat)}${esc(m.sides[i].name)}${wr(m.sides[i])}</span><b>${m.score[i]}${live ? `<i class="pts">${g[i]}</i>` : ""}</b></span>`;
-          return `<a class="score-card${live ? " is-live" : ""}" href="${esc(onHub.url)}#live" data-match="${esc(onHub.wtt)}|${esc(m.code)}"><span class="ev">${live ? '<span class="live-dot"></span>Live · ' : "Final · "}${esc(m.label)}</span>${side(0)}${side(1)}${cur}</a>`;
+          return `<a class="score-card${live ? " is-live" : ""}" href="${esc(onHub.url)}#live" data-match="${esc(onHub.wtt)}|${esc(m.code)}"><span class="ev">${live ? '<span class="live-dot"></span>Live · ' : "Result · "}${esc(m.label)}</span>${side(0)}${side(1)}${cur}</a>`;
         };
         // Live matches, then the next two fixtures beside the last two results, then (from the
         // quarter-finals) every semi-final and final, filled in as players go through
@@ -223,7 +224,7 @@
     // 2. The newest highlights WTT and the ITTF have posted, from data/wtt-highlights.json (saved every 30 minutes by GitHub, since YouTube
     //    sometimes answers the worker with nothing). The newest clip's hashtag ("WTTMuscat 2026") names the latest tournament.
     try {
-      const f = await fetch("data/wtt-highlights.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : {}));
+      const f = await fetch("data/wtt-highlights.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {}));
       const all = (f.videos || []).filter((v) => v.id && v.tag);
       const tag = all.length && all[0].tag;
       const vids = tag ? all.filter((v) => v.tag === tag) : [];
@@ -277,7 +278,7 @@
   // ---- Club competitions row, under Major events: each covered league's next round and last results (data/club-row.json)
   async function renderClubs() {
     let d;
-    try { d = await fetch("/data/club-row.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)); } catch (e) { d = null; }
+    try { d = await fetch("/data/club-row.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)); } catch (e) { d = null; }
     if (!d) return;
     const one = (rows) => { const seen = new Set(); return rows.filter((r) => { const k = r.lg + r.league; if (seen.has(r.lg) || seen.size >= 4) return false; seen.add(r.lg); return true; }); };
     const up = one((d.up || []).filter((r) => r.end >= today)), past = one(d.past || []);
@@ -309,7 +310,7 @@
     const up = all.filter((h) => h.end >= today).sort((a, b) => a.start.localeCompare(b.start)).slice(0, 4);
     const past = all.filter((h) => h.end < today).sort((a, b) => b.end.localeCompare(a.end)).slice(0, 4);
     if (!up.length && !past.length) return;
-    const tile = (h, recent) => `<a class="ev-tile" href="${esc(h.url)}"><img src="${esc(h.tile || h.poster)}" alt="" loading="lazy">
+    const tile = (h, recent) => `<a class="ev-tile" href="${esc(h.url)}"><picture>${h.tile && h.tile_w ? `<source type="image/webp" srcset="${esc(h.tile_w)}">` : ""}<img src="${esc(h.tile || h.poster)}" alt="" loading="lazy"></picture>
         <h3>${esc(h.name)}</h3><span>${recent ? `Finished ${fmt(h.end)} · Results` : h.start <= today ? "On now" : `${fmt(h.start)} to ${fmt(h.end)}`}</span></a>`;
     const first = up.length ? "up" : "past";
     $("ev-row").innerHTML = `<div class="sec-head"><h2 id="evrow-h">Major events</h2><a href="/events/">All events</a></div>
@@ -340,8 +341,9 @@
     // Features (not guides) can be Top stories too, on the All view
     const featTops = cat === "All" ? data.features.map((f) => ({ id: f.slug, headline: f.top_title || f.title, published: f.published, date: (f.published || "").slice(0, 10), category: "Features" })) : [];
     const tops = [...rest, ...featTops].filter((s) => cat !== "All" || rank(s) < 999).sort((a, b) => rank(a) - rank(b)).slice(0, 5);
-    // Latest: strictly newest first, whether or not a story is also in Top stories
-    const more = rest;
+    // Latest: newest first, leaving out what Top stories already lists so the same headline doesn't appear twice
+    const topIds = new Set(tops.map((s) => s.id));
+    const more = rest.filter((s) => !topIds.has(s.id));
     $("second").innerHTML = tops.map((s) => `<li><a href="${esc(url(s))}">${esc(s.headline)}</a><span class="meta">${when(s)}</span></li>`).join("");
     $("second").closest(".tops").hidden = !tops.length;
     $("stories").innerHTML = latestColumns(more);

@@ -284,6 +284,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
     Returns sitemap rows and {ittf id: url} for links elsewhere."""
     import build_tags
     profiles = {(p.get("ittf_id") or "slug:" + p["slug"]): p for p in roster.pages.values()}
+    RANK_DATE = ((R or {}).get("date") or "")[:10]
     if not profiles:
         return [], {}
     slugs_for = {}
@@ -1026,7 +1027,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         lead = f'{p["name"]} is {f"{'an' if str(a_).startswith(('8', '11', '18')) else 'a'} {a_}-year-old" if a_ else "a"} table tennis player from {country.replace("Chinese Taipei", "Taiwan")}' if country else f'{p["name"]} is a table tennis player'
         if rk:
             lead += f', ranked world No. {rk["rank"]}{f" in {sing} singles" if sing else ""}'
-        desc = lead + ". Results, titles, head-to-heads and news on Eleven."
+        desc = lead + ". Results, titles, rankings and news on Eleven."
         person = {"@context": "https://schema.org", "@type": "ProfilePage", "url": f"{site}/players/{p['slug']}.html",
                   "mainEntity": {k: v for k, v in {"@type": "Person", "name": p["name"], "birthDate": born or None,
                                                    "nationality": p.get("nat") or None, "jobTitle": "Table tennis player",
@@ -1034,7 +1035,9 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         ld_head = f'<script type="application/ld+json">{json.dumps(person, ensure_ascii=False)}</script>'
         open(os.path.join(ROOT, "players", p["slug"] + ".html"), "w", encoding="utf-8").write(page(title, desc, f"{site}/players/{p['slug']}.html", body, ld_head, robots="noindex,follow" if thin else None))
         if not thin:
-            out_urls.append((f"{site}/players/{p['slug']}.html", dt.date.today().isoformat()))
+            # lastmod: the newest match on the page, or the ranking week for ranked players, so Google sees real changes
+            lm_ = max([(ms[0].get("d") or "")[:10] if ms else "", RANK_DATE if rk else ""]) or dt.date.today().isoformat()
+            out_urls.append((f"{site}/players/{p['slug']}.html", min(lm_, dt.date.today().isoformat())))
 
     # ---- index
     def group(g):

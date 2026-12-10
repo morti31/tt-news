@@ -30,7 +30,7 @@
     })(window, document, "script", "dataLayer", GTM);
   }
   var css = document.createElement("style");
-  css.textContent = "#cc{position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;max-width:560px;margin:0 auto;background:#17202b;color:#fff;border-radius:12px;padding:16px 18px;box-shadow:0 8px 32px rgba(0,0,0,.35);font:15px/1.45 system-ui,sans-serif}#cc p{margin:0 0 12px}#cc a{color:#fff;text-decoration:underline}#cc .b{display:flex;gap:10px}#cc button{flex:1;font:600 15px system-ui,sans-serif;padding:10px 14px;border-radius:8px;border:2px solid #fff;background:#fff;color:#17202b;cursor:pointer}";
+  css.textContent = "#cc{position:fixed;left:8px;right:8px;bottom:8px;z-index:99999;max-width:760px;margin:0 auto;background:#17202b;color:#fff;border-radius:10px;padding:10px 12px;box-shadow:0 6px 24px rgba(0,0,0,.3);font:13px/1.4 system-ui,sans-serif;display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap}#cc p{margin:0;flex:1 1 300px}#cc a{color:#fff;text-decoration:underline}#cc .b{display:flex;gap:8px;flex:1 0 auto;justify-content:flex-end}#cc button{flex:0 1 110px;font:600 14px system-ui,sans-serif;padding:8px 12px;min-height:40px;border-radius:8px;border:2px solid #fff;background:#fff;color:#17202b;cursor:pointer}";
   document.head.appendChild(css);
   function banner() {
     var old = document.getElementById("cc"); if (old) old.remove();

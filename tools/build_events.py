@@ -46,7 +46,10 @@ def tile(ev):
 def picture(ev, alt, link=None):
     """The poster as a responsive image: the square version on phones, the wide one elsewhere."""
     sq = tile(ev)
-    src = f'<source media="(max-width: 600px)" srcset="{sq}" width="1000" height="1000">' if sq else ""
+    sqw, ww = webp(ev["id"] + "-sq", 640), webp(ev["id"], 1280)
+    src = (f'<source media="(max-width: 600px)" type="image/webp" srcset="{sqw}" width="1000" height="1000">' if sq and sqw else "")
+    src += f'<source media="(max-width: 600px)" srcset="{sq}" width="1000" height="1000">' if sq else ""
+    src += f'<source type="image/webp" srcset="{ww}">' if ww else ""
     img = f'<picture>{src}<img src="{poster(ev)}" alt="{e(alt)}" width="1600" height="900"></picture>'
     return f'<a href="{link}">{img}</a>' if link else img
 
@@ -54,6 +57,24 @@ def picture(ev, alt, link=None):
 def poster(ev):
     p = f"img/posters/{ev['id']}.jpg"
     return _v(p) if os.path.exists(os.path.join(ROOT, p)) else None
+
+
+def webp(stem, w):
+    """The WebP copy of a poster made by tools/poster_webp.py at build, or None when it hasn't been made."""
+    p = f"img/posters/w/{stem}-{w}.webp"
+    return _v(p) if os.path.exists(os.path.join(ROOT, p)) else None
+
+
+def poster_img(ev, sizes, alt="", lazy=True, cls=""):
+    """The wide poster with WebP copies at 640 and 1280px for browsers to choose from by `sizes`, the JPEG as fallback."""
+    jpg = poster(ev)
+    if not jpg:
+        return ""
+    a, b = webp(ev["id"], 640), webp(ev["id"], 1280)
+    srcset = ", ".join(x for x in (a and f"{a} 640w", b and f"{b} 1280w") if x)
+    src = f'<source type="image/webp" srcset="{srcset}" sizes="{sizes}">' if srcset else ""
+    load = ' loading="lazy" decoding="async"' if lazy else ""
+    return f'<picture{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}>{src}<img src="{jpg}" alt="{e(alt)}"{load} width="1600" height="900"></picture>'
 
 
 def dates(ev):
@@ -86,7 +107,7 @@ TINTS = {"#d4213d": ("#fcedef", "#f2d3d8", "#5c0716"), "#f37021": ("#fdf1e8", "#
 def index_entry(ev):
     c = posters.palette(ev)[0]
     bg, rule, ink = TINTS.get(c, ("#f1f3f7", "#dde1e8", "#111418"))
-    return {"url": f"/events/{ev['id']}.html", "name": ev["name"], "year": ev["year"], "poster": poster(ev), "tile": tile(ev),
+    return {"url": f"/events/{ev['id']}.html", "name": ev["name"], "year": ev["year"], "poster": poster(ev), "tile": tile(ev), "poster_w": webp(ev["id"], 640), "poster_w2": webp(ev["id"], 1280), "tile_w": webp(ev["id"] + "-sq", 640),
             "wtt": ev.get("wtt_id"), "series": ev["series"], **({"minor": 1} if ev.get("series") in MINOR else {}), "city": ev["city"], "venue": ev.get("venue"), "start": ev.get("start"),
             "end": ev.get("end"), "group": ev["group"], "stream_q": ev.get("stream_q") or f'{ev["city"]} {ev["year"]}', "colour": c, "tint": bg, "tint_rule": rule, "tint_ink": ink,
             "champions": components.champions(ev.get("draw"))}
@@ -707,7 +728,7 @@ def index_page(data, today):
         size = "major" if ev["group"] == "Majors" else "big" if n >= 4 else "small"
         img = poster(ev)
         return f"""<li class="evl-row ev-{size} ev-item" {attrs(ev)}><a href="/events/{ev["id"]}.html">
-{f'<img src="{img}" alt="" loading="lazy" width="1600" height="900">' if img else '<span class="ev-noimg"></span>'}
+{poster_img(ev, "190px") if img else '<span class="ev-noimg"></span>'}
 <span class="ev-txt"><span class="ev-kicker">{'<b class="ev-major">Major</b>' if size == "major" else ""}{e(label(ev))}</span>
 <span class="ev-name">{e(ev["name"])}</span><span class="ev-city">{e(ev["city"])}</span>{winners(ev) if status(ev, today) == "past" else ""}</span>
 <span class="ev-when">{stars(ev)}<span class="ev-dates">{e(short(ev))}</span></span></a></li>"""
@@ -733,11 +754,11 @@ def index_page(data, today):
     past = sorted((ev for ev in data["events"] if status(ev, today) == "past"), key=by_start, reverse=True)
 
     on = "".join(f"""<li class="ev-now ev-item" {attrs(ev)}><a href="/events/{ev["id"]}.html">
-{f'<img src="{poster(ev)}" alt="" width="1600" height="900">' if poster(ev) else ""}
+{poster_img(ev, "(max-width: 600px) 100vw, 260px", lazy=False)}
 <span class="ev-txt"><span class="ev-live"><span class="live-dot"></span>On now</span><span class="ev-name">{e(ev["name"])}</span>
 <span class="ev-city">{e(short(ev))} · Draw, results and schedule</span></span></a></li>""" for ev in now)
     feat = "".join(f"""<li class="ev-feat ev-item{' is-major' if ev['group'] == 'Majors' else ''}" {attrs(ev)}><a href="/events/{ev["id"]}.html">
-{f'<img src="{poster(ev)}" alt="" width="1600" height="900">' if poster(ev) else ""}
+{poster_img(ev, "(max-width: 600px) 100vw, 420px")}
 <span class="ev-txt">{stars(ev)}<span class="ev-name">{e(ev["name"])}</span><span class="ev-city">{e(short(ev))} · {e(ev["city"])}</span></span></a></li>""" for ev in nxt[:3])
 
     upcoming = ""

@@ -95,7 +95,7 @@
         `<span class="mc-sets">${x.score.map((v, i) => `<b class="${w === i ? "won" : ""}">${v}</b>`).join("")}</span><span class="mc-games">${games}</span></li>`;
     };
     const rubs = m.rubbers || [];
-    return `<p class="mp-meta">${live ? '<span class="live-dot"></span>Live' : "Final"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
+    return `<p class="mp-meta">${live ? '<span class="live-dot"></span>Live' : "Result"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
       <table class="mp-board"><caption class="sr-only">${esc(m.sides.map((s) => s.name).join(" v "))}</caption><tbody>${row(0)}${row(1)}</tbody></table>
       ${rubs.length ? `<p class="mp-hint">${rubs.length} match${rubs.length === 1 ? "" : "es"}, point by point. Tap a match to open it.</p><ol class="mc-rub-list mp-rubs">${rubs.map(rub).join("")}</ol>` : '<p class="mp-wait">Matches appear here as they are played.</p>'}
       <p class="mp-foot">${live ? "Updates every few seconds. " : ""}Data from World Table Tennis.${current.hub ? ` <a href="${esc(current.hub)}">Event page</a>` : ""}</p>`;
@@ -113,7 +113,7 @@
     const won = pts.filter((x) => x.k === "p").reduce((t, x) => (t[x.w]++, t), [0, 0]);
     const srv = pts.filter((x) => x.k === "p" && x.s === x.w).reduce((t, x) => (t[x.w]++, t), [0, 0]);
     const names = m.sides.map(surname);
-    body.innerHTML = `${current.back ? '<button type="button" class="mp-back">‹ Back to the tie</button>' : ""}<p class="mp-meta">${live ? `<span class="live-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Final"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
+    body.innerHTML = `${current.back ? '<button type="button" class="mp-back">‹ Back to the tie</button>' : ""}<p class="mp-meta">${live ? `<span class="live-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Result"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
       ${scoreboard(m)}
       ${games.length ? `<div class="mp-tabs" role="group" aria-label="Game">${tabs}</div>
       <div class="mp-game"><div class="mp-key"><span class="s0"><span class="mp-chip"></span>${esc(names[0])} won ${won[0]} points (${srv[0]} on serve)</span><span class="s1"><span class="mp-chip"></span>${esc(names[1])} won ${won[1]} points (${srv[1]} on serve)</span></div>

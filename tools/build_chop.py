@@ -117,7 +117,7 @@ def page(title, desc, path, body, active=""):
 <link rel="icon" href="{BASE}/chop.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,600..800&family=Figtree:wght@400;500;600&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+<link rel="stylesheet" href="https://eleventabletennis.com/img/flags/flags.css?v=1">
 <link rel="stylesheet" href="{BASE}/chop.css?v={VER}"><link rel="stylesheet" href="/search.css">{sx_head}
 <script src="{ELEVEN}/consent.js" defer></script>
 </head><body>

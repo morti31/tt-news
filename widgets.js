@@ -47,11 +47,11 @@ window.ElevenStream = function (el) {
   const withFlag = (s) => { const m = /^(.*?)\s*\(([A-Z]{3})\)$/.exec(s || ""); return m ? `${flag(m[2])}${esc(m[1])}` : esc(s); };
 
   let news = {}, sched = {};
-  try { news = await fetch("/data/news.json", { cache: "no-store" }).then((r) => r.json()); } catch (e) {}
-  try { sched = await fetch("/data/schedule.json", { cache: "no-store" }).then((r) => r.json()); } catch (e) {}
+  try { news = await fetch("/data/news-lite.json", { cache: "no-cache" }).then((r) => r.json()); } catch (e) {}
+  try { sched = await fetch("/data/schedule.json", { cache: "no-cache" }).then((r) => r.json()); } catch (e) {}
   const events = sched.events || news.events || [];
   let hubs = {};
-  { try { hubs = await fetch("/data/event-index.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : {})); } catch (e) {} }
+  { try { hubs = await fetch("/data/event-index.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})); } catch (e) {} }
 
   // Scores strip, led by anything on now with a link to live scores
   if ($("ticker")) {
@@ -101,7 +101,7 @@ window.ElevenStream = function (el) {
     // Cards sit after the WTT cards; each links to the league's page.
     const clubCards = [];
     try {
-      const rows = await fetch("/data/club-strip.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : []));
+      const rows = await fetch("/data/club-strip.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : []));
       const nowMs = Date.now();
       const stamp = (r) => new Date(r.when).getTime();
       const when = (r) => r.day ? fmt(r.when.slice(0, 10), { weekday: "short", day: "numeric", month: "short" })
@@ -180,7 +180,7 @@ window.ElevenStream = function (el) {
         let extra = [];
         for (const hub of liveHubs) {
           try {
-            const d = await fetch(`/api/live?event=${encodeURIComponent(hub.wtt)}`, { cache: "no-store" }).then((r) => r.json());
+            const d = await fetch(`/api/live?event=${encodeURIComponent(hub.wtt)}`, { cache: "no-cache" }).then((r) => r.json());
             const F = window.ElevenFixtures;
             const fx = F ? await F.get(hub, d).catch(() => ({ next: [], knock: [] })) : { next: [], knock: [] };
             const res = (d.results || []).slice(0, 10).map((m) => mcard(m, hub));
@@ -281,7 +281,7 @@ window.ElevenStream = function (el) {
   const slots = document.querySelectorAll("[data-ad]");
   if (slots.length) {
     let ads = {};
-    try { ads = await fetch("/data/ads.json", { cache: "no-store" }).then((r) => r.json()); } catch (e) {}
+    try { ads = await fetch("/data/ads.json", { cache: "no-cache" }).then((r) => r.json()); } catch (e) {}
     slots.forEach((el) => {
       const code = ads[el.dataset.ad];
       if (code) {

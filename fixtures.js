@@ -1,7 +1,7 @@
 // Fixtures for the live score sections (homepage "On now" panel and the scores strip):
 //   next   the next two matches on the order of play that haven't started
 //   knock  the men's and women's singles semi-finals and final, once that draw's quarter-finals have all been played, filled in as
-//          players go through ("Winner of Calderano v Moregard" until the semi-final is played)
+//          players go through ("Winner of Calderano v Moregardh" until the semi-final is played)
 // Built from data/schedule.json (WTT order of play, synced every 30 minutes), data/draws/<id>.json
 // (the draw) and the /api/live reply the page has already fetched, so results show at once.
 (function () {

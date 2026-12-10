@@ -41,8 +41,8 @@ def author_of(a):
     return TEAM
 e = html.escape
 
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,600..800&family=Figtree:wght@400;500;600&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">')
+# Self-hosted fonts (fonts/fonts.css, latin, latin-ext and vietnamese subsets): no outside connection before the page draws
+FONTS = ('<link rel="preload" href="/fonts/bricolage-grotesque-latin-2ad848.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/figtree-latin-dab710.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/fonts/fonts.css">')
 
 NAV = """<header class="masthead"><div class="wrap masthead-inner">
 <a class="wordmark" href="/" aria-label="Eleven home">Eleven<span class="ball" aria-hidden="true"></span></a>
@@ -132,9 +132,22 @@ def event_summary(ev):
 
 
 def event_performers(ev):
-    """The teams at a team event, as schema.org performers."""
+    """The teams at a team event, or the singles players from the entry list (data/entries/<hub id>.json), as schema.org performers."""
     td = build_events.teams.load(ev.get("wtt_id")) if ev.get("wtt_id") else None
-    return [{"@type": "SportsTeam", "name": t["name"]} for t in sorted(((td or {}).get("teams") or {}).values(), key=lambda t: t["name"])]
+    teams = [{"@type": "SportsTeam", "name": t["name"]} for t in sorted(((td or {}).get("teams") or {}).values(), key=lambda t: t["name"])]
+    if teams:
+        return teams
+    try:
+        ent = json.load(open(os.path.join(ROOT, "data", "entries", ev["id"] + ".json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    withdrawn = set(w.get("name") if isinstance(w, dict) else w for w in ent.get("withdrawn") or [])
+    out_ = []
+    for lst in ent.get("lists") or []:
+        if "singles" not in (lst.get("event") or "").lower():
+            continue
+        out_ += [{"@type": "Person", "name": p["name"]} for p in lst.get("players") or [] if p.get("name") and p["name"] not in withdrawn]
+    return out_[:64]
 
 
 def event_ld(ev, poster):
@@ -147,7 +160,9 @@ def event_ld(ev, poster):
     ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": f'{ev["name"]} {ev["year"]}', "sport": "Table tennis",
           "startDate": ev["start"], "endDate": ev.get("end") or ev["start"], "eventStatus": "https://schema.org/EventScheduled",
           "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "url": f'{SITE}/events/{ev["id"]}.html',
-          "isAccessibleForFree": True, "description": event_summary(ev)}
+          "description": event_summary(ev)}
+    if ev.get("tickets"):   # optional ticket link in data/events.json
+        ld["offers"] = {"@type": "Offer", "url": ev["tickets"], "availability": "https://schema.org/InStock", "validFrom": ev["start"]}
     perf = event_performers(ev)
     if perf:
         ld["performer"] = perf
@@ -203,10 +218,12 @@ SECTIONS = [("/events/", ("/events", "/schedule")), ("/rankings.html", ("/player
             ("/features/", ("/features",)), ("/guide/", ("/guide",))]
 
 
-def nav_for(canonical):
-    """The masthead with the current section marked, worked out from the page's address. Anything else (news, tags) sits under Home."""
+def nav_for(canonical, section=None):
+    """The masthead with the current section marked, worked out from the page's address (or `section`, an href from SECTIONS,
+    which story pages pass: event reports sit under Tournaments, club stories under Club game, analysis under Analysis).
+    Anything else (news, tags) sits under Home."""
     path = "/" + canonical.split("://", 1)[-1].split("/", 1)[-1] if "://" in canonical else canonical
-    cur = next((href for href, pre in SECTIONS if path.startswith(pre)), "/")
+    cur = section or next((href for href, pre in SECTIONS if path.startswith(pre)), "/")
     return NAV.replace(f'<a href="{cur}">', f'<a href="{cur}" aria-current="page">', 1)
 
 
@@ -236,7 +253,7 @@ def search_mark(body, head, kind, when=None):
     return body, head
 
 
-def page(title, desc, canonical, body, extra_head="", news_cur=False, og_image=None, og_type="website", robots=None, search=None, search_date=None):
+def page(title, desc, canonical, body, extra_head="", news_cur=False, og_image=None, og_type="website", robots=None, search=None, search_date=None, section=None):
     kind = search if isinstance(search, str) else (None if search is False or (robots and "noindex" in robots) else search_kind(canonical))
     if kind:
         body, extra_head = search_mark(body, extra_head, kind, search_date)
@@ -255,7 +272,7 @@ def page(title, desc, canonical, body, extra_head="", news_cur=False, og_image=N
 <link rel="alternate" type="application/rss+xml" title="Eleven" href="/feed.xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/icons/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#17202b">
 {FONTS}
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+<link rel="stylesheet" href="/img/flags/flags.css?v=1">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/search.css">
 <script src="/prefs.js"></script>
@@ -264,7 +281,7 @@ def page(title, desc, canonical, body, extra_head="", news_cur=False, og_image=N
 <script src="/consent.js" defer></script>
 </head>
 <body>
-{nav_for(canonical)}
+{nav_for(canonical, section)}
 <section class="ticker" aria-label="Latest scores"><div class="wrap ticker-inner" id="ticker"></div></section>
 <div class="wrap ad-wrap"><div class="ad ad-leader" data-ad="top"></div></div>
 {body}
@@ -985,7 +1002,8 @@ def article_page(a, others, brief=False):
     desc = a.get("description") or a.get("standfirst") or (a["body"][0] if a["body"] else a["title"])
     # Every story is indexed, quick updates included (Tom's decision, 14 Nov 2026)
     return page(f"{a.get('seo_title') or a['title']} | Eleven", desc[:300], url, body, head, og_image=og, og_type="article",
-                search="Analysis" if a.get("category") == "Features" else "News", search_date=a.get("published", a.get("date")))
+                search="Analysis" if a.get("category") == "Features" else "News", search_date=a.get("published", a.get("date")),
+                section="/features/" if a.get("category") == "Features" else "/events/" if a.get("event") else "/clubs/" if a.get("category") == "Clubs" else None)
 
 
 def main():
@@ -1081,6 +1099,16 @@ def main():
         briefs += 1
         brief_urls.append(brief)
     json.dump(index, open(os.path.join(ROOT, "data", "article-index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # A light copy of data/news.json for the homepage and the scores strip on every page (app.js, widgets.js): the newest
+    # 120 stories with only the fields they draw, about a tenth of the full file
+    LITE = ("id", "headline", "summary", "category", "kind", "day", "event", "published", "date", "top", "image", "score", "league", "lang")
+    lite = {k: v for k, v in NEWS.items() if k != "stories"}
+    newest = sorted(NEWS.get("stories", []), key=lambda x: x.get("published") or x.get("date") or "", reverse=True)[:120]
+    lite["stories"] = [{k: x[k] for k in LITE if k in x} for x in newest]
+    for x in lite["stories"]:
+        if isinstance(x.get("image"), dict):   # the homepage only needs the picture itself
+            x["image"] = {k: v for k, v in x["image"].items() if k in ("type", "url", "src", "alt")}
+    json.dump(lite, open(os.path.join(ROOT, "data", "news-lite.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     hubs = build_hubs(arts)
     feats = [a for a in arts if a.get("category") == "Features"]
     fdata = [{"slug": a["slug"], "url": f"/news/{a['slug']}.html", "title": a["title"], "top_title": a.get("top_title") or a["title"], "standfirst": a.get("standfirst", ""), "kind": LABEL.get(a.get("kind", "Feature"), a.get("kind", "Feature")),
@@ -1118,12 +1146,24 @@ def main():
     open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8").write(not_found_page())
 
     today = dt.date.today().isoformat()
-    urls = [(f"{SITE}/", today), (f"{SITE}/schedule.html", today), (f"{SITE}/rankings.html", today), (f"{SITE}/about.html", today), (f"{SITE}/contact.html", today), (f"{SITE}/privacy.html", today), (f"{SITE}/corrections.html", today), (f"{SITE}/news/", arts[0]["date"] if arts else today)]
+    urls = [(f"{SITE}/", today), (f"{SITE}/schedule.html", today), (f"{SITE}/rankings.html", ((R or {}).get("date") or today)[:10]), (f"{SITE}/about.html", today), (f"{SITE}/contact.html", today), (f"{SITE}/privacy.html", today), (f"{SITE}/corrections.html", today), (f"{SITE}/news/", arts[0]["date"] if arts else today)]
     urls += [(f"{SITE}/news/page-{n}.html", today) for n in range(2, max(1, -(-len(arts) // NEWS_PER_PAGE)) + 1)]
     urls += [(f"{SITE}/news/{a['slug']}.html", a.get("modified", a["date"])[:10]) for a in arts]
     urls += [(f"{SITE}/news/{b['slug']}.html", b.get("modified", b["date"])[:10]) for b in brief_urls]
     urls += [(f"{SITE}/features/", today)]
-    urls += [(f"{SITE}/events/", today)] + [(f"{SITE}/events/{h}.html", today) for h in hubs]
+    def hub_lastmod(h):
+        # Real change dates so Google trusts lastmod: finished events stop changing the day after they end (or with their
+        # newest story); events on now or within a fortnight change daily; later ones change with their newest story
+        ev = HUBS.get(h) or {}
+        start, end = ev.get("start") or today, ev.get("end") or ev.get("start") or today
+        newest = max([(a.get("modified") or a.get("published") or a["date"])[:10] for a in arts if a.get("event") == h] or [""])
+        soon = (dt.date.today() + dt.timedelta(days=14)).isoformat()
+        if end < today:
+            return min(today, max(newest, (dt.date.fromisoformat(end) + dt.timedelta(days=1)).isoformat()))
+        if start <= soon:
+            return today
+        return newest or today[:8] + "01"
+    urls += [(f"{SITE}/events/", today)] + [(f"{SITE}/events/{h}.html", hub_lastmod(h)) for h in hubs]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += "".join(f"  <url><loc>{e(u)}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)
@@ -1532,7 +1572,7 @@ def version_assets():
     """Browsers keep styles.css and the scripts for a long time, so a fix could stay invisible to returning readers.
     Every page names each file with a short hash of its contents (/widgets.js?v=ab12cd34): a changed file gets a new address."""
     import hashlib
-    names = ("styles.css", "prefs.js", "widgets.js", "live.js", "app.js", "fixtures.js", "matchpop.js", "schedule.js", "localtime.js", "search.js", "search.css")
+    names = ("styles.css", "consent.js", "img/flags/flags.css", "fonts/fonts.css", "prefs.js", "widgets.js", "live.js", "app.js", "fixtures.js", "matchpop.js", "schedule.js", "localtime.js", "search.js", "search.css")
     ver = {n: hashlib.md5(open(os.path.join(ROOT, n), "rb").read()).hexdigest()[:8] for n in names if os.path.exists(os.path.join(ROOT, n))}
     rx = re.compile(r'((?:src|href)=")(/?)(' + "|".join(re.escape(n) for n in ver) + r')(?:\?v=\w+)?(")')
     files = glob.glob(os.path.join(ROOT, "*.html"))

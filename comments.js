@@ -2,13 +2,15 @@
 // queue until Tom approves it at /admin/comments, which asks for the COMMENTS_KEY secret. Stored in one Durable Object
 // with SQLite storage, so nothing else needs setting up in Cloudflare.
 //
-//   GET  /api/comments?page=/news/<slug>.html   -> { comments: [{ id, name, text, at }] }   (approved only)
+//   GET  /api/comments?page=/news/<slug>        -> { comments: [{ id, name, text, at }] }   (approved only)
 //   POST /api/comments  { page, name, text, email_confirm (honeypot, must be empty) } -> { ok, pending: true }
 //   GET  /admin/comments                          -> the moderation page (password form)
 //   POST /api/comments/admin { key, action: list | approve | delete, id }
 import { DurableObject } from "cloudflare:workers";
 
-const PAGE = /^\/news\/[a-z0-9-]{1,140}\.html$/;
+// Pages are served at /news/<slug>; the old /news/<slug>.html form is accepted and stored under the clean address
+const PAGE = /^\/news\/[a-z0-9-]{1,140}(\.html)?\/?$/;
+const key = (p) => p.replace(/\.html$|\/$/, "");
 const clean = (s, n) => String(s || "").replace(/[\u0000-\u0008\u000B-\u001F\u007F]/g, "").trim().slice(0, n);
 
 export class Comments extends DurableObject {
@@ -20,7 +22,7 @@ export class Comments extends DurableObject {
     this.sql.exec("CREATE INDEX IF NOT EXISTS c_page ON c(page, status)");
   }
   list(page) {
-    return this.sql.exec("SELECT id, name, text, at FROM c WHERE page = ? AND status = 'approved' ORDER BY id", page).toArray();
+    return this.sql.exec("SELECT id, name, text, at FROM c WHERE page IN (?, ?) AND status = 'approved' ORDER BY id", page, page + ".html").toArray();
   }
   add(page, name, text, ip) {
     const since = new Date(Date.now() - 10 * 60 * 1000).toISOString();
@@ -63,7 +65,7 @@ export async function comments(req, env, url) {
   if (url.pathname === "/api/comments" && req.method === "GET") {
     const page = url.searchParams.get("page") || "";
     if (!PAGE.test(page)) return out({ error: "Unknown page" }, 400);
-    return out({ comments: await db.list(page) });
+    return out({ comments: await db.list(key(page)) });
   }
   if (url.pathname === "/api/comments" && req.method === "POST") {
     let b;
@@ -73,7 +75,7 @@ export async function comments(req, env, url) {
     if (!PAGE.test(page)) return out({ ok: false, error: "Unknown page" }, 400);
     if (name.length < 2 || text.length < 3) return out({ ok: false, error: "Please add your name and a comment." }, 400);
     if ((text.match(/https?:\/\//gi) || []).length > 2) return out({ ok: false, error: "Please include no more than two links." }, 400);
-    return out(await db.add(page, name, text, await ipHash(req)));
+    return out(await db.add(key(page), name, text, await ipHash(req)));
   }
   if (url.pathname === "/api/comments/admin" && req.method === "POST") {
     let b;

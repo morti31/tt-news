@@ -529,6 +529,17 @@ async function tagMove(env, url) {
   return TAG_MOVES[slug] || null;
 }
 
+// Cloudflare's asset server answers /x.html and /x/ with a 307 (temporary) redirect to /x. Google keeps the old
+// address while a redirect is temporary, so the worker turns those into 301s.
+async function assets(env, req) {
+  const res = await env.ASSETS.fetch(req);
+  if (res.status === 307 || res.status === 308) {
+    const loc = res.headers.get("location");
+    if (loc) return new Response(null, { status: 301, headers: { Location: loc, "Cache-Control": "public, max-age=86400" } });
+  }
+  return res;
+}
+
 // The Chop (tools/build_chop.py) is built into /defensive/ and served at the root of its own subdomain.
 // Every path on that host maps to /defensive/<path>; the old eleventabletennis.com/defensive/ addresses redirect there.
 // wrangler.jsonc sends these paths to the worker first ("/", "/defenders*", "/defender/*", "/calendar*", ...).
@@ -538,7 +549,7 @@ async function chop(req, env, url) {
   const loc = res.headers.get("location");
   if (loc && res.status >= 300 && res.status < 400) {   // the asset server's own redirects (e.g. /x.html to /x) stay on the subdomain
     const to = new URL(loc, url.origin);
-    if (to.pathname.startsWith("/defensive")) return Response.redirect(url.origin + (to.pathname.slice(10) || "/") + to.search, res.status);
+    if (to.pathname.startsWith("/defensive")) return Response.redirect(url.origin + (to.pathname.slice(10) || "/") + to.search, res.status === 307 || res.status === 308 ? 301 : res.status);
   }
   if (res.status === 404) {   // the asset server's not-found page is Eleven's: show The Chop's own
     const nf = await env.ASSETS.fetch(new Request(url.origin + "/defensive/not-found"));
@@ -566,7 +577,7 @@ export default {
     // used to bypass the worker go straight to the files as before, on every host, once www has been redirected.
     if (!WORKER_PATHS.test(url.pathname)) {
       if (url.hostname === "www.eleventabletennis.com" || url.hostname.endsWith(".workers.dev")) return Response.redirect("https://eleventabletennis.com" + url.pathname + url.search, 301);
-      return env.ASSETS.fetch(req);
+      return assets(env, req);
     }
     if (url.hostname === CHOP) return chop(req, env, url);
     if (url.pathname === "/defensive" || url.pathname.startsWith("/defensive/")) return Response.redirect(chopMove(url), 301);
@@ -640,7 +651,7 @@ export default {
       const to = await tagMove(env, url);
       if (to) return Response.redirect(url.origin + to, 301);
     }
-    return env.ASSETS.fetch(req);
+    return assets(env, req);
   },
 };
 export { match, camel };

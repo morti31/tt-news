@@ -1429,8 +1429,10 @@ html.mp-open { overflow: hidden; }
 .pg-pick { display: flex; align-items: center; gap: 8px; font: 600 14px var(--head-font); color: var(--muted); }
 .pg-pick select { font: 700 15px var(--head-font); color: var(--ink); background: var(--card); border: 1px solid var(--ink); min-height: 44px; padding: 0 30px 0 12px; cursor: pointer; }
 .l3-card .tags { margin-top: 4px; position: relative; z-index: 1; }
-.l3-card .tags { flex-wrap: nowrap; overflow: hidden; gap: 6px; }
-.l3-card .tags li { min-width: 0; flex: 0 1 auto; }
+/* Two whole chips at most, wrapping to a second line rather than being cut to "WTT Fina..." */
+.l3-card .tags { flex-wrap: wrap; gap: 6px; }
+.l3-card .tags li { min-width: 0; max-width: 100%; flex: 0 0 auto; }
+.l3-card .tags li:nth-child(n+3) { display: none; }
 .l3-card .tags a { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 12px; padding: 4px 9px; }
 
 /* Homepage: Coming up runs across under Latest, four events side by side */
@@ -1904,3 +1906,25 @@ html.spoil .lv-card:not(.rv) .lv-ctx{display:none}
 .eg-list{list-style:none;margin:0;padding:0}.eg-list li{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line,rgba(128,128,128,.2));font-size:15px}
 .eg-rk{width:1.8em;color:var(--muted);font-variant-numeric:tabular-nums}.eg-who{flex:1;min-width:0}.eg-pts{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
 .eg-table td,.eg-table tbody th{white-space:normal}
+/* Posters on the tournaments index sit in a <picture> (WebP copies, tools/poster_webp.py) */
+.ev-now picture, .ev-feat picture, .evl-row picture { display: block; min-width: 0; }
+.pic picture, .ev-tile picture { display: contents; }
+
+/* On now, phones: the panel used to fill two screens before the first headline. The stream is one tap away in the
+   scores strip ("Watch live"), so it is left out here, with the day tabs and the latest results (both on the event page). */
+@media (max-width: 600px) {
+  .onnow .days, .onnow-stream { display: none; }
+  .onnow h2 { font-size: 44px; }
+  .onnow-title { padding-top: 16px; }
+  .onnow-link { margin-top: 10px; }
+  .onnow-box .lv-cols > .lv-grp:nth-child(2) { display: none; }
+  .onnow-box .lv-cols > .lv-grp:first-child .lv-strip > :nth-child(n+2) { display: none; }
+}
+/* On now, desktop: the event name and day tabs beside the stream, the live scores across the full width beneath,
+   so no empty block is left under the day tabs */
+@media (min-width: 761px) {
+  .onnow-inner:has(.onnow-stream .stream) .onnow-live { display: contents; }
+  .onnow-inner:has(.onnow-stream .stream) .onnow-stream { grid-column: 2; grid-row: 1; margin: 22px 0 18px 28px; }
+  .onnow-inner:has(.onnow-stream .stream) .onnow-box { grid-column: 1 / -1; grid-row: 2; padding: 6px 0 24px; border-top: 1px solid var(--tint-rule); }
+  .onnow-inner:has(.onnow-stream .stream) .onnow-box .lv-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
