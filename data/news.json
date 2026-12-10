@@ -1,7 +1,74 @@
 {
-  "updated": "2026-12-10T12:10:00Z",
+  "updated": "2026-12-10T16:50:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "wtt-finals-hong-kong-2026-day3-preview",
+      "category": "International",
+      "headline": "WTT Finals Hong Kong day three preview: Wang Chuqin returns to singles, Wang Manyu meets Hayata",
+      "summary": "Wang Chuqin plays Alexis Lebrun, Wang Manyu meets Hina Hayata and both mixed doubles semi-finals are decided on Friday in Hong Kong.",
+      "published": "2026-12-10T16:48:00Z",
+      "event": "wtt-finals-hong-kong-2026",
+      "kind": "Preview",
+      "day": 3,
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, schedule, draw and official results (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "South China Morning Post: Hong Kong pair eye semi-finals",
+          "url": "https://www.scmp.com/sport/hong-kong/article/3377632/moregardh-delights-privilege-kai-tak-stage-hong-kong-pair-eye-semi-finals-first"
+        },
+        {
+          "name": "ITTF world ranking, week 50",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "id": "wtt-finals-hong-kong-2026-day2-review",
+      "category": "International",
+      "headline": "WTT Finals Hong Kong day two: Sun Yingsha survives Chen Xingtong as Moregardh beats Félix Lebrun",
+      "summary": "Sun Yingsha came through a seven-game match with Chen Xingtong and Truls Moregardh knocked out Félix Lebrun on day two at Kai Tak Arena.",
+      "published": "2026-12-10T16:40:00Z",
+      "event": "wtt-finals-hong-kong-2026",
+      "kind": "Review",
+      "day": 2,
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, schedule, draw and official results (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "South China Morning Post: Moregardh delights in privilege of Kai Tak stage, Hong Kong pair eye semi-finals first",
+          "url": "https://www.scmp.com/sport/hong-kong/article/3377632/moregardh-delights-privilege-kai-tak-stage-hong-kong-pair-eye-semi-finals-first"
+        },
+        {
+          "name": "SVT Sport (Swedish): Moregardh wins after challenging the umpire",
+          "url": "https://www.svt.se/sport/bordtennis/truls-moregardh-vann-efter-att-ha-utmanat-domaren"
+        },
+        {
+          "name": "Sina (Chinese): Sun Yingsha on beating Chen Xingtong",
+          "url": "https://k.sina.cn/article_1893892941_m70e2834d033025hwj.html"
+        },
+        {
+          "name": "Xinhua via Sina (Chinese): Sun Yingsha and Kuai Man reach the quarter-finals",
+          "url": "https://k.sina.cn/article_1731169267_672f8bf302701bka5.html"
+        },
+        {
+          "name": "Rallys (Japanese): Hashimoto beats Winter",
+          "url": "https://rallys.online/topic/international/261210wttfinalshongkonghashimoto/"
+        },
+        {
+          "name": "ITTF world ranking, week 50",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ],
+      "top": true,
+      "date": "2026-12-10"
+    },
     {
       "id": "tleague-2026-27-hirano-kyushu-karina-sweep-kyoto-kaguya-rise",
       "category": "Clubs",
@@ -170,7 +237,7 @@
       "league_table": {
         "comp": "tleague-women",
         "label": "T.League women's table",
-        "as_of": "After Thursday's result, 10 December",
+        "as_of": "T.League standings after Thursday's match",
         "page": "/clubs/t-league.html",
         "table": {
           "columns": [
@@ -255,39 +322,7 @@
           ],
           "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
         },
-        "round": {
-          "name": "This weekend's matches",
-          "matches": [
-            {
-              "when": "2026-12-10T10:00:00Z",
-              "home": "Kyoto Kaguya Rise",
-              "away": "Kyushu Karina",
-              "score": [
-                0,
-                4
-              ],
-              "status": "finished"
-            },
-            {
-              "when": "2026-12-11T10:00:00Z",
-              "home": "Kyoto Kaguya Rise",
-              "away": "Nippon Life Red Elf",
-              "status": "scheduled"
-            },
-            {
-              "when": "2026-12-12T08:00:00Z",
-              "home": "Kinoshita Abyell Kanagawa",
-              "away": "Nippon Paint Mallets",
-              "status": "scheduled"
-            },
-            {
-              "when": "2026-12-13T07:00:00Z",
-              "home": "Kinoshita Abyell Kanagawa",
-              "away": "Nippon Life Red Elf",
-              "status": "scheduled"
-            }
-          ]
-        }
+        "round": null
       }
     },
     {
@@ -424,7 +459,6 @@
       "published": "2026-12-09T13:20:00Z",
       "headline": "WTT Finals Hong Kong day one: both Harimotos win in seven games as Brazil beat the mixed champions",
       "summary": "Tomokazu Harimoto won an 18-16 decider against Lin Yun-Ju and sister Miwa came back from 3-1 down against Satsuki Odo, while Brazil's Hugo Calderano and Bruna Takahashi knocked out the top-seeded mixed pair.",
-      "top": true,
       "sources": [
         {
           "name": "WTT: WTT Finals Hong Kong 2026, schedule, draw and official results (event 3255)",
