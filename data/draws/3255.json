@@ -2,7 +2,7 @@
  "event": "WTT Finals Hong Kong",
  "wtt_event_id": "3255",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255&selectedTab=Draws",
- "updated": "2026-12-10T12:36:00Z",
+ "updated": "2026-12-10T14:07:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -128,7 +128,9 @@
          "seed": 2
         }
        ],
-       "when": "2026-12-10T12:20:00Z"
+       "when": "2026-12-10T12:20:00Z",
+       "score": "3-4 (11:9,4:11,11:9,6:11,11:3,3:11,9:11)",
+       "winner": 1
       }
      ]
     },
@@ -170,7 +172,11 @@
          "name": "Honoka Hashimoto",
          "nat": "JPN"
         },
-        null
+        {
+         "name": "Sun Yingsha",
+         "nat": "CHN",
+         "seed": 2
+        }
        ]
       }
      ]
