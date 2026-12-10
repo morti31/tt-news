@@ -578,8 +578,7 @@ def hub(ev, items, schedule, today, news):
                     f'<section class="hub-sec lv" id="live" data-wtt-live="{e(ev["wtt_id"])}" data-stats="{e(live_stats_attr())}" hidden>'
                     '<h2 class="section-title"><span class="lv-dot"></span>Live now</h2><div class="lv-now"></div><p class="small lv-note"></p></section>'
                     f'<section class="hub-sec lt" id="live-text" data-lt="{e(ev["wtt_id"])}" hidden><h2 class="section-title">Live text <span class="lt-state"></span></h2>'
-                    '<div class="lt-body"></div>'
-                    '<p class="small lt-note">Written automatically from World Table Tennis match data and Eleven\'s records since 2021. Upsets are by world ranking.</p></section>')
+                    '<div class="lt-body"></div></section>')
     champs = (components.champions(ev.get("draw")) or ev.get("champions") or []) if st == "past" else []
     champ_sec = ""
     if champs:
