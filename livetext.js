@@ -62,8 +62,8 @@
 
   // ---- Shared data, loaded once a page
   const S = { facts: {}, draw: {}, det: {}, pending: {}, livePbp: {}, rerender: null };
-  try { Object.assign(S.det, JSON.parse(sessionStorage.getItem("eleven-lt-det") || "{}")); } catch (e) { /* none */ }
-  const saveDet = () => { try { const keep = {}; Object.entries(S.det).slice(-60).forEach(([k, v]) => (keep[k] = v)); sessionStorage.setItem("eleven-lt-det", JSON.stringify(keep)); } catch (e) { /* none */ } };
+  try { Object.assign(S.det, JSON.parse(sessionStorage.getItem("eleven-lt-det2") || "{}")); } catch (e) { /* none */ }
+  const saveDet = () => { try { const keep = {}; Object.entries(S.det).slice(-60).forEach(([k, v]) => (keep[k] = v)); sessionStorage.setItem("eleven-lt-det2", JSON.stringify(keep)); } catch (e) { /* none */ } };
   function loadOnce(kind, id, url) {
     if (S[kind][id] !== undefined) return;
     S[kind][id] = null;
@@ -89,27 +89,53 @@
   // Match stats from the point by point: points won, the longest run, game and match points saved, time-outs, the
   // biggest deficit turned round inside a game
   function pbpStats(m) {
-    const pts = [0, 0], saved = { gp: [0, 0], mp: [0, 0] }, tos = [], mpAt = [], fight = [];
-    let run = { side: -1, n: 0 }, best = { side: -1, n: 0 };
+    const pts = [0, 0], saved = { gp: [0, 0], mp: [0, 0] }, tos = [], mpAt = [], fight = [], runs = [];
+    const srv = [[0, 0], [0, 0]], chances = [0, 0], gamesWon = [0, 0], deuce = [0, 0];
+    let best = { side: -1, n: 0 }, prevWinner = -1;
     (m.points || []).forEach((g, gi) => {
       const list = g.filter((p) => p.k === "p");
-      let low = [0, 0];
+      let low = [0, 0], run = null;
+      const endRun = (i) => {
+        if (!run || run.n < 4) return;
+        const p = list[i], me = (x) => (run.side === 0 ? x : [x[1], x[0]]);
+        const from = me(run.from), to = me([p.h, p.a]);
+        runs.push({ side: run.side, n: run.n, game: gi + 1, from, to, endsGame: over([p.h, p.a]),
+          gpSaved: from[1] >= 10 && from[1] > from[0] ? Math.min(run.n, from[1] - from[0]) : 0, afterLosing: prevWinner === 1 - run.side });
+        if (run.n > best.n) best = { side: run.side, n: run.n, game: gi + 1, from, to };
+      };
+      // WTT's server field usually names the server of the next point (a game's first serve pair shows as
+      // 0, 1, 1, 0, 0...); when it does, a point's server is the previous point's field
+      const shifted = list.length > 2 && list[0].s !== list[1].s && list[1].s === list[2].s;
       list.forEach((p, i) => {
         pts[p.w]++;
-        run = run.side === p.w && i ? { ...run, n: run.n + 1 } : { side: p.w, n: 1, game: gi + 1, from: i ? [list[i - 1].h, list[i - 1].a] : [0, 0] };
-        const me = (x) => (run.side === 0 ? x : [x[1], x[0]]);   // scores from the side on the run
-        if (run.n > best.n) best = { ...run, from: me(run.from), to: me([p.h, p.a]), game: run.game };
+        const sv = shifted && i ? list[i - 1].s : p.s;
+        if (sv === 0 || sv === 1) { srv[sv][1]++; if (p.w === sv) srv[sv][0]++; }
+        if (run && run.side === p.w) run.n++;
+        else { endRun(i - 1); run = { side: p.w, n: 1, from: i ? [list[i - 1].h, list[i - 1].a] : [0, 0] }; }
         low = [Math.min(low[0], p.h - p.a), Math.min(low[1], p.a - p.h)];
         if (p.tag && i + 1 < list.length) {
           const lead = p.h > p.a ? 0 : 1;
+          chances[lead]++;
           if (list[i + 1].w !== lead) { saved[p.tag === "MP" ? "mp" : "gp"][1 - lead]++; if (p.tag === "MP") mpAt.push({ by: 1 - lead, game: gi + 1, sc: lead === 1 ? [p.h, p.a] : [p.a, p.h] }); }
         }
       });
+      endRun(list.length - 1);
       const last = list[list.length - 1];
-      if (last && over([last.h, last.a])) { const w = last.h > last.a ? 0 : 1; if (-low[w] >= 4) fight.push({ side: w, game: gi + 1, down: -low[w], score: [last.h, last.a] }); }
+      if (last && over([last.h, last.a])) {
+        const w = last.h > last.a ? 0 : 1;
+        gamesWon[w]++;
+        if (Math.min(last.h, last.a) >= 10) deuce[w]++;
+        if (-low[w] >= 3) {
+          // the score at the winner's lowest point in the game
+          let worst = null;
+          list.forEach((p) => { const d0 = w === 0 ? p.h - p.a : p.a - p.h; if (d0 === low[w] && !worst) worst = w === 0 ? [p.h, p.a] : [p.a, p.h]; });
+          fight.push({ side: w, game: gi + 1, down: -low[w], at: worst });
+        }
+        prevWinner = w;
+      }
       g.filter((p) => p.k === "to" && (p.by === 0 || p.by === 1)).forEach((t) => tos.push({ by: t.by, game: gi + 1, sc: t.by === 0 ? [t.h, t.a] : [t.a, t.h] }));
     });
-    return { pts, best, saved, mpAt, tos, fight, partial: !!m.partial, n: pts[0] + pts[1] };
+    return { pts, best, saved, mpAt, tos, fight, runs, srv, chances, gamesWon, deuce, games: (m.points || []).length, partial: !!m.partial, n: pts[0] + pts[1] };
   }
 
   // ---- Head-to-head before a given time: the facts file (other events) plus this event's earlier results
@@ -249,31 +275,23 @@
       : `${W.name}${rk(W)} ${v(verb)} ${L.name}${rk(L)} ${sc}${tail}`;
     const body = [];
     const fW = pf(f, W.name), fL = pf(f, L.name);
+    const pbp = st && !st.partial && st.n > 20 && st.runs ? st : null;
+    const he1 = cap(he(fW, W.name));
+    // 1. The final game: match points saved, a run that decided it, or a comeback inside it
+    const finalG = (m.games || []).filter(over).length;
+    if (pbp) {
+      const mp = pbp.saved.mp[w] && pbp.mpAt.filter((x) => x.by === w).pop();
+      const close = pbp.runs.filter((r) => r.side === w && r.game === finalG && r.endsGame && r.from[0] - r.from[1] <= 1).pop();
+      const back = pbp.fight.find((x) => x.side === w && x.game === finalG);
+      if (mp) body.push(`${he1} saved the last of them at ${mp.sc.join("-")} in game ${mp.game}.`);
+      else if (close) body.push(`${sw} won the last ${num(close.n)} points of game ${finalG}, from ${close.from.join("-")}${close.from[0] < close.from[1] ? " down" : ""}.`);
+      else if (back && back.down >= 3 && back.at) body.push(`${sw} came from ${back.at.join("-")} down in the ${finalG === best ? "deciding" : "last"} game.`);
+    }
+    // 2. The story around the match
     if (fL && fL.defending) body.push(`${sl}, the defending champion, ${plural(L.name) ? "are" : "is"} out.`);
-    // runs: the winner's streak, or the loser's ended
     const sW = !m.team && streak(f, d, W.name, null), sL = !m.team && streak(f, d, L.name, m.end);
     if (sL && sL.t === "W" && sL.n >= 6) body.push(`It ends ${sl}'s run of ${sL.n} straight wins.`);
     else if (sW && sW.t === "W" && sW.n >= 6) body.push(`That is ${his(fW, W.name)} ${ordN(sW.n)} win in a row.`);
-    if (st && !st.partial && st.n > 20) {
-      const P = (i) => st.pts[i] ?? 0;
-      if (st.saved.mp[w]) {
-        const mp = st.mpAt.filter((x) => x.by === w).pop();
-        if (mp) body.push(`${cap(he(fW, W.name))} saved the last of them at ${mp.sc.join("-")} in game ${mp.game}.`);
-      }
-      if (P(1 - w) > P(w)) body.push(`${sl} won more points, ${P(1 - w)} to ${P(w)}.`);
-      else if (st.best.n >= 6) body.push(`${short(m.sides[st.best.side], m.sides[1 - st.best.side])} won ${num(st.best.n)} points in a row in game ${st.best.game}${st.best.from ? `, from ${st.best.from.join("-")} to ${st.best.to.join("-")}` : ""}.`);
-      const fg = st.fight.filter((x) => x.side === w).sort((a, b) => b.down - a.down)[0];
-      if (fg && fg.down >= 5 && body.length < 2) body.push(`${sw} came from ${fg.down} points down to win game ${fg.game}.`);
-    }
-    const marathon = (m.games || []).find((g) => Math.max(...g) >= 14);
-    if (marathon && body.length < 3) body.push(`Game ${m.games.indexOf(marathon) + 1} went to ${Math.max(...marathon)}-${Math.min(...marathon)}.`);
-    const mins0 = m.start && m.end ? Math.round((Date.parse(m.end) - Date.parse(m.start)) / 6e4) : 0;
-    const longest = Math.max(0, ...(d.results || []).filter((x) => !x.team && x.start && x.end && x.code !== m.code).map((x) => (Date.parse(x.end) - Date.parse(x.start)) / 6e4));
-    if (!m.team && mins0 >= 50 && mins0 > longest && (d.results || []).length >= 4) body.push(`At ${mins0} minutes it is the longest match of the event so far.`);
-    const pth = !m.team && path(d, W.name, null);
-    if (pth && pth.length >= 2 && pth.every((r) => r.won)) { const dropped = pth.reduce((a, r) => a + r.lost, 0); body.push(dropped === 0 ? `${cap(he(fW, W.name))} ${plural(W.name) ? "have" : "has"} not dropped a game all week.` : `${cap(he(fW, W.name))} ${plural(W.name) ? "have" : "has"} dropped ${num(dropped)} game${dropped === 1 ? "" : "s"} in ${num(pth.length)} matches this week.`); }
-    if (fW && fW.age && fW.age <= 20 && fL && fL.age && fL.age - fW.age >= 5) body.push(`${sw} is ${fW.age}, ${fL.age - fW.age} years younger than ${sl}.`);
-    // the head-to-head, counting this match
     const h = !m.team && h2h(f, d, W.name, L.name, null);
     if (h && h.n) {
       const before = [h.w[0] - 1, h.w[1]];
@@ -285,6 +303,25 @@
       else if (h.last && h.last.e !== "this event" && h.last.win === 1) body.push(`Revenge for the ${h.last.r || "defeat"}${h.last.e ? ` at ${h.last.e}` : ""}${h.last.d ? ` in ${monthYr(h.last.d)}` : ""}. ${tally}`);
       else body.push(tally);
     }
+    // 3. An earlier game, only when a run turned it, saved game points, or answered a lost game
+    if (pbp) {
+      const r = pbp.runs.filter((x) => x.side === w && x.game !== finalG && (x.gpSaved >= 2 || (x.from[1] - x.from[0] >= 2 && x.to[0] > x.to[1]) || (x.afterLosing && x.n >= 6 && x.from[0] <= x.from[1])))
+        .sort((a, b) => b.n - a.n)[0];
+      if (r) body.push(r.gpSaved >= 2 ? `In game ${r.game} ${sw} saved ${num(r.gpSaved)} game points from ${r.from.join("-")}.`
+        : r.from[1] - r.from[0] >= 2 ? `In game ${r.game} ${sw} turned ${r.from.join("-")} into ${r.to.join("-")} with ${num(r.n)} points in a row.`
+        : `${sw} hit back in game ${r.game} with ${num(r.n)} points in a row, from ${r.from.join("-")} to ${r.to.join("-")}.`);
+      if (pbp.pts[1 - w] > pbp.pts[w]) body.push(`${sl} won more points, ${pbp.pts[1 - w]} to ${pbp.pts[w]}.`);
+    }
+    // 4. Colour
+    const marathon = (m.games || []).find((g) => Math.max(...g) >= 14);
+    if (marathon) body.push(`Game ${m.games.indexOf(marathon) + 1} went to ${Math.max(...marathon)}-${Math.min(...marathon)}.`);
+    const mins0 = m.start && m.end ? Math.round((Date.parse(m.end) - Date.parse(m.start)) / 6e4) : 0;
+    const longest = Math.max(0, ...(d.results || []).filter((x) => !x.team && x.start && x.end && x.code !== m.code).map((x) => (Date.parse(x.end) - Date.parse(x.start)) / 6e4));
+    if (!m.team && mins0 >= 50 && mins0 > longest && (d.results || []).length >= 4) body.push(`At ${mins0} minutes it is the longest match of the event so far.`);
+    const pth = !m.team && path(d, W.name, null);
+    if (pth && pth.length >= 2 && pth.every((r) => r.won)) { const dropped = pth.reduce((a, r) => a + r.lost, 0); body.push(dropped === 0 ? `${he1} ${plural(W.name) ? "have" : "has"} not dropped a game all week.` : `${he1} ${plural(W.name) ? "have" : "has"} dropped ${num(dropped)} game${dropped === 1 ? "" : "s"} in ${num(pth.length)} matches this week.`); }
+    if (fW && fW.age && fW.age <= 20 && fL && fL.age && fL.age - fW.age >= 5) body.push(`${sw} is ${fW.age}, ${fL.age - fW.age} years younger than ${sl}.`);
+    body.splice(4);
     // what's next
     if (nx && !title) {
       const rd = String(nx.round || "").toLowerCase().replace(/s$/, "");
@@ -295,15 +332,27 @@
     }
     const mins = m.start && m.end ? Math.round((Date.parse(m.end) - Date.parse(m.start)) / 6e4) : 0;
     const stats = [];
-    if (st && !st.partial && st.n > 20) {
+    if (st && !st.partial && st.n > 20 && st.srv) {
+      const nmx = (i) => short(m.sides[i] || {}, m.sides[1 - i] || {});
+      const pc = (x) => (x[1] ? Math.round((100 * x[0]) / x[1]) + "%" : "-");
       stats.push(`Points ${st.pts[w]}-${st.pts[1 - w]}`);
-      if (st.best.n >= 4) stats.push(`Best run ${st.best.n} (${short(m.sides[st.best.side], m.sides[1 - st.best.side])})`);
-      if (st.tos.length) stats.push(`Time-out${st.tos.length > 1 ? "s" : ""}: ${st.tos.map((t) => `${short(m.sides[t.by] || {}, m.sides[1 - t.by] || {})} (${t.sc.join("-")}, game ${t.game})`).join(", ")}`);
+      if (st.srv[0][1] && st.srv[1][1]) {
+        stats.push(`On serve: ${nmx(w)} ${pc(st.srv[w])}, ${nmx(1 - w)} ${pc(st.srv[1 - w])}`);
+        stats.push(`On return: ${nmx(w)} ${pc([st.srv[1 - w][1] - st.srv[1 - w][0], st.srv[1 - w][1]])}, ${nmx(1 - w)} ${pc([st.srv[w][1] - st.srv[w][0], st.srv[w][1]])}`);
+      }
+      const gp = [w, 1 - w].filter((i) => st.chances[i]).map((i) => `${nmx(i)} ${Math.min(st.gamesWon[i], st.chances[i])}/${Math.max(st.chances[i], st.gamesWon[i])}`);
+      if (gp.length) stats.push(`Game points taken: ${gp.join(", ")}`);
+      const dz = st.deuce[0] + st.deuce[1];
+      if (dz) stats.push(`Deuce games: ${dz} (${nmx(w)} ${st.deuce[w]}-${st.deuce[1 - w]})`);
+      const cb = st.fight.slice().sort((a, b) => b.down - a.down)[0];
+      if (cb && cb.at) stats.push(`Biggest comeback: ${nmx(cb.side)} from ${cb.at.join("-")}, game ${cb.game}`);
+      if (st.best.n >= 4) stats.push(`Best run ${st.best.n} (${nmx(st.best.side)})`);
+      if (st.tos.length) stats.push(`Time-out${st.tos.length > 1 ? "s" : ""}: ${st.tos.map((t) => `${nmx(t.by)} (${t.sc.join("-")}, game ${t.game})`).join(", ")}`);
     }
     if (mins > 5 && mins < 240) stats.push(`${mins} min`);
     const games = (m.games || []).map((g) => `${g[w]}-${g[1 - w]}`).join(", ");
     return { t: m.end || m.start, key: m.code, code: m.code, kind: title ? "title" : upset ? "upset" : "result", tag: title ? "Champion" : upset ? "Upset" : "Result",
-      head, body: body.slice(0, 5).join(" "), sub: [m.label, m.team ? "" : games].filter(Boolean).join(" · "), stats: stats.join(" · "),
+      head, body: body.join(" "), sub: [m.label, m.team ? "" : games].filter(Boolean).join(" · "), stats: stats.join(" · "),
       alt: `${m.sides[0].name} v ${m.sides[1].name} has finished.`, upset, decider, mins, names: `${sw} v ${sl}` };
   }
 
@@ -367,6 +416,11 @@
     function pushRun(j, ongoing) {
       const p = all[j];
       if (!p || over([p.h, p.a])) return;   // a run that ended a game is told in that game's line
+      // only runs that change the game: a deficit turned into a lead, game points saved, or level (or one point
+      // either way) to a lead of four or more. A run that only stretches a lead is left to the stats line.
+      const f0 = me(runFrom), f1 = me([p.h, p.a]);
+      const turned = f0[1] - f0[0] >= 2 && f1[0] > f1[1], gps = f0[1] >= 10 && f0[1] > f0[0], pulled = Math.abs(f0[0] - f0[1]) <= 1 && f1[0] - f1[1] >= 4;
+      if (!turned && !gps && !pulled) return;
       out.push({ t: iso(j), key: `${m.code}|run${j}`, code: m.code, kind: "moment", tag: "Run", live: true,
         head: (() => {
           const f0 = me(runFrom), f1 = me([p.h, p.a]), gpSaved = f0[1] >= 10 && f0[1] - f0[0] >= 1 ? Math.min(runN, f0[1] - f0[0]) : 0;

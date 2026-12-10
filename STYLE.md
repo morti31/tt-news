@@ -73,6 +73,10 @@ Never call a result a shock when the numbers mislead: check whether the loser wa
 | 11-0 game | A game won 11-0 | "won a game 11-0", rare at this level and worth a line |
 | sudden death | A T.League game settled 11-10 on its single deciding point. The T.League has no deuce in most games, but deciding games can go to deuce (Ito beat Matsushima 12-10 in a decider), so check the score before saying "sudden death" | on the sudden-death point |
 
+### Points in a row
+
+A run of points won in a row is a detail, never the lead. It can lead (headline or intro) only when it decided the final game of the match ("won the last six points of the deciding game from 5-8 down"). Lower in a report it earns a line only when it changed a game: it turned a deficit of two or more into a lead, saved game points, or came straight after the player had lost the previous game. A run that only stretched a lead (1-2 to 9-2) is left out of the prose. The same rule applies to the automatic live text (`livetext.js`).
+
 ### Match labels: what the result means
 
 | Label | Trigger | Words |
