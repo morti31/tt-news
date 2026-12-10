@@ -2,7 +2,7 @@
  "event": "WTT Finals Hong Kong",
  "wtt_event_id": "3255",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255&selectedTab=Draws",
- "updated": "2026-12-10T06:34:00Z",
+ "updated": "2026-12-10T08:05:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -261,7 +261,9 @@
          "nat": "GER"
         }
        ],
-       "when": "2026-12-10T06:20:00Z"
+       "when": "2026-12-10T06:20:00Z",
+       "score": "3-4 (7:11,11:9,11:13,11:9,6:11,12:10,5:11)",
+       "winner": 1
       },
       {
        "players": [
@@ -342,7 +344,10 @@
       {
        "players": [
         null,
-        null
+        {
+         "name": "Dang Qiu",
+         "nat": "GER"
+        }
        ]
       },
       {
