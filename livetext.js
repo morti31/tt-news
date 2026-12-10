@@ -37,7 +37,8 @@
   }
   const verbS = (name, v) => (plural(name) ? v : v + "s");
   const pick = (key, list) => { let h = 0; for (const c of String(key)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return list[h % list.length]; };
-  const ordN = (n) => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+  const ORDW = ["", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth", "eleventh", "twelfth"];
+  const ordN = (n) => ORDW[n] || n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
   function pf(f, name) { const id = pidOf(f, name); return id && f.players ? f.players[id] : null; }
   const he = (p, name) => (plural(name) ? "they" : p && p.g === "W" ? "she" : p && p.g === "M" ? "he" : "they");
   const his = (p, name) => (plural(name) ? "their" : p && p.g === "W" ? "her" : p && p.g === "M" ? "his" : "their");
@@ -333,7 +334,7 @@
       if (p.k === "to") {
         const by = p.by, sc = by === 0 ? `${p.h}-${p.a}` : `${p.a}-${p.h}`;
         if (by === 0 || by === 1) out.push({ t: iso(i), key: `${m.code}|to${i}`, code: m.code, kind: "moment", tag: "Time-out", live: true,
-          head: `Time-out called by ${nmS(by)} at ${sc} in game ${p.game}`, sub: `${A.name} v ${B.name} · ${m.label || ""}` });
+          head: `Time-out: ${nmS(by)}, ${sc} in game ${p.game}`, sub: `${A.name} v ${B.name} · ${m.label || ""}` });
         continue;
       }
       if (p.k !== "p") continue;
