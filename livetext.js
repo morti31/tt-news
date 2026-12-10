@@ -94,7 +94,8 @@
   function h2h(f, d, a, b, before) {
     const pa = pidOf(f, a), pb = pidOf(f, b);
     if (!pa || !pb) return null;
-    const rec = (f.h2h || {})[[pa, pb].sort().join("|")] || { w: {}, last: null };
+    const rec = (f.h2h || {})[[pa, pb].sort().join("|")] || { w: {}, last: null, first: null };
+    let first = rec.first || null;
     const w = [rec.w[pa] || 0, rec.w[pb] || 0];
     let last = rec.last ? { ...rec.last, win: rec.last.win === pa ? 0 : 1 } : null;
     for (const m of (d.results || []).slice().reverse()) {
@@ -104,10 +105,21 @@
       if (i < 0 || j < 0) continue;
       const won = m.score[i] > m.score[j] ? 0 : 1;
       w[won]++;
+      if (!first) first = m.end.slice(0, 10);
       last = { e: "this event", d: m.end.slice(0, 10), r: (m.label || "").split(", ")[1] || "", win: won, s: [Math.max(...m.score), Math.min(...m.score)] };
     }
-    return { w, last, n: w[0] + w[1] };
+    return { w, last, n: w[0] + w[1], span: span(first) };
   }
+  // How far back the head-to-head goes: Eleven's records start in 2021, so the span says which years it covers
+  function span(first) {
+    if (!first) return "in international events since 2021";
+    const yrs = (Date.now() - Date.parse(first + "T12:00:00Z")) / (365.25 * 864e5);
+    if (yrs <= 1) return "in international events over the last year";
+    if (first.slice(0, 4) <= "2021") return "in international events since 2021";
+    return `in international events over the last ${num(Math.ceil(yrs))} years`;
+  }
+  const meetings = (n) => (n === 1 ? "meeting" : "meetings");
+  const wonOf = (k, n) => (k === n ? (n === 2 ? "both" : `all ${num(n)}`) + " of their meetings" : `${num(k)} of their ${num(n)} meetings`);
 
   // ---- Who the winner plays next, from the draw (filled in from today's results where the draw file lags)
   function nextUp(dr, d, m, wName) {
@@ -146,13 +158,16 @@
     const bits = [];
     const h = !m.team && h2h(f, d, A.name, B.name, m.start);
     if (h) {
-      if (!h.n) bits.push("Their first meeting since at least 2021.");
+      if (!h.n) bits.push("They have not met in international events since at least 2021.");
       else {
-        const lead = h.w[0] === h.w[1] ? `Their head-to-head is level at ${h.w[0]}-${h.w[1]}` : `${short(h.w[0] > h.w[1] ? A : B, h.w[0] > h.w[1] ? B : A)} ${verbS((h.w[0] > h.w[1] ? A : B).name, "lead")} the head-to-head ${Math.max(...h.w)}-${Math.min(...h.w)}`;
+        const top = h.w[0] > h.w[1] ? A : B;
+        const lead = h.w[0] === h.w[1] ? `They have won ${num(h.w[0])} each from ${num(h.n)} ${meetings(h.n)} ${h.span}`
+          : (h.n === 1 ? `${short(top, top === A ? B : A)} won their only meeting ${h.span}` : `${short(top, top === A ? B : A)} ${plural(top.name) ? "have" : "has"} won ${wonOf(Math.max(...h.w), h.n)} ${h.span}`);
         const L = h.last, lw = L && (L.win === 0 ? A : B), ll = L && (L.win === 0 ? B : A);
         const where = L ? (L.e === "this event" ? "earlier at this event" : `${L.r ? `in the ${L.r} of ` : "at "}${L.e}${L.d ? ` in ${monthYr(L.d)}` : ""}`) : "";
         const leader = h.w[0] === h.w[1] ? null : h.w[0] > h.w[1] ? A : B;
-        bits.push(!L ? `${lead}.` : leader === lw ? `${lead} and won their last meeting ${where}, ${L.s.join("-")}.` : `${lead}, but ${short(lw, ll)} won their last meeting ${where}, ${L.s.join("-")}.`);
+        const at = where.replace(/^in the /, "the ").replace(/^at /, "");
+        bits.push(!L ? `${lead}.` : h.n === 1 ? `${lead}: ${at}, ${L.s.join("-")}.` : leader === lw ? `${lead}, including the most recent, ${at}, ${L.s.join("-")}.` : `${lead}, but ${short(lw, ll)} won the most recent, ${at}, ${L.s.join("-")}.`);
       }
     }
     const pa = f && f.players ? f.players[pidOf(f, A.name)] : null, pb = f && f.players ? f.players[pidOf(f, B.name)] : null;
@@ -200,10 +215,13 @@
     const h = !m.team && h2h(f, d, W.name, L.name, null);
     if (h && h.n) {
       const before = [h.w[0] - 1, h.w[1]];
-      if (h.n === 1) body.push(`Their first meeting since at least 2021.`);
-      else if (before[0] === 0 && before[1] >= 2) body.push(`${sw}'s first win over ${sl} in ${num(h.n)} meetings.`);
-      else if (h.last && h.last.e !== "this event" && h.last.win === 1) body.push(`Revenge for the ${h.last.r || "defeat"}${h.last.e ? ` at ${h.last.e}` : ""}${h.last.d ? ` in ${monthYr(h.last.d)}` : ""}.`);
-      else body.push(h.w[0] === h.w[1] ? `That levels their head-to-head at ${h.w[0]}-${h.w[1]}.` : h.w[0] > h.w[1] ? `The head-to-head now stands at ${h.w[0]}-${h.w[1]} in ${sw}'s favour.` : `${sl} still ${verbS(L.name, "lead")} the head-to-head, ${h.w[1]}-${h.w[0]}.`);
+      const tally = h.w[0] === h.w[1] ? `That levels their head-to-head at ${h.w[0]}-${h.w[1]} ${h.span}.`
+        : h.w[0] > h.w[1] ? `${sw} ${plural(W.name) ? "have" : "has"} now won ${wonOf(h.w[0], h.n)} ${h.span}.`
+        : `${sl} still ${verbS(L.name, "lead")} their head-to-head ${h.w[1]}-${h.w[0]} ${h.span}.`;
+      if (h.n === 1) body.push("Their first meeting in international events since at least 2021.");
+      else if (before[0] === 0 && before[1] >= 2) body.push(`${sw}'s first win over ${sl} in ${num(h.n)} meetings ${h.span}.`);
+      else if (h.last && h.last.e !== "this event" && h.last.win === 1) body.push(`Revenge for the ${h.last.r || "defeat"}${h.last.e ? ` at ${h.last.e}` : ""}${h.last.d ? ` in ${monthYr(h.last.d)}` : ""}. ${tally}`);
+      else body.push(tally);
     }
     // what's next
     if (nx && !title) {
@@ -343,11 +361,12 @@
   }
 
   function item(x, id) {
-    const code = x.code ? `${esc(id)}|${esc(x.code)}` : `lt|${esc(x.key)}`;
+    // matches open point by point (data-match); other entries carry only a key for Hide results (data-key)
+    const code = x.code ? `data-match="${esc(id)}|${esc(x.code)}"` : `data-key="lt|${esc(x.key)}"`;
     const hide = x.alt || (x.kind === "moment" && x.done) ? " lt-hide" : "";
     const cls = `lt-item lt-${x.kind}${hide}${x.kind === "moment" && x.done ? " lt-gdone" : ""}`;
     const tag = x.alt && (x.kind === "upset" || x.kind === "title") ? `<span class="lt-tag lt-out">${esc(x.tag)}</span><span class="lt-tag lt-alt">Result</span>` : `<span class="lt-tag">${esc(x.tag)}</span>`;
-    return `<li class="${cls}" data-match="${code}"${x.code ? ' tabindex="0" role="button"' : ""}><time data-lt="hm" datetime="${esc(x.t)}">${hm(x.t)}</time><div>${tag}`
+    return `<li class="${cls}" ${code}${x.code ? ' tabindex="0" role="button"' : ""}><time data-lt="hm" datetime="${esc(x.t)}">${hm(x.t)}</time><div>${tag}`
       + `<p class="lt-h lt-out">${esc(x.head)}${/[.!?]$/.test(x.head) ? "" : "."}</p>${x.alt ? `<p class="lt-h lt-alt">${esc(x.alt)} Tap to reveal.</p>` : ""}`
       + `${x.body ? `<p class="lt-b lt-out">${esc(x.body)}</p>` : ""}`
       + `${x.rows ? `<ul class="lt-rows lt-out">${x.rows.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}`
@@ -393,7 +412,7 @@
       html += `<details class="lt-day" data-day="${esc(g.k)}"${box._open.has(g.k) ? " open" : ""}><summary><span class="lt-ah">As it happened</span><b>${esc(dayName(g.t))}</b>`
         + `<span class="lt-n">${ups} result${ups === 1 ? "" : "s"}, ${g.items.length} updates</span></summary>`
         + (box._open.has(g.k) ? `<ol class="lt-list">${g.items.map((x) => item(x, id)).join("")}</ol>` : "") + `</details>`;
-      if (next && !active) html = `<div class="lt-next" data-match="lt|${esc(next.key)}"><p class="lt-h">${esc(next.head)}</p><ul class="lt-rows lt-out">${next.rows.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>`
+      if (next && !active) html = `<div class="lt-next" data-key="lt|${esc(next.key)}"><p class="lt-h">${esc(next.head)}</p><ul class="lt-rows lt-out">${next.rows.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>`
         + `<p class="lt-alt">Tap to see who plays.</p>${next.more ? `<p class="lt-sub">And ${num(next.more)} more in the session.</p>` : ""}</div>` + html;
     });
     const wrap = box.querySelector(".lt-body");

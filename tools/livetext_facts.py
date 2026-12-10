@@ -136,7 +136,7 @@ def main(today=None):
                 if a not in gs or b not in gs:
                     continue
                 k = "|".join(sorted((a, b)))
-                rec = h2h.setdefault(k, {"w": {a: 0, b: 0}, "last": None})
+                rec = h2h.setdefault(k, {"w": {a: 0, b: 0}, "last": None, "first": (m.get("d") or "")[:10]})
                 rec["w"][m["p"][m["w"]][0]] = rec["w"].get(m["p"][m["w"]][0], 0) + 1
                 rec["last"] = {"e": evn.get(str(m.get("e")), ""), "d": (m.get("d") or "")[:10], "r": ROUNDS.get(m.get("r"), ""),
                                "win": m["p"][m["w"]][0], "s": sorted(m.get("s") or [], reverse=True)}
