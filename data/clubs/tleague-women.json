@@ -1,7 +1,7 @@
 {
  "id": "tleague-women",
  "auto": true,
- "updated": "2026-12-10T12:06:00Z",
+ "updated": "2026-12-10T13:06:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -65,30 +65,30 @@
      },
      {
       "pos": 5,
-      "team": "Kyoto Kaguya Rise",
-      "pts": 12,
-      "p": 13,
+      "team": "Kyushu Karina",
+      "pts": 13,
+      "p": 14,
       "w": 3,
-      "l": 10,
-      "for": 18,
-      "against": 36,
-      "diff": -18
+      "l": 11,
+      "for": 23,
+      "against": 38,
+      "diff": -15
      },
      {
       "pos": 6,
-      "team": "Kyushu Karina",
-      "pts": 9,
-      "p": 13,
-      "w": 2,
+      "team": "Kyoto Kaguya Rise",
+      "pts": 12,
+      "p": 14,
+      "w": 3,
       "l": 11,
-      "for": 19,
-      "against": 38,
-      "diff": -19
+      "for": 18,
+      "against": 40,
+      "diff": -22
      }
     ]
    }
   ],
-  "note": "Three points for a win, two for a win after the Victory Match, one for a loss after the Victory Match. The top two reach the play-off final."
+  "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
  },
  "matches": [
   {
