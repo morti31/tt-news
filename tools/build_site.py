@@ -1591,6 +1591,8 @@ if __name__ == "__main__":
     # Rebuild the subscribable calendar on every deploy so it always matches data/schedule.json
     import runpy
     runpy.run_path(os.path.join(ROOT, "tools", "build_calendar.py"), run_name="__main__")
+    # Facts for live text: head-to-heads, season records and form for the players of events on now (livetext.js)
+    runpy.run_path(os.path.join(ROOT, "tools", "livetext_facts.py"), run_name="__main__")
     clean_urls()
     prerender_home()
     version_assets()

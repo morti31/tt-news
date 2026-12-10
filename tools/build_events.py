@@ -572,12 +572,14 @@ def hub(ev, items, schedule, today, news):
     import datetime as _dt
     _eve = (_dt.date.fromisoformat(ev["start"]) - _dt.timedelta(days=1)).isoformat() if ev.get("start") else "9999"
     if ev.get("wtt_id") and st != "past" and today >= _eve:
-        live_sec = (f'<section class="hub-sec lv" id="live" data-wtt-live="{e(ev["wtt_id"])}" data-stats="{e(live_stats_attr())}" hidden>'
-                    f'<div id="stream" class="hub-stream" data-stream-q="{e(ev.get("stream_q") or ev["city"] + " " + ev["year"])}" hidden></div>'
+        # The stream (live, else the latest session to catch up on) sits first, outside the live scores, so it stays
+        # on the page between matches; the live text follows the scores
+        live_sec = (f'<section class="hub-sec hub-stream-sec" id="watch-live"><div id="stream" class="hub-stream" data-stream-q="{e(ev.get("stream_q") or ev["city"] + " " + ev["year"])}" hidden></div></section>'
+                    f'<section class="hub-sec lv" id="live" data-wtt-live="{e(ev["wtt_id"])}" data-stats="{e(live_stats_attr())}" hidden>'
                     '<h2 class="section-title"><span class="lv-dot"></span>Live now</h2><div class="lv-now"></div><p class="small lv-note"></p></section>'
-                    + f'<section class="hub-sec lt" id="live-text" data-lt="{e(ev["wtt_id"])}" hidden><h2 class="section-title">Live text</h2>'
-                    '<ol class="lt-list" aria-live="polite"></ol><button type="button" class="lt-more" hidden>Show earlier updates</button>'
-                    '<p class="small lt-note">Written automatically from World Table Tennis match data. Upsets are by world ranking.</p></section>')
+                    f'<section class="hub-sec lt" id="live-text" data-lt="{e(ev["wtt_id"])}" hidden><h2 class="section-title">Live text <span class="lt-state"></span></h2>'
+                    '<div class="lt-body"></div>'
+                    '<p class="small lt-note">Written automatically from World Table Tennis match data and Eleven\'s records since 2021. Upsets are by world ranking.</p></section>')
     champs = (components.champions(ev.get("draw")) or ev.get("champions") or []) if st == "past" else []
     champ_sec = ""
     if champs:

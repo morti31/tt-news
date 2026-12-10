@@ -1,132 +1,423 @@
-// Live text: a running account of a tournament, newest first, on event pages and in the homepage's "On now" panel.
-// Built in the browser from the same /api/live answer that draws the live scores, so it adds no requests, keeps nothing
-// on the server and uses no Claude or GitHub usage. Lines come from triggers in the match data:
-//   a result (with "from 2-0 down" and "in a deciding game"), an upset (by world ranking), a game won in a match on
-//   now (only games this page saw finish, kept for the visit), play under way and a session's summary.
+// Live text: a running account of a tournament, newest first, on event pages and (three headlines) in the homepage's
+// "On now" panel. Written in the browser from data the site already has:
+//   /api/live                    scores, results and world rankings (the same answer that draws the live scores)
+//   /data/livetext/<id>.json     head-to-heads, season records, titles, form and ages (tools/livetext_facts.py, at deploy)
+//   /data/draws/<id>.json        the draw, for who each winner plays next and when
+//   /api/match                   point by point, for match stats and the moments of a match in play (finished matches
+//                                are cached at the edge for six hours, so a crowd of readers costs one computation)
+// No Claude or GitHub usage while it runs. Entries: match starting (preview), moments in play (runs of points, game and
+// match points saved, time-outs, games won), results (with stats, the head-to-head and the next match), upsets,
+// titles, session summaries and what's coming up. Once a day's play is over the day folds into "As it happened".
 (function () {
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const hm = (t) => new Date(t).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
   const dayName = (t) => new Date(t).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  const dayKey = (t) => new Date(t).toLocaleDateString("en-CA");
+  const whenTxt = (t) => new Date(t).toLocaleString("en-GB", { weekday: "long", hour: "2-digit", minute: "2-digit" }).replace(/^(\w+) /, "$1 at ").replace(",", "");
+  const monthYr = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric" });
   const over = (g) => Math.max(g[0], g[1]) >= 11 && Math.abs(g[0] - g[1]) >= 2;
-  const plural = (n) => / \/ /.test(n);
-  const SESSION_GAP = 90 * 6e4;   // a gap this long between match starts begins a new session
+  const norm = (s) => String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z]+/g, " ").trim();
+  const plural = (n) => / \/ /.test(n || "");
+  const NUM = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+  const num = (n) => NUM[n] || String(n);
+  const ORD = ["", "first", "second", "third", "fourth", "fifth", "sixth", "seventh"];
+  const FAMILY_FIRST = new Set(["CHN", "HKG", "KOR", "MAC", "PRK", "TPE"]);
+  const SESSION_GAP = 90 * 6e4;
   const UPSET_TOP = 20, UPSET_GAP = 15;   // a top-20 player losing to someone 15 or more places lower (or outside the top 100)
+  const SHOW = 6;                          // entries shown before "Show all"
 
-  // Games seen finishing on this page, per event, kept for the visit so a reload doesn't lose them
-  const store = (id) => { try { return JSON.parse(sessionStorage.getItem("eleven-lt-" + id) || "null") || { seen: {}, lines: [] }; } catch (e) { return { seen: {}, lines: [] }; } };
-  const keep = (id, s) => { try { sessionStorage.setItem("eleven-lt-" + id, JSON.stringify({ seen: s.seen, lines: s.lines.slice(-80) })); } catch (e) { /* private browsing */ } };
+  // ---- Names: "Moregardh", "Wang", "Lebrun" (full names when both players share a surname, or for pairs and teams)
+  function short(side, other) {
+    const n = String(side.name || "");
+    const s = (x, nat) => { const p = String(x).trim().split(" "); return FAMILY_FIRST.has(nat) ? p[0] : p[p.length - 1]; };
+    if (side.team || !/ /.test(n)) return n;
+    if (plural(n)) return n.split(" / ").map((x) => s(x, side.nat)).join(" / ");
+    if (other && !plural(other.name) && s(n, side.nat) === s(other.name, other.nat)) return n;
+    return s(n, side.nat);
+  }
+  const verbS = (name, v) => (plural(name) ? v : v + "s");
 
-  function gameLines(id, d) {
-    const s = store(id), now = new Date().toISOString();
-    for (const m of d.live || []) {
-      if (m.team || !m.code || !Array.isArray(m.games)) continue;
-      const done = m.games.filter(over);
-      const was = s.seen[m.code];
-      s.seen[m.code] = done.length;
-      if (was === undefined) continue;   // games already over when the page opened have no time of their own: the score card shows them
-      for (let k = was; k < done.length; k++) {
-        const g = done[k], w = g[0] > g[1] ? 0 : 1;
-        const sc = [0, 0];
-        done.slice(0, k + 1).forEach((x) => sc[x[0] > x[1] ? 0 : 1]++);
-        const pl = plural(m.sides[w].name);
-        const lead = sc[w] === sc[1 - w] ? `level${pl ? "" : "s"} at ${sc[w]}-${sc[1 - w]}`
-          : sc[w] > sc[1 - w] ? `lead${pl ? "" : "s"} ${sc[w]}-${sc[1 - w]}` : `cut${pl ? "" : "s"} it to ${sc[w]}-${sc[1 - w]}`;
-        s.lines.push({ t: now, key: `${m.code}|g${k}`, code: m.code, tag: `Game ${k + 1}`, kind: "game",
-          text: `${m.sides[w].name} take${pl ? "" : "s"} it ${g[w]}-${g[1 - w]} and ${lead}.`,
-          sub: `${m.sides[0].name} v ${m.sides[1].name} · ${m.label || ""}` });
+  // ---- Shared data, loaded once a page
+  const S = { facts: {}, draw: {}, det: {}, pending: {}, livePbp: {}, rerender: null };
+  try { Object.assign(S.det, JSON.parse(sessionStorage.getItem("eleven-lt-det") || "{}")); } catch (e) { /* none */ }
+  const saveDet = () => { try { const keep = {}; Object.entries(S.det).slice(-120).forEach(([k, v]) => (keep[k] = v)); sessionStorage.setItem("eleven-lt-det", JSON.stringify(keep)); } catch (e) { /* none */ } };
+  function loadOnce(kind, id, url) {
+    if (S[kind][id] !== undefined) return;
+    S[kind][id] = null;
+    fetch(url, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((x) => { S[kind][id] = x || false; S.rerender && S.rerender(); }).catch(() => (S[kind][id] = false));
+  }
+
+  // Point by point for one match: finished matches once (kept for the visit), matches in play every 30 seconds
+  function detail(id, code, live) {
+    const k = `${id}|${code}`, now = Date.now();
+    if (!live && S.det[k]) return S.det[k];
+    const p = S.pending[k];
+    if (p && now - p < (live ? 30000 : 600000)) return live ? S.livePbp[k] : S.det[k];
+    S.pending[k] = now;
+    fetch(`/api/match?event=${encodeURIComponent(id)}&code=${encodeURIComponent(code)}`).then((r) => (r.ok ? r.json() : null)).then((m) => {
+      if (!m || !Array.isArray(m.points)) return;
+      if (m.status === "live") { S.livePbp[k] = { ...pbpStats(m), raw: m.points, at: Date.now() }; }
+      else { S.det[k] = pbpStats(m); saveDet(); }
+      S.rerender && S.rerender();
+    }).catch(() => {});
+    return live ? S.livePbp[k] : S.det[k];
+  }
+
+  // Match stats from the point by point: points won, the longest run, game and match points saved, time-outs, the
+  // biggest deficit turned round inside a game
+  function pbpStats(m) {
+    const pts = [0, 0], saved = { gp: [0, 0], mp: [0, 0] }, tos = [], mpAt = [], fight = [];
+    let run = { side: -1, n: 0 }, best = { side: -1, n: 0 };
+    (m.points || []).forEach((g, gi) => {
+      const list = g.filter((p) => p.k === "p");
+      let low = [0, 0];
+      list.forEach((p, i) => {
+        pts[p.w]++;
+        run = run.side === p.w && i ? { ...run, n: run.n + 1 } : { side: p.w, n: 1, game: gi + 1, from: i ? [list[i - 1].h, list[i - 1].a] : [0, 0] };
+        const me = (x) => (run.side === 0 ? x : [x[1], x[0]]);   // scores from the side on the run
+        if (run.n > best.n) best = { ...run, from: me(run.from), to: me([p.h, p.a]), game: run.game };
+        low = [Math.min(low[0], p.h - p.a), Math.min(low[1], p.a - p.h)];
+        if (p.tag && i + 1 < list.length) {
+          const lead = p.h > p.a ? 0 : 1;
+          if (list[i + 1].w !== lead) { saved[p.tag === "MP" ? "mp" : "gp"][1 - lead]++; if (p.tag === "MP") mpAt.push({ by: 1 - lead, game: gi + 1, sc: lead === 1 ? [p.h, p.a] : [p.a, p.h] }); }
+        }
+      });
+      const last = list[list.length - 1];
+      if (last && over([last.h, last.a])) { const w = last.h > last.a ? 0 : 1; if (-low[w] >= 4) fight.push({ side: w, game: gi + 1, down: -low[w], score: [last.h, last.a] }); }
+      g.filter((p) => p.k === "to" && (p.by === 0 || p.by === 1)).forEach((t) => tos.push({ by: t.by, game: gi + 1, sc: t.by === 0 ? [t.h, t.a] : [t.a, t.h] }));
+    });
+    return { pts, best, saved, mpAt, tos, fight, partial: !!m.partial, n: pts[0] + pts[1] };
+  }
+
+  // ---- Head-to-head before a given time: the facts file (other events) plus this event's earlier results
+  function pidOf(f, name) { return f && f.ids ? f.ids[norm(name)] : null; }
+  function h2h(f, d, a, b, before) {
+    const pa = pidOf(f, a), pb = pidOf(f, b);
+    if (!pa || !pb) return null;
+    const rec = (f.h2h || {})[[pa, pb].sort().join("|")] || { w: {}, last: null };
+    const w = [rec.w[pa] || 0, rec.w[pb] || 0];
+    let last = rec.last ? { ...rec.last, win: rec.last.win === pa ? 0 : 1 } : null;
+    for (const m of (d.results || []).slice().reverse()) {
+      if (!m.sides || m.team || !m.end || (before && m.end >= before)) continue;
+      const n = m.sides.map((x) => norm(x.name));
+      const i = n.indexOf(norm(a)), j = n.indexOf(norm(b));
+      if (i < 0 || j < 0) continue;
+      const won = m.score[i] > m.score[j] ? 0 : 1;
+      w[won]++;
+      last = { e: "this event", d: m.end.slice(0, 10), r: (m.label || "").split(", ")[1] || "", win: won, s: [Math.max(...m.score), Math.min(...m.score)] };
+    }
+    return { w, last, n: w[0] + w[1] };
+  }
+
+  // ---- Who the winner plays next, from the draw (filled in from today's results where the draw file lags)
+  function nextUp(dr, d, m, wName) {
+    if (!dr || !dr.events) return null;
+    const key = /^women/i.test(m.label) ? "women" : /^men/i.test(m.label) ? "men" : /^mixed/i.test(m.label) ? "mixed" : null;
+    const ev = key && dr.events[key];
+    if (!ev) return null;
+    const names = m.sides.map((x) => norm(x.name));
+    const nm = (p) => (p && p.name ? norm(p.name) : "");
+    for (let r = 0; r < ev.rounds.length; r++) {
+      const ms = ev.rounds[r].matches || [];
+      const i = ms.findIndex((x) => (x.players || []).filter(Boolean).length === 2 && x.players.every((p) => names.includes(nm(p))));
+      if (i < 0) continue;
+      if (r === ev.rounds.length - 1) return { title: true, event: ev.name };
+      const nr = ev.rounds[r + 1], nx = (nr.matches || [])[Math.floor(i / 2)] || {};
+      const sib = ms[i ^ 1] || {};
+      let opp = (nx.players || [])[(i % 2) ^ 1];
+      if (!opp || !opp.name) {
+        const sp = (sib.players || []).filter(Boolean);
+        if (sib.winner === 0 || sib.winner === 1) opp = sib.players[sib.winner];
+        else if (sp.length === 2) {
+          const done = (d.results || []).find((x) => x.sides && x.sides.every((s) => sp.some((p) => nm(p) === norm(s.name))));
+          opp = done ? done.sides[done.score[0] > done.score[1] ? 0 : 1] : null;
+          if (!opp) return { round: nr.round, pair: sp.map((p) => p.name), when: nx.when };
+        }
+      }
+      return { round: nr.round, opp: opp && opp.name, when: nx.when };
+    }
+    return null;
+  }
+
+  // ---- Lines
+  function preview(m, f, d) {
+    const [A, B] = m.sides;
+    const rk = (s, first) => (s.rank ? (first ? ` (world no. ${s.rank})` : ` (no. ${s.rank})`) : "");
+    const bits = [];
+    const h = !m.team && h2h(f, d, A.name, B.name, m.start);
+    if (h) {
+      if (!h.n) bits.push("Their first meeting since at least 2021.");
+      else {
+        const lead = h.w[0] === h.w[1] ? `Their head-to-head is level at ${h.w[0]}-${h.w[1]}` : `${short(h.w[0] > h.w[1] ? A : B, h.w[0] > h.w[1] ? B : A)} ${verbS((h.w[0] > h.w[1] ? A : B).name, "lead")} the head-to-head ${Math.max(...h.w)}-${Math.min(...h.w)}`;
+        const L = h.last, lw = L && (L.win === 0 ? A : B), ll = L && (L.win === 0 ? B : A);
+        const where = L ? (L.e === "this event" ? "earlier at this event" : `${L.r ? `in the ${L.r} of ` : "at "}${L.e}${L.d ? ` in ${monthYr(L.d)}` : ""}`) : "";
+        const leader = h.w[0] === h.w[1] ? null : h.w[0] > h.w[1] ? A : B;
+        bits.push(!L ? `${lead}.` : leader === lw ? `${lead} and won their last meeting ${where}, ${L.s.join("-")}.` : `${lead}, but ${short(lw, ll)} won their last meeting ${where}, ${L.s.join("-")}.`);
       }
     }
-    keep(id, s);
-    return s.lines;
+    const pa = f && f.players ? f.players[pidOf(f, A.name)] : null, pb = f && f.players ? f.players[pidOf(f, B.name)] : null;
+    const form = (p, s, o) => p && p.season && p.season[0] + p.season[1] >= 5 ? `${short(s, o)} ${p.season[0]}-${p.season[1]}${p.titles ? ` (${p.titles} title${p.titles === 1 ? "" : "s"})` : ""}` : "";
+    const sub = [form(pa, A, B), form(pb, B, A)].filter(Boolean);
+    return { t: m.start, key: `${m.code}|start`, code: m.code, kind: "start", tag: m.status === "live" ? "Under way" : "Started",
+      head: `${A.name}${rk(A, true)} v ${B.name}${rk(B)}`, body: [`${m.label ? m.label[0].toUpperCase() + m.label.slice(1) : ""}${m.table ? `, ${m.table}` : ""}.`, ...bits].join(" "),
+      sub: sub.length ? `This season: ${sub.join(" · ")}` : "" };
   }
 
-  function resultLine(m) {
+  function resultLine(m, f, d, dr, id, wantDet) {
     const w = m.score[0] > m.score[1] ? 0 : 1, W = m.sides[w] || {}, L = m.sides[1 - w] || {};
+    const sw = short(W, L), sl = short(L, W);
     const sc = `${m.score[w]}-${m.score[1 - w]}`;
-    const games = (m.games || []).map((g) => `${g[w]}-${g[1 - w]}`).join(", ");
-    // from two games down, and whether it went the distance
-    let run = [0, 0], deficit = 0;
-    for (const g of (m.games || []).filter(over)) { run[g[0] > g[1] ? 0 : 1]++; deficit = Math.max(deficit, run[1 - w] - run[w]); }
+    let run = [0, 0], deficit = 0, at = null;
+    for (const g of (m.games || []).filter(over)) { run[g[0] > g[1] ? 0 : 1]++; if (run[1 - w] - run[w] > deficit) { deficit = run[1 - w] - run[w]; at = [run[w], run[1 - w]]; } }
     const best = m.best || 2 * Math.max(...m.score) - 1;
     const decider = !m.team && m.score[0] + m.score[1] === best && best > 1;
-    const how = [deficit >= 2 ? `from ${deficit}-0 down` : "", decider ? "in a deciding game" : ""].filter(Boolean).join(", ");
     const upset = !m.team && L.rank && L.rank <= UPSET_TOP && (!W.rank || W.rank - L.rank >= UPSET_GAP);
-    const verb = m.team || plural(W.name || "") ? "beat" : "beats";
-    const text = upset
-      ? `${W.name} (${W.rank ? `world no. ${W.rank}` : "outside the top 100"}) ${verb} ${L.name} (no. ${L.rank}) ${sc}${how ? `, ${how}` : ""}.`
-      : `${W.name} ${verb} ${L.name} ${sc}${how ? `, ${how}` : ""}.`;
-    return { t: m.end || m.start, key: m.code, code: m.code, kind: upset ? "upset" : "result", tag: upset ? "Upset" : "Result", text,
-      sub: [m.label, m.team ? "" : games].filter(Boolean).join(" · "), alt: `${m.sides[0].name} v ${m.sides[1].name} has finished.`, upset, decider };
+    const nx = nextUp(dr, d, m, W.name);
+    const title = nx && nx.title;
+    const how = [deficit >= 2 ? `from ${at[1]}-${at[0]} down` : "", decider ? "in a deciding game" : ""].filter(Boolean).join(", ");
+    const rk = (s) => (s.rank ? ` (${s.rank})` : "");
+    const head = upset
+      ? `${W.name} (${W.rank ? `world no. ${W.rank}` : "outside the top 100"}) ${verbS(W.name, "beat")} ${L.name} (no. ${L.rank}) ${sc}${how ? `, ${how}` : ""}`
+      : title ? `${W.name} ${plural(W.name) || m.team ? "are" : "is"} ${nx.event.toLowerCase()} champion${plural(W.name) || m.team ? "s" : ""}, beating ${L.name} ${sc}${how ? ` ${how}` : ""}`
+      : `${W.name}${rk(W)} ${m.team || plural(W.name) ? "beat" : "beats"} ${L.name}${rk(L)} ${sc}${how ? `, ${how}` : ""}`;
+    const body = [];
+    // the match itself, from the point by point
+    const st = wantDet && !m.team && m.code ? detail(id, m.code, false) : S.det[`${id}|${m.code}`];
+    if (st && !st.partial && st.n > 20) {
+      const P = (i) => st.pts[i] ?? 0;
+      if (st.saved.mp[w]) {
+        const at = st.mpAt.filter((x) => x.by === w).pop();
+        body.push(`${sw} saved ${st.saved.mp[w] === 1 ? "a match point" : `${num(st.saved.mp[w])} match points`}${at ? `, the last at ${at.sc.join("-")} in game ${at.game}` : ""}.`);
+      }
+      if (P(1 - w) > P(w)) body.push(`${sl} won more points, ${P(1 - w)} to ${P(w)}.`);
+      else if (st.best.n >= 6) body.push(`${short(m.sides[st.best.side], m.sides[1 - st.best.side])} won ${num(st.best.n)} points in a row in game ${st.best.game}${st.best.from ? `, from ${st.best.from.join("-")} to ${st.best.to.join("-")}` : ""}.`);
+      const fg = st.fight.filter((x) => x.side === w).sort((a, b) => b.down - a.down)[0];
+      if (fg && fg.down >= 5 && body.length < 2) body.push(`${sw} came from ${fg.down} points down to win game ${fg.game}.`);
+    }
+    const marathon = (m.games || []).find((g) => Math.max(...g) >= 14);
+    if (marathon && body.length < 2) body.push(`Game ${m.games.indexOf(marathon) + 1} went to ${Math.max(...marathon)}-${Math.min(...marathon)}.`);
+    // the head-to-head, counting this match
+    const h = !m.team && h2h(f, d, W.name, L.name, null);
+    if (h && h.n) {
+      const before = [h.w[0] - 1, h.w[1]];
+      if (h.n === 1) body.push(`Their first meeting since at least 2021.`);
+      else if (before[0] === 0 && before[1] >= 2) body.push(`${sw}'s first win over ${sl} in ${num(h.n)} meetings.`);
+      else if (h.last && h.last.e !== "this event" && h.last.win === 1) body.push(`Revenge for the ${h.last.r || "defeat"}${h.last.e ? ` at ${h.last.e}` : ""}${h.last.d ? ` in ${monthYr(h.last.d)}` : ""}.`);
+      else body.push(h.w[0] === h.w[1] ? `That levels their head-to-head at ${h.w[0]}-${h.w[1]}.` : h.w[0] > h.w[1] ? `The head-to-head now stands at ${h.w[0]}-${h.w[1]} in ${sw}'s favour.` : `${sl} still ${verbS(L.name, "lead")} the head-to-head, ${h.w[1]}-${h.w[0]}.`);
+    }
+    // what's next
+    if (nx && !title) {
+      const rd = String(nx.round || "").toLowerCase().replace(/s$/, "");
+      const when = nx.when ? `, ${whenTxt(nx.when)}` : "";
+      if (nx.opp) body.push(`Next: ${nx.opp} in the ${rd}${when}.`);
+      else if (nx.pair) body.push(`Next: ${nx.pair[0]} or ${nx.pair[1]} in the ${rd}${when}.`);
+      else if (/final$/.test(rd)) body.push(`${sw} ${plural(W.name) ? "are" : "is"} into the ${rd}.`);
+    }
+    const mins = m.start && m.end ? Math.round((Date.parse(m.end) - Date.parse(m.start)) / 6e4) : 0;
+    const stats = [];
+    if (st && !st.partial && st.n > 20) {
+      stats.push(`Points ${st.pts[w]}-${st.pts[1 - w]}`);
+      if (st.best.n >= 4) stats.push(`Best run ${st.best.n} (${short(m.sides[st.best.side], m.sides[1 - st.best.side])})`);
+      if (st.tos.length) stats.push(`Time-out${st.tos.length > 1 ? "s" : ""}: ${st.tos.map((t) => `${short(m.sides[t.by] || {}, m.sides[1 - t.by] || {})} (${t.sc.join("-")}, game ${t.game})`).join(", ")}`);
+    }
+    if (mins > 5 && mins < 240) stats.push(`${mins} min`);
+    const games = (m.games || []).map((g) => `${g[w]}-${g[1 - w]}`).join(", ");
+    return { t: m.end || m.start, key: m.code, code: m.code, kind: title ? "title" : upset ? "upset" : "result", tag: title ? "Champion" : upset ? "Upset" : "Result",
+      head, body: body.slice(0, 4).join(" "), sub: [m.label, m.team ? "" : games].filter(Boolean).join(" · "), stats: stats.join(" · "),
+      alt: `${m.sides[0].name} v ${m.sides[1].name} has finished.`, upset, decider, mins, names: `${sw} v ${sl}` };
   }
 
-  function sessionLines(d, capped) {
+  // Moments in a match on now, from its point by point: runs of five or more, game points saved, time-outs, games won
+  function moments(id, m, st) {
+    const out = [], A = m.sides[0], B = m.sides[1], nmS = (i) => short(m.sides[i], m.sides[1 - i]);
+    if (!st || !st.raw) return out;
+    // a time for each point: points already played when the page first saw them are spread between the start and then
+    const k = `${id}|${m.code}`, seen = S.livePbp[k];
+    const all = [];
+    st.raw.forEach((g, gi) => g.forEach((p) => all.push({ ...p, game: gi + 1 })));
+    seen.first = seen.first || { at: seen.at, n: all.length };
+    seen.times = seen.times || [];
+    const t0 = Date.parse(m.start || "") || seen.first.at - 60000;
+    all.forEach((p, i) => { if (!seen.times[i]) seen.times[i] = i < seen.first.n ? t0 + ((i + 1) / Math.max(1, seen.first.n)) * (seen.first.at - t0) : seen.at; });
+    const iso = (i) => new Date(seen.times[i]).toISOString();
+    const won = [0, 0];
+    let runSide = -1, runN = 0, runFrom = null;
+    for (let i = 0; i < all.length; i++) {
+      const p = all[i];
+      if (p.k === "to") {
+        const by = p.by, sc = by === 0 ? `${p.h}-${p.a}` : `${p.a}-${p.h}`;
+        if (by === 0 || by === 1) out.push({ t: iso(i), key: `${m.code}|to${i}`, code: m.code, kind: "moment", tag: "Time-out", live: true,
+          head: `Time-out called by ${nmS(by)} at ${sc} in game ${p.game}`, sub: `${A.name} v ${B.name} · ${m.label || ""}` });
+        continue;
+      }
+      if (p.k !== "p") continue;
+      const prev = all.slice(0, i).reverse().find((x) => x.k === "p");
+      const sameGame = prev && prev.game === p.game;
+      if (p.w === runSide && sameGame) runN++;
+      else { if (runN >= 5 && prev) pushRun(all.indexOf(prev)); runSide = p.w; runN = 1; runFrom = sameGame ? [prev.h, prev.a] : [0, 0]; }
+      const gameOver = over([p.h, p.a]);
+      if (gameOver) {
+        const w = p.h > p.a ? 0 : 1;
+        won[w]++;
+        // game points the winner saved in this game
+        const g = all.filter((x) => x.k === "p" && x.game === p.game);
+        let sv = 0, svMP = false;
+        g.forEach((x, j) => { if (x.tag && g[j + 1] && g[j + 1].w !== (x.h > x.a ? 0 : 1) && (x.h > x.a ? 0 : 1) !== w) { sv++; if (x.tag === "MP") svMP = true; } });
+        const need = Math.ceil((m.best || st.best || 7) / 2);
+        const lead = won[w] >= need ? `${verbS(m.sides[w].name, "win")} the match ${won[w]}-${won[1 - w]}` : won[0] === won[1] ? `${verbS(m.sides[w].name, "level")} at ${won[w]}-${won[1 - w]}` : won[w] > won[1 - w] ? `${verbS(m.sides[w].name, "lead")} ${won[w]}-${won[1 - w]}` : `${verbS(m.sides[w].name, "cut")} it to ${won[w]}-${won[1 - w]}`;
+        const pt = svMP ? "match point" : "game point";
+        const extra = sv ? `, after saving ${sv === 1 ? `a ${pt}` : `${num(sv)} ${pt}s`}` : runSide === w && runN >= 4 ? `, winning the last ${num(runN)} points` : "";
+        const matchOver = m.status !== "live";
+        out.push({ t: iso(i), key: `${m.code}|g${p.game}`, code: m.code, kind: "moment", tag: `Game ${p.game}`, live: true,
+          head: `${nmS(w)} ${verbS(m.sides[w].name, "take")} game ${p.game} ${Math.max(p.h, p.a)}-${Math.min(p.h, p.a)} and ${lead}${extra}`,
+          sub: `${A.name} v ${B.name} · ${m.label || ""}`, done: matchOver });
+        if (runN >= 5) { pushRun(i); runN = 0; runSide = -1; }
+      }
+    }
+    if (runN >= 5) pushRun(all.length - 1, true);
+    function me(x) { return runSide === 0 ? x : [x[1], x[0]]; }
+    function pushRun(j, ongoing) {
+      const p = all[j];
+      if (!p || over([p.h, p.a])) return;   // a run that ended a game is told in that game's line
+      out.push({ t: iso(j), key: `${m.code}|run${j}`, code: m.code, kind: "moment", tag: "Run", live: true,
+        head: `${nmS(runSide)} ${ongoing ? `${verbS(m.sides[runSide].name, "have")} won` : verbS(m.sides[runSide].name, "win")} ${num(runN)} points in a row in game ${p.game}, from ${me(runFrom).join("-")} to ${me([p.h, p.a]).join("-")}`,
+        sub: `${A.name} v ${B.name} · ${m.label || ""}` });
+    }
+    return out;
+  }
+
+  function sessions(d, capped, f, dr, id) {
     const all = (d.results || []).concat(d.live || []).filter((m) => m.start).sort((a, b) => a.start.localeCompare(b.start));
     const groups = [];
-    for (const m of all) {
-      const g = groups[groups.length - 1];
-      if (g && Date.parse(m.start) - Date.parse(g[g.length - 1].start) < SESSION_GAP) g.push(m); else groups.push([m]);
-    }
-    if (capped) groups.shift();   // the oldest session may be cut short by the size of WTT's result list
+    for (const m of all) { const g = groups[groups.length - 1]; if (g && Date.parse(m.start) - Date.parse(g[g.length - 1].start) < SESSION_GAP) g.push(m); else groups.push([m]); }
+    if (capped) groups.shift();
     const out = [], now = Date.now();
     groups.forEach((g, i) => {
-      out.push({ t: g[0].start, key: `s|${g[0].start}`, kind: "session", tag: "Session", text: "Play under way." });
-      const ends = g.map((m) => m.end || m.start).sort();
-      const last = ends[ends.length - 1];
+      const ends = g.map((m) => m.end || m.start).sort(), last = ends[ends.length - 1];
       const finished = g.every((m) => m.status !== "live") && (i < groups.length - 1 || now - Date.parse(last) > 30 * 6e4);
       if (!finished) return;
-      const r = g.map(resultLine), up = r.filter((x) => x.upset).length, dec = r.filter((x) => x.decider).length;
-      out.push({ t: last, key: `s|${g[0].start}|end`, kind: "summary", tag: "Session", alt: "Session over.",
-        text: `Session over: ${g.length} match${g.length === 1 ? "" : "es"}, ${up ? `${up} upset${up === 1 ? "" : "s"}` : "no upsets"}, ${dec ? dec : "none"} went to a deciding game.` });
+      const r = g.filter((m) => m.status !== "live").map((m) => resultLine(m, f, d, dr, id, false));
+      const up = r.filter((x) => x.upset).length, dec = r.filter((x) => x.decider).length;
+      const long = r.filter((x) => x.mins).sort((a, b) => b.mins - a.mins)[0];
+      out.push({ t: last, key: `s|${g[0].start}|end`, kind: "summary", tag: "Session over", alt: "Session over.",
+        head: `${g.length} match${g.length === 1 ? "" : "es"}, ${up ? `${up} upset${up === 1 ? "" : "s"}` : "no upsets"}, ${dec ? num(dec) : "none"} to a deciding game`,
+        body: long && long.mins >= 45 ? `Longest: ${long.names}, ${long.mins} minutes.` : "" });
+      if (i === groups.length - 1) { const c = comingUp(dr, last); if (c) out.push({ ...c, t: new Date(Date.parse(last) + 1000).toISOString() }); }
     });
     return out;
   }
 
-  // Every line for an event, newest first
-  function lines(id, d, opts = {}) {
-    const res = (d.results || []).filter((m) => m.sides && m.sides.length === 2 && m.score).map(resultLine);
-    const games = gameLines(id, d);
-    const live = new Set((d.live || []).map((m) => m.code));
-    games.forEach((g) => (g.done = !live.has(g.code)));
-    const sess = opts.sessions === false ? [] : sessionLines(d, (d.results || []).length >= (opts.cap || 150));
-    const since = Date.now() - 4 * 864e5;
-    return res.concat(games, sess).filter((x) => x.t && Date.parse(x.t) > since).sort((a, b) => b.t.localeCompare(a.t) || (a.kind === "summary" ? -1 : 1));
+  // The next session, from the draw: its start and first matches
+  function comingUp(dr, after) {
+    if (!dr || !dr.events) return null;
+    const todo = [];
+    for (const ev of Object.values(dr.events)) for (const r of ev.rounds || []) for (const m of r.matches || []) {
+      if (!m.when || m.when <= after || m.winner === 0 || m.winner === 1) continue;
+      todo.push({ when: m.when, ev: ev.name, round: r.round, players: (m.players || []).map((p) => (p && p.name ? (plural(p.name) ? short(p) : p.name) : null)) });
+    }
+    if (!todo.length) return null;
+    todo.sort((a, b) => a.when.localeCompare(b.when));
+    const first = Date.parse(todo[0].when), sess = todo.filter((x) => Date.parse(x.when) - first < 3 * 36e5).slice(0, 4);
+    const line = (x) => `${hm(x.when)} ${x.players.every(Boolean) ? x.players.join(" v ") : "To be decided"}, ${x.ev.toLowerCase()} ${String(x.round).toLowerCase().replace(/s$/, "")}`;
+    return { key: `next|${todo[0].when}`, kind: "next", tag: "Coming up", alt: `Next session: ${whenTxt(todo[0].when)}.`,
+      head: `Next session: ${whenTxt(todo[0].when)}`, rows: sess.slice(0, 3).map(line), more: Math.max(0, sess.length - 3) };
   }
 
-  function item(x, id, mini) {
-    const reveal = x.alt ? ` data-match="${x.code ? `${esc(id)}|${esc(x.code)}` : `lt|${esc(x.key)}`}"` : x.code ? ` data-match="${esc(id)}|${esc(x.code)}"` : "";
-    const cls = `lt-item lt-${x.kind}${x.alt ? " lt-hide" : ""}${x.kind === "game" && x.done ? " lt-gdone" : ""}`;
-    const tag = x.alt && x.kind === "upset" ? `<span class="lt-tag lt-out">${esc(x.tag)}</span><span class="lt-tag lt-alt">Result</span>` : `<span class="lt-tag">${esc(x.tag)}</span>`;
-    if (mini) return `<li class="${cls}"${reveal}><time>${hm(x.t)}</time> <span class="lt-out">${esc(x.text)}</span>${x.alt ? `<span class="lt-alt">${esc(x.alt)} Tap to reveal.</span>` : ""}</li>`;
-    return `<li class="${cls}"${reveal}${x.code ? ' tabindex="0" role="button"' : ""}><time data-lt="hm" datetime="${esc(x.t)}">${hm(x.t)}</time><div>${tag}`
-      + `<p class="lt-x lt-out">${esc(x.text)}</p>${x.alt ? `<p class="lt-x lt-alt">${esc(x.alt)} Tap to reveal.</p>` : ""}`
+  // Every line for an event, newest first
+  function lines(id, d, opts = {}) {
+    const f = S.facts[id] || null, dr = S.draw[id] || null;
+    const res = (d.results || []).filter((m) => m.sides && m.sides.length === 2 && m.score).map((m) => resultLine(m, f, d, dr, id, opts.detail && opts.detail.has(m.code)));
+    const starts = opts.lite ? [] : (d.results || []).concat(d.live || []).filter((m) => m.start && m.sides && m.sides.length === 2).map((m) => preview(m, f, d));
+    let mom = [];
+    if (!opts.lite) for (const m of (d.live || []).filter((x) => !x.team).slice(0, 3)) mom = mom.concat(moments(id, m, detail(id, m.code, true)));
+    for (const k of Object.keys(S.livePbp)) {   // moments of matches that have finished since: kept, hidden in Hide results mode
+      if (opts.lite || !k.startsWith(id + "|")) continue;
+      const code = k.slice(id.length + 1), m = (d.results || []).find((x) => x.code === code);
+      if (m && !(d.live || []).some((x) => x.code === code)) mom = mom.concat(moments(id, { ...m, status: "final" }, S.livePbp[k]).map((x) => ({ ...x, done: true })));
+    }
+    const sess = opts.lite ? [] : sessions(d, (d.results || []).length >= (opts.cap || 150), f, dr, id);
+    const since = Date.now() - 5 * 864e5;
+    const rank = { next: 0, summary: 1, title: 2, upset: 2, result: 2, moment: 3, start: 4 };
+    return res.concat(starts, mom, sess).filter((x) => x.t && Date.parse(x.t) > since)
+      .sort((a, b) => b.t.localeCompare(a.t) || rank[a.kind] - rank[b.kind]);
+  }
+
+  function item(x, id) {
+    const code = x.code ? `${esc(id)}|${esc(x.code)}` : `lt|${esc(x.key)}`;
+    const hide = x.alt || (x.kind === "moment" && x.done) ? " lt-hide" : "";
+    const cls = `lt-item lt-${x.kind}${hide}${x.kind === "moment" && x.done ? " lt-gdone" : ""}`;
+    const tag = x.alt && (x.kind === "upset" || x.kind === "title") ? `<span class="lt-tag lt-out">${esc(x.tag)}</span><span class="lt-tag lt-alt">Result</span>` : `<span class="lt-tag">${esc(x.tag)}</span>`;
+    return `<li class="${cls}" data-match="${code}"${x.code ? ' tabindex="0" role="button"' : ""}><time data-lt="hm" datetime="${esc(x.t)}">${hm(x.t)}</time><div>${tag}`
+      + `<p class="lt-h lt-out">${esc(x.head)}${/[.!?]$/.test(x.head) ? "" : "."}</p>${x.alt ? `<p class="lt-h lt-alt">${esc(x.alt)} Tap to reveal.</p>` : ""}`
+      + `${x.body ? `<p class="lt-b lt-out">${esc(x.body)}</p>` : ""}`
+      + `${x.rows ? `<ul class="lt-rows lt-out">${x.rows.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}`
+      + `${x.stats ? `<p class="lt-stats lt-out">${esc(x.stats)}</p>` : ""}`
       + `${x.sub ? `<p class="lt-sub${x.alt ? " lt-out" : ""}">${esc(x.sub)}</p>` : ""}</div></li>`;
   }
 
-  // Event pages: the full feed, by day, the newest 15 lines first with the rest a tap away
+  // ---- Event pages. While play is on (a match live, or a result in the last 40 minutes) today's entries show, newest
+  // six first; every finished day folds into "As it happened", like a newspaper's live blog
   function render(box, id, d) {
-    const L = lines(id, d);
+    S.rerender = () => render(box, id, box._d || d);
+    box._d = d;
+    loadOnce("facts", id, `/data/livetext/${id}.json`);
+    loadOnce("draw", id, `/data/draws/${id}.json`);
+    box._open = box._open || new Set();
+    // point by point for the results on show: today's newest when play is on, and any day the reader opens
+    const pre = lines(id, d, { detail: new Set() });
+    const active = (d.live || []).length > 0 || pre.some((x) => (x.kind === "result" || x.kind === "upset") && Date.now() - Date.parse(x.t) < 40 * 6e4);
+    const days = [];
+    for (const x of pre) { const k = dayKey(x.t); let g = days.find((y) => y.k === k); if (!g) days.push((g = { k, t: x.t, items: [] })); g.items.push(x); }
+    const want = new Set();
+    days.forEach((g, i) => {
+      const openNow = (i === 0 && active) || box._open.has(g.k);
+      if (!openNow) return;
+      const shown = i === 0 && active && !box._all ? g.items.slice(0, SHOW) : g.items;
+      shown.filter((x) => x.code && (x.kind === "result" || x.kind === "upset" || x.kind === "title")).forEach((x) => want.add(x.code));
+    });
+    const L = lines(id, d, { detail: want });
     box.hidden = !L.length;
     if (!L.length) return;
-    const list = box.querySelector(".lt-list");
-    const open = box.dataset.all === "1";
-    const show = open ? L : L.slice(0, 15);
-    let html = "", lastDay = "";
-    for (const x of show) {
-      const dn = dayName(x.t);
-      if (dn !== lastDay) { html += `<li class="lt-day">${esc(dn)}</li>`; lastDay = dn; }
-      html += item(x, id);
+    const byDay = [];
+    for (const x of L) { const k = dayKey(x.t); let g = byDay.find((y) => y.k === k); if (!g) byDay.push((g = { k, t: x.t, items: [] })); g.items.push(x); }
+    let html = "";
+    byDay.forEach((g, i) => {
+      if (i === 0 && active) {
+        const shown = box._all ? g.items : g.items.slice(0, SHOW);
+        html += `<ol class="lt-list" aria-live="polite">${shown.map((x) => item(x, id)).join("")}</ol>`;
+        if (g.items.length > shown.length) html += `<button type="button" class="lt-more">Show all ${g.items.length} updates from today</button>`;
+        return;
+      }
+      const ups = g.items.filter((x) => x.kind === "result" || x.kind === "upset" || x.kind === "title").length;
+      const next = i === 0 ? g.items.find((x) => x.kind === "next") : null;
+      html += `<details class="lt-day" data-day="${esc(g.k)}"${box._open.has(g.k) ? " open" : ""}><summary><span class="lt-ah">As it happened</span><b>${esc(dayName(g.t))}</b>`
+        + `<span class="lt-n">${ups} result${ups === 1 ? "" : "s"}, ${g.items.length} updates</span></summary>`
+        + (box._open.has(g.k) ? `<ol class="lt-list">${g.items.map((x) => item(x, id)).join("")}</ol>` : "") + `</details>`;
+      if (next && !active) html = `<div class="lt-next" data-match="lt|${esc(next.key)}"><p class="lt-h">${esc(next.head)}</p><ul class="lt-rows lt-out">${next.rows.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>`
+        + `<p class="lt-alt">Tap to see who plays.</p>${next.more ? `<p class="lt-sub">And ${num(next.more)} more in the session.</p>` : ""}</div>` + html;
+    });
+    const wrap = box.querySelector(".lt-body");
+    if (wrap.dataset.h !== html) {
+      wrap.dataset.h = html;
+      wrap.innerHTML = html;
+      const more = wrap.querySelector(".lt-more");
+      if (more) more.addEventListener("click", () => { box._all = true; render(box, id, box._d); });
+      wrap.querySelectorAll("details.lt-day").forEach((det) => det.addEventListener("toggle", () => {
+        if (det.open === box._open.has(det.dataset.day)) return;
+        det.open ? box._open.add(det.dataset.day) : box._open.delete(det.dataset.day);
+        render(box, id, box._d);
+      }));
     }
-    if (list.dataset.h !== html) { list.dataset.h = html; list.innerHTML = html; }
-    const more = box.querySelector(".lt-more");
-    more.hidden = open || L.length <= 15;
-    if (!more.dataset.on) { more.dataset.on = "1"; more.addEventListener("click", () => { box.dataset.all = "1"; render(box, id, d); }); }
+    const st = box.querySelector(".lt-state");
+    if (st) st.innerHTML = active ? '<span class="lv-dot"></span>Live' : "";
   }
 
-  // Homepage: the newest three results, upsets and games, linking to the event page
+  // Homepage: the newest three headlines (results, upsets, titles), linking to the event page
   function mini(id, d, url) {
-    const L = lines(id, d, { sessions: false, cap: 40 }).filter((x) => x.kind !== "session").slice(0, 3);
+    const L = lines(id, d, { lite: true, cap: 40 }).filter((x) => x.kind !== "start").slice(0, 3);
     if (!L.length) return "";
-    return `<div class="lv-grp lt-mini"><span class="lab">Live text</span><ul>${L.map((x) => item(x, id, true)).join("")}</ul>`
+    return `<div class="lv-grp lt-mini"><span class="lab">Live text</span><ul>${L.map((x) =>
+      `<li class="lt-item lt-${x.kind} lt-hide" data-match="${esc(id)}|${esc(x.code)}"><time>${hm(x.t)}</time> <span class="lt-out">${esc(x.head)}.</span><span class="lt-alt">${esc(x.alt)} Tap to reveal.</span></li>`).join("")}</ul>`
       + `<a class="lt-follow" href="${esc(url)}#live-text">Follow live text</a></div>`;
   }
 
