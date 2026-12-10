@@ -1873,13 +1873,13 @@ b.ev-major { display: inline-block; background: #c9a03a; color: #111; padding: 2
   .dp-btn span { display: none; }
 }
 
-/* Spoiler-free mode: results stay blurred, and winners unmarked, until the reader taps the match */
-html.spoil :is(.mc-row, .mc-rub, .lv-card, .br-match, .score-card, .champ, .cl-comp, .cl-m.done):not(.rv):not(.live-card) { cursor: pointer; }
+/* Spoiler-free mode: scores stay blurred (players stay readable), and winners unmarked, until the reader taps the match */
+html.spoil :is(.mc-row, .mc-rub, .lv-card, .br-match, .score-card, .champ, .cl-comp, .cl-m.done):not(.rv):not(.live-card):not(.watch-card) { cursor: pointer; }
 html.spoil :is(.mc-row, .mc-rub):not(.rv) :is(.mc-sets, .mc-games),
 html.spoil .lv-card:not(.rv) :is(.lv-sets, .lv-table td, .mc-rub-list),
 html.spoil .br-match:not(.rv) .sc,
 html.spoil .br-round:not(:first-child) .br-match:not(.rv) .br-p:not(.pending) :is(.nm, .nat),
-html.spoil .score-card:not(.rv):not(.live-card):has(.row b) .row,
+html.spoil .score-card:not(.rv):not(.live-card):not(.watch-card) .row b,
 html.spoil .champ:not(.rv) :is(.champ-name, .champ-final),
 html.spoil .cl-comp:not(.rv) tbody,
 html.spoil .cl-m.done:not(.rv) .cl-sc { filter: blur(7px); user-select: none; }
