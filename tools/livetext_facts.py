@@ -51,12 +51,12 @@ def main(today=None):
     today = today or dt.date.today()
     hubs = load(os.path.join(ROOT, "data", "event-index.json"), {}) or {}
     live = {}
-    for h in hubs.values():
+    for hid, h in hubs.items():
         if not h.get("wtt") or not h.get("start") or not h.get("end"):
             continue
         s, e = dt.date.fromisoformat(h["start"]), dt.date.fromisoformat(h["end"])
         if s - dt.timedelta(days=2) <= today <= e + dt.timedelta(days=1):
-            live[str(h["wtt"])] = h
+            live[str(h["wtt"])] = {**h, "_id": hid}
     os.makedirs(os.path.join(ROOT, "data", "livetext"), exist_ok=True)
     if not live:
         return
@@ -101,6 +101,10 @@ def main(today=None):
                         if p and p.get("name") and " / " not in p["name"]:
                             g.add(p["name"])
             groups.append(sorted(g))
+        # defending champions, from the entry list ("how": "Defending champion")
+        ent = load(os.path.join(ROOT, "data", "entries", f"{hub.get('_id')}.json"), {}) or {}
+        defending = {norm(p.get("name")) for l in ent.get("lists") or [] for p in l.get("players") or [] if "defending" in str(p.get("how") or "").lower()}
+        pname = lambda pid: names.from_wtt(*plist[pid]) if pid in plist else ""
         ids = {}
         for nm in sorted({n for g in groups for n in g}):
             pid = by_name.get(norm(nm))
@@ -118,12 +122,28 @@ def main(today=None):
                     age = today.year - b.year - ((today.month, today.day) < (b.month, b.day))
                 except ValueError:
                     pass
+            streak, n = None, 0
+            for m in reversed(mine):
+                r = "W" if won(m) else "L"
+                if streak in (None, r):
+                    streak, n = r, n + 1
+                else:
+                    break
+            last_loss = None
+            for m in reversed(mine):
+                if not won(m):
+                    opp = [x for x in m["p"][m["w"]]][0]
+                    last_loss = {"opp": pname(opp), "e": evn.get(str(m.get("e")), ""), "d": (m.get("d") or "")[:10]}
+                    break
             players[pid] = {
                 "name": nm, "slug": prof[0] or None, "rank": ranks.get(pid) or ranks.get(norm(nm)),
                 "season": [sum(1 for m in season if won(m)), sum(1 for m in season if not won(m))],
                 "titles": sum(1 for m in season if m.get("r") == "FNL" and won(m) and not m.get("tm")),
                 "form": "".join("W" if won(m) else "L" for m in mine[-5:]),
                 "age": age, "hand": (prof[1].get("hand") or "").lower() or None,
+                "grip": (prof[1].get("grip") or "").lower() or None, "g": prof[1].get("gender"),
+                "streak": [streak, n] if streak else None, "lastLoss": last_loss,
+                "defending": norm(nm) in defending,
             }
         h2h = {}
         for g in groups:

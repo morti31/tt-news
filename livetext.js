@@ -36,11 +36,33 @@
     return s(n, side.nat);
   }
   const verbS = (name, v) => (plural(name) ? v : v + "s");
+  const pick = (key, list) => { let h = 0; for (const c of String(key)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return list[h % list.length]; };
+  const ordN = (n) => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+  function pf(f, name) { const id = pidOf(f, name); return id && f.players ? f.players[id] : null; }
+  const he = (p, name) => (plural(name) ? "they" : p && p.g === "W" ? "she" : p && p.g === "M" ? "he" : "they");
+  const his = (p, name) => (plural(name) ? "their" : p && p.g === "W" ? "her" : p && p.g === "M" ? "his" : "their");
+  const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+  // This event's finished matches for a player, oldest first (before a given time)
+  function path(d, name, before) {
+    return (d.results || []).filter((m) => !m.team && m.end && (!before || m.end < before) && m.sides.some((x) => norm(x.name) === norm(name)))
+      .sort((a, b) => a.end.localeCompare(b.end)).map((m) => { const i = m.sides.findIndex((x) => norm(x.name) === norm(name)); return { won: m.score[i] > m.score[1 - i], lost: m.score[1 - i], m }; });
+  }
+  // A player's current run, from the facts file (other events) plus this event's results
+  function streak(f, d, name, before) {
+    const p = pf(f, name);
+    let [t, n] = (p && p.streak) || [null, 0];
+    for (const r of path(d, name, before)) { const x = r.won ? "W" : "L"; if (x === t) n++; else { t = x; n = 1; } }
+    return t ? { t, n } : null;
+  }
+  function seedOf(dr, name) {
+    for (const ev of Object.values((dr && dr.events) || {})) for (const m of ((ev.rounds || [])[0] || {}).matches || []) for (const p of m.players || []) if (p && norm(p.name) === norm(name) && p.seed) return p.seed;
+    return null;
+  }
 
   // ---- Shared data, loaded once a page
   const S = { facts: {}, draw: {}, det: {}, pending: {}, livePbp: {}, rerender: null };
   try { Object.assign(S.det, JSON.parse(sessionStorage.getItem("eleven-lt-det") || "{}")); } catch (e) { /* none */ }
-  const saveDet = () => { try { const keep = {}; Object.entries(S.det).slice(-120).forEach(([k, v]) => (keep[k] = v)); sessionStorage.setItem("eleven-lt-det", JSON.stringify(keep)); } catch (e) { /* none */ } };
+  const saveDet = () => { try { const keep = {}; Object.entries(S.det).slice(-60).forEach(([k, v]) => (keep[k] = v)); sessionStorage.setItem("eleven-lt-det", JSON.stringify(keep)); } catch (e) { /* none */ } };
   function loadOnce(kind, id, url) {
     if (S[kind][id] !== undefined) return;
     S[kind][id] = null;
@@ -57,7 +79,7 @@
     fetch(`/api/match?event=${encodeURIComponent(id)}&code=${encodeURIComponent(code)}`).then((r) => (r.ok ? r.json() : null)).then((m) => {
       if (!m || !Array.isArray(m.points)) return;
       if (m.status === "live") { S.livePbp[k] = { ...pbpStats(m), raw: m.points, at: Date.now() }; }
-      else { S.det[k] = pbpStats(m); saveDet(); }
+      else { S.det[k] = { ...pbpStats(m), raw: m.points }; saveDet(); }
       S.rerender && S.rerender();
     }).catch(() => {});
     return live ? S.livePbp[k] : S.det[k];
@@ -171,6 +193,20 @@
       }
     }
     const pa = f && f.players ? f.players[pidOf(f, A.name)] : null, pb = f && f.players ? f.players[pidOf(f, B.name)] : null;
+    if (h && h.last && /^(final|semi-final)$/.test(h.last.r || "") && h.last.e !== "this event") bits.unshift(`A rematch of the ${h.last.r} at ${h.last.e}.`);
+    const dr = S.draw[d.event] || null;
+    [[A, B, pa], [B, A, pb]].forEach(([X, Y, p]) => {
+      if (!p || m.team) return;
+      const sd = seedOf(dr, X.name), sk = streak(f, d, X.name, m.start);
+      const who = [p.defending ? "the defending champion" : "", sd === 1 ? "the top seed" : ""].filter(Boolean).join(" and ");
+      if (who) bits.push(`${short(X, Y)} is ${who}.`);
+      if (sk && sk.t === "W" && sk.n >= 6) bits.push(`${short(X, Y)} has won ${his(p, X.name)} last ${sk.n} matches; the last defeat was to ${p.lastLoss ? `${p.lastLoss.opp} at ${p.lastLoss.e}` : "someone else"}.`);
+      if (p.age && p.age <= 20) bits.push(`${short(X, Y)} is ${p.age}.`);
+    });
+    const lefty = [[A, pa], [B, pb]].filter(([, p]) => p && p.hand === "left").map(([X]) => short(X, X === A ? B : A));
+    if (lefty.length === 1) bits.push(`${lefty[0]} is the left-hander.`);
+    const pen = [[A, pa], [B, pb]].filter(([, p]) => p && p.grip === "penhold").map(([X]) => short(X, X === A ? B : A));
+    if (pen.length === 1) bits.push(`${pen[0]} plays with the penhold grip.`);
     const form = (p, s, o) => p && p.season && p.season[0] + p.season[1] >= 5 ? `${short(s, o)} ${p.season[0]}-${p.season[1]}${p.titles ? ` (${p.titles} title${p.titles === 1 ? "" : "s"})` : ""}` : "";
     const sub = [form(pa, A, B), form(pb, B, A)].filter(Boolean);
     return { t: m.start, key: `${m.code}|start`, code: m.code, kind: "start", tag: m.status === "live" ? "Under way" : "Started",
@@ -191,18 +227,37 @@
     const title = nx && nx.title;
     const how = [deficit >= 2 ? `from ${at[1]}-${at[0]} down` : "", decider ? "in a deciding game" : ""].filter(Boolean).join(", ");
     const rk = (s) => (s.rank ? ` (${s.rank})` : "");
-    const head = upset
-      ? `${W.name} (${W.rank ? `world no. ${W.rank}` : "outside the top 100"}) ${verbS(W.name, "beat")} ${L.name} (no. ${L.rank}) ${sc}${how ? `, ${how}` : ""}`
-      : title ? `${W.name} ${plural(W.name) || m.team ? "are" : "is"} ${nx.event.toLowerCase()} champion${plural(W.name) || m.team ? "s" : ""}, beating ${L.name} ${sc}${how ? ` ${how}` : ""}`
-      : `${W.name}${rk(W)} ${m.team || plural(W.name) ? "beat" : "beats"} ${L.name}${rk(L)} ${sc}${how ? `, ${how}` : ""}`;
-    const body = [];
-    // the match itself, from the point by point
     const st = wantDet && !m.team && m.code ? detail(id, m.code, false) : S.det[`${id}|${m.code}`];
+    const pl = m.team || plural(W.name), v = (x) => (pl ? x : x.replace(/^(\w+)/, (w) => (/(s|sh|ch|x)$/.test(w) ? w + "es" : w + "s")));
+    const gs = (m.games || []).filter(over), lastG = gs[gs.length - 1] || [0, 0];
+    const easy = gs.length && gs.every((g) => Math.abs(g[0] - g[1]) >= 5);
+    const mpSaved = st && !st.partial ? st.saved.mp[w] : 0;
+    let verb;
+    if (upset) verb = pick(m.code, ["stun", "knock out", "upset"]);
+    else if (mpSaved) verb = `survive ${mpSaved === 1 ? "a match point" : `${num(mpSaved)} match points`} to beat`;
+    else if (deficit >= 2) verb = `fight back from ${at[1]}-${at[0]} down to beat`;
+    else if (decider && Math.abs(lastG[0] - lastG[1]) === 2) verb = pick(m.code, ["edge", "edge past", "squeeze past"]);
+    else if (m.score[1 - w] === 0 && easy) verb = pick(m.code, ["cruise past", "brush aside", "sweep aside"]);
+    else if (m.score[1 - w] === 0) verb = pick(m.code, ["sweep past", "beat"]);
+    else verb = pick(m.code, ["beat", "see off", "get past", "beat"]);
+    const tail = deficit >= 2 || mpSaved ? (decider ? " in a deciding game" : "") : decider && !/edge|squeeze/.test(verb) ? " in a deciding game" : "";
+    const head = title
+      ? `${W.name} ${pl ? "win" : "wins"} the ${nx.event.toLowerCase()} title, beating ${L.name} ${sc}${tail}`
+      : upset
+      ? `${W.name} (${W.rank ? `world no. ${W.rank}` : "outside the top 100"}) ${v(verb)} ${L.name} (no. ${L.rank}) ${sc}${tail}`
+      : `${W.name}${rk(W)} ${v(verb)} ${L.name}${rk(L)} ${sc}${tail}`;
+    const body = [];
+    const fW = pf(f, W.name), fL = pf(f, L.name);
+    if (fL && fL.defending) body.push(`${sl}, the defending champion, ${plural(L.name) ? "are" : "is"} out.`);
+    // runs: the winner's streak, or the loser's ended
+    const sW = !m.team && streak(f, d, W.name, null), sL = !m.team && streak(f, d, L.name, m.end);
+    if (sL && sL.t === "W" && sL.n >= 6) body.push(`It ends ${sl}'s run of ${sL.n} straight wins.`);
+    else if (sW && sW.t === "W" && sW.n >= 6) body.push(`That is ${his(fW, W.name)} ${ordN(sW.n)} win in a row.`);
     if (st && !st.partial && st.n > 20) {
       const P = (i) => st.pts[i] ?? 0;
       if (st.saved.mp[w]) {
-        const at = st.mpAt.filter((x) => x.by === w).pop();
-        body.push(`${sw} saved ${st.saved.mp[w] === 1 ? "a match point" : `${num(st.saved.mp[w])} match points`}${at ? `, the last at ${at.sc.join("-")} in game ${at.game}` : ""}.`);
+        const mp = st.mpAt.filter((x) => x.by === w).pop();
+        if (mp) body.push(`${cap(he(fW, W.name))} saved the last of them at ${mp.sc.join("-")} in game ${mp.game}.`);
       }
       if (P(1 - w) > P(w)) body.push(`${sl} won more points, ${P(1 - w)} to ${P(w)}.`);
       else if (st.best.n >= 6) body.push(`${short(m.sides[st.best.side], m.sides[1 - st.best.side])} won ${num(st.best.n)} points in a row in game ${st.best.game}${st.best.from ? `, from ${st.best.from.join("-")} to ${st.best.to.join("-")}` : ""}.`);
@@ -210,7 +265,13 @@
       if (fg && fg.down >= 5 && body.length < 2) body.push(`${sw} came from ${fg.down} points down to win game ${fg.game}.`);
     }
     const marathon = (m.games || []).find((g) => Math.max(...g) >= 14);
-    if (marathon && body.length < 2) body.push(`Game ${m.games.indexOf(marathon) + 1} went to ${Math.max(...marathon)}-${Math.min(...marathon)}.`);
+    if (marathon && body.length < 3) body.push(`Game ${m.games.indexOf(marathon) + 1} went to ${Math.max(...marathon)}-${Math.min(...marathon)}.`);
+    const mins0 = m.start && m.end ? Math.round((Date.parse(m.end) - Date.parse(m.start)) / 6e4) : 0;
+    const longest = Math.max(0, ...(d.results || []).filter((x) => !x.team && x.start && x.end && x.code !== m.code).map((x) => (Date.parse(x.end) - Date.parse(x.start)) / 6e4));
+    if (!m.team && mins0 >= 50 && mins0 > longest && (d.results || []).length >= 4) body.push(`At ${mins0} minutes it is the longest match of the event so far.`);
+    const pth = !m.team && path(d, W.name, null);
+    if (pth && pth.length >= 2 && pth.every((r) => r.won)) { const dropped = pth.reduce((a, r) => a + r.lost, 0); body.push(dropped === 0 ? `${cap(he(fW, W.name))} ${plural(W.name) ? "have" : "has"} not dropped a game all week.` : `${cap(he(fW, W.name))} ${plural(W.name) ? "have" : "has"} dropped ${num(dropped)} game${dropped === 1 ? "" : "s"} in ${num(pth.length)} matches this week.`); }
+    if (fW && fW.age && fW.age <= 20 && fL && fL.age && fL.age - fW.age >= 5) body.push(`${sw} is ${fW.age}, ${fL.age - fW.age} years younger than ${sl}.`);
     // the head-to-head, counting this match
     const h = !m.team && h2h(f, d, W.name, L.name, null);
     if (h && h.n) {
@@ -241,7 +302,7 @@
     if (mins > 5 && mins < 240) stats.push(`${mins} min`);
     const games = (m.games || []).map((g) => `${g[w]}-${g[1 - w]}`).join(", ");
     return { t: m.end || m.start, key: m.code, code: m.code, kind: title ? "title" : upset ? "upset" : "result", tag: title ? "Champion" : upset ? "Upset" : "Result",
-      head, body: body.slice(0, 4).join(" "), sub: [m.label, m.team ? "" : games].filter(Boolean).join(" · "), stats: stats.join(" · "),
+      head, body: body.slice(0, 5).join(" "), sub: [m.label, m.team ? "" : games].filter(Boolean).join(" · "), stats: stats.join(" · "),
       alt: `${m.sides[0].name} v ${m.sides[1].name} has finished.`, upset, decider, mins, names: `${sw} v ${sl}` };
   }
 
@@ -249,15 +310,22 @@
   function moments(id, m, st) {
     const out = [], A = m.sides[0], B = m.sides[1], nmS = (i) => short(m.sides[i], m.sides[1 - i]);
     if (!st || !st.raw) return out;
-    // a time for each point: points already played when the page first saw them are spread between the start and then
-    const k = `${id}|${m.code}`, seen = S.livePbp[k];
     const all = [];
     st.raw.forEach((g, gi) => g.forEach((p) => all.push({ ...p, game: gi + 1 })));
-    seen.first = seen.first || { at: seen.at, n: all.length };
-    seen.times = seen.times || [];
-    const t0 = Date.parse(m.start || "") || seen.first.at - 60000;
-    all.forEach((p, i) => { if (!seen.times[i]) seen.times[i] = i < seen.first.n ? t0 + ((i + 1) / Math.max(1, seen.first.n)) * (seen.first.at - t0) : seen.at; });
-    const iso = (i) => new Date(seen.times[i]).toISOString();
+    // a time for each point. WTT gives none, so: a finished match spreads its points evenly between its start and end;
+    // in a match on now, points already played when the page first saw them are spread between the start and then
+    let times;
+    const t0 = Date.parse(m.start || "");
+    if (m.status !== "live" && m.end && t0) times = all.map((p, i) => t0 + ((i + 1) / all.length) * (Date.parse(m.end) - t0));
+    else {
+      const seen = S.livePbp[`${id}|${m.code}`] || st;
+      seen.first = seen.first || { at: seen.at || Date.now(), n: all.length };
+      seen.times = seen.times || [];
+      const s0 = t0 || seen.first.at - 60000;
+      all.forEach((p, i) => { if (!seen.times[i]) seen.times[i] = i < seen.first.n ? s0 + ((i + 1) / Math.max(1, seen.first.n)) * (seen.first.at - s0) : seen.at || Date.now(); });
+      times = seen.times;
+    }
+    const iso = (i) => new Date(times[i]).toISOString();
     const won = [0, 0];
     let runSide = -1, runN = 0, runFrom = null;
     for (let i = 0; i < all.length; i++) {
@@ -281,11 +349,12 @@
         const g = all.filter((x) => x.k === "p" && x.game === p.game);
         let sv = 0, svMP = false;
         g.forEach((x, j) => { if (x.tag && g[j + 1] && g[j + 1].w !== (x.h > x.a ? 0 : 1) && (x.h > x.a ? 0 : 1) !== w) { sv++; if (x.tag === "MP") svMP = true; } });
-        const need = Math.ceil((m.best || st.best || 7) / 2);
+        const need = Math.ceil((m.best || 7) / 2);
         const lead = won[w] >= need ? `${verbS(m.sides[w].name, "win")} the match ${won[w]}-${won[1 - w]}` : won[0] === won[1] ? `${verbS(m.sides[w].name, "level")} at ${won[w]}-${won[1 - w]}` : won[w] > won[1 - w] ? `${verbS(m.sides[w].name, "lead")} ${won[w]}-${won[1 - w]}` : `${verbS(m.sides[w].name, "cut")} it to ${won[w]}-${won[1 - w]}`;
         const pt = svMP ? "match point" : "game point";
         const extra = sv ? `, after saving ${sv === 1 ? `a ${pt}` : `${num(sv)} ${pt}s`}` : runSide === w && runN >= 4 ? `, winning the last ${num(runN)} points` : "";
         const matchOver = m.status !== "live";
+        if (won[w] >= need && m.status !== "live") continue;   // the result says it
         out.push({ t: iso(i), key: `${m.code}|g${p.game}`, code: m.code, kind: "moment", tag: `Game ${p.game}`, live: true,
           head: `${nmS(w)} ${verbS(m.sides[w].name, "take")} game ${p.game} ${Math.max(p.h, p.a)}-${Math.min(p.h, p.a)} and ${lead}${extra}`,
           sub: `${A.name} v ${B.name} · ${m.label || ""}`, done: matchOver });
@@ -298,7 +367,11 @@
       const p = all[j];
       if (!p || over([p.h, p.a])) return;   // a run that ended a game is told in that game's line
       out.push({ t: iso(j), key: `${m.code}|run${j}`, code: m.code, kind: "moment", tag: "Run", live: true,
-        head: `${nmS(runSide)} ${ongoing ? `${verbS(m.sides[runSide].name, "have")} won` : verbS(m.sides[runSide].name, "win")} ${num(runN)} points in a row in game ${p.game}, from ${me(runFrom).join("-")} to ${me([p.h, p.a]).join("-")}`,
+        head: (() => {
+          const f0 = me(runFrom), f1 = me([p.h, p.a]), gpSaved = f0[1] >= 10 && f0[1] - f0[0] >= 1 ? Math.min(runN, f0[1] - f0[0]) : 0;
+          if (gpSaved >= 2) return `${nmS(runSide)} ${verbS(m.sides[runSide].name, "save")} ${num(gpSaved)} game points in a row in game ${p.game}, from ${f0.join("-")} to ${f1.join("-")}`;
+          return `${nmS(runSide)} ${ongoing ? `${verbS(m.sides[runSide].name, "have")} won` : verbS(m.sides[runSide].name, "win")} ${num(runN)} points in a row in game ${p.game}, from ${f0.join("-")} to ${f1.join("-")}`;
+        })(),
         sub: `${A.name} v ${B.name} · ${m.label || ""}` });
     }
     return out;
@@ -348,10 +421,11 @@
     const starts = opts.lite ? [] : (d.results || []).concat(d.live || []).filter((m) => m.start && m.sides && m.sides.length === 2).map((m) => preview(m, f, d));
     let mom = [];
     if (!opts.lite) for (const m of (d.live || []).filter((x) => !x.team).slice(0, 3)) mom = mom.concat(moments(id, m, detail(id, m.code, true)));
-    for (const k of Object.keys(S.livePbp)) {   // moments of matches that have finished since: kept, hidden in Hide results mode
-      if (opts.lite || !k.startsWith(id + "|")) continue;
-      const code = k.slice(id.length + 1), m = (d.results || []).find((x) => x.code === code);
-      if (m && !(d.live || []).some((x) => x.code === code)) mom = mom.concat(moments(id, { ...m, status: "final" }, S.livePbp[k]).map((x) => ({ ...x, done: true })));
+    // finished matches, game by game (hidden in Hide results mode until tapped)
+    if (!opts.lite) for (const m of d.results || []) {
+      if (m.team || !m.code) continue;
+      const st = S.det[`${id}|${m.code}`];
+      if (st && st.raw && !st.partial) mom = mom.concat(moments(id, { ...m, status: "final" }, st).map((x) => ({ ...x, done: true })));
     }
     const sess = opts.lite ? [] : sessions(d, (d.results || []).length >= (opts.cap || 150), f, dr, id);
     const since = Date.now() - 5 * 864e5;
@@ -391,8 +465,7 @@
     days.forEach((g, i) => {
       const openNow = (i === 0 && active) || box._open.has(g.k);
       if (!openNow) return;
-      const shown = i === 0 && active && !box._all ? g.items.slice(0, SHOW) : g.items;
-      shown.filter((x) => x.code && (x.kind === "result" || x.kind === "upset" || x.kind === "title")).forEach((x) => want.add(x.code));
+      g.items.filter((x) => x.code && (x.kind === "result" || x.kind === "upset" || x.kind === "title")).forEach((x) => want.add(x.code));
     });
     const L = lines(id, d, { detail: want });
     box.hidden = !L.length;
