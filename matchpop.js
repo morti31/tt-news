@@ -64,9 +64,18 @@
     return `<svg class="mp-mom" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="${W}" y1="${mid}" y2="${mid}" class="axis"/><path d="${d}"/></svg>`;
   }
 
+  // WTT's server field usually names the server of the next point, so a point's server is the previous point's field
+  function servers(pts) {
+    const ps = pts.filter((x) => x.k === "p");
+    const shifted = ps.length > 2 && ps[0].s !== ps[1].s && ps[1].s === ps[2].s;
+    const out = new Map();
+    ps.forEach((x, i) => out.set(x, shifted ? (i ? ps[i - 1].s : x.s) : x.s));
+    return out;
+  }
+
   function pointList(m, pts, isLastGame) {
     const names = m.sides.map(surname);
-    const rows = [];
+    const rows = [], sv = servers(pts);
     let run = 0, last = null;
     pts.forEach((q, i) => {
       if (q.k === "to") { rows.push(`<li class="mp-to">Time-out${q.by !== null && q.by !== undefined ? `: ${esc(names[q.by])}` : ""} at ${q.h}-${q.a}</li>`); return; }
@@ -76,7 +85,7 @@
       const tag = q.tag === "MP" ? "Match point" : q.tag === "GP" ? "Game point" : "";
       const end = Math.max(q.h, q.a) >= 11 && Math.abs(q.h - q.a) >= 2;
       rows.push(`<li class="mp-pt w${q.w}${end ? " end" : ""}"><span class="mp-sc"><b class="${q.w === 0 ? "on" : ""}">${q.h}</b>-<b class="${q.w === 1 ? "on" : ""}">${q.a}</b></span>
-        <span class="mp-who"><span class="mp-chip"></span>${esc(names[q.w])}${q.s !== null && q.s !== undefined ? `<small>${q.s === q.w ? "on serve" : "on return"}</small>` : ""}</span>
+        <span class="mp-who"><span class="mp-chip"></span>${esc(names[q.w])}${sv.get(q) !== null && sv.get(q) !== undefined ? `<small>${sv.get(q) === q.w ? "on serve" : "on return"}</small>` : ""}</span>
         <span class="mp-tags">${end ? `<em>${m.status !== "live" && last === q.w && isLastGame && !next ? "Match" : "Game"} ${esc(names[q.w])}</em>` : tag ? `<em>${tag}</em>` : ""}${runEnds && run >= 4 ? `<em class="run">${run} in a row</em>` : ""}</span></li>`);
     });
     return `<ol class="mp-pts">${rows.reverse().join("")}</ol>`;   // newest first
@@ -111,7 +120,7 @@
     const tabs = games.map((_, i) => `<button type="button" data-game="${i}" aria-pressed="${i === g}">G${i + 1}<span>${(m.games[i] || []).join("-")}</span></button>`).join("");
     const pts = games[g] || [];
     const won = pts.filter((x) => x.k === "p").reduce((t, x) => (t[x.w]++, t), [0, 0]);
-    const srv = pts.filter((x) => x.k === "p" && x.s === x.w).reduce((t, x) => (t[x.w]++, t), [0, 0]);
+    const sv = servers(pts), srv = pts.filter((x) => x.k === "p" && sv.get(x) === x.w).reduce((t, x) => (t[x.w]++, t), [0, 0]);
     const names = m.sides.map(surname);
     body.innerHTML = `${current.back ? '<button type="button" class="mp-back">‹ Back to the tie</button>' : ""}<p class="mp-meta">${live ? `<span class="live-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Result"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
       ${scoreboard(m)}
