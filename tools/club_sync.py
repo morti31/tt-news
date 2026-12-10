@@ -241,7 +241,7 @@ def tleague(gender):
                             "status": "finished" if sc else "scheduled"})
     return {"season": f"{year}-{str(year + 1)[2:]}", "source": {"name": "T.League", "url": f"{TL}/ranking/"},
             "table": {"columns": ["p", "w", "l", "matches", "pts"], "groups": [{"name": None, "rows": rows}],
-                      "note": "Three points for a win, two for a win after the Victory Match, one for a loss after the Victory Match. The top two reach the play-off final."},
+                      "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."},
             "matches": matches}
 
 

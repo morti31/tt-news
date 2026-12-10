@@ -1,7 +1,295 @@
 {
-  "updated": "2026-12-10T09:55:00Z",
+  "updated": "2026-12-10T12:10:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "tleague-2026-27-hirano-kyushu-karina-sweep-kyoto-kaguya-rise",
+      "category": "Clubs",
+      "kind": "Update",
+      "league": "t-league",
+      "date": "2026-12-10",
+      "published": "2026-12-10T12:10:00Z",
+      "headline": "Miu Hirano concedes five points as Kyushu Karina beat Kyoto 4-0 to climb off the bottom of the T.League",
+      "summary": "Hirano won her singles 11-0, 11-3, 11-2 and Kyushu did not drop a game in Kyoto, moving above their hosts into fifth place.",
+      "matches": [
+        {
+          "label": "Women's league",
+          "event": "Nojima T.League",
+          "sides": [
+            {
+              "name": "Kyoto Kaguya Rise",
+              "nat": "JPN"
+            },
+            {
+              "name": "Kyushu Karina",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            0,
+            4
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Miku Izumo / Maki Shiomi"
+                },
+                {
+                  "name": "Chiko Fujita / Narumi Shudo"
+                }
+              ],
+              "score": [
+                0,
+                2
+              ],
+              "games": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shiki Kusakabe",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Miu Hirano",
+                  "nat": "JPN"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  0,
+                  11
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  2,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Yukari Sugasawa",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Chiko Fujita",
+                  "nat": "JPN"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  4,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Miku Izumo",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Kokomi Ishida",
+                  "nat": "JPN"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  6,
+                  11
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  6,
+                  11
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        "Miu Hirano won her singles 11-0, 11-3, 11-2 as Kyushu Karina beat Kyoto Kaguya Rise 4-0 in Kyoto on Thursday, lifting them off the bottom of the Japanese women's T.League.",
+        "Hirano, the world No 23, conceded five points in three games to Shiki Kusakabe. Chiko Fujita and Narumi Shudo had put Kyushu ahead by winning the doubles 2-0 against Miku Izumo and Maki Shiomi, and Fujita then beat Yukari Sugasawa 3-0. Kokomi Ishida completed the sweep against Izumo, taking the second game on the sudden-death point at 10-10.",
+        "It was Kyushu's third win in 14 matches, in their first outing since a 4-0 defeat at Nippon Paint Mallets on 14 November. A 4-0 victory is worth four points in the T.League, which takes them to 13, one more than Kyoto, and into fifth of the six teams. The top two reach the play-off final.",
+        "Kyoto are at home again on Friday, against Nippon Life Red Elf at 10am UK time. They meet Kyushu again on 19 December, this time as the visitors."
+      ],
+      "sources": [
+        {
+          "name": "T.League: Kyoto Kaguya Rise v Kyushu Karina, 10 December (Japanese)",
+          "url": "https://tleague.jp/schedule/detail.php?id=1358"
+        },
+        {
+          "name": "T.League: points system (Japanese)",
+          "url": "https://tleague.jp/about/"
+        },
+        {
+          "name": "ITTF world ranking (WTT)",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ],
+      "league_table": {
+        "comp": "tleague-women",
+        "label": "T.League women's table",
+        "as_of": "T.League standings before this result",
+        "page": "/clubs/t-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Top Otome Pingpongs Nagoya",
+                  "pts": 35,
+                  "p": 15,
+                  "w": 11,
+                  "l": 4,
+                  "for": 39,
+                  "against": 27,
+                  "diff": 12
+                },
+                {
+                  "pos": 2,
+                  "team": "Nippon Paint Mallets",
+                  "pts": 34,
+                  "p": 14,
+                  "w": 10,
+                  "l": 4,
+                  "for": 38,
+                  "against": 21,
+                  "diff": 17
+                },
+                {
+                  "pos": 3,
+                  "team": "Nippon Life Red Elf",
+                  "pts": 25,
+                  "p": 10,
+                  "w": 7,
+                  "l": 3,
+                  "for": 28,
+                  "against": 14,
+                  "diff": 14
+                },
+                {
+                  "pos": 4,
+                  "team": "Kinoshita Abyell Kanagawa",
+                  "pts": 20,
+                  "p": 13,
+                  "w": 6,
+                  "l": 7,
+                  "for": 25,
+                  "against": 31,
+                  "diff": -6
+                },
+                {
+                  "pos": 5,
+                  "team": "Kyoto Kaguya Rise",
+                  "pts": 12,
+                  "p": 13,
+                  "w": 3,
+                  "l": 10,
+                  "for": 18,
+                  "against": 36,
+                  "diff": -18
+                },
+                {
+                  "pos": 6,
+                  "team": "Kyushu Karina",
+                  "pts": 9,
+                  "p": 13,
+                  "w": 2,
+                  "l": 11,
+                  "for": 19,
+                  "against": 38,
+                  "diff": -19
+                }
+              ]
+            }
+          ],
+          "note": "Three points for a win, two for a win after the Victory Match, one for a loss after the Victory Match. The top two reach the play-off final."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-10T10:00:00Z",
+              "home": "Kyoto Kaguya Rise",
+              "away": "Kyushu Karina",
+              "score": [
+                0,
+                4
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-11T10:00:00Z",
+              "home": "Kyoto Kaguya Rise",
+              "away": "Nippon Life Red Elf",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-12T08:00:00Z",
+              "home": "Kinoshita Abyell Kanagawa",
+              "away": "Nippon Paint Mallets",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T07:00:00Z",
+              "home": "Kinoshita Abyell Kanagawa",
+              "away": "Nippon Life Red Elf",
+              "status": "scheduled"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "lee-seungsoo-15-joins-boram-hallelujah-2027",
       "kind": "Update",
