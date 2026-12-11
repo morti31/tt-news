@@ -1,7 +1,7 @@
 {
  "id": "cl-women",
  "auto": false,
- "updated": "2026-12-07T08:32:34Z",
+ "updated": "2026-12-11T12:13:00Z",
  "season": "2026-27",
  "status": "Stage 2 (single group of eight): two rounds played; rounds 3 and 4 on 15-16 and 19-20 December",
  "source": {
@@ -448,6 +448,14 @@
    "round": "Stage 2, round 2"
   },
   {
+   "when": "2026-12-15T17:00:00Z",
+   "home": "TTC Berlin eastside",
+   "away": "SKST Plus Hodonín",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, round 3"
+  },
+  {
    "when": null,
    "home": "Saint-Quentin TT",
    "away": "KTS Enea Siarkopol Tarnobrzeg",
@@ -524,6 +532,10 @@
   {
    "name": "PZTS: Tarnobrzeg's Champions League dates",
    "url": "https://www.pzts.pl/aktualnosci/liga-mistrzyn-terminy-domowy-meczow-enei-siarkopolu-tarnobrzeg/"
+  },
+  {
+   "name": "ttc berlin eastside: fixtures and results",
+   "url": "https://ttc-berlin-eastside.de/1-Damen/Spielplan-Ergebnisse/"
   }
  ]
 }

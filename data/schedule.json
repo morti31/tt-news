@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:13:00Z",
+  "updated": "2026-12-11T12:13:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027, and the 2027 Feeders, checked 7 December 2026. Organisers may amend dates.",
   "events": [
     {
@@ -377,6 +377,18 @@
       "series": "Continental",
       "type": "Continental cup",
       "prestige": 2
+    },
+    {
+      "id": "asian-cup-2027",
+      "name": "Asian Cup",
+      "start": "2027-01-27",
+      "end": "2027-01-31",
+      "city": "Nanning",
+      "country": "China",
+      "venue": "Guangxi Sports Center",
+      "series": "Continental",
+      "type": "Continental cup",
+      "prestige": 2.5
     },
     {
       "id": "europe-top16-2027",
