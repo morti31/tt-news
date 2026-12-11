@@ -73,6 +73,48 @@
     return out;
   }
 
+  // Replays from the first serve, anywhere a finished match is shown (the same rule as live.js on event pages): the
+  // stream that was on air when the match started, from data/wtt-streams.json (saved by GitHub), a few seconds early
+  const R = (() => {
+    let S = null, p = null;
+    const load = () => p || (p = fetch("/data/wtt-streams.json").then((r) => (r.ok ? r.json() : {})).then((d) => (S = d.streams || [])).catch(() => (S = [])));
+    const q0 = () => { const q = document.querySelector("[data-replay-q], [data-stream-q]"); return q ? (q.dataset.replayQ || q.dataset.streamQ || "") : ""; };
+    // WTT's start time is the scheduled one; a match that follows another on its table really starts when that one
+    // ends, so take the latest finish on the same table before this match ended (fed from /api/live by note())
+    const ends = {};
+    const note = (d) => [...((d && d.results) || [])].forEach((m) => { const e = Date.parse(m.end); if (!isNaN(e)) (ends[m.table || ""] = ends[m.table || ""] || new Set()).add(e); });
+    function begin(start, end, table) {
+      let t = Date.parse(start);
+      const e = Date.parse(end), prev = isNaN(e) ? [] : [...(ends[table || ""] || [])].filter((x) => x > t && x < e - 300000);
+      return prev.length ? Math.max(t, ...prev) : t;
+    }
+    function url(start, table, q, end) {
+      const t = begin(start, end, table), words = String(q || q0()).toLowerCase().split(/\s+/).filter(Boolean);
+      if (!S || !S.length || isNaN(t) || !words.length) return "";
+      const tb = table ? String(table).replace(/^table\s*/i, "T").replace(/\s+/g, "").toUpperCase() : "";
+      // stream tags drop the year when it sits after "Presented by" ("WTT Finals Hong Kong"): years count only if the tag has one
+      const fits = (tag) => words.every((w) => tag.includes(w) || (/^\d{4}$/.test(w) && !/\b20\d\d\b/.test(tag)));
+      const hits = S.filter((s) => fits(s.tag.toLowerCase()) && Date.parse(s.start) <= t && t < Date.parse(s.end));
+      const s = (tb && hits.find((x) => x.table && x.table.toUpperCase() === tb)) || (hits.length === 1 && (!tb || !hits[0].table) ? hits[0] : null);
+      return s ? `https://www.youtube.com/watch?v=${encodeURIComponent(s.id)}&t=${Math.max(0, Math.round((t - Date.parse(s.start)) / 1000) - 20)}s` : "";
+    }
+    // Cards drawn as links (the homepage's On now) get a span that opens YouTube, since a link can't hold a link
+    function attach(root) {
+      const rows = (root || document).querySelectorAll("[data-start]:not([data-rp])");
+      if (rows.length) load().then(() => rows.forEach((el) => {
+        el.dataset.rp = "1";
+        const u = url(el.dataset.start, el.dataset.table, "", el.dataset.end), at = u && el.querySelector(".ev, .mc-label, .lv-meta > span:last-child");
+        if (!at) return;
+        at.insertAdjacentHTML("beforeend", el.closest("a") ? ` <span class="rp-watch" role="link" tabindex="0" data-href="${esc(u)}">Replay</span>` : ` <a class="rp-watch" href="${esc(u)}" target="_blank" rel="noopener">Replay</a>`);
+      }));
+    }
+    const go = (e) => { const x = e.target.closest && e.target.closest("span.rp-watch[data-href]"); if (!x) return; e.preventDefault(); e.stopPropagation(); window.open(x.dataset.href, "_blank", "noopener"); };
+    document.addEventListener("click", go, true);
+    document.addEventListener("keydown", (e) => { if (e.key === "Enter") go(e); }, true);
+    return { load, url, attach, note, has: (ev) => !!Object.keys(ends).length };
+  })();
+  window.ElevenReplay = R;
+
   function pointList(m, pts, isLastGame) {
     const names = m.sides.map(surname);
     const rows = [], sv = servers(pts);
@@ -128,7 +170,14 @@
     const first = pp[0], from = first && !whole ? (first.w === 0 ? [first.h - 1, first.a] : [first.h, first.a - 1]) : null;
     const key = (i) => `${esc(names[i])} won ${won[i]} point${won[i] === 1 ? "" : "s"}${whole ? ` (${srv[i]} on serve)` : ""}`;
     const names = m.sides.map(surname);
+    if (!live && m.start && !m.team && !R.tried) {
+      R.tried = true;   // stream times and the day's finishes, once a visit, then draw again with the link
+      Promise.all([R.load(), R.has() ? null : fetch(`/api/live?event=${encodeURIComponent(current.event)}&all=1`).then((r) => r.json()).then(R.note).catch(() => {})])
+        .then(() => { if (data === m) draw(); });
+    }
+    const rp = !live && m.start && !m.team ? R.url(m.start, m.table, "", m.end) : "";
     body.innerHTML = `${current.back ? '<button type="button" class="mp-back">‹ Back to the tie</button>' : ""}<p class="mp-meta">${live ? `<span class="live-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Result"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
+      ${rp ? `<p class="mp-replay"><a class="rp-watch" href="${esc(rp)}" target="_blank" rel="noopener">Watch from the first serve</a></p>` : ""}
       ${scoreboard(m)}
       ${games.length ? `<div class="mp-tabs" role="group" aria-label="Game">${tabs}</div>
       <div class="mp-game"><div class="mp-key"><span class="s0"><span class="mp-chip"></span>${key(0)}</span><span class="s1"><span class="mp-chip"></span>${key(1)}</span></div>

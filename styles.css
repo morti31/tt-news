@@ -1894,6 +1894,7 @@ html.spoil .champ:not(.rv)::after, html.spoil .cl-comp:not(.rv) caption::after {
 .lv-ctx{margin:8px 0 0;font-size:13px;line-height:1.4;color:var(--muted)}
 html.spoil .lv-card:not(.rv) .lv-ctx{display:none}
 .rp-watch{margin-left:6px;font-weight:700;color:var(--live);text-decoration:none;white-space:nowrap}.rp-watch::before{content:"\25B6\FE0E ";font-size:.8em}.rp-watch:hover{text-decoration:underline}
+.score-card .rp-watch{color:#ffb81c;cursor:pointer}.mp-replay{margin:4px 0 10px}.mp-replay .rp-watch{margin:0;font-size:15px}
 .mc-find{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;width:100%}
 .mc-find input,.mc-find select{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink)}
 .mc-find input{flex:1 1 180px;min-width:0}

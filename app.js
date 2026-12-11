@@ -174,7 +174,7 @@
           const won = live ? -1 : (m.score[0] > m.score[1] ? 0 : 1);
           const wr = (s) => (s && s.rank ? `<span class="wr" title="World No ${s.rank}">${s.rank}</span>` : "");
           const side = (i) => `<span class="row${won === i ? " won" : ""}"><span>${flagOf(m.sides[i].nat)}${esc(m.sides[i].name)}${wr(m.sides[i])}</span><b>${m.score[i]}${live ? `<i class="pts">${g[i]}</i>` : ""}</b></span>`;
-          return `<a class="score-card${live ? " is-live" : ""}" href="${esc(onHub.url)}#live" data-match="${esc(onHub.wtt)}|${esc(m.code)}"><span class="ev">${live ? '<span class="live-dot"></span>Live · ' : "Result · "}${esc(m.label)}</span>${side(0)}${side(1)}${cur}</a>`;
+          return `<a class="score-card${live ? " is-live" : ""}" href="${esc(onHub.url)}#live" data-match="${esc(onHub.wtt)}|${esc(m.code)}"${!live && !m.team && m.start ? ` data-start="${esc(m.start)}" data-end="${esc(m.end || "")}" data-table="${esc(m.table || "")}"` : ""}><span class="ev">${live ? '<span class="live-dot"></span>Live · ' : "Result · "}${esc(m.label)}</span>${side(0)}${side(1)}${cur}</a>`;
         };
         // Live matches, then the next two fixtures beside the last two results, then (from the
         // quarter-finals) every semi-final and final, filled in as players go through
@@ -190,7 +190,8 @@
           + (fx.knock.length ? `<div class="lv-grp lv-knock"><span class="lab">Semi-finals and finals</span><div class="lv-ko">${fx.knock.map((k) =>
               `<div><h3>${esc(k.name)}</h3><div class="lv-strip one">${k.items.map((x) => F.card(x, onHub, { short: true })).join("")}</div></div>`).join("")}</div></div>` : "")
           + (!onHub.minor && window.ElevenText ? window.ElevenText.mini(onHub.wtt, d, onHub.url) : "");
-        if (box.dataset.h !== html) { box.dataset.h = html; box.innerHTML = html; }   // redraw only when something changed, so nothing flickers or loses a tap
+        if (box.dataset.h !== html) { box.dataset.h = html; box.innerHTML = html; }
+        if (window.ElevenReplay) { window.ElevenReplay.note(d); window.ElevenReplay.attach(box); }   // Replay links on finished matches, from the first serve   // redraw only when something changed, so nothing flickers or loses a tap
       } catch (e) { console.error("live panel", e); /* keep the last scores showing */ }
     };
     tick();

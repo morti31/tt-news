@@ -39,7 +39,7 @@
         <td class="lv-sets">${m.score[i]}</td>${cells}</tr>`;
     };
     const meta = live ? `<span class="lv-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Result";
-    return `<article class="lv-card${live ? " is-live" : ""}"${!live && m.start ? ` data-start="${esc(m.start)}" data-table="${esc(m.table || "")}"` : ""}${event && m.code ? ` data-match="${esc(event)}|${esc(m.code)}" tabindex="0" role="button" aria-label="${esc(m.sides.map((x) => x.name).join(" v "))}: point by point"` : ""}><p class="lv-meta"><span>${meta}</span><span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
+    return `<article class="lv-card${live ? " is-live" : ""}"${!live && m.start ? ` data-start="${esc(m.start)}" data-end="${esc(m.end || "")}" data-table="${esc(m.table || "")}"` : ""}${event && m.code ? ` data-match="${esc(event)}|${esc(m.code)}" tabindex="0" role="button" aria-label="${esc(m.sides.map((x) => x.name).join(" v "))}: point by point"` : ""}><p class="lv-meta"><span>${meta}</span><span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
       <table class="lv-table"><caption class="sr-only">${esc(m.sides.map((s) => s.name).join(" v "))}</caption><tbody>${row(0)}${row(1)}</tbody></table>${context(m) ? `<p class="lv-ctx">${esc(context(m))}</p>` : ""}${!live && m.end ? `<p class="done-at">${esc(new Date(m.end).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }))}, ${esc(new Date(m.end).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }))}</p>` : ""}</article>`;
   }
 
@@ -84,6 +84,7 @@
     return `https://www.youtube.com/watch?v=${encodeURIComponent(s.id)}&t=${off}s`;
   }
   function replays() {
+    if (window.ElevenReplay) { window.ElevenReplay.attach(document); return; }   // matchpop.js: the same rule, with real start times
     const rows = document.querySelectorAll("[data-start]:not([data-rp])");
     if (!rows.length) return;
     loadStreams().then(() => rows.forEach((el) => {
@@ -111,7 +112,7 @@
       const won = live ? -1 : (sc[0] > sc[1] ? 0 : 1);
       r.classList.toggle("is-live", live);
       r.classList.toggle("done", !live);
-      if (!live && m.start) { r.dataset.start = m.start; r.dataset.table = m.table || ""; }
+      if (!live && m.start) { r.dataset.start = m.start; r.dataset.end = m.end || ""; r.dataset.table = m.table || ""; }
       r.querySelector(".mc-time time").textContent = live ? "Live" : "Result";
       r.querySelectorAll(".mc-p").forEach((p, i) => p.classList.toggle("won", won === i));
       r.querySelector(".mc-sets").innerHTML = sc.map((v, i) => `<b class="${won === i ? "won" : ""}">${v}</b>`).join("");
@@ -154,6 +155,7 @@
         now.innerHTML = d.live.length ? d.live.map((m) => card(m, id)).join("") : '<p class="lv-empty">No match in play right now. Scores appear here as soon as the next one starts.</p>';
         if (done) done.innerHTML = d.results.slice(0, 12).map((m) => card(m, id)).join("");
         overlay(d, id);
+        if (window.ElevenReplay) window.ElevenReplay.note(d);
         replays();
         const lt = document.querySelector(`[data-lt="${id}"]`);
         if (lt && window.ElevenText) window.ElevenText.render(lt, id, d);
@@ -171,7 +173,7 @@
 
   // Event pages without live scores (finished events): fill in the match centre once, so every played match
   // has its result and opens point by point
-  if (!document.querySelector("[data-wtt-live]")) document.querySelectorAll(".mc[data-wtt]").forEach((el) => get(el.dataset.wtt, true).then((d) => { overlay(d, el.dataset.wtt); replays(); }).catch(() => {}));
+  if (!document.querySelector("[data-wtt-live]")) document.querySelectorAll(".mc[data-wtt]").forEach((el) => get(el.dataset.wtt, true).then((d) => { overlay(d, el.dataset.wtt); if (window.ElevenReplay) window.ElevenReplay.note(d); replays(); }).catch(() => {}));
 
   document.querySelectorAll("[data-stream-q]").forEach((el) => { if (window.ElevenStream && !el.closest(".onnow")) window.ElevenStream(el); });
 
