@@ -1,7 +1,100 @@
 {
-  "updated": "2026-12-10T20:07:00Z",
+  "updated": "2026-12-11T08:11:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "wtt-finals-hong-kong-2026-hayata-upsets-wang-manyu",
+      "category": "International",
+      "headline": "Hina Hayata saves match point to upset world No 1 Wang Manyu at the WTT Finals Hong Kong",
+      "summary": "Hina Hayata beat the defending champion, Wang Manyu, 4-3 for the first time, saving a match point in the sixth game to reach the quarter-finals.",
+      "published": "2026-12-11T08:11:00Z",
+      "date": "2026-12-11",
+      "event": "wtt-finals-hong-kong-2026",
+      "top": true,
+      "matches": [
+        {
+          "label": "Women's singles, last 16",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Hina Hayata",
+              "nat": "JPN"
+            },
+            {
+              "name": "Wang Manyu",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ],
+          "games": [
+            [
+              11,
+              9
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              11,
+              5
+            ]
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "wWqA1fgdm0Q",
+          "title": "Wang Manyu v Hina Hayata, women's singles last 16",
+          "channel": "World Table Tennis"
+        }
+      ],
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, schedule, draw and official results (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "TV Tokyo Sports via Yahoo! Japan (Japanese): Hayata beats Wang Manyu at the seventh attempt",
+          "url": "https://news.yahoo.co.jp/articles/777681cf9a84c1b847bff112f04b70e709af8c48"
+        },
+        {
+          "name": "Sanspo (Japanese): Hayata's interview after beating the world No 1",
+          "url": "https://www.sanspo.com/article/20261211-NWMA573KAZAQLDN64ZLPNCGKLM/"
+        },
+        {
+          "name": "Sina (Chinese): Wang Manyu loses to Hayata for the first time",
+          "url": "https://finance.sina.cn/2026-12-11/detail-inkctzrr6280514.d.html"
+        },
+        {
+          "name": "Sohu (Chinese): Hayata's notebook and the seven games",
+          "url": "https://m.sohu.com/a/1113409042_121096174"
+        },
+        {
+          "name": "ITTF world ranking, week 50",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ]
+    },
     {
       "id": "china-national-table-tennis-championships-2026-fuzhou-dates-singles-finals",
       "kind": "Update",
@@ -104,7 +197,6 @@
           "url": "https://www.worldtabletennis.com/rankings"
         }
       ],
-      "top": true,
       "date": "2026-12-10"
     },
     {
