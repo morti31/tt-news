@@ -1,7 +1,586 @@
 {
-  "updated": "2026-12-11T12:13:00Z",
+  "updated": "2026-12-11T16:55:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "tleague-2026-27-nippon-life-beat-kyoto-seventh-straight-defeat",
+      "category": "Clubs",
+      "kind": "Update",
+      "league": "t-league",
+      "date": "2026-12-11",
+      "published": "2026-12-11T16:52:00Z",
+      "headline": "Nippon Life Red Elf beat Kyoto 3-1 without Hina Hayata to leave Kaguya Rise bottom of the T.League",
+      "summary": "Asuka Sasao, Kaho Akae and Rin Mende won their singles as Nippon Life came from the doubles down, handing Kyoto a seventh straight defeat.",
+      "matches": [
+        {
+          "label": "Women's league",
+          "event": "Nojima T.League",
+          "sides": [
+            {
+              "name": "Kyoto Kaguya Rise",
+              "nat": "JPN"
+            },
+            {
+              "name": "Nippon Life Red Elf",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Miku Izumo / Maki Shiomi"
+                },
+                {
+                  "name": "Anne Uesawa / Asuka Sasao"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  10
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Miku Izumo",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Kaho Akae",
+                  "nat": "JPN"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  3,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  5,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shiki Kusakabe",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Asuka Sasao",
+                  "nat": "JPN"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  6,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Yukari Sugasawa",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Rin Mende",
+                  "nat": "JPN"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  6,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  1,
+                  11
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "body": [
+        "Nippon Life Red Elf beat Kyoto Kaguya Rise 3-1 in Kyoto on Friday without Hina Hayata, who was beating the world No 1 at the WTT Finals Hong Kong the same day.",
+        "Kyoto went ahead, Miku Izumo and Maki Shiomi taking the doubles against Anne Uesawa and Asuka Sasao. They did not win another match. Kaho Akae beat Izumo 3-1, Sasao beat Shiki Kusakabe by the same score and Rin Mende finished the tie against Yukari Sugasawa, taking the last game 11-1 in front of 364 spectators.",
+        "It was Kyoto's seventh defeat in a row, a run that goes back to October, and it leaves them sixth of six on 12 points, one behind Kyushu Karina. Nippon Life are third on 28 with games in hand on the two clubs above them. The top two reach the play-off final.",
+        "Nippon Life play Kinoshita Abyell Kanagawa on Sunday at 7am UK time."
+      ],
+      "sources": [
+        {
+          "name": "T.League: Kyoto Kaguya Rise v Nippon Life Red Elf, 11 December (Japanese)",
+          "url": "https://tleague.jp/schedule/detail.php?id=1359"
+        },
+        {
+          "name": "Nojima T.League release via PR Times (Japanese): result of 11 December",
+          "url": "https://prtimes.jp/main/html/rd/p/000003358.000038094.html"
+        }
+      ],
+      "league_table": {
+        "comp": "tleague-women",
+        "label": "T.League women's table",
+        "as_of": "After Friday 11 December",
+        "page": "/clubs/t-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Top Otome Pingpongs Nagoya",
+                  "pts": 35,
+                  "p": 15,
+                  "w": 11,
+                  "l": 4,
+                  "for": 39,
+                  "against": 27,
+                  "diff": 12
+                },
+                {
+                  "pos": 2,
+                  "team": "Nippon Paint Mallets",
+                  "pts": 34,
+                  "p": 14,
+                  "w": 10,
+                  "l": 4,
+                  "for": 38,
+                  "against": 21,
+                  "diff": 17
+                },
+                {
+                  "pos": 3,
+                  "team": "Nippon Life Red Elf",
+                  "pts": 28,
+                  "p": 11,
+                  "w": 8,
+                  "l": 3,
+                  "for": 31,
+                  "against": 15,
+                  "diff": 16
+                },
+                {
+                  "pos": 4,
+                  "team": "Kinoshita Abyell Kanagawa",
+                  "pts": 20,
+                  "p": 13,
+                  "w": 6,
+                  "l": 7,
+                  "for": 25,
+                  "against": 31,
+                  "diff": -6
+                },
+                {
+                  "pos": 5,
+                  "team": "Kyushu Karina",
+                  "pts": 13,
+                  "p": 14,
+                  "w": 3,
+                  "l": 11,
+                  "for": 23,
+                  "against": 38,
+                  "diff": -15
+                },
+                {
+                  "pos": 6,
+                  "team": "Kyoto Kaguya Rise",
+                  "pts": 12,
+                  "p": 15,
+                  "w": 3,
+                  "l": 12,
+                  "for": 19,
+                  "against": 43,
+                  "diff": -24
+                }
+              ]
+            }
+          ],
+          "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-10T10:00:00Z",
+              "home": "Kyoto Kaguya Rise",
+              "away": "Kyushu Karina",
+              "score": [
+                0,
+                4
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-11T10:00:00Z",
+              "home": "Kyoto Kaguya Rise",
+              "away": "Nippon Life Red Elf",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T08:00:00Z",
+              "home": "Kinoshita Abyell Kanagawa",
+              "away": "Nippon Paint Mallets",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T07:00:00Z",
+              "home": "Kinoshita Abyell Kanagawa",
+              "away": "Nippon Life Red Elf",
+              "status": "scheduled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wtt-finals-hong-kong-2026-day4-preview",
+      "category": "International",
+      "headline": "WTT Finals Hong Kong day four preview: double duty for Wang Chuqin and Sun Yingsha",
+      "summary": "Wang Chuqin and Sun Yingsha each play a singles quarter-final and the mixed doubles final on Saturday in Hong Kong.",
+      "published": "2026-12-11T16:46:00Z",
+      "date": "2026-12-12",
+      "event": "wtt-finals-hong-kong-2026",
+      "kind": "Preview",
+      "day": 4,
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, schedule, draw and official results (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "Sports ETtoday (Chinese): Lin Yun-Ju and Cheng I-Ching after their quarter-final",
+          "url": "https://sports.ettoday.net/news/3286770"
+        },
+        {
+          "name": "ITTF world ranking, week 50",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ]
+    },
+    {
+      "id": "wtt-finals-hong-kong-2026-day3-review",
+      "category": "International",
+      "headline": "WTT Finals Hong Kong day three: Matsushima survives on the day Hayata ends Wang Manyu's reign",
+      "summary": "Sora Matsushima won the last seven points to survive, Hina Hayata put out Wang Manyu and Wang Chuqin and Sun Yingsha reached the mixed doubles final.",
+      "published": "2026-12-11T16:40:00Z",
+      "date": "2026-12-11",
+      "event": "wtt-finals-hong-kong-2026",
+      "kind": "Review",
+      "day": 3,
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, schedule, draw and official results (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "Rallys (Japanese): Matsushima beats Jorgic in seven games",
+          "url": "https://rallys.online/topic/international/261211wttfinalshongkongmatsushima/"
+        },
+        {
+          "name": "TV Tokyo Sports via Yahoo! Japan (Japanese): Matsushima on his wrist",
+          "url": "https://news.yahoo.co.jp/articles/6d99adc2aba665064b9635f9dd8aa48966fe7eca"
+        },
+        {
+          "name": "Sina (Chinese): Hayata after beating Wang Manyu",
+          "url": "https://k.sina.com.cn/article_7879995911_1d5af32070680397qa.html"
+        },
+        {
+          "name": "Sina (Chinese): Wang Chuqin on beating Alexis Lebrun",
+          "url": "https://k.sina.cn/article_7879995911_1d5af3207068039a48.html"
+        },
+        {
+          "name": "Sina (Chinese): Wen Ruibo beats Jang Woojin",
+          "url": "https://k.sina.com.cn/article_7879995911_1d5af32070680397th.html"
+        },
+        {
+          "name": "TV Tokyo Sports via Yahoo! Japan (Japanese): Wen Ruibo hardly slept",
+          "url": "https://news.yahoo.co.jp/articles/bb64ceb8720830b2b57ea32ccdeed1a97f9d0481"
+        },
+        {
+          "name": "Sina (Chinese): Wang Yidi reaches the quarter-finals",
+          "url": "https://k.sina.cn/article_7879995911_1d5af32070680398lo.html"
+        },
+        {
+          "name": "Sing Tao (Chinese): Wong Chun Ting and Doo Hoi Kem after their semi-final",
+          "url": "https://www.stheadline.com/realtime-sport/3647053/WTT%E9%A6%99%E6%B8%AF%E7%B8%BD%E6%B1%BA%E8%B3%BD%E9%BB%83%E6%9D%9C%E9%85%8D13%E8%B2%A0%E6%9E%97%E6%98%80%E5%84%92%E9%84%AD%E6%80%A1%E9%9D%9C-%E7%84%A1%E7%B7%A3%E5%92%8C%E8%8E%8E%E9%A0%AD%E7%B5%84%E5%90%88%E6%9C%83%E5%B8%AB%E6%B1%BA%E8%B3%BD"
+        },
+        {
+          "name": "ITTF world ranking, week 50",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Women's singles, last 16",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Hina Hayata",
+              "nat": "JPN"
+            },
+            {
+              "name": "Wang Manyu",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ],
+          "games": [
+            [
+              11,
+              9
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              11,
+              5
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, last 16",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Sora Matsushima",
+              "nat": "JPN"
+            },
+            {
+              "name": "Darko Jorgic",
+              "nat": "SLO"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ],
+          "games": [
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              13
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              5
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, last 16",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Chen Yi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhu Yuling",
+              "nat": "MAC"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "games": [
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              14,
+              12
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              11,
+              9
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, last 16",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Wang Chuqin",
+              "nat": "CHN"
+            },
+            {
+              "name": "Alexis Lebrun",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "games": [
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              6
+            ]
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "wWqA1fgdm0Q",
+          "title": "Wang Manyu v Hina Hayata, women's singles last 16",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "ukgpGUG1514",
+          "title": "Sora Matsushima v Darko Jorgic, men's singles last 16",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "sZHzgsTdQaY",
+          "title": "Chen Yi v Zhu Yuling, women's singles last 16",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "xJVpVIliH5k",
+          "title": "Wang Chuqin v Alexis Lebrun, men's singles last 16",
+          "channel": "World Table Tennis"
+        }
+      ],
+      "top": true
+    },
     {
       "id": "chen-szu-yu-interview-ranking-points-la-2028-selection",
       "kind": "Update",
@@ -68,7 +647,6 @@
       "published": "2026-12-11T08:11:00Z",
       "date": "2026-12-11",
       "event": "wtt-finals-hong-kong-2026",
-      "top": true,
       "matches": [
         {
           "label": "Women's singles, last 16",
