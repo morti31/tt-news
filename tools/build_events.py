@@ -628,7 +628,7 @@ def hub(ev, items, schedule, today, news):
     guide = event_guide.render(ev, st)
     if guide and st == "next":
         rankings, pheads = "", {}   # the guide explains the event itself; the generic team-event points note does not apply
-    jump = "".join(f'<a href="#{k}"' + (' data-live-link hidden' if k == "live" else "") + f'>{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("squads" if "id=\"squads\"" in squads else "players", "Squads" if "id=\"squads\"" in squads else "Players", squads), ("results", "Results", results), ("draw", "Draw", draw), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("ranking-points", "Ranking Points", rankings),
+    jump = "".join(f'<a href="#{k}"' + (' data-live-link hidden' if k == "live" else "") + f'>{v}</a>' for k, v, sec in (("champions", "Champions", champ_sec), ("story", "How it was won", story_sec), ("live", "Live", "" if mc else live_sec), ("matches", "Matches", mc), ("groups", "Groups", groups), ("rules", "Format", rules), ("results", "Results", results), ("draw", "Draw", draw), ("squads" if "id=\"squads\"" in squads else "players", "Squads" if "id=\"squads\"" in squads else "Players", squads), ("schedule", "Schedule", fixtures), ("prize-money", "Prize Money", prizes), ("ranking-points", "Ranking Points", rankings),
                                                                 ("watch", "Watch", watch), ("news", "News", news_sec)) if sec)
     if guide:
         jump = "".join(f'<a href="#{k}">{e(v)}</a>' for k, v in guide["jump"]) + jump
@@ -647,8 +647,8 @@ def hub(ev, items, schedule, today, news):
     # the long sections (draw, schedule, highlights, news) run full width below it, so there is no
     # empty column on the right.
     # Squads sit high before play starts (the reader's first question) and after the matches once it has
-    order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, rules, results, squads, draw, fixtures, prizes, rankings, watch, news_sec) if st != "next" else
-                         (squads, champ_sec, story_sec, live_sec, mc, groups, rules, results, draw, fixtures, prizes, rankings, watch, news_sec)) if x]
+    order = [x for x in ((champ_sec, story_sec, live_sec, mc, groups, rules, results, draw, squads, fixtures, prizes, rankings, watch, news_sec) if st != "next" else
+                         (draw, squads, champ_sec, story_sec, live_sec, mc, groups, rules, results, fixtures, prizes, rankings, watch, news_sec)) if x]
     top = [x for x in (champ_sec, story_sec, live_sec, mc, results) if x] or ([] if guide else order[:1])
     if guide:
         empty = ""
