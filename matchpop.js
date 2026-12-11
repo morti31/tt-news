@@ -119,16 +119,23 @@
     const g = chosen !== null && games[chosen] ? chosen : games.length - 1;
     const tabs = games.map((_, i) => `<button type="button" data-game="${i}" aria-pressed="${i === g}">G${i + 1}<span>${(m.games[i] || []).join("-")}</span></button>`).join("");
     const pts = games[g] || [];
-    const won = pts.filter((x) => x.k === "p").reduce((t, x) => (t[x.w]++, t), [0, 0]);
-    const sv = servers(pts), srv = pts.filter((x) => x.k === "p" && sv.get(x) === x.w).reduce((t, x) => (t[x.w]++, t), [0, 0]);
+    // Points won come from the game score, which is always right; the record of points can start late (the match
+    // was already on when Eleven began recording it), so serve counts show only when it holds every point of the game
+    const pp = pts.filter((x) => x.k === "p"), sc = m.games[g] || [0, 0];
+    const won = [Number(sc[0]) || 0, Number(sc[1]) || 0];
+    const whole = pp.length > 0 && pp[0].h + pp[0].a === 1 && pp.length === won[0] + won[1];
+    const sv = servers(pts), srv = pp.filter((x) => sv.get(x) === x.w).reduce((t, x) => (t[x.w]++, t), [0, 0]);
+    const first = pp[0], from = first && !whole ? (first.w === 0 ? [first.h - 1, first.a] : [first.h, first.a - 1]) : null;
+    const key = (i) => `${esc(names[i])} won ${won[i]} point${won[i] === 1 ? "" : "s"}${whole ? ` (${srv[i]} on serve)` : ""}`;
     const names = m.sides.map(surname);
     body.innerHTML = `${current.back ? '<button type="button" class="mp-back">‹ Back to the tie</button>' : ""}<p class="mp-meta">${live ? `<span class="live-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Result"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
       ${scoreboard(m)}
       ${games.length ? `<div class="mp-tabs" role="group" aria-label="Game">${tabs}</div>
-      <div class="mp-game"><div class="mp-key"><span class="s0"><span class="mp-chip"></span>${esc(names[0])} won ${won[0]} points (${srv[0]} on serve)</span><span class="s1"><span class="mp-chip"></span>${esc(names[1])} won ${won[1]} points (${srv[1]} on serve)</span></div>
-        ${pts.length ? pointList(m, pts, g === games.length - 1) : '<p class="mp-wait">Points for this game were played before the match was opened here. The full record appears when the match finishes.</p>'}</div>` : live ? '<p class="mp-wait">Point-by-point appears here once the first rally is played.</p>' : '<p class="mp-wait">There is no point-by-point record for this match. World Table Tennis does not publish one for every match inside a team tie, and Eleven saves its own only from 30 November 2026.</p>'}
+      <div class="mp-game"><div class="mp-key"><span class="s0"><span class="mp-chip"></span>${key(0)}</span><span class="s1"><span class="mp-chip"></span>${key(1)}</span></div>
+        ${from && (from[0] || from[1]) ? `<p class="mp-wait">Point by point from ${from[0]}-${from[1]}. ${live ? "Earlier points appear when the match finishes." : ""}</p>` : ""}
+        ${pp.length ? pointList(m, pts, g === games.length - 1) : `<p class="mp-wait">${won[0] + won[1] ? `Game ${g + 1} finished ${won[0]}-${won[1]}. ` : ""}${live ? "Its points were played before Eleven started recording this match and appear when the match finishes." : "There is no point-by-point record for this game."}</p>`}</div>` : live ? '<p class="mp-wait">Point-by-point appears here once the first rally is played.</p>' : '<p class="mp-wait">There is no point-by-point record for this match. World Table Tennis does not publish one for every match inside a team tie, and Eleven saves its own only from 30 November 2026.</p>'}
       ${!live && m.partial && games.length ? '<p class="mp-wait">Only part of this match was recorded point by point.</p>' : ""}
-      <p class="mp-foot">${live ? "Updates every few seconds. Live point by point builds up from the first time a match is opened. " : ""}Data from World Table Tennis.${current.hub ? ` <a href="${esc(current.hub)}">Event page</a>` : ""}</p>`;
+      <p class="mp-foot">${live ? "Updates every few seconds. " : ""}Data from World Table Tennis.${current.hub ? ` <a href="${esc(current.hub)}">Event page</a>` : ""}</p>`;
   }
 
   async function load() {

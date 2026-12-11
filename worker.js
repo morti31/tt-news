@@ -602,6 +602,15 @@ export default {
         const hit = await cache.match(key);
         if (hit) return new Response(hit.body, { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=8" } });
         const out = await live(id, ctx, env, url.origin, all);
+        // WTT sends only the last few points of a live match, so Eleven keeps them as they arrive. Start that record as
+        // soon as a match shows live (not when someone first opens it), at most every 12 s a match: one WTT read each
+        const tNow = Date.now();
+        for (const m of out.live.filter((x) => !x.team && x.code).slice(0, 8)) {
+          const k = `cap:${id}:${m.code}`;
+          if (MEMO[k] && tNow - MEMO[k].t < 12000) continue;
+          MEMO[k] = { t: tNow };
+          ctx.waitUntil(matchDetail(id, m.code, ctx, env, url.origin).catch(() => {}));
+        }
         // Nothing in play (finished events, gaps between sessions, crawlers on old event pages): keep the reply for 2 minutes
         const ttl = out.live.length ? 6 : 120;
         ctx.waitUntil(cache.put(key, new Response(JSON.stringify(out), { headers: { "Content-Type": "application/json", "Cache-Control": `max-age=${ttl}` } })));
