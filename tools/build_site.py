@@ -509,6 +509,18 @@ def top_stories(stories, now=None):
         per_event[k] = per_event.get(k, 0) + 1
         for x in pool:
             del x[-1]
+    # A day preview stays in the top five until the day it previews is over, that is until its review is published
+    # (Tom, 11 December 2026). Previews more than a day old are left to the normal ranking.
+    yesterday = (now.date() - dt.timedelta(days=1)).isoformat()
+    reviewed = {(r.get("event"), r.get("day")) for r in raw.values() if r.get("kind") == "Review"}
+    for st in [x for x in out if raw.get(x["id"], {}).get("kind") == "Preview" and x["id"] not in SUPERSEDED]:
+        r = raw[st["id"]]
+        hub = HUBS.get(st["event"] or "")
+        if (r.get("date", "") >= yesterday and r.get("day") and (st["event"], r.get("day")) not in reviewed
+                and not (hub and components.champions(hub.get("draw")))):
+            k = out.index(st)
+            if k >= 5:
+                out.insert(4, out.pop(k))
     return out
 
 
