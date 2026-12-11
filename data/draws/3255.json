@@ -2,7 +2,7 @@
  "event": "WTT Finals Hong Kong",
  "wtt_event_id": "3255",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255&selectedTab=Draws",
- "updated": "2026-12-11T06:42:00Z",
+ "updated": "2026-12-11T07:12:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -298,7 +298,9 @@
          "seed": 8
         }
        ],
-       "when": "2026-12-11T05:30:00Z"
+       "when": "2026-12-11T05:30:00Z",
+       "score": "4-0 (11:7,11:3,11:5,11:4,0:0,0:0,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -377,7 +379,10 @@
       },
       {
        "players": [
-        null,
+        {
+         "name": "Wen Ruibo",
+         "nat": "CHN"
+        },
         {
          "name": "Truls Moregardh",
          "nat": "SWE",
