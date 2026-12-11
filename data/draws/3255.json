@@ -2,7 +2,7 @@
  "event": "WTT Finals Hong Kong",
  "wtt_event_id": "3255",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255&selectedTab=Draws",
- "updated": "2026-12-11T12:14:00Z",
+ "updated": "2026-12-11T13:14:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -564,7 +564,9 @@
          "seed": 2
         }
        ],
-       "when": "2026-12-11T11:30:00Z"
+       "when": "2026-12-11T11:30:00Z",
+       "score": "3-1 (7:11,14:12,11:6,11:7,0:0)",
+       "winner": 0
       }
      ]
     },
@@ -578,7 +580,11 @@
          "nat": "CHN",
          "seed": 6
         },
-        null
+        {
+         "name": "Lin Yun-Ju / Cheng I-Ching",
+         "nat": "TPE",
+         "seed": 7
+        }
        ],
        "when": "2026-12-12T12:20:00Z"
       }
