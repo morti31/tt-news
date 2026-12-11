@@ -1,7 +1,7 @@
 {
  "id": "tleague-women",
  "auto": true,
- "updated": "2026-12-11T12:14:00Z",
+ "updated": "2026-12-11T13:45:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -44,13 +44,13 @@
      {
       "pos": 3,
       "team": "Nippon Life Red Elf",
-      "pts": 25,
-      "p": 10,
-      "w": 7,
+      "pts": 28,
+      "p": 11,
+      "w": 8,
       "l": 3,
-      "for": 28,
-      "against": 14,
-      "diff": 14
+      "for": 31,
+      "against": 15,
+      "diff": 16
      },
      {
       "pos": 4,
@@ -78,12 +78,12 @@
       "pos": 6,
       "team": "Kyoto Kaguya Rise",
       "pts": 12,
-      "p": 14,
+      "p": 15,
       "w": 3,
-      "l": 11,
-      "for": 18,
-      "against": 40,
-      "diff": -22
+      "l": 12,
+      "for": 19,
+      "against": 43,
+      "diff": -24
      }
     ]
    }
