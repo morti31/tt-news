@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-11-23T21:07:45Z",
+ "updated": "2026-12-11T20:16:33Z",
  "source": {
   "name": "TTBL",
   "url": "https://www.ttbl.de/bundesliga/teams"
@@ -124,40 +124,6 @@
    "coach": "Bogdan Pugna"
   },
   {
-   "team": "Post SV Mühlhausen",
-   "players": [
-    {
-     "name": "Steffen Mengel",
-     "nat": "GER"
-    },
-    {
-     "name": "Marcos Freitas",
-     "nat": "POR"
-    },
-    {
-     "name": "Ovidiu Ionescu",
-     "nat": "ROU"
-    },
-    {
-     "name": "Kay Stumper",
-     "nat": "GER"
-    },
-    {
-     "name": "Yeh Yi-En",
-     "nat": "TPE"
-    },
-    {
-     "name": "Nico Müller",
-     "nat": "GER"
-    },
-    {
-     "name": "Ivo Quett",
-     "nat": "GER"
-    }
-   ],
-   "coach": "Erik Schreyer"
-  },
-  {
    "team": "TTC Bad Homburg",
    "players": [
     {
@@ -194,6 +160,40 @@
     }
    ],
    "coach": "Slobodan Grujic"
+  },
+  {
+   "team": "Post SV Mühlhausen",
+   "players": [
+    {
+     "name": "Steffen Mengel",
+     "nat": "GER"
+    },
+    {
+     "name": "Marcos Freitas",
+     "nat": "POR"
+    },
+    {
+     "name": "Ovidiu Ionescu",
+     "nat": "ROU"
+    },
+    {
+     "name": "Kay Stumper",
+     "nat": "GER"
+    },
+    {
+     "name": "Yeh Yi-En",
+     "nat": "TPE"
+    },
+    {
+     "name": "Nico Müller",
+     "nat": "GER"
+    },
+    {
+     "name": "Ivo Quett",
+     "nat": "GER"
+    }
+   ],
+   "coach": "Erik Schreyer"
   },
   {
    "team": "Borussia Dortmund",
