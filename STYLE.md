@@ -49,7 +49,8 @@ News stories and full articles use the same voice as the features: precise, aliv
 - **Say what it means.** One sentence of judgement, backed by the evidence on the page: what the result does to the rankings, the draw, a rivalry, a career. Never neutral to the point of saying nothing.
 - **Rhythm.** Mix short sentences with longer ones. A short sentence after a long one lands a point. Avoid three paragraphs in a row with the same shape (name, score, round).
 - **Endings that land.** End on what happens next, but make it the last beat of the story rather than a fixture line: "She plays Kuai Man on Saturday, the player who beat her in Hong Kong a year ago" rather than "She plays Kuai Man next."
-- **Still Guardian, never tabloid.** No hype words, no exclamation marks, no invented atmosphere. Wit, sparingly.
+- **Atmosphere and tension (loosened 11 December 2026).** Write the drama. Build tension the way a good match report does: put the reader inside the score ("Hayata was a point from a seventh defeat to the same opponent"), slow the sentence down at the turning point and speed it up when the match runs away, hold the result back to the end of a paragraph when the story is a comeback, and use the stakes (a final, a ranking place, a streak, a rivalry, a home crowd, a player's age or comeback from injury). Strong, physical verbs are welcome (scrambles, claws back, hangs on, wobbles, hauls level, slams the door), as are present-tense scene sentences in a feature opening, short sentences after long ones, and a line of dry or dark wit. Describe the hall, the crowd and a player's body language when a report, the broadcast, an official photo or video says so, and say how we know ("the crowd rose for the last point", "she raised both fists and made a V-sign to the camera, Daily Sports reported"). Inference from the numbers is also fair game and should be written plainly as inference: a 9-6 lead lost over four games reads as a match slipping away, and a saved match point reads as nerve.
+- **The one line that stays.** Never state as fact something Eleven cannot check: a thought, a feeling, a noise, a gesture or a weather detail that no source gave. Dramatise what is on the record; don't invent what is not. Keep exclamation marks out and the hype-word list in House style (stunning, showdown, clash and the rest) closed, and keep tabloid verbs ("batters", "annihilates") out of headlines.
 
 Before publishing any article, ask: would this paragraph read well in a feature? If it reads like a results feed, rewrite it.
 
@@ -166,7 +167,7 @@ When an event begins, write its four to six storylines into `data/story-ledger.j
 
 ### 5. Colour from sources only
 
-Eleven isn't in the hall, so colour has to come from what we can check. Never invent a reaction, a crowd noise or a gesture. Sources:
+Eleven isn't in the hall, so every detail of colour has to be something we can check or a plain inference from the numbers. Never state an invented reaction, a crowd noise or a gesture as fact. Within that, be generous: the more of these sources a piece uses, the more it should feel like being there. Sources:
 
 - **Point-by-point data** (`data/pbp`): runs of points, a timeout at 3-8, saved game points, the longest rally where it is recorded.
 - **Match cards:** length, timeouts, yellow cards.
