@@ -267,3 +267,6 @@ Everywhere except the story's own byline, publication times read like BBC Sport:
 ## "On now" cards
 
 The scores strip's "On now" cards link, best first, to Eleven's event page, Eleven's league page, Eleven's latest story about the event (any story since the event began whose headline or summary names it), WTT's live scores (WTT events only), and otherwise Eleven's schedule. So a story on an event without its own page is what readers reach from the strip: name the competition in the headline or summary ("Europe Cup", "World Para Championships").
+
+## Event links
+Link events as /events/<id> with no .html, and use an id that exists in data/events.json (for example /events/singles-world-cup-2027 for the Montpellier World Cup). Check the id before linking.
