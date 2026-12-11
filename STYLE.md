@@ -1,6 +1,6 @@
 # Eleven style guide
 
-Eleven writes like the Guardian's sport desk: clear, confident, plainly told, with the facts doing the work. This guide applies to every short story, full article, feature and guide. Where something isn't covered here, follow the [Guardian and Observer style guide](https://www.theguardian.com/guardian-observer-style-guide-a).
+Eleven writes like the Guardian's sport desk at its best: clear, confident and vivid, with the facts doing the work and a writer's eye choosing which facts lead. News and features share one voice; features have more room, not more licence (see "News with a feature writer's eye" below). This guide applies to every short story, full article, feature and guide. Where something isn't covered here, follow the [Guardian and Observer style guide](https://www.theguardian.com/guardian-observer-style-guide-a).
 
 ## Attribution
 
@@ -13,10 +13,10 @@ Eleven writes like the Guardian's sport desk: clear, confident, plainly told, wi
 
 ## News stories
 
-- **The intro is the news.** One sentence, ideally under 30 words, saying who did what. Lead with the most important or surprising thing, usually a name and a result.
+- **The intro is the news.** One sentence, ideally under 30 words, saying who did what. Lead with the most important or surprising thing, usually a name and a result, told with a detail that makes it vivid (see "News with a feature writer's eye").
 - **Second paragraph** adds the key detail: the score, the turning point, what it means.
 - **Then** quotes, context and the other results, in order of importance. Keep every paragraph to one idea, one to three sentences.
-- **End** with what happens next (the next opponent or session), stated simply. No summing-up line.
+- **End** with what happens next (the next opponent or session), told so that it lands as the story's last beat. No summing-up line.
 - Story cards (`summary` in news.json): one sentence, intro style, different from the article's standfirst.
 - Quick updates (see UPDATE.md): one sentence of summary, then up to four short paragraphs. Same style rules.
 - Length: a full article is at least 400 words (see UPDATE.md); short news is a quick update. Reach it with facts, results, context and quotes, never padding: a longer article must still have one idea per paragraph.
@@ -37,6 +37,21 @@ Every report and preview should look for the story behind the scoreline, using w
 - **Streaks:** unbeaten runs, a run of titles, a player who has not dropped a game.
 
 Link to the earlier Eleven story that set the storyline up.
+
+## News with a feature writer's eye
+
+News stories and full articles use the same voice as the features: precise, alive, with a point of view. The difference is length and speed, not quality. A news story still leads with the news, but the reader should finish it knowing why it mattered and having seen the moment, not only the score.
+
+- **Find the scene, then the news.** In a full article, review or report the intro can be a sentence of scene ("Hina Hayata had lost all six of her matches against Wang Manyu, and on Friday morning she was a point from a seventh defeat"), as long as the result arrives by the end of the first or second sentence. Quick updates keep the news in the first sentence, but give it one telling detail.
+- **Colour comes from facts, not adjectives.** The 18-16 decider, the 68 minutes, the match point saved at 2-3, the six straight defeats beforehand, the timeout at 3-8: specific, checkable details do what "thrilling" and "dramatic" can't. All colour is sourced (see "Colour from sources only").
+- **One line of history in every article.** The last time it happened, the previous meeting, what the player did at this event a year ago, the record it equals. Check the match database (`data/matches`) and earlier Eleven stories for it. A full article of 400 words or more should carry at least one fact from before this season.
+- **Let the players talk.** Quotes with voice, two or three sentences where the source has them, from the winner and the loser. Introduce the speaker, then let the quote carry the feeling; don't paraphrase it again afterwards.
+- **Say what it means.** One sentence of judgement, backed by the evidence on the page: what the result does to the rankings, the draw, a rivalry, a career. Never neutral to the point of saying nothing.
+- **Rhythm.** Mix short sentences with longer ones. A short sentence after a long one lands a point. Avoid three paragraphs in a row with the same shape (name, score, round).
+- **Endings that land.** End on what happens next, but make it the last beat of the story rather than a fixture line: "She plays Kuai Man on Saturday, the player who beat her in Hong Kong a year ago" rather than "She plays Kuai Man next."
+- **Still Guardian, never tabloid.** No hype words, no exclamation marks, no invented atmosphere. Wit, sparingly.
+
+Before publishing any article, ask: would this paragraph read well in a feature? If it reads like a results feed, rewrite it.
 
 ## Shocks and upsets
 

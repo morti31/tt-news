@@ -280,6 +280,17 @@ def video_hero(v):
 </figure>"""
 
 
+def video_inline(v):
+    """One video inside an article body, under the section it belongs to (body marker {{video:<id>|<caption>|<channel>}})."""
+    return f"""<figure class="video body-video">
+  <button type="button" class="yt" data-yt="{e(v['id'])}" aria-label="Play video: {e(v['title'])}">
+    <img src="https://i.ytimg.com/vi/{e(v['id'])}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+    <span class="yt-play" aria-hidden="true"></span>
+  </button>
+  <figcaption>{e(v['title'])}<span>Video: {e(v.get('channel', 'YouTube'))}</span></figcaption>
+</figure>"""
+
+
 def videos(vs):
     if not vs:
         return ""
