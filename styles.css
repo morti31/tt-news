@@ -2016,3 +2016,7 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .br-match.pv-row { cursor: pointer; } .br-match.pv-row:hover { outline: 2px solid var(--ball, #f37021); outline-offset: 1px; }
 .mc-eta { display: block; font-size: 13px; color: var(--ball, #f37021); font-weight: 600; margin: 1px 0 3px; }
 .mc-time time.eta { color: var(--ball, #f37021); }
+.mp-view { display: inline-flex; border: 1px solid var(--line, #3a3f47); border-radius: 6px; overflow: hidden; margin: 4px 0 12px; }
+.mp-view button { font: inherit; font-size: 14px; font-weight: 700; padding: 6px 16px; background: none; color: inherit; border: 0; cursor: pointer; }
+.mp-view button[aria-pressed="true"] { background: #eef0f3; color: #111; }
+.pv-pre { margin: 0 0 8px !important; }

@@ -32,6 +32,8 @@
     dlg.addEventListener("click", (e) => {
       if (e.target === dlg) return close();           // the backdrop
       if (e.target.closest(".mp-back")) return history.back();   // a match opened from a tie: back to the tie
+      const v = e.target.closest("[data-view]");
+      if (v && current) { current.view = v.dataset.view; draw(); return; }
       const t = e.target.closest("[data-game]");
       if (t) { chosen = Number(t.dataset.game); draw(); }
     });
@@ -176,9 +178,21 @@
         .then(() => { if (data === m) draw(); });
     }
     const rp = !live && m.start && !m.team ? R.url(m.start, m.table, "", m.end) : "";
+    // Singles: the pre-match preview stays a tap away, live and after the match
+    const canPv = m.sides.length === 2 && m.sides.every((x) => x && x.name && !/ \/ /.test(x.name)) && /singles/i.test(m.label || "");
+    const sw = canPv ? `<div class="mp-view" role="group" aria-label="View"><button type="button" data-view="match" aria-pressed="${current.view !== "preview"}">${live ? "Live" : "Match"}</button><button type="button" data-view="preview" aria-pressed="${current.view === "preview"}">Preview</button></div>` : "";
+    if (canPv && current.view === "preview") {
+      const head = `${current.back ? '<button type="button" class="mp-back">‹ Back to the tie</button>' : ""}<p class="mp-meta">${live ? `<span class="live-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Result"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>${scoreboard(m)}${sw}`;
+      if (current.pvFor !== m.code) { current.pvFor = m.code; current.pvHtml = '<p class="mp-wait">Loading the preview…</p>'; matchPreview(m); }
+      const html = head + `<div class="mp-pv">${current.pvHtml}</div>`;
+      if (body.dataset.h !== html) { body.dataset.h = html; body.innerHTML = html; if (window.ElevenLocalTime) window.ElevenLocalTime(body); }
+      return;
+    }
+    body.dataset.h = "";
     body.innerHTML = `${current.back ? '<button type="button" class="mp-back">‹ Back to the tie</button>' : ""}<p class="mp-meta">${live ? `<span class="live-dot"></span>Live${m.game ? `, game ${m.game}` : ""}` : "Result"}<span>${esc(m.label)}${m.table ? ` · ${esc(m.table)}` : ""}</span></p>
       ${rp ? `<p class="mp-replay"><a class="rp-watch" href="${esc(rp)}" target="_blank" rel="noopener">Watch from the first serve</a></p>` : ""}
       ${scoreboard(m)}
+      ${sw}
       ${games.length ? `<div class="mp-tabs" role="group" aria-label="Game">${tabs}</div>
       <div class="mp-game"><div class="mp-key"><span class="s0"><span class="mp-chip"></span>${key(0)}</span><span class="s1"><span class="mp-chip"></span>${key(1)}</span></div>
         ${from && (from[0] || from[1]) ? `<p class="mp-wait">Point by point from ${from[0]}-${from[1]}. ${live ? "Earlier points appear when the match finishes." : ""}</p>` : ""}
@@ -255,6 +269,22 @@
     if (started) return open(info.ev, started.code, info.hub, false);
     body.innerHTML = previewHtml(info, f || {}, d || {}, dr || {}, rk || {});
     if (window.ElevenLocalTime) window.ElevenLocalTime(body);
+  }
+
+  async function matchPreview(m) {
+    const ev = current.event, code = m.code;
+    const [f, d, dr, rk] = await Promise.all([once(PV.facts, ev, `/data/livetext/${ev}.json`),
+      getJ(`/api/live?event=${encodeURIComponent(ev)}&all=1`), once(PV.draw, ev, `/data/draws/${ev}.json`),
+      PV.ranks || (PV.ranks = getJ("/data/rankings.json"))]);
+    if (!current || current.pvFor !== code) return;
+    // only what was known before this match: drop it and anything that finished after it started
+    const t0 = Date.parse(m.start) || Date.now();
+    const before = { ...(d || {}), live: [], results: ((d && d.results) || []).filter((x) => x.code !== code && Date.parse(x.end) < t0) };
+    const h1 = document.querySelector("h1");
+    const info = { ev, a: m.sides[0].name, b: m.sides[1].name, label: m.label, when: m.start, table: m.table || "", hub: current.hub, pre: true,
+      evName: document.querySelector("[data-wtt-live], [data-lt]") && h1 ? h1.textContent.trim() : "", nat: { [m.sides[0].name]: m.sides[0].nat || "", [m.sides[1].name]: m.sides[1].nat || "" } };
+    current.pvHtml = f ? previewHtml(info, f, before, dr || {}, rk || {}) : '<p class="mp-wait">There is no preview for this match.</p>';
+    if (data === m || (data && data.code === code)) draw();
   }
 
   function previewHtml(info, f, d, dr, rk) {
@@ -366,6 +396,13 @@
     const sec = (t, h) => (h ? `<section class="pv-sec"><h3>${t}</h3>${h}</section>` : "");
     const eta = window.ElevenFixtures && window.ElevenFixtures.etaFor(String(info.ev), info.a, info.b);
     const whenTxt = eta ? esc(eta.after ? `${eta.text}, ${eta.at}` : eta.at === "delayed" ? `${eta.text}, delayed` : eta.text) : info.when ? `<time datetime="${esc(info.when)}" data-lt="dhm"></time>` : "Time to be confirmed";
+    if (info.pre) return `<p class="pv-note pv-pre">The preview as it stood before the match.</p>
+      <p class="pv-lede">${lede.join(" ")}</p>
+      ${sec("Form", formP(A, B) + formP(B, A))}
+      ${sec("Head to head", h2h)}
+      ${sec("Key numbers", keyT)}
+      ${sec("At this event before", past.length ? `<p>${past.join(" ")}</p>` : "")}
+      ${sec("Match notes", notes.length || nx ? `<p>${notes.join(" ")}</p>${nx ? `<p class="lt-hide" data-key="pv|next|${esc(info.a)}">${nx}</p>` : ""}` : "")}`;
     return `<p class="mp-meta"><span>Preview</span><span>${esc(info.label)} · ${whenTxt}${info.table ? ` · ${esc(info.table)}` : ""}</span></p>
       <div class="pv-vs">${S2.map((X) => `<p>${flag(X.nat)}<span class="mp-name">${who(X.name)}</span>${X.rank ? `<span class="wr" title="World No ${X.rank}">${X.rank}</span>` : ""}</p>`).join('<span class="pv-v">v</span>')}</div>
       <p class="pv-lede">${lede.join(" ")}</p>
