@@ -1,7 +1,7 @@
 {
  "id": "tleague-men",
  "auto": true,
- "updated": "2026-12-10T13:06:00Z",
+ "updated": "2026-12-12T05:18:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -505,8 +505,11 @@
    "when": "2026-12-12T03:00:00Z",
    "home": "Kinoshita Meister Tokyo",
    "away": "Shizuoka Jade",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    4,
+    0
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-12T05:00:00Z",
