@@ -1,7 +1,292 @@
 {
-  "updated": "2026-12-12T12:11:00Z",
+  "updated": "2026-12-12T13:40:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "wtt-finals-hong-kong-2026-day5-preview",
+      "category": "International",
+      "headline": "WTT Finals Hong Kong finals day preview: can anyone keep China from both singles titles?",
+      "summary": "Sun Yingsha meets Kuai Man, Wang Chuqin faces Hugo Calderano and Miwa Harimoto takes on Wang Yidi from 3am UK time on Sunday.",
+      "published": "2026-12-12T13:39:00Z",
+      "date": "2026-12-13",
+      "kind": "Preview",
+      "event": "wtt-finals-hong-kong-2026",
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, schedule, draw and official results (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "ITTF world ranking, week 50",
+          "url": "https://www.worldtabletennis.com/rankings"
+        },
+        {
+          "name": "Rallys (Japanese): Togami and the world top 10",
+          "url": "https://rallys.online/topic/international/261212wttfinalshongkongharimototomokazu/"
+        }
+      ]
+    },
+    {
+      "id": "wtt-finals-hong-kong-2026-day4-review",
+      "category": "International",
+      "headline": "WTT Finals Hong Kong day four: Calderano sweeps world No 1 Matsushima as Wang and Sun win mixed title",
+      "summary": "Hugo Calderano beat Sora Matsushima 4-0 in 25 minutes, and Wang Chuqin and Sun Yingsha won the mixed doubles title in Hong Kong.",
+      "published": "2026-12-12T13:38:00Z",
+      "date": "2026-12-12",
+      "kind": "Review",
+      "event": "wtt-finals-hong-kong-2026",
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, schedule, draw and official results (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "SVT (Swedish): Calderano beats Matsushima",
+          "url": "https://www.svt.se/sport/bordtennis/varldsettan-sora-matsushima-uppgiven-och-utslagen-inte-snyggt"
+        },
+        {
+          "name": "TV Tokyo (Japanese): Hashimoto after losing to Sun Yingsha",
+          "url": "https://www.tv-tokyo.co.jp/sports/smp/articles/2026/12/044518.html"
+        },
+        {
+          "name": "TV Tokyo via Yahoo! Japan (Japanese): Sun Yingsha on Hashimoto",
+          "url": "https://news.yahoo.co.jp/articles/0984e6dae701ead5882d3b95b0bb76b005ca196d"
+        },
+        {
+          "name": "TV Tokyo via Yahoo! Japan (Japanese): Wang Chuqin after beating Dang Qiu",
+          "url": "https://news.yahoo.co.jp/articles/4f4b7578acffd47dd16625b4907b9dc3560b8952"
+        },
+        {
+          "name": "Sina (Chinese): Kuai Man after beating Chen Yi",
+          "url": "https://k.sina.cn/article_7879995911_1d5af3207068039fhf.html"
+        }
+      ],
+      "top": true,
+      "matches": [
+        {
+          "label": "Men's singles, quarter-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Hugo Calderano",
+              "nat": "BRA"
+            },
+            {
+              "name": "Sora Matsushima",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ],
+          "games": [
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              11,
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, quarter-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Kuai Man",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chen Yi",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ],
+          "games": [
+            [
+              11,
+              9
+            ],
+            [
+              5,
+              11
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              12,
+              10
+            ]
+          ]
+        },
+        {
+          "label": "Mixed doubles final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Wang Chuqin / Sun Yingsha",
+              "nat": "CHN"
+            },
+            {
+              "name": "Lin Yun-Ju / Cheng I-Ching",
+              "nat": "TPE"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "games": [
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              8
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, quarter-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Wang Yidi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Hina Hayata",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            4,
+            2
+          ],
+          "games": [
+            [
+              10,
+              12
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              14,
+              12
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              11
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, quarter-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Truls Moregardh",
+              "nat": "SWE"
+            },
+            {
+              "name": "Wen Ruibo",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ],
+          "games": [
+            [
+              12,
+              10
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              8
+            ]
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "bE7S5WDSzcQ",
+          "title": "Sora Matsushima v Hugo Calderano, men's singles quarter-final",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "Z0oEmUyt0PA",
+          "title": "Honoka Hashimoto v Sun Yingsha, women's singles quarter-final",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "AbROlNmay4A",
+          "title": "Shunsuke Togami v Tomokazu Harimoto, men's singles quarter-final",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "s0VfngWP2KI",
+          "title": "Miwa Harimoto v Shi Xunyao, women's singles quarter-final",
+          "channel": "World Table Tennis"
+        }
+      ]
+    },
     {
       "id": "tleague-2026-27-kanagawa-3-2-nippon-paint-mallets-nagasaki-beats-odo",
       "category": "Clubs",
@@ -1490,8 +1775,7 @@
           "name": "ITTF world ranking, week 50",
           "url": "https://www.worldtabletennis.com/rankings"
         }
-      ],
-      "top": true
+      ]
     },
     {
       "id": "eu-envoys-agree-sanctions-russian-teams-sport-ban-table-tennis-december-2026",
