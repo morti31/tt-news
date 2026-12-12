@@ -209,7 +209,7 @@
       data = await r.json();
       draw();
       clearTimeout(timer);
-      if (data.status === "live") timer = setTimeout(() => { if (!document.hidden) load(); else timer = setTimeout(load, 5000); }, 5000);
+      if (data.status === "live") timer = setTimeout(() => { if (!document.hidden) load(); else timer = setTimeout(load, 8000); }, 8000);
     } catch (e) {
       if (!data) dlg.querySelector(".mp-body").innerHTML = '<p class="mp-wait">This match isn\'t available right now. Try again in a moment.</p>';
       timer = setTimeout(load, 10000);

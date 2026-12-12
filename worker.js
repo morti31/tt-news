@@ -573,8 +573,9 @@ export default {
   async fetch(req, env, ctx) {
     if (BLOCKED_BOTS.test(req.headers.get("User-Agent") || "")) return new Response("Blocked", { status: 403, headers: { "Cache-Control": "no-store" } });
     const url = new URL(req.url);
-    // The worker now runs for every request (run_worker_first: true) so that every www address redirects. Paths that
-    // used to bypass the worker go straight to the files as before, on every host, once www has been redirected.
+    // The worker only runs for the paths in wrangler.jsonc's run_worker_first (every other file is served without it, so
+    // costs no Workers request). www and workers.dev addresses of those paths redirect here; the rest of www is
+    // redirected by a Cloudflare redirect rule.
     if (!WORKER_PATHS.test(url.pathname)) {
       if (url.hostname === "www.eleventabletennis.com" || url.hostname.endsWith(".workers.dev")) return Response.redirect("https://eleventabletennis.com" + url.pathname + url.search, 301);
       return assets(env, req);

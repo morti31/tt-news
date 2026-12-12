@@ -73,6 +73,6 @@
   // The scores strip is redrawn as WTT scores come in: repaint its club cards from the last reply, or fetch if there is none yet
   const strip = document.getElementById("ticker");
   if (strip) new MutationObserver(() => { if (last) paint(last); else tick(); }).observe(strip, { childList: true });
-  const start = () => { tick(); setInterval(tick, 20000); };
+  const start = () => { tick(); setInterval(tick, 30000); };
   if (document.readyState === "complete") start(); else window.addEventListener("load", () => setTimeout(start, 1200));
 })();

@@ -1,3 +1,26 @@
+// One request per page for live data: the scores strip, the homepage panel, the event page and the match pop-up all ask
+// /api/live (and /api/stream) on their own timers. Answers are shared for a few seconds (the stream's for five minutes),
+// and an event's full answer (&all=1) also serves a plain request. Every /api call is a Cloudflare Workers request.
+(function () {
+  const real = window.fetch && window.fetch.bind(window);
+  if (!real) return;
+  const C = new Map();
+  const ttl = (u) => (u.startsWith("/api/stream") ? 3e5 : u.startsWith("/api/highlights") ? 3e5 : 10e3);
+  window.fetch = function (input, init) {
+    const u = typeof input === "string" ? input : "";
+    if (!/^\/api\/(live|stream|club-live|highlights)\b/.test(u) || (init && init.method && init.method !== "GET")) return real(input, init);
+    const now = Date.now();
+    const full = u.startsWith("/api/live?") && !/[?&]all=1/.test(u) ? u + "&all=1" : null;
+    let hit = C.get(u);
+    if ((!hit || now - hit.t > ttl(u)) && full && C.get(full) && now - C.get(full).t <= ttl(u)) hit = C.get(full);
+    if (!hit || now - hit.t > ttl(u)) {
+      hit = { t: now, p: real(u, init).then(async (r) => ({ ok: r.ok, status: r.status, body: await r.text() })) };
+      hit.p.then((x) => { if (!x.ok) C.delete(u); }, () => C.delete(u));
+      C.set(u, hit);
+    }
+    return hit.p.then((x) => new Response(x.body, { status: x.status, headers: { "Content-Type": "application/json" } }));
+  };
+})();
 // Reader display settings, kept in this browser only: hide results (spoiler-free), UK or local time, 12- or 24-hour clock.
 // Loaded in <head> before anything draws, so hidden scores never flash up.
 (function () {

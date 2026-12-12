@@ -207,7 +207,7 @@ window.ElevenStream = function (el) {
         $("ticker").closest(".ticker").hidden = !html;
       };
       refresh();
-      setInterval(refresh, 20000);
+      setInterval(refresh, 30000);
       document.addEventListener("onnow-placed", refresh);
     }
   }
