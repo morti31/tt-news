@@ -380,6 +380,7 @@
   document.addEventListener("click", (e) => {
     const a = e.target.closest && e.target.closest("[data-preview]");
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const link = e.target.closest("a"); if (link && link !== a) return;   // a player's name: their profile
     e.preventDefault();
     try { openPreview(JSON.parse(a.dataset.preview)); } catch (err) { /* bad card */ }
   });
@@ -399,7 +400,28 @@
       li.classList.add("pv-row"); li.tabIndex = 0; li.setAttribute("role", "button");
     });
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", scheduleRows); else scheduleRows();
+  // ...and draw boxes not yet played, with two named singles players (the draw on the page is as of the last deploy,
+  // so a match played since opens as a match: openPreview checks the live results first)
+  function drawBoxes() {
+    const hub = document.querySelector("[data-wtt-live], [data-lt]");
+    const ev = hub && (hub.dataset.wttLive || hub.dataset.lt);
+    if (!ev) return;
+    const evName = ((document.querySelector("h1") || {}).textContent || "").trim();
+    document.querySelectorAll("[data-draw-panel] .br-slot").forEach((slot) => {
+      const box = slot.querySelector(".br-match");
+      if (!box || box.dataset.preview || box.querySelector(".won, .lost, .pending")) return;
+      const ps = [...box.querySelectorAll(".br-p")].map((p) => ({ name: ((p.querySelector(".nm") || {}).textContent || "").trim(), nat: ((p.querySelector(".nat") || {}).textContent || "").trim() }));
+      if (ps.length !== 2 || ps.some((p) => !p.name || / \/ /.test(p.name))) return;
+      const panel = slot.closest("[data-draw-panel]"), kind = (panel.getAttribute("aria-label") || "").replace(/ draw$/, "");
+      if (!/singles/i.test(kind)) return;
+      const rd = ((slot.closest(".br-round") || {}).querySelector ? (slot.closest(".br-round").querySelector("h3") || {}).textContent : "") || "";
+      const t = slot.querySelector("time");
+      box.dataset.preview = JSON.stringify({ ev, a: ps[0].name, b: ps[1].name, label: `${kind}, ${rd.toLowerCase()}`, when: t ? t.getAttribute("datetime") : "", table: "", hub: location.pathname, evName, nat: { [ps[0].name]: ps[0].nat, [ps[1].name]: ps[1].nat } });
+      box.classList.add("pv-row"); box.tabIndex = 0; box.setAttribute("role", "button"); box.setAttribute("aria-label", `Preview: ${ps[0].name} v ${ps[1].name}`);
+    });
+  }
+  const hooks = () => { scheduleRows(); drawBoxes(); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", hooks); else hooks();
   window.ElevenPreview = { open: openPreview };
 
   // Any card with data-match opens here, wherever it was drawn and however late

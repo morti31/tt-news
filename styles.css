@@ -2012,4 +2012,5 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .pv-key tbody tr { border-top: 1px solid var(--line, #e3e5e8); }
 .pv-key small { font-weight: 500; color: var(--muted, #626a76); }
 .pv-note { font-size: 12px; color: var(--muted, #626a76); margin-top: 4px !important; }
-.pv-row { cursor: pointer; } .pv-row span { text-decoration: underline; text-decoration-color: var(--line, #ccc); text-underline-offset: 3px; }
+.pv-row { cursor: pointer; } li.pv-row span { text-decoration: underline; text-decoration-color: var(--line, #ccc); text-underline-offset: 3px; }
+.br-match.pv-row { cursor: pointer; } .br-match.pv-row:hover { outline: 2px solid var(--ball, #f37021); outline-offset: 1px; }

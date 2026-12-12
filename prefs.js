@@ -38,7 +38,7 @@
   try { seen = new Set(JSON.parse(sessionStorage.getItem("eleven-rv") || "[]")); } catch (e) { /* none */ }
   const key = (el) => el.dataset.match || el.dataset.key ||
     [...el.querySelectorAll(".nm, .lv-name, .champ-ev, caption, .row > span:first-child, .cl-t")].map((x) => x.textContent.trim()).join("|");
-  const hidden = (el) => root.classList.contains("spoil") && !el.classList.contains("rv") && !el.classList.contains("live-card") && !el.classList.contains("fx-card");
+  const hidden = (el) => root.classList.contains("spoil") && !el.classList.contains("rv") && !el.classList.contains("live-card") && !el.classList.contains("fx-card") && !el.dataset.preview;
   function apply() {
     if (!root.classList.contains("spoil") || !seen.size) return;
     document.querySelectorAll(BOX).forEach((el) => { if (!el.classList.contains("rv") && seen.has(key(el))) el.classList.add("rv"); });
