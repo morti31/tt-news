@@ -2023,3 +2023,6 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .pv-hl { list-style: none; padding: 0; margin: 0 0 6px; font-size: 14px; }
 .pv-hl li { display: grid; grid-template-columns: 7.5em 1fr auto; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--line, #e3e5e8); }
 .pv-hl b { font-weight: 700; } .pv-hl b.w { color: #1f8a4c; } .pv-hl span:last-child { color: var(--muted, #626a76); }
+.pl-hl { list-style: none; padding: 0; margin: 0; }
+.pl-hl li { display: grid; grid-template-columns: 8em 1fr auto; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line, #e3e5e8); }
+.pl-hl b.w { color: #1f8a4c; } .pl-hl li span:last-child { color: var(--muted, #626a76); }

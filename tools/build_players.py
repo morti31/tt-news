@@ -552,6 +552,37 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         recent_sec = (f'<section class="hub-sec" id="recent"><h2 class="section-title">Recent matches</h2>{mtable(recent)}'
                       f'<p class="small">Official results from World Table Tennis, plus continental championships and cups (ITTF and ETTU) since 2022. Times are UK dates.</p></section>') if recent else ""
         latest_sec = (f'<section class="hub-sec"><h2 class="section-title">Latest results</h2>{mtable(allm[:5])}{entity.tab_link("results", "All results")}</section>') if allm else ""
+        # ---- season highlights: the four best singles events of the season (the previous one until March), furthest round
+        # first, then the bigger event, then the latest; shown only with a quarter-final or better. Same rule as the match preview.
+        today_ = dt.date.today()
+        hy = str(today_.year if today_.month >= 3 else today_.year - 1)
+        DEPTH = {"FNL": 1, "SFNL": 2, "QFNL": 3, "8FNL": 4, "R32": 5, "R64": 6}
+        def tier(n):
+            n = n.lower()
+            for i, k in enumerate((("smash", "olympic", "world championships", "wtt finals", "world cup"), ("champions",), ("star contender",), ("contender",))):
+                if any(x in n for x in k):
+                    return i
+            return 4
+        by_ev = {}
+        for m in singles:
+            if (m.get("d") or "")[:4] == hy:
+                by_ev.setdefault(m["e"], []).append(m)
+        hl = []
+        for eid, evm in by_ev.items():
+            evm.sort(key=lambda m: (m.get("d") or "", -DEPTH.get(m.get("r"), 9)))
+            last = evm[-1]
+            d_ = 0 if last.get("r") == "FNL" and won(last) else DEPTH.get(last.get("r"), 7)
+            nm = clean_event(((db.events.get(eid) or CONT_EVENTS.get(eid) or {}).get("name")) or "")
+            if nm and "team" not in nm.lower():
+                hl.append((d_, tier(nm), -int((last.get("d") or "0")[:10].replace("-", "") or 0), eid, last))
+        hl.sort(key=lambda x: x[:3])
+        hl = hl[:4]
+        HL = {0: "Won", 1: "Runner-up", 2: "Semi-final", 3: "Quarter-final"}
+        hl_sec = (f'<section class="hub-sec" id="highlights"><h2 class="section-title">{hy} highlights</h2><ul class="pl-hl">'
+                  + "".join(f'<li><b class="{"w" if x[0] == 0 else ""}">{e(HL.get(x[0]) or round_name(x[4]["r"]).capitalize())}</b><span>{ev_link(x[3])}</span>'
+                            f'<span>{dt.date.fromisoformat(x[4]["d"][:10]):%b}</span></li>' for x in hl)
+                  + '</ul></section>') if hl and hl[0][0] <= 3 else ""
+
         # ---- youth events (tools/youth_sync.py: U17 and older), kept apart from the senior record
         yms = youth_matches().get(pid, [])[:15]
         youth_sec = (f'<section class="hub-sec" id="youth"><h2 class="section-title">Youth events</h2>{mtable(yms)}'
@@ -996,7 +1027,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             last_ = dt.date.fromisoformat(ms[0]["d"][:10])
             sents.append(f"The last match on record was at the {ev_link(ms[0]['e'])} in {last_:%B %Y}.")
         summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p></section>'
-        overview = glance_sec + summary_sec + (f'<section class="hub-sec pl-notes">{notes}</section>' if notes else "") + latest_sec + vid_over + news_over + hon_over
+        overview = glance_sec + summary_sec + (f'<section class="hub-sec pl-notes">{notes}</section>' if notes else "") + hl_sec + latest_sec + vid_over + news_over + hon_over
         results_tab = recent_sec + youth_sec + season + rank_sec
         rank_tab = rank_sec if (rank_sec or rk) else ""
         if rk and not rank_sec:
