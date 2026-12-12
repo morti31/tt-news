@@ -1,7 +1,391 @@
 {
-  "updated": "2026-12-12T13:40:00Z",
+  "updated": "2026-12-12T20:10:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "proa-women-2026-27-metz-3-2-le-mans-matchday-5",
+      "category": "Clubs",
+      "kind": "Update",
+      "league": "pro-a",
+      "date": "2026-12-12",
+      "published": "2026-12-12T20:10:00Z",
+      "lang": "French",
+      "headline": "Charlotte Lutz wins the decider as Metz beat Le Mans 3-2 in French Pro A",
+      "summary": "Lutz bounced back from a straight-games defeat to beat Alexia Nodin and give the champions Metz a 3-2 home win on matchday five.",
+      "body": [
+        "Charlotte Lutz had barely got into her first match. In her second, with the tie at 2-2, she beat Alexia Nodin 11-6, 11-8, 11-6 to give Metz, the French champions, a 3-2 home win over Le Mans in the women's Pro A on Friday.",
+        "Yuka Kaneyoshi won both her matches for the visitors, beating Lutz in straight games and then Hana Goda, the world No 21, in four. \"In the first two games I had no idea how to beat her,\" Goda told Let's Go Metz (translated from French). \"Then I started to find solutions, but it was perhaps a bit late.\"",
+        "Goda had earlier come through in five against Nodin, and Sarah De Nutte recovered from two games down to beat Li Samson 11-6 in the fifth. Metz have four wins from five and visit Grand-Quevilly, level with them on wins, on Friday 18 December. Before that they host Cartagena in the Champions League on Tuesday."
+      ],
+      "matches": [
+        {
+          "label": "Women's Pro A",
+          "event": "Pro A",
+          "sides": [
+            {
+              "name": "Metz TT"
+            },
+            {
+              "name": "Le Mans"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Hana Goda"
+                },
+                {
+                  "name": "Alexia Nodin"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ],
+              "games": [
+                [
+                  6,
+                  11
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Charlotte Lutz"
+                },
+                {
+                  "name": "Yuka Kaneyoshi"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  6,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Sarah De Nutte"
+                },
+                {
+                  "name": "Li Samson"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ],
+              "games": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Hana Goda"
+                },
+                {
+                  "name": "Yuka Kaneyoshi"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Charlotte Lutz"
+                },
+                {
+                  "name": "Alexia Nodin"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Let's Go Metz (French): Le Metz TT fait respecter son statut face au Mans",
+          "url": "https://letsgometz.com/le-metz-tt-fait-respecter-son-statut-face-au-mans-au-terme-dun-combat-accroche/"
+        }
+      ],
+      "league_table": {
+        "comp": "proa-women",
+        "label": "Pro A women's table",
+        "as_of": "After Friday's matchday five, two scores still to be confirmed",
+        "page": "/clubs/pro-a.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Grand-Quevilly",
+                  "p": 5,
+                  "w": 4,
+                  "l": 1
+                },
+                {
+                  "pos": 1,
+                  "team": "Metz TT",
+                  "p": 5,
+                  "w": 4,
+                  "l": 1
+                },
+                {
+                  "pos": 3,
+                  "team": "Saint-Denis",
+                  "p": 4,
+                  "w": 3,
+                  "l": 1
+                },
+                {
+                  "pos": 4,
+                  "team": "Le Mans",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 4,
+                  "team": "Étival",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 4,
+                  "team": "Joué-lès-Tours",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 4,
+                  "team": "Poitiers",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 8,
+                  "team": "Saint-Quentin",
+                  "p": 5,
+                  "w": 2,
+                  "l": 3
+                },
+                {
+                  "pos": 9,
+                  "team": "Alliance Nîmes/Montpellier",
+                  "p": 4,
+                  "w": 1,
+                  "l": 3
+                },
+                {
+                  "pos": 9,
+                  "team": "Lys Lille Métropole",
+                  "p": 4,
+                  "w": 1,
+                  "l": 3
+                },
+                {
+                  "pos": 9,
+                  "team": "Quimper",
+                  "p": 4,
+                  "w": 1,
+                  "l": 3
+                },
+                {
+                  "pos": 12,
+                  "team": "Entente Saint-Pierraise",
+                  "p": 5,
+                  "w": 0,
+                  "l": 5
+                }
+              ]
+            }
+          ],
+          "note": "Won and lost from match reports. Teams on the same record share a place here; the official table separates them on points. Matchday 5: Saint-Denis v Nîmes/Montpellier and Lys Lille Métropole v Quimper were played on 11 December; their scores are not yet confirmed, so those four teams show four games."
+        },
+        "round": {
+          "name": "Matchday 5",
+          "matches": [
+            {
+              "when": "2026-12-11T18:00:00Z",
+              "home": "Saint-Denis",
+              "away": "Alliance Nîmes/Montpellier",
+              "status": "scheduled",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:00:00Z",
+              "home": "Lys Lille Métropole",
+              "away": "Quimper",
+              "status": "scheduled",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Metz TT",
+              "away": "Le Mans",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Étival",
+              "away": "Grand-Quevilly",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Saint-Quentin",
+              "away": "Poitiers",
+              "score": [
+                2,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Joué-lès-Tours",
+              "away": "Entente Saint-Pierraise",
+              "score": [
+                3,
+                0
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "delhi-high-court-ttfi-ad-hoc-committee-fresh-elections-2026",
+      "category": "International",
+      "date": "2026-12-12",
+      "published": "2026-12-12T20:07:00Z",
+      "headline": "Delhi High Court orders fresh Indian table tennis elections and keeps ad hoc committee in charge",
+      "summary": "India's suspended table tennis federation must rewrite its constitution and vote again, with a retired judge as observer and an ad hoc panel running the sport meanwhile.",
+      "sources": [
+        {
+          "name": "Sportstar (PTI): TTFI suspension case, Delhi HC gives Centre 4 weeks to form National Sports Tribunal",
+          "url": "https://sportstar.thehindu.com/other-sports/delhi-high-court-gives-centre-4-week-deadline-national-sports-tribunal-ttfi-suspension-case/article71808039.ece"
+        }
+      ]
+    },
     {
       "id": "wtt-finals-hong-kong-2026-day5-preview",
       "category": "International",
