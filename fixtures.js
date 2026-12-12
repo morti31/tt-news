@@ -124,9 +124,117 @@
     // two named singles players: tapping opens a preview of the match (matchpop.js)
     const named = it.sides.length === 2 && it.sides.every((s) => s && s.name && !/ \/ /.test(s.name)) && /singles/i.test(it.label || "");
     const pv = named ? ` data-preview="${esc(JSON.stringify({ ev: String(hub.wtt), a: it.sides[0].name, b: it.sides[1].name, label: it.label, when: it.when || "", table: it.table || "", hub: hub.url, evName: hub.name || "", nat: { [it.sides[0].name]: it.sides[0].nat || "", [it.sides[1].name]: it.sides[1].nat || "" } }))}"` : "";
-    return `<a class="score-card fx-card" href="${esc(hub.url)}#schedule"${pv}><span class="ev">${esc((opts.prefix || "") + (opts.short && it.short ? it.short : it.label))}</span>${opts.where ? `<span class="where">${esc(hub.name)}</span>` : ""}
+    return `<a class="score-card fx-card" href="${esc(hub.url)}#schedule" data-code="${esc(it.id || "")}" data-table="${esc(it.table || "")}"${pv}><span class="ev">${esc((opts.prefix || "") + (opts.short && it.short ? it.short : it.label))}</span>${opts.where ? `<span class="where">${esc(hub.name)}</span>` : ""}
       <span class="fx-when${it.when ? "" : " tbc"}">${esc(when(it.when))}${it.table ? ` · ${esc(it.table)}` : ""}</span>${row(it.sides[0] || { tbd: "To be decided" })}${row(it.sides[1] || { tbd: "To be decided" })}</a>`;
   }
 
-  window.ElevenFixtures = { get, card };
+
+  // ---- Expected start times. WTT's start time is the planned slot and never moves when the match before overruns, so a
+  // match can show 11:40 at 11:55. Each table plays its matches in order (data/schedule.json lists the table of every
+  // match, one table at the Finals, many at a Feeder), so a match can't start before the one ahead of it on its table
+  // ends. From the live score we know how far that match has to go; from today's finished matches how long a game takes
+  // here. All in the browser, from data the page already has: no Claude, GitHub or extra Cloudflare usage.
+  const TURN = 5 * 6e4;                       // between one match ending and the next starting
+  const memo = {};                            // last answer per event, for the match preview
+  const nameKey = (a, b) => [a, b].map((x) => String(x || "").trim().toLowerCase()).sort().join("|");
+  // expected games still to play in a best of `best` at a-b, each game a coin toss
+  const expGames = (a, b, best) => {
+    const w = Math.ceil(best / 2), M = {};
+    const f = (x, y) => (x >= w || y >= w ? 0 : M[x + "," + y] ?? (M[x + "," + y] = 1 + 0.5 * f(x + 1, y) + 0.5 * f(x, y + 1)));
+    return f(a, b);
+  };
+  const hm = (t) => new Date(t).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", ...((window.ElevenPrefs || {}).tz === "uk" ? { timeZone: "Europe/London" } : {}) });
+  const short = (m) => m.sides.map((x) => surname(x)).join(" v ");
+
+  async function eta(wtt, liveData, now = Date.now()) {
+    const { fx } = await base({ wtt });
+    const live = (liveData && liveData.live) || [], done = (liveData && liveData.results) || [];
+    const byCode = {};
+    live.forEach((m) => (byCode[key(m.code)] = m)); done.forEach((m) => (byCode[key(m.code)] = m));
+    const fid = (f) => f.id.slice(`wtt-${wtt}-`.length);
+    const day = (t) => new Date(t).toLocaleDateString("en-GB", { timeZone: "Europe/London" });
+    const today = day(now);
+    const tables = {};
+    fx.filter((f) => f.start && day(f.start) === today).forEach((f) => (tables[f.detail || "?"] = tables[f.detail || "?"] || []).push(f));
+    const bestSeen = Math.max(0, ...live.concat(done).map((m) => m.best || 0)) || 5;
+    // how long a game takes here today: finished matches whose real start we can tell (the later of their slot and the
+    // end of the match before on their table)
+    const per = [];
+    for (const list of Object.values(tables)) {
+      list.sort((a, b) => a.start.localeCompare(b.start));
+      let prevEnd = 0;
+      for (const f of list) {
+        const m = byCode[fid(f)];
+        if (!m || m.status === "live") { prevEnd = 0; continue; }
+        const e = Date.parse(m.end), st = Math.max(Date.parse(f.start), prevEnd ? prevEnd + TURN : 0), g = (m.score || []).reduce((t, x) => t + x, 0);
+        if (!isNaN(e) && g && e > st) per.push((e - st) / g);
+        prevEnd = isNaN(e) ? 0 : e;
+      }
+    }
+    per.sort((a, b) => a - b);
+    const game = Math.min(14, Math.max(6, per.length >= 3 ? per[per.length >> 1] / 6e4 : 9)) * 6e4;
+    const out = { byCode: {}, byPair: {} };
+    for (const [table, list] of Object.entries(tables)) {
+      let free = null, before = null;   // when the table is free; the match ahead
+      for (const f of list) {
+        const m = byCode[fid(f)], slot = Date.parse(f.start);
+        if (m && m.status !== "live") { free = Date.parse(m.end) || null; before = { m, state: "done" }; continue; }
+        if (m) {   // on now: what's left, from the score and how far into the current game it is
+          const g = m.games[m.games.length - 1] || [0, 0], into = Math.min(0.9, (g[0] + g[1]) / 18);
+          free = now + Math.max(0, expGames(m.score[0], m.score[1], m.best || bestSeen) - into) * game;
+          before = { m, state: "live" };
+          continue;
+        }
+        // not started
+        const est = Math.max(slot, free ? free + TURN : slot);
+        let r = null;
+        if (before && before.state === "live") r = { est: Math.max(est, now + TURN), after: short(before.m), text: `After ${short(before.m)}`, at: `about ${hm(Math.max(est, now + TURN))}` };
+        else if (slot < now && (!before || before.state === "done")) r = { est: now, text: list.length > 1 && Object.keys(tables).length > 1 ? `Next on ${table}` : "Up next", at: now - slot > 45 * 6e4 ? "delayed" : "due now" };
+        else if (est - slot >= 5 * 6e4) r = { est, text: `Expected about ${hm(est)}`, at: `about ${hm(est)}` };
+        if (r) {
+          r.slot = slot;
+          out.byCode[fid(f)] = r;
+          const nm = f.name.slice(f.name.indexOf(": ") + 2).split(", ")[0].split(" v ");
+          if (nm.length === 2) out.byPair[nameKey(nm[0], nm[1])] = r;
+        }
+        free = Math.max(est, now) + expGames(0, 0, bestSeen) * game;
+        before = { state: "waiting" };
+      }
+    }
+    memo[wtt] = out;
+    return out;
+  }
+
+  // Rewrite the start times on the page: homepage fixture cards, the event page's Matches list and draw
+  async function paint(wtt, liveData) {
+    let E;
+    try { E = await eta(String(wtt), liveData); } catch (e) { return; }
+    const set = (el, txt, title) => { if (el && el.textContent !== txt) el.textContent = txt; if (el && title) el.title = title; };
+    document.querySelectorAll(`.fx-card[data-code]`).forEach((c) => {
+      const r = E.byCode[c.dataset.code], w = c.querySelector(".fx-when");
+      if (!w) return;
+      if (!w.dataset.orig) w.dataset.orig = w.textContent;
+      set(w, r ? `${r.text}${r.after ? ` · ${r.at}` : r.at === "delayed" ? " · delayed" : ""}${c.dataset.table ? ` · ${c.dataset.table}` : ""}` : w.dataset.orig, r ? `Planned for ${hm(r.slot)}` : "");
+    });
+    document.querySelectorAll(".mc-row[data-match]:not(.done):not(.is-live)").forEach((row) => {
+      const r = E.byCode[key(row.dataset.match.split("|")[1])], t = row.querySelector(".mc-time time");
+      if (!t) return;
+      if (!t.dataset.orig) t.dataset.orig = t.textContent;
+      set(t, r ? (r.after ? hm(r.est) : r.at === "due now" ? "Next" : r.at === "delayed" ? "Delayed" : hm(r.est)) : t.dataset.orig, r ? `Planned for ${hm(r.slot)}` : "");
+      t.classList.toggle("eta", !!r);
+      let n = row.querySelector(".mc-eta");
+      if (r && r.after) { if (!n) { n = document.createElement("span"); n.className = "mc-eta"; row.querySelector(".mc-label").after(n); } set(n, `${r.text}, ${r.at}`); }
+      else if (n) n.remove();
+    });
+    document.querySelectorAll("[data-draw-panel] .br-slot").forEach((slot) => {
+      const t = slot.querySelector(".br-when time"), nm = [...slot.querySelectorAll(".br-p .nm")].map((x) => x.textContent.trim());
+      if (!t || nm.length !== 2) return;
+      const r = E.byPair[nameKey(nm[0], nm[1])];
+      if (!t.dataset.orig) t.dataset.orig = t.textContent;
+      set(t, r ? (r.after ? `${r.text}, ${r.at}` : r.at === "due now" ? r.text : r.at === "delayed" ? "Delayed" : r.text) : t.dataset.orig, r ? `Planned for ${hm(r.slot)}` : "");
+    });
+  }
+  const etaFor = (wtt, a, b) => (memo[wtt] && memo[wtt].byPair[nameKey(a, b)]) || null;
+
+  window.ElevenFixtures = { get, card, eta, paint, etaFor };
 })();

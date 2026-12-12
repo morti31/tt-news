@@ -364,7 +364,8 @@
     };
     const past = S2.map(pastP).filter(Boolean);
     const sec = (t, h) => (h ? `<section class="pv-sec"><h3>${t}</h3>${h}</section>` : "");
-    const whenTxt = info.when ? `<time datetime="${esc(info.when)}" data-lt="dhm"></time>` : "Time to be confirmed";
+    const eta = window.ElevenFixtures && window.ElevenFixtures.etaFor(String(info.ev), info.a, info.b);
+    const whenTxt = eta ? esc(eta.after ? `${eta.text}, ${eta.at}` : eta.at === "delayed" ? `${eta.text}, delayed` : eta.text) : info.when ? `<time datetime="${esc(info.when)}" data-lt="dhm"></time>` : "Time to be confirmed";
     return `<p class="mp-meta"><span>Preview</span><span>${esc(info.label)} · ${whenTxt}${info.table ? ` · ${esc(info.table)}` : ""}</span></p>
       <div class="pv-vs">${S2.map((X) => `<p>${flag(X.nat)}<span class="mp-name">${who(X.name)}</span>${X.rank ? `<span class="wr" title="World No ${X.rank}">${X.rank}</span>` : ""}</p>`).join('<span class="pv-v">v</span>')}</div>
       <p class="pv-lede">${lede.join(" ")}</p>

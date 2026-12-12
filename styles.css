@@ -2014,3 +2014,5 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .pv-note { font-size: 12px; color: var(--muted, #626a76); margin-top: 4px !important; }
 .pv-row { cursor: pointer; }
 .br-match.pv-row { cursor: pointer; } .br-match.pv-row:hover { outline: 2px solid var(--ball, #f37021); outline-offset: 1px; }
+.mc-eta { display: block; font-size: 13px; color: var(--ball, #f37021); font-weight: 600; margin: 1px 0 3px; }
+.mc-time time.eta { color: var(--ball, #f37021); }

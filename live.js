@@ -157,6 +157,7 @@
         overlay(d, id);
         if (window.ElevenReplay) window.ElevenReplay.note(d);
         replays();
+        if (window.ElevenFixtures) window.ElevenFixtures.paint(id, d);   // expected start times when the table is running late
         const lt = document.querySelector(`[data-lt="${id}"]`);
         if (lt && window.ElevenText) window.ElevenText.render(lt, id, d);
         note.textContent = `Updated ${time(d.updated)}. Live data from World Table Tennis.`;

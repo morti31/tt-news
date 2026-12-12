@@ -191,7 +191,8 @@
               `<div><h3>${esc(k.name)}</h3><div class="lv-strip one">${k.items.map((x) => F.card(x, onHub, { short: true })).join("")}</div></div>`).join("")}</div></div>` : "")
           + (!onHub.minor && window.ElevenText ? window.ElevenText.mini(onHub.wtt, d, onHub.url) : "");
         if (box.dataset.h !== html) { box.dataset.h = html; box.innerHTML = html; }
-        if (window.ElevenReplay) { window.ElevenReplay.note(d); window.ElevenReplay.attach(box); }   // Replay links on finished matches, from the first serve   // redraw only when something changed, so nothing flickers or loses a tap
+        if (window.ElevenReplay) { window.ElevenReplay.note(d); window.ElevenReplay.attach(box); }
+        F.paint(onHub.wtt, d);   // expected start times when the table is running late   // Replay links on finished matches, from the first serve   // redraw only when something changed, so nothing flickers or loses a tap
       } catch (e) { console.error("live panel", e); /* keep the last scores showing */ }
     };
     tick();
