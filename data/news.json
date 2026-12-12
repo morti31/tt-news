@@ -1,7 +1,587 @@
 {
-  "updated": "2026-12-12T08:24:00Z",
+  "updated": "2026-12-12T12:11:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "tleague-2026-27-kanagawa-3-2-nippon-paint-mallets-nagasaki-beats-odo",
+      "category": "Clubs",
+      "headline": "Miyu Nagasaki wins twice as Kinoshita Abyell Kanagawa edge Nippon Paint Mallets 3-2 in the T.League",
+      "summary": "Miyu Nagasaki beat Satsuki Odo and then won the one-game decider against Hitomi Sato to give Kinoshita Abyell Kanagawa a 3-2 win on Saturday.",
+      "published": "2026-12-12T12:10:00Z",
+      "date": "2026-12-12",
+      "kind": "Update",
+      "league": "t-league",
+      "sources": [
+        {
+          "name": "T.League: official match page (Japanese)",
+          "url": "https://tleague.jp/schedule/detail.php?id=1362"
+        }
+      ],
+      "lang": "Japanese",
+      "body": [
+        "Miyu Nagasaki won both the matches that Kinoshita Abyell Kanagawa most needed against Nippon Paint Mallets in Funabashi on Saturday: she beat Satsuki Odo 3-1, then came back to take the one-game Victory Match against Hitomi Sato 11-5 for a 3-2 win. Odo is seven places above Nagasaki in the world rankings, at No 10.",
+        "The Mallets led twice. Sachi Aoki and Saki Shibata won the doubles against Mirei Makino and Hana Sakurai, and Sato put the visitors 2-1 up by beating Makino 3-1. Adriana Diaz kept Kanagawa alive, coming from two games to one down to beat Sakura Yokoi and taking the decider 12-10.",
+        "The Mallets still collect a point for losing after the Victory Match and stay second on 34, one behind Top Otome Pingpongs Nagoya. Kanagawa, who beat the Mallets 3-0 in last season's semi-final, are fourth on 20 and play Nippon Life Red Elf on Sunday at 7am UK time."
+      ],
+      "matches": [
+        {
+          "label": "Women's T.League",
+          "event": "T.League",
+          "sides": [
+            {
+              "name": "Kinoshita Abyell Kanagawa"
+            },
+            {
+              "name": "Nippon Paint Mallets"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Miyu Nagasaki",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Satsuki Odo",
+                  "nat": "JPN"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  10
+                ],
+                [
+                  11,
+                  10
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  11,
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "league_table": {
+        "comp": "tleague-women",
+        "label": "T.League women's table",
+        "as_of": "After Saturday's match, 12 December",
+        "page": "/clubs/t-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Top Otome Pingpongs Nagoya",
+                  "pts": 35,
+                  "p": 15,
+                  "w": 11,
+                  "l": 4,
+                  "for": 39,
+                  "against": 27,
+                  "diff": 12
+                },
+                {
+                  "pos": 2,
+                  "team": "Nippon Paint Mallets",
+                  "pts": 34,
+                  "p": 14,
+                  "w": 10,
+                  "l": 4,
+                  "for": 38,
+                  "against": 21,
+                  "diff": 17
+                },
+                {
+                  "pos": 3,
+                  "team": "Nippon Life Red Elf",
+                  "pts": 28,
+                  "p": 11,
+                  "w": 8,
+                  "l": 3,
+                  "for": 31,
+                  "against": 15,
+                  "diff": 16
+                },
+                {
+                  "pos": 4,
+                  "team": "Kinoshita Abyell Kanagawa",
+                  "pts": 20,
+                  "p": 13,
+                  "w": 6,
+                  "l": 7,
+                  "for": 25,
+                  "against": 31,
+                  "diff": -6
+                },
+                {
+                  "pos": 5,
+                  "team": "Kyushu Karina",
+                  "pts": 13,
+                  "p": 14,
+                  "w": 3,
+                  "l": 11,
+                  "for": 23,
+                  "against": 38,
+                  "diff": -15
+                },
+                {
+                  "pos": 6,
+                  "team": "Kyoto Kaguya Rise",
+                  "pts": 12,
+                  "p": 15,
+                  "w": 3,
+                  "l": 12,
+                  "for": 19,
+                  "against": 43,
+                  "diff": -24
+                }
+              ]
+            }
+          ],
+          "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-10T10:00:00Z",
+              "home": "Kyoto Kaguya Rise",
+              "away": "Kyushu Karina",
+              "score": [
+                0,
+                4
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-11T10:00:00Z",
+              "home": "Kyoto Kaguya Rise",
+              "away": "Nippon Life Red Elf",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T08:00:00Z",
+              "home": "Kinoshita Abyell Kanagawa",
+              "away": "Nippon Paint Mallets",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T07:00:00Z",
+              "home": "Kinoshita Abyell Kanagawa",
+              "away": "Nippon Life Red Elf",
+              "status": "scheduled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tleague-2026-27-tt-saitama-3-2-okayama-rivets-sone-decider",
+      "category": "Clubs",
+      "headline": "Kakeru Sone wins the decider as T.T Saitama beat Okayama Rivets 3-2 in the T.League",
+      "summary": "Kakeru Sone won a five-game singles and then the Victory Match as T.T Saitama beat Okayama Rivets 3-2 on Saturday.",
+      "published": "2026-12-12T12:09:00Z",
+      "date": "2026-12-12",
+      "kind": "Update",
+      "league": "t-league",
+      "sources": [
+        {
+          "name": "T.League: official match page (Japanese)",
+          "url": "https://tleague.jp/schedule/detail.php?id=1361"
+        }
+      ],
+      "lang": "Japanese",
+      "body": [
+        "Kakeru Sone won twice for T.T Saitama as they beat Okayama Rivets 3-2 in front of 1,306 people in Kasukabe on Saturday. He edged Jo Yokotani 12-10 in a fifth game, then beat Kwon Hyuk 11-7 in the one-game Victory Match.",
+        "Saitama's Kohaku Nakano and Yuto Kizukuri had taken the doubles against Hao Shuai and Yuki Matsuyama. Hao answered by beating Kizukuri 3-1, and after Sone's first win Kwon took the tie to a decider by beating Taimu Arinobu in five games.",
+        "The result leaves Saitama fifth on 22 points, two behind fourth-placed Okayama with two matches in hand. Saitama are back at the same arena on Sunday against the leaders, Kanazawa Port."
+      ],
+      "matches": [
+        {
+          "label": "Men's T.League",
+          "event": "T.League",
+          "sides": [
+            {
+              "name": "T.T Saitama"
+            },
+            {
+              "name": "Okayama Rivets"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        }
+      ],
+      "league_table": {
+        "comp": "tleague-men",
+        "label": "T.League men's table",
+        "as_of": "After Saturday's matches, 12 December",
+        "page": "/clubs/t-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Kanazawa Port",
+                  "pts": 30,
+                  "p": 13,
+                  "w": 9,
+                  "l": 4,
+                  "for": 34,
+                  "against": 20,
+                  "diff": 14
+                },
+                {
+                  "pos": 2,
+                  "team": "Ryukyu Asteeda",
+                  "pts": 30,
+                  "p": 14,
+                  "w": 9,
+                  "l": 5,
+                  "for": 34,
+                  "against": 23,
+                  "diff": 11
+                },
+                {
+                  "pos": 3,
+                  "team": "Kinoshita Meister Tokyo",
+                  "pts": 30,
+                  "p": 14,
+                  "w": 9,
+                  "l": 5,
+                  "for": 33,
+                  "against": 24,
+                  "diff": 9
+                },
+                {
+                  "pos": 4,
+                  "team": "Okayama Rivets",
+                  "pts": 24,
+                  "p": 16,
+                  "w": 7,
+                  "l": 9,
+                  "for": 31,
+                  "against": 36,
+                  "diff": -5
+                },
+                {
+                  "pos": 5,
+                  "team": "T.T Saitama",
+                  "pts": 22,
+                  "p": 14,
+                  "w": 6,
+                  "l": 8,
+                  "for": 28,
+                  "against": 32,
+                  "diff": -4
+                },
+                {
+                  "pos": 6,
+                  "team": "Shizuoka Jade",
+                  "pts": 11,
+                  "p": 15,
+                  "w": 3,
+                  "l": 12,
+                  "for": 19,
+                  "against": 44,
+                  "diff": -25
+                }
+              ]
+            }
+          ],
+          "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-12T03:00:00Z",
+              "home": "Kinoshita Meister Tokyo",
+              "away": "Shizuoka Jade",
+              "score": [
+                4,
+                0
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T05:00:00Z",
+              "home": "T.T Saitama",
+              "away": "Okayama Rivets",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T02:00:00Z",
+              "home": "Kinoshita Meister Tokyo",
+              "away": "Ryukyu Asteeda",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T05:00:00Z",
+              "home": "T.T Saitama",
+              "away": "Kanazawa Port",
+              "status": "scheduled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "proa-women-2026-27-poitiers-3-2-saint-quentin-matchday-5",
+      "category": "Clubs",
+      "headline": "Poitiers come from behind twice to beat Saint-Quentin 3-2 in French Pro A",
+      "summary": "Jiaduo Wu and Jia Nan Yuan turned the match round as Poitiers won 3-2 at Saint-Quentin on matchday five of the French women's Pro A.",
+      "published": "2026-12-12T12:08:00Z",
+      "date": "2026-12-12",
+      "kind": "Update",
+      "league": "pro-a",
+      "sources": [
+        {
+          "name": "Angers Info, quoting ICI Poitou (French)",
+          "url": "https://my-angers.info/12/12/le-ttacc-86-poitiers-renverse-saint-quentin-3-2-en-pro-a-feminine-et-conforte-sa-place-dans-le-top-6/204430"
+        }
+      ],
+      "lang": "French",
+      "body": [
+        "Poitiers twice fell behind at Saint-Quentin on Friday and still won 3-2 in the fifth round of the French women's Pro A. Jiaduo Wu, moved up to play as their No 1, brought them level at 2-2, and Jia Nan Yuan, who was not fully fit, won the last match.",
+        "\"Doudou was a real No 1 tonight, truly incredible,\" the Poitiers coach, Laure Le Mallet, told ICI Poitou of Wu (translated from French). \"She brings us back to 2-2, and then Jia Nan managed to finish it off beautifully.\"",
+        "Poitiers have three wins from five matches and are in the group of teams chasing the leaders for the six play-off places. Their next match is at home to Étival on Friday 18 December."
+      ],
+      "matches": [
+        {
+          "label": "Women's Pro A",
+          "event": "Pro A",
+          "sides": [
+            {
+              "name": "Saint-Quentin"
+            },
+            {
+              "name": "Poitiers"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        }
+      ],
+      "league_table": {
+        "comp": "proa-women",
+        "label": "Pro A women's table",
+        "as_of": "After Friday's matchday five, two scores still to be confirmed",
+        "page": "/clubs/pro-a.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Grand-Quevilly",
+                  "p": 5,
+                  "w": 4,
+                  "l": 1
+                },
+                {
+                  "pos": 1,
+                  "team": "Metz TT",
+                  "p": 5,
+                  "w": 4,
+                  "l": 1
+                },
+                {
+                  "pos": 3,
+                  "team": "Saint-Denis",
+                  "p": 4,
+                  "w": 3,
+                  "l": 1
+                },
+                {
+                  "pos": 4,
+                  "team": "Le Mans",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 4,
+                  "team": "Étival",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 4,
+                  "team": "Joué-lès-Tours",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 4,
+                  "team": "Poitiers",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 8,
+                  "team": "Saint-Quentin",
+                  "p": 5,
+                  "w": 2,
+                  "l": 3
+                },
+                {
+                  "pos": 9,
+                  "team": "Alliance Nîmes/Montpellier",
+                  "p": 4,
+                  "w": 1,
+                  "l": 3
+                },
+                {
+                  "pos": 9,
+                  "team": "Lys Lille Métropole",
+                  "p": 4,
+                  "w": 1,
+                  "l": 3
+                },
+                {
+                  "pos": 9,
+                  "team": "Quimper",
+                  "p": 4,
+                  "w": 1,
+                  "l": 3
+                },
+                {
+                  "pos": 12,
+                  "team": "Entente Saint-Pierraise",
+                  "p": 5,
+                  "w": 0,
+                  "l": 5
+                }
+              ]
+            }
+          ],
+          "note": "Won and lost from match reports. Teams on the same record share a place here; the official table separates them on points. Matchday 5: Saint-Denis v Nîmes/Montpellier and Lys Lille Métropole v Quimper were played on 11 December; their scores are not yet confirmed, so those four teams show four games."
+        },
+        "round": {
+          "name": "Matchday 5",
+          "matches": [
+            {
+              "when": "2026-12-11T18:00:00Z",
+              "home": "Saint-Denis",
+              "away": "Alliance Nîmes/Montpellier",
+              "status": "scheduled",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:00:00Z",
+              "home": "Lys Lille Métropole",
+              "away": "Quimper",
+              "status": "scheduled",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Metz TT",
+              "away": "Le Mans",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Étival",
+              "away": "Grand-Quevilly",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Saint-Quentin",
+              "away": "Poitiers",
+              "score": [
+                2,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Joué-lès-Tours",
+              "away": "Entente Saint-Pierraise",
+              "score": [
+                3,
+                0
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "malaysia-appoint-li-chao-national-head-coach-2027",
       "category": "International",
