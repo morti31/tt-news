@@ -1,7 +1,7 @@
 {
  "id": "dttbl-women",
  "auto": true,
- "updated": "2026-12-06T15:13:00Z",
+ "updated": "2026-12-12T08:20:00Z",
  "season": "2026-27",
  "source": {
   "name": "DTTB click-TT",
@@ -59,14 +59,14 @@
      {
       "pos": 4,
       "team": "TTC Berlin Eastside",
-      "p": 5,
+      "p": 6,
       "w": 3,
-      "d": 0,
+      "d": 1,
       "l": 2,
-      "for": 23,
-      "against": 16,
+      "for": 28,
+      "against": 21,
       "diff": 7,
-      "pts": 6
+      "pts": 7
      },
      {
       "pos": 5,
@@ -83,14 +83,14 @@
      {
       "pos": 6,
       "team": "TuS Fürstenfeldbruck",
-      "p": 5,
+      "p": 6,
       "w": 1,
-      "d": 1,
+      "d": 2,
       "l": 3,
-      "for": 15,
-      "against": 25,
+      "for": 20,
+      "against": 30,
       "diff": -10,
-      "pts": 3
+      "pts": 4
      },
      {
       "pos": 7,
@@ -336,8 +336,11 @@
    "when": "2026-12-11T17:00:00Z",
    "home": "TTC Berlin Eastside",
    "away": "TuS Fürstenfeldbruck",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    5,
+    5
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-12T17:00:00Z",

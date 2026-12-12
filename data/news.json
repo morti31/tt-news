@@ -1,7 +1,670 @@
 {
-  "updated": "2026-12-12T00:08:00Z",
+  "updated": "2026-12-12T08:24:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "malaysia-appoint-li-chao-national-head-coach-2027",
+      "category": "International",
+      "headline": "Malaysia appoint Li Chao, a former England and Scotland coach, to lead their national table tennis team",
+      "summary": "Li Chao takes charge on 15 February with the task of ending Malaysia's 35-year wait for a Southeast Asian Games gold medal.",
+      "published": "2026-12-12T08:22:00Z",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "The Star: Li Chao takes charge with SEA Games gold in sight",
+          "url": "https://www.thestar.com.my/sport/others/2026/12/11/li-chao-takes-charge-with-sea-games-gold-firmly-in-sight"
+        },
+        {
+          "name": "New Straits Times: Li Chao vows to end Malaysia's 35-year wait",
+          "url": "https://www.nst.com.my/sports/others/2026/12/1596509/li-chao-vows-end-malaysias-35-year-wait"
+        }
+      ],
+      "kind": "Update",
+      "body": [
+        "Li Chao is Malaysia's new national table tennis head coach and starts on 15 February. The Table Tennis Association of Malaysia wants him to build a stronger national set-up and junior programme, with the Southeast Asian Games in view.",
+        "Malaysia have not won table tennis gold at those Games since 1991, when Phua Bee Sim and Chong Choi Thing took the women's doubles in Manila.",
+        "Li has been a national coach in England, Scotland, Wales and the United Arab Emirates, and has worked with Jun Mizutani, Liam Pitchford and Paul Drinkhall. He has also coached Malaysia's juniors and is based in Penang."
+      ]
+    },
+    {
+      "id": "tleague-2026-27-kinoshita-meister-tokyo-4-0-shizuoka-jade",
+      "category": "Clubs",
+      "headline": "Kinoshita Meister Tokyo beat Shizuoka Jade 4-0 as Kawakami wins on his return from Chengdu",
+      "summary": "Kinoshita Meister Tokyo won all four matches against Shizuoka Jade on Saturday to strengthen their hold on third place in the T.League.",
+      "published": "2026-12-12T08:21:00Z",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "T.League: official match page (Japanese)",
+          "url": "https://tleague.jp/schedule/detail.php?id=1360"
+        },
+        {
+          "name": "SPREAD (Japanese): Kawakami after his win",
+          "url": "https://spread-sports.jp/archives/404679"
+        }
+      ],
+      "kind": "Update",
+      "league": "t-league",
+      "lang": "Japanese",
+      "body": [
+        "Kinoshita Meister Tokyo beat Shizuoka Jade 4-0 in front of 1,092 people in Funabashi on Saturday. Koki Niwa and Yan An took the doubles, and Park Ganghyeon edged Hinata Mochida 3-2.",
+        "Ryuusei Kawakami, 17, then settled the tie by beating Sho Suzuki 3-1. It was his turn back at club level after playing for Japan at the Mixed Team World Cup, and he said he had not felt entirely right. \"Even so, I'm glad I managed to win properly,\" he said (translated from Japanese). Ryoichi Yoshiyama completed the whitewash against Yuto Abe, winning the last two games on the sudden-death point.",
+        "The win keeps Meister third on 26 points, behind Kanazawa Port and Ryukyu Asteeda, who both have 30."
+      ],
+      "matches": [
+        {
+          "label": "T.League men",
+          "event": "T.League",
+          "sides": [
+            {
+              "name": "Kinoshita Meister Tokyo"
+            },
+            {
+              "name": "Shizuoka Jade"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ]
+        }
+      ],
+      "league_table": {
+        "comp": "tleague-men",
+        "label": "T.League men's table",
+        "as_of": "After the early match on Saturday 12 December",
+        "page": "/clubs/t-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Kanazawa Port",
+                  "pts": 30,
+                  "p": 13,
+                  "w": 9,
+                  "l": 4,
+                  "for": 34,
+                  "against": 20,
+                  "diff": 14
+                },
+                {
+                  "pos": 2,
+                  "team": "Ryukyu Asteeda",
+                  "pts": 30,
+                  "p": 14,
+                  "w": 9,
+                  "l": 5,
+                  "for": 34,
+                  "against": 23,
+                  "diff": 11
+                },
+                {
+                  "pos": 3,
+                  "team": "Kinoshita Meister Tokyo",
+                  "pts": 26,
+                  "p": 13,
+                  "w": 8,
+                  "l": 5,
+                  "for": 29,
+                  "against": 24,
+                  "diff": 5
+                },
+                {
+                  "pos": 4,
+                  "team": "Okayama Rivets",
+                  "pts": 23,
+                  "p": 15,
+                  "w": 7,
+                  "l": 8,
+                  "for": 29,
+                  "against": 33,
+                  "diff": -4
+                },
+                {
+                  "pos": 5,
+                  "team": "T.T Saitama",
+                  "pts": 19,
+                  "p": 13,
+                  "w": 5,
+                  "l": 8,
+                  "for": 25,
+                  "against": 30,
+                  "diff": -5
+                },
+                {
+                  "pos": 6,
+                  "team": "Shizuoka Jade",
+                  "pts": 11,
+                  "p": 14,
+                  "w": 3,
+                  "l": 11,
+                  "for": 19,
+                  "against": 40,
+                  "diff": -21
+                }
+              ]
+            }
+          ],
+          "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-12T03:00:00Z",
+              "home": "Kinoshita Meister Tokyo",
+              "away": "Shizuoka Jade",
+              "score": [
+                4,
+                0
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T05:00:00Z",
+              "home": "T.T Saitama",
+              "away": "Okayama Rivets",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T02:00:00Z",
+              "home": "Kinoshita Meister Tokyo",
+              "away": "Ryukyu Asteeda",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T05:00:00Z",
+              "home": "T.T Saitama",
+              "away": "Kanazawa Port",
+              "status": "scheduled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dttbl-2026-27-berlin-eastside-5-5-furstenfeldbruck-walkovers",
+      "category": "Clubs",
+      "headline": "Injury-hit Berlin Eastside held 5-5 by Fürstenfeldbruck in the women's Bundesliga",
+      "summary": "Natalia Bajor's injury gave Fürstenfeldbruck two walkovers, but Berlin recovered to draw 5-5 on Friday.",
+      "published": "2026-12-12T08:20:00Z",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "tischtennis.de (German): Fürstenfeldbruck take a surprise draw in Berlin",
+          "url": "https://www.tischtennis.de/news/fuerstenfeldbruck-mit-ueberraschendem-remis-in-berlin.html"
+        }
+      ],
+      "kind": "Update",
+      "league": "bundesliga",
+      "lang": "German",
+      "body": [
+        "TuS Fürstenfeldbruck drew 5-5 at TTC Berlin Eastside on Friday, a point neither side would have predicted. Natalia Bajor had an adductor strain and could not play either of her singles, which went to Franziska Schreiner and Huang Yu-Chiao by walkover.",
+        "Berlin were short elsewhere too: Josephina Neumann had back problems and Kathrin Mühlbach had hurt a foot. Sabina Surjan and Mia Griesel carried the home side, winning two singles each.",
+        "\"For us it was certainly an important and unexpected point in the fight to stay up,\" said Fürstenfeldbruck coach Sandra Peter (translated from German). Berlin manager Andreas Hain said the club were very satisfied to have taken a point.",
+        "Berlin are fourth with seven points and host Langenselbold on Sunday at 4pm UK time, when Nina Mittelham is expected back. Fürstenfeldbruck, sixth with four points, play Weil at 12.30pm."
+      ],
+      "matches": [
+        {
+          "label": "Women's Bundesliga",
+          "event": "Women's Bundesliga",
+          "sides": [
+            {
+              "name": "TTC Berlin Eastside"
+            },
+            {
+              "name": "TuS Fürstenfeldbruck"
+            }
+          ],
+          "score": [
+            5,
+            5
+          ]
+        }
+      ],
+      "league_table": {
+        "comp": "dttbl-women",
+        "label": "Women's Bundesliga table",
+        "as_of": "After Friday's match, 11 December",
+        "page": "/clubs/bundesliga.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "d",
+            "l",
+            "games",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "TTC Weinheim",
+                  "p": 6,
+                  "w": 5,
+                  "d": 1,
+                  "l": 0,
+                  "for": 35,
+                  "against": 10,
+                  "diff": 25,
+                  "pts": 11
+                },
+                {
+                  "pos": 2,
+                  "team": "TSV Dachau",
+                  "p": 6,
+                  "w": 4,
+                  "d": 1,
+                  "l": 1,
+                  "for": 30,
+                  "against": 19,
+                  "diff": 11,
+                  "pts": 9
+                },
+                {
+                  "pos": 3,
+                  "team": "SV DJK Kolbermoor",
+                  "p": 4,
+                  "w": 3,
+                  "d": 1,
+                  "l": 0,
+                  "for": 23,
+                  "against": 13,
+                  "diff": 10,
+                  "pts": 7
+                },
+                {
+                  "pos": 4,
+                  "team": "TTC Berlin Eastside",
+                  "p": 6,
+                  "w": 3,
+                  "d": 1,
+                  "l": 2,
+                  "for": 28,
+                  "against": 21,
+                  "diff": 7,
+                  "pts": 7
+                },
+                {
+                  "pos": 5,
+                  "team": "TG Langenselbold",
+                  "p": 6,
+                  "w": 2,
+                  "d": 1,
+                  "l": 3,
+                  "for": 23,
+                  "against": 26,
+                  "diff": -3,
+                  "pts": 5
+                },
+                {
+                  "pos": 6,
+                  "team": "TuS Fürstenfeldbruck",
+                  "p": 6,
+                  "w": 1,
+                  "d": 2,
+                  "l": 3,
+                  "for": 20,
+                  "against": 30,
+                  "diff": -10,
+                  "pts": 4
+                },
+                {
+                  "pos": 7,
+                  "team": "ESV Weil",
+                  "p": 5,
+                  "w": 0,
+                  "d": 1,
+                  "l": 4,
+                  "for": 14,
+                  "against": 29,
+                  "diff": -15,
+                  "pts": 1
+                },
+                {
+                  "pos": 8,
+                  "team": "TTG Bingen/Münster-Sarmsheim",
+                  "p": 5,
+                  "w": 0,
+                  "d": 0,
+                  "l": 5,
+                  "for": 5,
+                  "against": 30,
+                  "diff": -25,
+                  "pts": 0
+                }
+              ]
+            }
+          ],
+          "note": "Two points for a win, one for a draw."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-11T17:00:00Z",
+              "home": "TTC Berlin Eastside",
+              "away": "TuS Fürstenfeldbruck",
+              "score": [
+                5,
+                5
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T17:00:00Z",
+              "home": "ESV Weil",
+              "away": "TTG Bingen/Münster-Sarmsheim",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T12:30:00Z",
+              "home": "TuS Fürstenfeldbruck",
+              "away": "ESV Weil",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T13:00:00Z",
+              "home": "TTC Weinheim",
+              "away": "SV DJK Kolbermoor",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T16:00:00Z",
+              "home": "TTC Berlin Eastside",
+              "away": "TG Langenselbold",
+              "status": "scheduled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ttbl-2026-27-bad-homburg-3-0-asc-grunwettersbach-jarvis",
+      "category": "Clubs",
+      "headline": "Bad Homburg beat bottom club Grünwettersbach 3-0 to stay in the Bundesliga play-off race",
+      "summary": "Juan Perez beat Tom Jarvis as TTC Bad Homburg won all three singles in Karlsruhe on Friday.",
+      "published": "2026-12-12T08:19:00Z",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "TTBL (German): Bad Homburg keep pace in the play-off race",
+          "url": "https://www.ttbl.de/news/post/bad-homburg-haelt-schritt-im-play-off-rennen"
+        }
+      ],
+      "kind": "Update",
+      "league": "bundesliga",
+      "lang": "German",
+      "body": [
+        "TTC Bad Homburg won 3-0 at ASC Grünwettersbach on Friday, their sixth win in 10 Bundesliga matches. Juan Perez beat England's Tom Jarvis 3-1, taking the fourth game 12-10. Csaba Andras beat Florian Bluhm 3-1 and Ivor Ban finished it with a straight-games win over Tobias Hippler.",
+        "\"I felt good and dominated the match,\" Perez said (translated from German). Jarvis was blunt: \"It didn't go well from the start.\"",
+        "Bad Homburg are fifth on 12 points, level with the three clubs from second to fourth, who each have a game in hand. The top four reach the play-offs. Grünwettersbach stay bottom on four points from 10 matches."
+      ],
+      "matches": [
+        {
+          "label": "Men's Bundesliga, matchday 10",
+          "event": "Tischtennis Bundesliga",
+          "sides": [
+            {
+              "name": "TTC Bad Homburg"
+            },
+            {
+              "name": "ASC Grünwettersbach"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        }
+      ],
+      "league_table": {
+        "comp": "ttbl",
+        "label": "Tischtennis Bundesliga table",
+        "as_of": "After Friday's match, 11 December",
+        "page": "/clubs/bundesliga.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "games",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Borussia Düsseldorf",
+                  "p": 9,
+                  "w": 9,
+                  "l": 0,
+                  "for": 27,
+                  "against": 6,
+                  "diff": 21,
+                  "pts": 18
+                },
+                {
+                  "pos": 2,
+                  "team": "1. FC Saarbrücken",
+                  "p": 9,
+                  "w": 6,
+                  "l": 3,
+                  "for": 20,
+                  "against": 14,
+                  "diff": 6,
+                  "pts": 12
+                },
+                {
+                  "pos": 3,
+                  "team": "Werder Bremen",
+                  "p": 9,
+                  "w": 6,
+                  "l": 3,
+                  "for": 21,
+                  "against": 16,
+                  "diff": 5,
+                  "pts": 12
+                },
+                {
+                  "pos": 4,
+                  "team": "TTF Ochsenhausen",
+                  "p": 9,
+                  "w": 6,
+                  "l": 3,
+                  "for": 19,
+                  "against": 15,
+                  "diff": 4,
+                  "pts": 12
+                },
+                {
+                  "pos": 5,
+                  "team": "TTC Bad Homburg",
+                  "p": 10,
+                  "w": 6,
+                  "l": 4,
+                  "for": 22,
+                  "against": 20,
+                  "diff": 2,
+                  "pts": 12
+                },
+                {
+                  "pos": 6,
+                  "team": "Post SV Mühlhausen",
+                  "p": 9,
+                  "w": 5,
+                  "l": 4,
+                  "for": 19,
+                  "against": 19,
+                  "diff": 0,
+                  "pts": 10
+                },
+                {
+                  "pos": 7,
+                  "team": "Borussia Dortmund",
+                  "p": 9,
+                  "w": 4,
+                  "l": 5,
+                  "for": 17,
+                  "against": 18,
+                  "diff": -1,
+                  "pts": 8
+                },
+                {
+                  "pos": 8,
+                  "team": "TTC Fulda-Maberzell",
+                  "p": 9,
+                  "w": 3,
+                  "l": 6,
+                  "for": 19,
+                  "against": 20,
+                  "diff": -1,
+                  "pts": 6
+                },
+                {
+                  "pos": 9,
+                  "team": "TTC Bergneustadt",
+                  "p": 9,
+                  "w": 3,
+                  "l": 6,
+                  "for": 19,
+                  "against": 22,
+                  "diff": -3,
+                  "pts": 6
+                },
+                {
+                  "pos": 10,
+                  "team": "TTC Grenzau",
+                  "p": 9,
+                  "w": 3,
+                  "l": 6,
+                  "for": 16,
+                  "against": 24,
+                  "diff": -8,
+                  "pts": 6
+                },
+                {
+                  "pos": 11,
+                  "team": "TSV Bad Königshofen",
+                  "p": 9,
+                  "w": 2,
+                  "l": 7,
+                  "for": 15,
+                  "against": 24,
+                  "diff": -9,
+                  "pts": 4
+                },
+                {
+                  "pos": 12,
+                  "team": "ASC Grünwettersbach",
+                  "p": 10,
+                  "w": 2,
+                  "l": 8,
+                  "for": 12,
+                  "against": 28,
+                  "diff": -16,
+                  "pts": 4
+                }
+              ]
+            }
+          ],
+          "note": "Two points for a win. Places 1 to 4 go through to the play-offs."
+        },
+        "round": {
+          "name": "Matchday 10",
+          "matches": [
+            {
+              "when": "2026-12-11T18:00:00Z",
+              "home": "ASC Grünwettersbach",
+              "away": "TTC Bad Homburg",
+              "score": [
+                0,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-13T14:00:00Z",
+              "home": "Werder Bremen",
+              "away": "TSV Bad Königshofen",
+              "status": "scheduled",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-13T16:30:00Z",
+              "home": "TTC Fulda-Maberzell",
+              "away": "Borussia Düsseldorf",
+              "status": "scheduled",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-14T18:00:00Z",
+              "home": "Borussia Dortmund",
+              "away": "TTC Grenzau",
+              "status": "scheduled",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-15T18:00:00Z",
+              "home": "TTF Ochsenhausen",
+              "away": "Post SV Mühlhausen",
+              "status": "scheduled",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-16T18:30:00Z",
+              "home": "TTC Bergneustadt",
+              "away": "1. FC Saarbrücken",
+              "status": "scheduled",
+              "round": "Matchday 10"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "all-japan-2027-top-eight-expected-miss-wtt-champions-shanghai",
+      "category": "International",
+      "headline": "Matsushima, both Harimotos and Hayata set to miss All Japan Championships for Shanghai",
+      "summary": "Eight of Japan's leading players, including both defending champions, are expected to play WTT Champions Shanghai instead of the national championships.",
+      "published": "2026-12-12T08:18:00Z",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Table Tennis Kingdom (Japanese): eight leading players expected to miss the All Japan Championships",
+          "url": "https://world-tt.com/news/%E5%85%A8%E6%97%A5%E6%9C%AC%E9%81%B8%E6%89%8B%E6%A8%A9%E3%81%AB%E6%9D%BE%E5%B3%B6-%E5%BC%B5%E6%9C%AC%E5%85%84%E5%A6%B9-%E6%88%B8%E4%B8%8A-%E7%AF%A0%E5%A1%9A-mxjpekd8"
+        },
+        {
+          "name": "TV Tokyo (Japanese): Matsushima retains the All Japan men's title",
+          "url": "https://www.tv-tokyo.co.jp/tabletennis/news/2026/01/041111.html"
+        },
+        {
+          "name": "TV Tokyo (Japanese): Miwa Harimoto wins her first All Japan women's title",
+          "url": "https://www.tv-tokyo.co.jp/tabletennis/news/2026/01/041114.html"
+        },
+        {
+          "name": "Table Tennis Kingdom (Japanese): the date clash",
+          "url": "https://world-tt.com/blog/news/archives/387233"
+        }
+      ],
+      "lang": "Japanese"
+    },
     {
       "id": "wtt-finals-hong-kong-2026-togami-ends-harimoto-title-defence",
       "category": "International",
