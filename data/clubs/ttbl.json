@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-11-23T21:07:00Z",
+ "updated": "2026-12-12T08:12:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -65,6 +65,17 @@
      },
      {
       "pos": 5,
+      "team": "TTC Bad Homburg",
+      "p": 10,
+      "w": 6,
+      "l": 4,
+      "for": 22,
+      "against": 20,
+      "diff": 2,
+      "pts": 12
+     },
+     {
+      "pos": 6,
       "team": "Post SV Mühlhausen",
       "p": 9,
       "w": 5,
@@ -72,17 +83,6 @@
       "for": 19,
       "against": 19,
       "diff": 0,
-      "pts": 10
-     },
-     {
-      "pos": 6,
-      "team": "TTC Bad Homburg",
-      "p": 9,
-      "w": 5,
-      "l": 4,
-      "for": 19,
-      "against": 20,
-      "diff": -1,
       "pts": 10
      },
      {
@@ -143,12 +143,12 @@
      {
       "pos": 12,
       "team": "ASC Grünwettersbach",
-      "p": 9,
+      "p": 10,
       "w": 2,
-      "l": 7,
+      "l": 8,
       "for": 12,
-      "against": 25,
-      "diff": -13,
+      "against": 28,
+      "diff": -16,
       "pts": 4
      }
     ]
@@ -809,8 +809,11 @@
    "when": "2026-12-11T18:00:00Z",
    "home": "ASC Grünwettersbach",
    "away": "TTC Bad Homburg",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    0,
+    3
+   ],
+   "status": "finished",
    "round": "Matchday 10",
    "venue": "Karlsruhe"
   },
@@ -1076,15 +1079,6 @@
    "venue": "Karlsruhe"
   },
   {
-   "when": "2027-02-07T13:00:00Z",
-   "home": "Borussia Düsseldorf",
-   "away": "TTC Grenzau",
-   "score": null,
-   "status": "scheduled",
-   "round": "Matchday 15",
-   "venue": "Düsseldorf"
-  },
-  {
    "when": "2027-02-07T14:00:00Z",
    "home": "Post SV Mühlhausen",
    "away": "TTF Ochsenhausen",
@@ -1101,6 +1095,15 @@
    "status": "scheduled",
    "round": "Matchday 15",
    "venue": "Fulda"
+  },
+  {
+   "when": "2027-02-07T15:00:00Z",
+   "home": "Borussia Düsseldorf",
+   "away": "TTC Grenzau",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 15",
+   "venue": "Düsseldorf"
   },
   {
    "when": "2027-02-07T16:00:00Z",
@@ -1137,15 +1140,6 @@
    "status": "scheduled",
    "round": "Matchday 16",
    "venue": "Bremen"
-  },
-  {
-   "when": "2027-02-10T18:00:00Z",
-   "home": "Post SV Mühlhausen",
-   "away": "TTC Bergneustadt",
-   "score": null,
-   "status": "scheduled",
-   "round": "Matchday 16",
-   "venue": "Mühlhausen"
   },
   {
    "when": "2027-02-11T17:00:00Z",
@@ -1245,6 +1239,15 @@
    "status": "scheduled",
    "round": "Matchday 18",
    "venue": "Saarbrücken"
+  },
+  {
+   "when": "2027-03-02T17:00:00Z",
+   "home": "Post SV Mühlhausen",
+   "away": "TTC Bergneustadt",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 16",
+   "venue": "Mühlhausen"
   },
   {
    "when": "2027-03-04T17:30:00Z",

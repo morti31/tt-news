@@ -135,10 +135,7 @@ def ttbl():
     return {"season": f'{season["startYear"]}-{str(season["endYear"])[2:]}', "source": {"name": "TTBL", "url": f"{TTBL}/bundesliga/table"},
             "table": {"columns": ["p", "w", "l", "games", "pts"], "groups": [{"name": None, "rows": rows}],
                       "note": "Two points for a win. Places 1 to 4 go through to the play-offs."},
-            "matches": matches, "events": kttp_events(gender, _KTTP["comps"], label),
-            "_squad": {"note": "Players in KTTP's 2026 season ranking, by club, with their ranking place.",
-                       "teams": [{"team": club, "players": [{"name": r["team"], "nat": "KOR", "rec": f"No. {r['pos']}"} for r in rows if r["club"] == club]}
-                                 for club in sorted({r["club"] for r in rows})]}}
+            "matches": matches}
 
 
 # ---------------------------------------------------------------- women's Bundesliga (DTTB click-TT)
@@ -627,7 +624,10 @@ def kttp(gender):
     return {"season": year, "source": {"name": "KTTP", "url": "https://www.kttp.kr"},
             "table": {"columns": ["club", "pts"], "who": "Player", "groups": [{"name": None, "rows": rows}],
                       "note": "KTTP's season ranking: points from each series, with the top 16 qualifying for the Finals."},
-            "matches": matches}
+            "matches": matches, "events": kttp_events(gender, _KTTP["comps"], label),
+            "_squad": {"note": "Players in KTTP's 2026 season ranking, by club, with their ranking place.",
+                       "teams": [{"team": club, "players": [{"name": r["team"], "nat": "KOR", "rec": f"No. {r['pos']}"} for r in rows if r["club"] == club]}
+                                 for club in sorted({r["club"] for r in rows})]}}
 
 
 SOURCES = {"bcl-men": lambda: bcl("bcl-men"), "bcl-women": lambda: bcl("bcl-women"), "ttbl": ttbl, "dttbl-women": dttbl_women, "tleague-men": lambda: tleague("m"), "tleague-women": lambda: tleague("w"), "mltt": mltt, "kttp-men": lambda: kttp("m"), "kttp-women": lambda: kttp("w")}

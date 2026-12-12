@@ -3,6 +3,254 @@
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
+      "id": "wtt-finals-hong-kong-2026-togami-ends-harimoto-title-defence",
+      "category": "International",
+      "headline": "Togami ends Harimoto's title defence at WTT Finals Hong Kong as Miwa Harimoto fights back",
+      "summary": "Shunsuke Togami beat defending champion Tomokazu Harimoto 4-3 in the quarter-finals, and Miwa Harimoto came from two games down to beat Shi Xunyao.",
+      "published": "2026-12-12T08:15:00Z",
+      "date": "2026-12-12",
+      "event": "wtt-finals-hong-kong-2026",
+      "matches": [
+        {
+          "label": "Men's singles, quarter-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Shunsuke Togami",
+              "nat": "JPN"
+            },
+            {
+              "name": "Tomokazu Harimoto",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ],
+          "games": [
+            [
+              5,
+              11
+            ],
+            [
+              13,
+              11
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              13,
+              11
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              11,
+              8
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, quarter-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Miwa Harimoto",
+              "nat": "JPN"
+            },
+            {
+              "name": "Shi Xunyao",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ],
+          "games": [
+            [
+              10,
+              12
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              7
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, quarter-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Sun Yingsha",
+              "nat": "CHN"
+            },
+            {
+              "name": "Honoka Hashimoto",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "games": [
+            [
+              11,
+              8
+            ],
+            [
+              14,
+              12
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              13,
+              11
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, quarter-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Wang Chuqin",
+              "nat": "CHN"
+            },
+            {
+              "name": "Dang Qiu",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "games": [
+            [
+              5,
+              11
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              3
+            ]
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "AbROlNmay4A",
+          "title": "Shunsuke Togami v Tomokazu Harimoto, men's singles quarter-final",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "s0VfngWP2KI",
+          "title": "Miwa Harimoto v Shi Xunyao, women's singles quarter-final",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "Z0oEmUyt0PA",
+          "title": "Honoka Hashimoto v Sun Yingsha, women's singles quarter-final",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "rwP-EjIq_gk",
+          "title": "Wang Chuqin v Dang Qiu, men's singles quarter-final",
+          "channel": "World Table Tennis"
+        }
+      ],
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, official results (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "Rallys (Japanese): Togami beats Harimoto in seven games",
+          "url": "https://rallys.online/topic/international/261212wttfinalshongkongtogamiharimoto/"
+        },
+        {
+          "name": "TV Tokyo Sports via Yahoo! Japan (Japanese): Togami on playing Harimoto",
+          "url": "https://news.yahoo.co.jp/articles/0df79b544ffc7f74cda9aa13912ea7d24892648e"
+        },
+        {
+          "name": "Sina (Chinese): Togami after beating Harimoto",
+          "url": "https://k.sina.cn/article_7879995911_1d5af3207068039eeq.html"
+        },
+        {
+          "name": "Rallys (Japanese): Miwa Harimoto beats Shi Xunyao",
+          "url": "https://rallys.online/topic/international/261212wttfinalshongkongharimotomiwa/"
+        },
+        {
+          "name": "Sina (Chinese): Miwa Harimoto after her comeback",
+          "url": "https://k.sina.com.cn/article_7879995911_1d5af3207068039dl9.html"
+        },
+        {
+          "name": "NTV via Yahoo! Japan (Japanese): Sun Yingsha on Hashimoto",
+          "url": "https://news.yahoo.co.jp/articles/d9ad0d8edb0c5253b68f4ea4e8ac70fc67135da8"
+        },
+        {
+          "name": "Rallys via Yahoo! Japan (Japanese): what the result does to the rankings",
+          "url": "https://news.yahoo.co.jp/articles/46a5cb896030de2ce15f0dee5329e8561c095c73"
+        },
+        {
+          "name": "ITTF world ranking, week 50",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ],
+      "top": true
+    },
+    {
       "id": "eu-envoys-agree-sanctions-russian-teams-sport-ban-table-tennis-december-2026",
       "kind": "Update",
       "category": "International",
@@ -605,8 +853,7 @@
           "title": "Wang Chuqin v Alexis Lebrun, men's singles last 16",
           "channel": "World Table Tennis"
         }
-      ],
-      "top": true
+      ]
     },
     {
       "id": "chen-szu-yu-interview-ranking-points-la-2028-selection",
