@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-12T02:48:00Z",
+ "updated": "2026-12-12T03:48:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -74,24 +74,24 @@
     "name": "West Division",
     "rows": [
      {
-      "team": "Bay Area Blasters",
-      "p": 6,
-      "w": 5,
-      "l": 1,
-      "for": 80,
-      "against": 46,
+      "team": "Chicago Wind",
+      "p": 10,
+      "w": 6,
+      "l": 4,
+      "for": 114,
+      "against": 96,
       "pos": 1,
-      "diff": 34
+      "diff": 18
      },
      {
-      "team": "Chicago Wind",
-      "p": 9,
+      "team": "Bay Area Blasters",
+      "p": 7,
       "w": 5,
-      "l": 4,
-      "for": 101,
-      "against": 88,
+      "l": 2,
+      "for": 88,
+      "against": 59,
       "pos": 2,
-      "diff": 13
+      "diff": 29
      },
      {
       "team": "Portland Paddlers",
@@ -599,15 +599,18 @@
     8,
     13
    ],
-   "status": "live",
+   "status": "finished",
    "venue": "Los Angeles"
   },
   {
    "when": "2026-12-12T03:30:00Z",
    "home": "Florida Crocs",
    "away": "Los Angeles Spinners",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    0,
+    2
+   ],
+   "status": "live",
    "venue": "Los Angeles"
   },
   {
