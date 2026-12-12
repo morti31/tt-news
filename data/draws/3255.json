@@ -2,7 +2,7 @@
  "event": "WTT Finals Hong Kong",
  "wtt_event_id": "3255",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255&selectedTab=Draws",
- "updated": "2026-12-12T06:49:00Z",
+ "updated": "2026-12-12T07:49:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -414,7 +414,9 @@
          "nat": "GER"
         }
        ],
-       "when": "2026-12-12T05:30:00Z"
+       "when": "2026-12-12T05:30:00Z",
+       "score": "4-1 (5:11,11:5,11:9,11:7,11:3,0:0,0:0)",
+       "winner": 0
       },
       {
        "players": [
@@ -454,7 +456,11 @@
       {
        "players": [
         null,
-        null
+        {
+         "name": "Wang Chuqin",
+         "nat": "CHN",
+         "seed": 3
+        }
        ],
        "when": "2026-12-13T04:40:00Z"
       },
