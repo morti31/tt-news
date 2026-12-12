@@ -991,20 +991,25 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         if rk_bits:
             s1 += ", ranked " + (" and ".join(rk_bits) if len(rk_bits) < 3 else ", ".join(rk_bits[:-1]) + " and " + rk_bits[-1])
         sents = [s1 + "."]
+        he_ = {"W": "She", "F": "She"}.get(p.get("gender") or "", "He")
+        def at_(eid):   # "at the World Championships", "at WTT Champions Frankfurt"
+            n_ = clean_event(((db.events.get(eid) or CONT_EVENTS.get(eid) or {}).get("name")) or "")
+            return ("" if n_.startswith(("WTT", "ITTF-ATTU", "ITTF")) or "Smash" in n_ else "the ") + ev_link(eid)
+        his_ = {"W": "Her", "F": "Her"}.get(p.get("gender") or "", "His")
         if hist_ranks and len(hist_ranks) >= 8 and (not rk or r_best < rk["rank"]):
-            sents.append(f"The highest singles ranking on Eleven's records is No. {r_best}, in {dt.date.fromisoformat(first):%B %Y}.")
+            sents.append(f"{his_} highest singles ranking on Eleven's records is No. {r_best}, in {dt.date.fromisoformat(first):%B %Y}.")
         yr_ = str(today_.year)
         s_y = [m for m in singles if (m.get("d") or "")[:4] == yr_]
         d_y = [m for m in doubles if (m.get("d") or "")[:4] == yr_]
         rec = []
         if s_y:
             sw_ = sum(won(m) for m in s_y)
-            rec.append(f'{sw_} {"win" if sw_ == 1 else "wins"} from {len(s_y)} singles {"match" if len(s_y) == 1 else "matches"}')
+            rec.append(f'{sw_} of {len(s_y)} singles {"match" if len(s_y) == 1 else "matches"}')
         if d_y:
             dw_ = sum(won(m) for m in d_y)
-            rec.append(f'{dw_} from {len(d_y)} in doubles' if s_y else f'{dw_} {"win" if dw_ == 1 else "wins"} from {len(d_y)} doubles {"match" if len(d_y) == 1 else "matches"}')
+            rec.append(f'{dw_} of {len(d_y)} in doubles' if s_y else f'{dw_} of {len(d_y)} doubles {"match" if len(d_y) == 1 else "matches"}')
         if rec:
-            sents.append(f"The {yr_} record at international events is {' and '.join(rec)}.")
+            sents.append(f"In {yr_} {he_.lower()} has won {' and '.join(rec)} at international events.")
         deep = {"FNL": 5, "SFNL": 4, "BRNZ": 4, "QFNL": 3, "8FNL": 2, "R16": 2}
         cut = (today_ - dt.timedelta(days=365)).isoformat()
         runs = []
@@ -1012,6 +1017,8 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             if (m.get("d") or "") < cut or m["k"][1] not in "SD" or m.get("q") or m["r"] not in deep or m.get("wo"):
                 continue
             nm_ = clean_event((db.events.get(m["e"]) or {}).get("name") or "")
+            if "team" in nm_.lower():   # a team event's rubbers say nothing about how far the player got
+                continue
             lv = next((i for i, (lab, rx) in enumerate(LEVELS) if re.search(rx, nm_)), len(LEVELS))
             runs.append((deep[m["r"]] + (1 if m["r"] == "FNL" and won(m) else 0), -lv, m.get("d") or "", m))
         if runs:
@@ -1021,13 +1028,13 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             with_txt = f' with {" / ".join(who(x) for x in partner_)}' if partner_ else ""
             reach = {6: f"winning the {kind_}", 5: f"reaching the {kind_} final", 4: f"reaching the {kind_} semi-finals",
                      3: f"reaching the {kind_} quarter-finals", 2: f"reaching the last 16 of the {kind_}"}[score]
-            sents.append(f"The best result of the past 12 months was {reach} at the {ev_link(m['e'])}{with_txt}.")
+            sents.append(f"{his_} best result in the last 12 months was {reach} at {at_(m['e'])}{with_txt}.")
         # Only for unranked players: a ranked player with no recent match here has played events WTT's results don't carry
         if ms and not rk and not dbl and (ms[0].get("d") or "")[:10] < (today_ - dt.timedelta(days=180)).isoformat():
             last_ = dt.date.fromisoformat(ms[0]["d"][:10])
-            sents.append(f"The last match on record was at the {ev_link(ms[0]['e'])} in {last_:%B %Y}.")
-        summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p></section>'
-        overview = glance_sec + summary_sec + (f'<section class="hub-sec pl-notes">{notes}</section>' if notes else "") + hl_sec + latest_sec + vid_over + news_over + hon_over
+            sents.append(f"{his_} last match on record was at {at_(ms[0]['e'])} in {last_:%B %Y}.")
+        summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p>{notes}</section>'
+        overview = glance_sec + summary_sec + hl_sec + latest_sec + vid_over + news_over + hon_over
         results_tab = recent_sec + youth_sec + season + rank_sec
         rank_tab = rank_sec if (rank_sec or rk) else ""
         if rk and not rank_sec:
