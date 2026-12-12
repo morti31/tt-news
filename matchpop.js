@@ -223,6 +223,185 @@
     }
   }
 
+  // ---- Preview of a match not yet started: tap a fixture (homepage Next up, event schedule). Written in the browser from
+  // data/livetext/<event>.json (built by GitHub with each deploy), this event's results and the draw. No Claude usage.
+  const PV = { facts: {}, live: {}, draw: {}, ranks: null };
+  const getJ = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const once = (box, k, u) => box[k] || (box[k] = getJ(u));
+  const nrm = (s) => plain(s);
+  const NUM = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+  const nw = (n) => (n >= 0 && n <= 10 ? NUM[n] : String(n));
+  const pct = (a, b) => (a + b ? Math.round((100 * a) / (a + b)) + "%" : "–");
+  const monYr = (d) => (d ? new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric" }) : "");
+  const ord = (n) => n + (["th", "st", "nd", "rd"][(n % 100 >> 3) ^ 1 && n % 10] || "th");
+
+  async function openPreview(info, push = true) {
+    shell();
+    clearTimeout(timer);
+    current = { event: info.ev, code: null, hub: info.hub, back: false, preview: info }; chosen = null; data = null;
+    const body = dlg.querySelector(".mp-body");
+    body.innerHTML = '<p class="mp-wait">Loading the preview…</p>';
+    if (!dlg.open) dlg.showModal();
+    document.documentElement.classList.add("mp-open");
+    if (push) history.pushState({ mp: true }, "", "#preview");
+    const [f, d, dr, rk] = await Promise.all([once(PV.facts, info.ev, `/data/livetext/${info.ev}.json`),
+      getJ(`/api/live?event=${encodeURIComponent(info.ev)}&all=1`), once(PV.draw, info.ev, `/data/draws/${info.ev}.json`),
+      PV.ranks || (PV.ranks = getJ("/data/rankings.json"))]);
+    if (!current || current.preview !== info) return;
+    // Already under way or finished: show the match itself
+    const pair = [nrm(info.a), nrm(info.b)];
+    const same = (m) => m.sides && m.sides.length === 2 && m.sides.every((x) => pair.includes(nrm(x.name)));
+    const started = d && [...(d.live || []), ...(d.results || [])].find((m) => same(m) && m.code && (!info.when || !m.start || Math.abs(Date.parse(m.start) - Date.parse(info.when)) < 18 * 36e5));
+    if (started) return open(info.ev, started.code, info.hub, false);
+    body.innerHTML = previewHtml(info, f || {}, d || {}, dr || {}, rk || {});
+    if (window.ElevenLocalTime) window.ElevenLocalTime(body);
+  }
+
+  function previewHtml(info, f, d, dr, rk) {
+    const ids = f.ids || {}, PL = f.players || {};
+    const rkOf = (n) => { for (const g of ["men", "women"]) for (const r of rk[g] || []) if (nrm(r.name) === nrm(n)) return r; return {}; };
+    const side = (n) => { const pid = ids[nrm(n)], p = (pid && PL[pid]) || {}, r = rkOf(n); return { name: n, pid, p, rank: p.rank || r.rank, nat: info.nat[n] || r.nat || "" }; };
+    const A = side(info.a), B = side(info.b), S2 = [A, B];
+    const sn = (X) => surname({ name: X.name, nat: X.nat });
+    const pair2 = [nrm(A.name), nrm(B.name)];
+    const he = (X) => (X.p.g === "W" ? "she" : X.p.g === "M" ? "he" : "they"), his = (X) => (X.p.g === "W" ? "her" : X.p.g === "M" ? "his" : "their");
+    const kind = /^women/i.test(info.label) ? "women" : /^men/i.test(info.label) ? "men" : "";
+    const round = info.label.split(", ").slice(1).join(", ");
+    // this event's results so far, for each player
+    const mine = (X) => (d.results || []).filter((m) => !m.team && m.sides && m.sides.some((s) => nrm(s.name) === nrm(X.name))).slice().reverse();
+    const best = (() => { const mx = (d.results || []).filter((m) => !m.team && kind && m.label && m.label.toLowerCase().startsWith(kind)).map((m) => Math.max(...m.score)); return mx.length ? 2 * Math.max(...mx) - 1 : 0; })();
+    // ---- lede
+    const lede = [`${who(A.name)} faces ${who(B.name)}${round ? ` in the ${esc(round)}` : ""}${info.evName ? ` of ${esc(info.evName)}` : ""}.`];
+    if (best >= 3) lede.push(`It is best of ${nw(best)} games.`);
+    if (A.rank && B.rank) { const hi = A.rank < B.rank ? A : B, lo = hi === A ? B : A; lede.push(`${esc(sn(hi))} is ${lo.rank - hi.rank} place${lo.rank - hi.rank === 1 ? "" : "s"} higher in the world rankings.`); }
+    // ---- notes
+    const notes = [];
+    const seed = (X) => { for (const ev of Object.values(dr.events || {})) for (const m of ((ev.rounds || [])[0] || {}).matches || []) for (const p of m.players || []) if (p && nrm(p.name) === nrm(X.name) && p.seed) return p.seed; return null; };
+    S2.forEach((X) => {
+      const bits = [];
+      if (X.p.defending) bits.push("the defending champion");
+      const sd = seed(X); if (sd) bits.push(`the ${ord(sd)} seed`);
+      if (bits.length) notes.push(`${esc(sn(X))} is ${bits.join(" and ")}.`);
+      if (X.p.age && (X.p.age <= 20 || X.p.age >= 35)) notes.push(`${esc(sn(X))} is ${X.p.age}.`);
+    });
+    const lefty = S2.filter((X) => X.p.hand === "left"); if (lefty.length === 1) notes.push(`${esc(sn(lefty[0]))} is the only left-hander.`); else if (lefty.length === 2) notes.push("Both are left-handed.");
+    const pen = S2.filter((X) => X.p.grip === "penhold"); if (pen.length === 1) notes.push(`${esc(sn(pen[0]))} plays with the penhold grip.`);
+    S2.forEach((X) => { if (X.p.blade) notes.push(`${esc(sn(X))} uses the ${esc(X.p.blade)} blade.`); });
+    // who the winner plays next, from the draw
+    const nx = (() => {
+      const ev = kind && (dr.events || {})[kind]; if (!ev) return "";
+      for (let r = 0; r < ev.rounds.length; r++) {
+        const ms = ev.rounds[r].matches || [];
+        const i = ms.findIndex((x) => (x.players || []).filter(Boolean).length === 2 && x.players.every((p) => p && pair2.includes(nrm(p.name))));
+        if (i < 0) continue;
+        if (r === ev.rounds.length - 1) return "The winner takes the title.";
+        const nr = ev.rounds[r + 1], sib = (ms[i ^ 1] || {}).players || [];
+        const o = ((nr.matches || [])[i >> 1] || {}).players || [];
+        const opp = o[(i % 2) ^ 1];
+        const rn = String(nr.round || "next round").toLowerCase();
+        if (opp && opp.name) return `The winner plays ${who(opp.name)} in the ${esc(rn)}.`;
+        if (sib.filter(Boolean).length === 2) return `The winner plays ${who(sib[0].name)} or ${who(sib[1].name)} in the ${esc(rn)}.`;
+        return "";
+      }
+      return "";
+    })();
+    // ---- form, per player
+    const chips = (X) => (X.p.recent || []).slice().reverse().map((r) => `<span class="pv-f ${r.w ? "w" : "l"}" title="${esc(`${r.w ? "Beat" : "Lost to"} ${r.o} ${r.s}, ${r.e}${r.r ? `, ${r.r}` : ""}`)}">${r.w ? "W" : "L"}</span>`).join("");
+    const formP = (X, Y) => {
+      const p = X.p, out = [];
+      if (X.rank) {
+        const mv = p.was ? p.was - X.rank : 0;
+        out.push(`${esc(sn(X))} is world no. ${X.rank}${p.was === 0 ? ", new to the top of the list this month" : mv >= 2 ? `, up ${mv} places in the last month` : mv <= -2 ? `, down ${-mv} places in the last month` : ""}.`);
+      }
+      if (p.season && p.season[0] + p.season[1]) out.push(`This season ${he(X)} has won ${p.season[0]} of ${p.season[0] + p.season[1]} singles matches in international events${p.titles ? ` and ${p.titles} title${p.titles === 1 ? "" : "s"}` : ""}.`);
+      const r0 = (p.recent || [])[0];
+      if (r0) out.push(`Before this event ${he(X)} ${r0.w ? "beat" : "lost to"} ${who(r0.o)} ${esc(r0.s)}${r0.r ? ` in the ${esc(r0.r)}` : ""}${r0.e ? ` of ${esc(r0.e)}` : ""}.`);
+      const here = mine(X);
+      if (!here.length && p.streak && p.streak[0] === "W" && p.streak[1] >= 5) out.push(`That is ${nw(p.streak[1])} wins in a row.`);
+      const wk = here.map((m) => { const i = m.sides.findIndex((s) => nrm(s.name) === nrm(X.name)), o = m.sides[1 - i]; const w = m.score[i] > m.score[1 - i]; return `${w ? "beat" : "lost to"} ${who(o.name)} ${m.score[i]}-${m.score[1 - i]}`; });
+      const dropped = here.reduce((t, m) => { const i = m.sides.findIndex((s) => nrm(s.name) === nrm(X.name)); return t + m.score[1 - i]; }, 0);
+      // a winning run carried into this week (results newest first)
+      let run = 0; for (const m of here) { const i = m.sides.findIndex((s) => nrm(s.name) === nrm(X.name)); if (m.score[i] > m.score[1 - i]) run++; else break; }
+      if (run === here.length && p.streak && p.streak[0] === "W") run += p.streak[1];
+      const week = wk.length ? `<p class="lt-hide pv-week" data-key="pv|${esc(X.name)}|${here.length}">This week: ${wk.join(", ")}${here.length > 1 ? `, dropping ${nw(dropped)} game${dropped === 1 ? "" : "s"}` : ""}.${run >= 5 ? ` That makes ${nw(run)} wins in a row.` : ""}</p>` : "";
+      return `<div class="pv-pl"><h4>${flag(X.nat)}${who(X.name)}${X.rank ? `<span class="wr">${X.rank}</span>` : ""}${chips(X) ? `<span class="pv-chips" aria-label="Last five">${chips(X)}</span>` : ""}</h4>${out.length ? `<p>${out.join(" ")}</p>` : ""}${week}</div>`;
+    };
+    // ---- head to head
+    const h2h = (() => {
+      if (!A.pid || !B.pid) return "";
+      const rec = (f.h2h || {})[[A.pid, B.pid].sort().join("|")];
+      const list = ((rec && rec.m) || []).map((x) => ({ d: x.d, e: String(x.e || "").replace(/^ittf-attu\s+/i, "ITTF-ATTU "), r: x.r, w: x.win === A.pid ? 0 : 1, s: x.s }));
+      for (const m of (d.results || []).slice().reverse()) if (m.sides && m.sides.every((s) => pair2.includes(nrm(s.name)))) {
+        const iA = nrm(m.sides[0].name) === nrm(A.name) ? 0 : 1, wA = m.score[iA] > m.score[1 - iA];
+        list.push({ d: (m.end || "").slice(0, 10), e: "this event", r: "", w: wA ? 0 : 1, s: [Math.max(...m.score), Math.min(...m.score)] });
+      }
+      const w = rec ? [rec.w[A.pid] || 0, rec.w[B.pid] || 0] : [0, 0];
+      if (!(w[0] + w[1]) && !list.length) return `<p>They have not met in international singles since at least 2021.</p>`;
+      const n = w[0] + w[1], top = w[0] === w[1] ? null : w[0] > w[1] ? A : B;
+      const sp = rec && rec.first ? (rec.first.slice(0, 4) <= "2021" ? "since 2021" : `since ${rec.first.slice(0, 4)}`) : "";
+      const head = top ? `${esc(sn(top))} leads ${Math.max(...w)}-${Math.min(...w)} in international singles ${sp}.` : `They are level at ${w[0]}-${w[1]} in international singles ${sp}.`;
+      const rows = list.slice(-5).reverse().map((x) => `<li><span>${esc(x.d ? monYr(x.d) : "")}</span><span>${esc(x.e)}${x.r ? `, ${esc(x.r)}` : ""}</span><b>${esc(sn(x.w === 0 ? A : B))} ${x.s.join("-")}</b></li>`).join("");
+      return `<p>${head}</p><ul class="pv-h2h">${rows}</ul>`;
+    })();
+    // ---- key numbers (this season)
+    const K = (X) => X.p.key || null;
+    const row = (lab, fa, fb) => `<tr><td>${fa}</td><th scope="row">${lab}</th><td>${fb}</td></tr>`;
+    const keyT = K(A) || K(B) ? `<table class="pv-key"><thead><tr><th>${esc(sn(A))}</th><th></th><th>${esc(sn(B))}</th></tr></thead><tbody>
+      ${row("Matches won", ...S2.map((X) => (X.p.season ? `${pct(...X.p.season)} <small>${X.p.season[0]}/${X.p.season[0] + X.p.season[1]}</small>` : "–")))}
+      ${row("Games won", ...S2.map((X) => (K(X) ? pct(...K(X).g) : "–")))}
+      ${row("Deciding games", ...S2.map((X) => (K(X) ? `${K(X).dec[0]}-${K(X).dec[1]}` : "–")))}
+      ${row("v world top 20", ...S2.map((X) => (K(X) ? `${K(X).top[0]}-${K(X).top[1]}` : "–")))}
+      ${row("Titles", ...S2.map((X) => (X.p.titles != null ? X.p.titles : "–")))}
+    </tbody></table><p class="pv-note">International singles this season, before this event.</p>` : "";
+    // ---- earlier editions
+    const pastP = (X) => {
+      const ps = X.p.past || [];
+      if (!ps.length) return X.p.key ? `${esc(sn(X))} is making ${his(X)} debut at this event.` : "";
+      const l = ps[ps.length - 1];
+      const how = l.r === "won" ? "won the title" : l.by ? `lost to ${who(l.by)}${l.s ? ` ${l.s.slice().reverse().join("-")}` : ""}${l.r ? ` in the ${esc(l.r)}` : ""}` : l.r ? `reached the ${esc(l.r)}` : "played";
+      const wins = ps.filter((x) => x.r === "won").length;
+      return `${esc(sn(X))} has played it ${nw(X.p.apps)} time${X.p.apps === 1 ? "" : "s"} before${wins ? `, winning ${wins === 1 ? "once" : `${nw(wins)} times`}` : ""}; in ${esc(l.y)}${l.e ? ` (${esc(l.e)})` : ""} ${he(X)} ${how}.`;
+    };
+    const past = S2.map(pastP).filter(Boolean);
+    const sec = (t, h) => (h ? `<section class="pv-sec"><h3>${t}</h3>${h}</section>` : "");
+    const whenTxt = info.when ? `<time datetime="${esc(info.when)}" data-lt="dhm"></time>` : "Time to be confirmed";
+    return `<p class="mp-meta"><span>Preview</span><span>${esc(info.label)} · ${whenTxt}${info.table ? ` · ${esc(info.table)}` : ""}</span></p>
+      <div class="pv-vs">${S2.map((X) => `<p>${flag(X.nat)}<span class="mp-name">${who(X.name)}</span>${X.rank ? `<span class="wr" title="World No ${X.rank}">${X.rank}</span>` : ""}</p>`).join('<span class="pv-v">v</span>')}</div>
+      <p class="pv-lede">${lede.join(" ")}</p>
+      ${sec("Form", formP(A, B) + formP(B, A))}
+      ${sec("Head to head", h2h)}
+      ${sec("Key numbers", keyT)}
+      ${sec("At this event before", past.length ? `<p>${past.join(" ")}</p>` : "")}
+      ${sec("Match notes", notes.length || nx ? `<p>${notes.join(" ")}</p>${nx ? `<p class="lt-hide" data-key="pv|next|${esc(info.a)}">${nx}</p>` : ""}` : "")}
+      <p class="mp-foot">Data from World Table Tennis and Eleven's records since 2021.${info.hub ? ` <a href="${esc(info.hub)}">Event page</a>` : ""}</p>`;
+  }
+
+  // Fixture cards and event-page schedule rows with two named singles players open a preview
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest("[data-preview]");
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    try { openPreview(JSON.parse(a.dataset.preview)); } catch (err) { /* bad card */ }
+  });
+  // Event pages: schedule rows still to come ("Sora Matsushima v Darko Jorgic, men's singles, last 16")
+  function scheduleRows() {
+    const hub = document.querySelector("[data-wtt-live], [data-lt]");
+    const ev = hub && (hub.dataset.wttLive || hub.dataset.lt);
+    if (!ev) return;
+    const evName = (document.querySelector("h1") || {}).textContent || "";
+    document.querySelectorAll("#schedule .fx-list li:not([data-preview])").forEach((li) => {
+      const t = li.querySelector("time"), sp = li.querySelector("span");
+      if (!t || !sp || Date.parse(t.getAttribute("datetime")) < Date.now() - 3 * 36e5) return;
+      const [pairTxt, ...lab] = sp.textContent.split(", ");
+      if (!/ v /.test(pairTxt) || / \/ /.test(pairTxt) || !/singles/i.test(lab.join(" "))) return;
+      const [a, b] = pairTxt.split(" v ").map((x) => x.trim());
+      li.dataset.preview = JSON.stringify({ ev, a, b, label: lab.join(", ").replace(/^./, (c) => c.toUpperCase()), when: t.getAttribute("datetime"), table: "", hub: location.pathname, evName: evName.trim(), nat: {} });
+      li.classList.add("pv-row"); li.tabIndex = 0; li.setAttribute("role", "button");
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", scheduleRows); else scheduleRows();
+  window.ElevenPreview = { open: openPreview };
+
   // Any card with data-match opens here, wherever it was drawn and however late
   document.addEventListener("click", (e) => {
     if (e.target.closest(".rp-watch")) return;   // a replay link opens YouTube, not the point-by-point pop-up
@@ -235,7 +414,7 @@
     open(event, code, a.dataset.hub || (a.getAttribute("href") || "").split("#")[0] || (inTie && current ? current.hub : ""), true, inTie);
   });
   document.addEventListener("keydown", (e) => {
-    const a = e.target.closest && e.target.closest("[data-match]");
+    const a = e.target.closest && e.target.closest("[data-match], [data-preview]");
     if (a && (e.key === "Enter" || e.key === " ") && a.tagName !== "A") { e.preventDefault(); a.click(); }
   });
   const fromHash = () => {

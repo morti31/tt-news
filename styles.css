@@ -1989,3 +1989,27 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .lt-mini time { color: inherit; opacity: .75; font-size: 12px; margin-right: 4px; font-variant-numeric: tabular-nums; }
 .lt-follow { display: inline-block; margin-top: 6px; font-size: 14px; font-weight: 600; color: inherit; text-decoration: underline; }
 @media (prefers-color-scheme: dark) { .lt-upset .lt-tag.lt-out { color: #ff9a5c; } }
+
+/* Match preview in the pop-up (matchpop.js) */
+.pv-vs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 4px 0 12px; font-size: 18px; font-weight: 700; }
+.pv-vs p { margin: 0; display: flex; align-items: center; gap: 6px; }
+.pv-v { color: var(--muted, #626a76); font-weight: 600; font-size: 15px; }
+.pv-lede { font-size: 16px; line-height: 1.5; margin: 0 0 6px; }
+.pv-sec { border-top: 1px solid var(--line, #e3e5e8); padding-top: 10px; margin-top: 14px; }
+.pv-sec h3 { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 8px; color: var(--muted, #626a76); }
+.pv-sec p { margin: 0 0 8px; line-height: 1.5; }
+.pv-pl h4 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 15px; margin: 8px 0 4px; }
+.pv-chips { display: inline-flex; gap: 3px; margin-left: auto; }
+.pv-f { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 4px; font-size: 11px; font-weight: 800; color: #fff; }
+.pv-f.w { background: #1f8a4c; } .pv-f.l { background: #c23b3b; }
+.pv-week { font-size: 14px; }
+.pv-h2h { list-style: none; padding: 0; margin: 0; font-size: 14px; }
+.pv-h2h li { display: grid; grid-template-columns: 7.5em 1fr auto; gap: 8px; padding: 5px 0; border-bottom: 1px solid var(--line, #e3e5e8); }
+.pv-h2h li span:first-child { color: var(--muted, #626a76); }
+.pv-key { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 15px; }
+.pv-key td, .pv-key thead th { text-align: center; padding: 6px 4px; font-weight: 700; width: 30%; }
+.pv-key tbody th { text-align: center; font-weight: 600; color: var(--muted, #626a76); font-size: 13px; }
+.pv-key tbody tr { border-top: 1px solid var(--line, #e3e5e8); }
+.pv-key small { font-weight: 500; color: var(--muted, #626a76); }
+.pv-note { font-size: 12px; color: var(--muted, #626a76); margin-top: 4px !important; }
+.pv-row { cursor: pointer; } .pv-row span { text-decoration: underline; text-decoration-color: var(--line, #ccc); text-underline-offset: 3px; }

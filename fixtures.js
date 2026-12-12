@@ -121,7 +121,10 @@
     const row = (s) => s.tbd ? `<span class="row tbd"><span>${esc(s.tbd)}</span></span>`
       : / \/ /.test(s.name || "") ? `<span class="row pair"><span>${s.name.split(" / ").map((n) => { const p = (people || {})[n.toLowerCase()] || {}; return `<span class="pl">${flag(p.nat)}${esc(n)}</span>`; }).join("")}</span></span>`
       : `<span class="row"><span>${flag(s.nat)}${esc(s.name)}${wr(s)}</span></span>`;
-    return `<a class="score-card fx-card" href="${esc(hub.url)}#schedule"><span class="ev">${esc((opts.prefix || "") + (opts.short && it.short ? it.short : it.label))}</span>${opts.where ? `<span class="where">${esc(hub.name)}</span>` : ""}
+    // two named singles players: tapping opens a preview of the match (matchpop.js)
+    const named = it.sides.length === 2 && it.sides.every((s) => s && s.name && !/ \/ /.test(s.name)) && /singles/i.test(it.label || "");
+    const pv = named ? ` data-preview="${esc(JSON.stringify({ ev: String(hub.wtt), a: it.sides[0].name, b: it.sides[1].name, label: it.label, when: it.when || "", table: it.table || "", hub: hub.url, evName: hub.name || "", nat: { [it.sides[0].name]: it.sides[0].nat || "", [it.sides[1].name]: it.sides[1].nat || "" } }))}"` : "";
+    return `<a class="score-card fx-card" href="${esc(hub.url)}#schedule"${pv}><span class="ev">${esc((opts.prefix || "") + (opts.short && it.short ? it.short : it.label))}</span>${opts.where ? `<span class="where">${esc(hub.name)}</span>` : ""}
       <span class="fx-when${it.when ? "" : " tbc"}">${esc(when(it.when))}${it.table ? ` · ${esc(it.table)}` : ""}</span>${row(it.sides[0] || { tbd: "To be decided" })}${row(it.sides[1] || { tbd: "To be decided" })}</a>`;
   }
 

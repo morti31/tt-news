@@ -1,6 +1,7 @@
 """Facts for live text (livetext.js): data/livetext/<WTT event id>.json for each event on now (or within a day of it).
 
-For every singles player in the draw: world ranking, this season's singles record (outside this event), titles this
+For every singles player in the draw (from a week before the event, for match previews): world ranking and its move over the last month,
+this season's games, deciding games and record against the top 20, last five results, earlier editions of this event, blade, this season's singles record (outside this event), titles this
 season, last five results, age, playing hand and profile link. For every pair of singles players in the same draw:
 their head-to-head (outside this event) and their last meeting. The browser adds this event's own results from
 /api/live, so nothing here goes stale during the day.
@@ -47,6 +48,31 @@ def event_names():
     return out
 
 
+SERIES = ("mixed team world cup", "team world cup", "world cup", "wtt finals", "world team championships", "world championships",
+          "olympic games", "european championships", "asian championships", "european games", "asian games")
+
+
+def series(name):
+    """Which run of events a name belongs to: one key for every WTT Finals or World Cup wherever it is held, otherwise the
+    name without years or sponsors (so WTT Champions Montpellier 2025 and 2026 match)."""
+    n = norm(re.sub(r"(?i)presented by.*$", "", str(name or "")))
+    for k in SERIES:
+        if k in n:
+            return k
+    return re.sub(r"\s+", " ", n).strip()
+
+
+def reached(pid, ms):
+    """How far a player went at one edition, from their singles matches there (in date order)."""
+    last = ms[-1]
+    won = pid in last["p"][last["w"]]
+    r = last.get("r") or ""
+    if won and r == "FNL":
+        return {"r": "won", "by": None}
+    rn = ROUNDS.get(r) or ("group stage" if r.startswith("GP") else "")
+    return {"r": rn if not won else rn, "by": None if won else last["p"][last["w"]][0], "s": sorted(last.get("s") or [], reverse=True)}
+
+
 def main(today=None):
     today = today or dt.date.today()
     hubs = load(os.path.join(ROOT, "data", "event-index.json"), {}) or {}
@@ -55,7 +81,7 @@ def main(today=None):
         if not h.get("wtt") or not h.get("start") or not h.get("end"):
             continue
         s, e = dt.date.fromisoformat(h["start"]), dt.date.fromisoformat(h["end"])
-        if s - dt.timedelta(days=2) <= today <= e + dt.timedelta(days=1):
+        if s - dt.timedelta(days=7) <= today <= e + dt.timedelta(days=1):   # previews from a week out
             live[str(h["wtt"])] = {**h, "_id": hid}
     os.makedirs(os.path.join(ROOT, "data", "livetext"), exist_ok=True)
     if not live:
@@ -86,6 +112,14 @@ def main(today=None):
                 if r.get("name"):
                     ranks[norm(r["name"])] = r["rank"]
     year = str(today.year)
+    # rank about four weeks ago, for "up six places in the last month"
+    hist = (load(os.path.join(ROOT, "data", "ranking-history.json"), {}) or {}).get("weeks") or {}
+    old = {}
+    wk = [w for w in sorted(hist) if w <= (today - dt.timedelta(days=26)).isoformat()]
+    if wk:
+        for key in ("men", "women"):
+            for row in hist[wk[-1]].get(key) or []:
+                old[str(row[0])] = row[1]
 
     for wid, hub in live.items():
         draw = load(os.path.join(ROOT, "data", "draws", f"{wid}.json"), {}) or {}
@@ -145,6 +179,44 @@ def main(today=None):
                 "streak": [streak, n] if streak else None, "lastLoss": last_loss,
                 "defending": norm(nm) in defending,
             }
+            P = players[pid]
+            if P["rank"] and pid in old:
+                P["was"] = old[pid]
+            elif P["rank"] and old:
+                P["was"] = 0   # not in the top list a month ago
+            # this season's numbers: games, deciding games, against the top 20
+            g = [0, 0]; dec = [0, 0]; top = [0, 0]
+            for m in season:
+                me = 0 if pid in m["p"][0] else 1
+                sc = m.get("s") or [0, 0]
+                if len(sc) == 2:
+                    g[0] += sc[me]; g[1] += sc[1 - me]
+                    if abs(sc[0] - sc[1]) == 1 and max(sc) >= 3:
+                        dec[0 if won(m) else 1] += 1
+                orank = ranks.get(m["p"][1 - me][0])
+                if orank and orank <= 20:
+                    top[0 if won(m) else 1] += 1
+            P["key"] = {"g": g, "dec": dec, "top": top}
+            P["recent"] = [{"o": pname(m["p"][1 - (0 if pid in m["p"][0] else 1)][0]), "w": 1 if won(m) else 0,
+                            "s": "-".join(str(x) for x in sorted(m.get("s") or [], reverse=not won(m))[::-1]) if not won(m) else "-".join(str(x) for x in sorted(m.get("s") or [], reverse=True)),
+                            "e": evn.get(str(m.get("e")), ""), "r": ROUNDS.get(m.get("r") or "", "")} for m in reversed(mine[-5:])]
+            # earlier editions of this event (any city for the WTT Finals and World Cups)
+            here = series(hub.get("name"))
+            eds = {}
+            for m in mine:
+                if series(evn.get(str(m.get("e")), "")) == here:
+                    eds.setdefault(str(m.get("e")), []).append(m)
+            past = []
+            for e_id, ms in eds.items():
+                rr = reached(pid, ms)
+                past.append({"y": (ms[-1].get("d") or "")[:4], "e": evn.get(e_id, ""), "r": rr["r"], "by": pname(rr["by"]) if rr["by"] else None, "s": rr.get("s")})
+            past.sort(key=lambda x: x["y"])
+            if past:
+                P["past"] = past[-4:]
+                P["apps"] = len(past)
+            blade = ((prof[1].get("equipment") or {}).get("blade") or "").strip()
+            if blade:
+                P["blade"] = blade
         h2h = {}
         for g in groups:
             gid = [ids[norm(n)] for n in g if norm(n) in ids]
@@ -160,6 +232,8 @@ def main(today=None):
                 rec["w"][m["p"][m["w"]][0]] = rec["w"].get(m["p"][m["w"]][0], 0) + 1
                 rec["last"] = {"e": evn.get(str(m.get("e")), ""), "d": (m.get("d") or "")[:10], "r": ROUNDS.get(m.get("r"), ""),
                                "win": m["p"][m["w"]][0], "s": sorted(m.get("s") or [], reverse=True)}
+                rec.setdefault("m", []).append(rec["last"])
+                rec["m"] = rec["m"][-5:]
         out = {"event": wid, "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "ids": ids, "players": players, "h2h": h2h}
         json.dump(out, open(os.path.join(ROOT, "data", "livetext", f"{wid}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         print(f"live text facts {wid}: {len(players)} players, {len(h2h)} head-to-heads")
