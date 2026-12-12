@@ -2,7 +2,7 @@
  "event": "WTT Finals Hong Kong",
  "wtt_event_id": "3255",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255&selectedTab=Draws",
- "updated": "2026-12-12T05:49:00Z",
+ "updated": "2026-12-12T06:49:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -201,7 +201,9 @@
          "seed": 2
         }
        ],
-       "when": "2026-12-12T04:40:00Z"
+       "when": "2026-12-12T04:40:00Z",
+       "score": "1-4 (8:11,12:14,9:11,11:7,11:13,0:0,0:0)",
+       "winner": 1
       }
      ]
     },
@@ -222,7 +224,11 @@
       {
        "players": [
         null,
-        null
+        {
+         "name": "Sun Yingsha",
+         "nat": "CHN",
+         "seed": 2
+        }
        ],
        "when": "2026-12-13T03:00:00Z"
       }
