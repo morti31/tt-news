@@ -955,10 +955,34 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             news_over = (f'<section class="hub-sec"><h2 class="section-title">Latest news</h2><ul class="pl-news">{lis}</ul>'
                          f'{entity.tab_link("news", f"All {len(news)} stories") if len(news) > 4 else ""}</section>')
 
+        # Two kinds of written context (UPDATE.md): "background", lasting facts that read on from the summary, and "notes",
+        # dated news (an injury, a club move) shown as "Latest on <name>" for eight weeks, newest first, then dropped.
+        bg_list = p.get("background") or []
+        if isinstance(bg_list, str):
+            bg_list = [bg_list]
         note_list = p.get("notes") or []
-        if isinstance(note_list, str):   # a bio file with one note as plain text, not a list
+        if isinstance(note_list, (str, dict)):
             note_list = [note_list]
-        notes = "".join(f"<p>{e(n)}</p>" for n in note_list)
+        MON_ = {m: i for i, m in enumerate(("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"), 1)}
+        def note_date(n):   # an older plain-text note: the last date it names ("9 November 2026", "November 2026")
+            if isinstance(n, dict):
+                return n.get("date") or ""
+            hits = [(int(y), MON_[mo], int(dd or 1)) for dd, mo, y in re.findall(r"(?:(\d{1,2}) )?(" + "|".join(MON_) + r") (20\d\d)", n)]
+            return "%04d-%02d-%02d" % max(hits) if hits else ""
+        latest = []
+        for n in note_list:
+            d_ = note_date(n)
+            txt = n.get("text", "") if isinstance(n, dict) else n
+            if not d_:
+                bg_list = bg_list + [txt]   # undated: lasting context
+            elif d_ >= (dt.date.today() - dt.timedelta(days=56)).isoformat():
+                latest.append((d_, txt))
+        latest.sort(reverse=True)
+        background = "".join(f"<p>{e(n)}</p>" for n in bg_list)
+        latest_box = (f'<section class="hub-sec pl-latest"><h2 class="section-title">Latest on {e(p["name"])}</h2><ul>'
+                      + "".join(f'<li><time datetime="{d_}">{dt.date.fromisoformat(d_):%-d %b}</time><p>{e(t)}</p></li>' for d_, t in latest)
+                      + '</ul></section>') if latest else ""
+        notes_text = " ".join([x[1] for x in latest] + bg_list).lower()
         def host(u):
             return re.sub(r"^https?://(www[.])?", "", u).split("/")[0]
         srcs = ", ".join(f'<a href="{e(u)}" rel="noopener">{e(host(u))}</a>' for u in p.get("sources") or [])
@@ -1010,6 +1034,27 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             rec.append(f'{dw_} of {len(d_y)} in doubles' if s_y else f'{dw_} of {len(d_y)} doubles {"match" if len(d_y) == 1 else "matches"}')
         if rec:
             sents.append(f"In {yr_} {he_.lower()} has won {' and '.join(rec)} at international events.")
+        # The shape of the season, from the results: singles titles and finals this year (team events left out). No line about
+        # breaks: multi-sport events (Asian Games) aren't in the results, so a gap in them isn't a gap in the season
+        ev_name = lambda eid: clean_event(((db.events.get(eid) or CONT_EVENTS.get(eid) or {}).get("name")) or "")
+        fins = [m for m in s_y if m.get("r") == "FNL" and "team" not in ev_name(m["e"]).lower()]
+        tit = [ev_name(m["e"]) for m in sorted(fins, key=lambda m: m.get("d") or "") if won(m)]
+        lost_f = [ev_name(m["e"]) for m in fins if not won(m)]
+        def andl(xs):
+            xs = [re.sub(r"\s+20\d\d$", "", x) for x in xs]
+            return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+        story = ""
+        NUMW = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+        nw_ = lambda n: NUMW[n] if n < len(NUMW) else str(n)
+        if tit:
+            story = (f"{he_} has won {nw_(len(tit))} singles title{'s' if len(tit) > 1 else ''} this year, at {andl(tit)}" if len(tit) <= 4
+                     else f"{he_} has won {nw_(len(tit))} singles titles this year, including {andl(tit[-3:])}")
+            if lost_f:
+                story += f", and lost {'the final' if len(lost_f) == 1 else nw_(len(lost_f)) + ' more finals'} at {andl(lost_f)}" if len(lost_f) <= 2 else f", and reached {nw_(len(lost_f))} more finals"
+        elif lost_f:
+            story = f"{he_} has reached {nw_(len(lost_f))} final{'s' if len(lost_f) > 1 else ''} this year, at {andl(lost_f)}, without winning one"
+        if story:
+            sents.append(story + ".")
         deep = {"FNL": 5, "SFNL": 4, "BRNZ": 4, "QFNL": 3, "8FNL": 2, "R16": 2}
         cut = (today_ - dt.timedelta(days=365)).isoformat()
         runs = []
@@ -1021,7 +1066,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                 continue
             lv = next((i for i, (lab, rx) in enumerate(LEVELS) if re.search(rx, nm_)), len(LEVELS))
             runs.append((deep[m["r"]] + (1 if m["r"] == "FNL" and won(m) else 0), -lv, m.get("d") or "", m))
-        if runs:
+        if runs and not tit:   # with a title this year, the season line already says it
             score, _, _, m = max(runs, key=lambda t: t[:3])
             kind_ = KINDS.get(m["k"], "").lower()
             partner_ = [x for x in m["p"][side_of(m)] if x != pid]
@@ -1033,8 +1078,8 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         if ms and not rk and not dbl and (ms[0].get("d") or "")[:10] < (today_ - dt.timedelta(days=180)).isoformat():
             last_ = dt.date.fromisoformat(ms[0]["d"][:10])
             sents.append(f"{his_} last match on record was at {at_(ms[0]['e'])} in {last_:%B %Y}.")
-        summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p>{notes}</section>'
-        overview = glance_sec + summary_sec + hl_sec + latest_sec + vid_over + news_over + hon_over
+        summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p>{background}</section>'
+        overview = glance_sec + summary_sec + latest_box + hl_sec + latest_sec + vid_over + news_over + hon_over
         results_tab = recent_sec + youth_sec + season + rank_sec
         rank_tab = rank_sec if (rank_sec or rk) else ""
         if rk and not rank_sec:
