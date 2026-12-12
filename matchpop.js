@@ -378,12 +378,15 @@
 
   // Fixture cards and event-page schedule rows with two named singles players open a preview
   document.addEventListener("click", (e) => {
+    if (!e.target.closest) return;
     const a = e.target.closest && e.target.closest("[data-preview]");
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
     const link = e.target.closest("a"); if (link && link !== a) return;   // a player's name: their profile
+    if (a.classList.contains("done") || a.classList.contains("is-live")) return;   // started since: the match opens instead
+    e.stopImmediatePropagation();
     e.preventDefault();
     try { openPreview(JSON.parse(a.dataset.preview)); } catch (err) { /* bad card */ }
-  });
+  }, true);
   // Event pages: schedule rows still to come ("Sora Matsushima v Darko Jorgic, men's singles, last 16")
   function scheduleRows() {
     const hub = document.querySelector("[data-wtt-live], [data-lt]");
@@ -420,7 +423,24 @@
       box.classList.add("pv-row"); box.tabIndex = 0; box.setAttribute("role", "button"); box.setAttribute("aria-label", `Preview: ${ps[0].name} v ${ps[1].name}`);
     });
   }
-  const hooks = () => { scheduleRows(); drawBoxes(); };
+  // ...and the Matches list: rows not yet played (live.js gives a row data-match once it starts, and that wins)
+  function matchRows() {
+    const hub = document.querySelector("[data-wtt-live], [data-lt]");
+    const ev = hub && (hub.dataset.wttLive || hub.dataset.lt);
+    if (!ev) return;
+    const evName = ((document.querySelector("h1") || {}).textContent || "").trim();
+    document.querySelectorAll(".mc-row:not(.done):not(.is-live):not(.mc-team):not([data-preview])").forEach((r) => {
+      const ps = [...r.querySelectorAll(".mc-p")].map((p) => ({ name: ((p.querySelector(".nm") || {}).textContent || "").trim(), nat: (((p.querySelector(".fi") || {}).className || "").match(/fi-(\w+)/) || [])[1] || "" }));
+      if (ps.length !== 2 || ps.some((p) => !p.name || / \/ /.test(p.name))) return;
+      const [label, table] = ((r.querySelector(".mc-label") || {}).textContent || "").split(" · ");
+      if (!/singles/i.test(label || "")) return;
+      const t = r.querySelector(".mc-time time");
+      const nat = {}; ps.forEach((p) => { const c = Object.keys(FLAGS).find((k) => FLAGS[k] === p.nat); if (c) nat[p.name] = c; });
+      r.dataset.preview = JSON.stringify({ ev, a: ps[0].name, b: ps[1].name, label: label.trim(), when: t ? t.getAttribute("datetime") : "", table: (table || "").trim(), hub: location.pathname, evName, nat });
+      r.classList.add("pv-row"); r.tabIndex = 0; r.setAttribute("role", "button");
+    });
+  }
+  const hooks = () => { scheduleRows(); drawBoxes(); matchRows(); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", hooks); else hooks();
   window.ElevenPreview = { open: openPreview };
 
