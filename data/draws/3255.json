@@ -2,7 +2,7 @@
  "event": "WTT Finals Hong Kong",
  "wtt_event_id": "3255",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255&selectedTab=Draws",
- "updated": "2026-12-12T10:50:00Z",
+ "updated": "2026-12-12T12:20:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -156,7 +156,9 @@
          "seed": 5
         }
        ],
-       "when": "2026-12-12T10:50:00Z"
+       "when": "2026-12-12T10:50:00Z",
+       "score": "2-4 (12:10,14:12,5:11,12:14,1:11,11:13,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -214,7 +216,11 @@
      "matches": [
       {
        "players": [
-        null,
+        {
+         "name": "Wang Yidi",
+         "nat": "CHN",
+         "seed": 5
+        },
         {
          "name": "Miwa Harimoto",
          "nat": "JPN",
