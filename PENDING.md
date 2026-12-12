@@ -6,6 +6,8 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 ## Open
 
+- [2026-12-12] Pro A women matchday 5 (11 December) scores for Saint-Denis v Alliance Nîmes/Montpellier and Lys Lille Métropole v Quimper (Quimper reportedly won, Le Télégramme; Lys 'missed the survival date', La Voix du Nord). Étival 1-3 Grand-Quevilly taken from Vosges Matin ('seul point' for Étival). Checked: web search, FFTT index page. Would confirm: FFTT results or club sites. Last checked: 2026-12-12 00:20.
+
 
 
 
