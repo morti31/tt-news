@@ -214,6 +214,27 @@ def main(today=None):
             if past:
                 P["past"] = past[-4:]
                 P["apps"] = len(past)
+            # this season's best four events: furthest round, then the bigger event, then the latest
+            DEPTH = {"won": 0, "final": 1, "semi-final": 2, "quarter-final": 3, "last 16": 4, "last 32": 5, "last 64": 6}
+            def tier(n):
+                n = n.lower()
+                for i, k in enumerate((("smash", "olympic", "world championships", "wtt finals", "world cup"), ("champions",), ("star contender",), ("contender",))):
+                    if any(x in n for x in k):
+                        return i
+                return 4
+            by_ev = {}
+            for m in season:
+                by_ev.setdefault(str(m.get("e")), []).append(m)
+            hl = []
+            for e_id, ms in by_ev.items():
+                ms.sort(key=lambda x: x.get("d") or "")
+                rr = reached(pid, ms)
+                name = evn.get(e_id, "")
+                if name and "team" not in name.lower():   # singles events only
+                    hl.append((DEPTH.get(rr["r"], 7), tier(name), -int((ms[-1].get("d") or "0000-00-00")[:10].replace("-", "")), {"e": name, "r": rr["r"], "d": (ms[-1].get("d") or "")[:10]}))
+            hl.sort(key=lambda x: x[:3])
+            if hl:
+                P["best"] = [x[3] for x in hl[:4]]
             blade = ((prof[1].get("equipment") or {}).get("blade") or "").strip()
             if blade:
                 P["blade"] = blade

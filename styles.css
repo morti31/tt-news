@@ -2020,3 +2020,6 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .mp-view button { font: inherit; font-size: 14px; font-weight: 700; padding: 6px 16px; background: none; color: inherit; border: 0; cursor: pointer; }
 .mp-view button[aria-pressed="true"] { background: #eef0f3; color: #111; }
 .pv-pre { margin: 0 0 8px !important; }
+.pv-hl { list-style: none; padding: 0; margin: 0 0 6px; font-size: 14px; }
+.pv-hl li { display: grid; grid-template-columns: 7.5em 1fr auto; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--line, #e3e5e8); }
+.pv-hl b { font-weight: 700; } .pv-hl b.w { color: #1f8a4c; } .pv-hl span:last-child { color: var(--muted, #626a76); }

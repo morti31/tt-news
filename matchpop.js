@@ -393,6 +393,12 @@
       return `${esc(sn(X))} has played it ${nw(X.p.apps)} time${X.p.apps === 1 ? "" : "s"} before${wins ? `, winning ${wins === 1 ? "once" : `${nw(wins)} times`}` : ""}; in ${esc(l.y)}${l.e ? ` (${esc(l.e)})` : ""} ${he(X)} ${how}.`;
     };
     const past = S2.map(pastP).filter(Boolean);
+    // this season's four best events for each player
+    const RL = { won: "Won", final: "Runner-up", "semi-final": "Semi-final", "quarter-final": "Quarter-final" };
+    const yr = String(f.updated || new Date().toISOString()).slice(0, 4);
+    const hlP = (X) => (X.p.best || []).length ? `<div class="pv-pl"><h4>${flag(X.nat)}${who(X.name)}</h4><ul class="pv-hl">${X.p.best.map((b) =>
+      `<li><b class="${b.r === "won" ? "w" : ""}">${esc(RL[b.r] || (b.r ? b.r[0].toUpperCase() + b.r.slice(1) : ""))}</b><span>${esc(b.e)}</span><span>${esc(monYr(b.d).split(" ")[0].slice(0, 3))}</span></li>`).join("")}</ul></div>` : "";
+    const hl = hlP(A) + hlP(B);
     const sec = (t, h) => (h ? `<section class="pv-sec"><h3>${t}</h3>${h}</section>` : "");
     const eta = window.ElevenFixtures && window.ElevenFixtures.etaFor(String(info.ev), info.a, info.b);
     const whenTxt = eta ? esc(eta.after ? `${eta.text}, ${eta.at}` : eta.at === "delayed" ? `${eta.text}, delayed` : eta.text) : info.when ? `<time datetime="${esc(info.when)}" data-lt="dhm"></time>` : "Time to be confirmed";
@@ -401,6 +407,7 @@
       ${sec("Form", formP(A, B) + formP(B, A))}
       ${sec("Head to head", h2h)}
       ${sec("Key numbers", keyT)}
+      ${sec(`${yr} highlights`, hl)}
       ${sec("At this event before", past.length ? `<p>${past.join(" ")}</p>` : "")}
       ${sec("Match notes", notes.length || nx ? `<p>${notes.join(" ")}</p>${nx ? `<p class="lt-hide" data-key="pv|next|${esc(info.a)}">${nx}</p>` : ""}` : "")}`;
     return `<p class="mp-meta"><span>Preview</span><span>${esc(info.label)} · ${whenTxt}${info.table ? ` · ${esc(info.table)}` : ""}</span></p>
@@ -409,6 +416,7 @@
       ${sec("Form", formP(A, B) + formP(B, A))}
       ${sec("Head to head", h2h)}
       ${sec("Key numbers", keyT)}
+      ${sec(`${yr} highlights`, hl)}
       ${sec("At this event before", past.length ? `<p>${past.join(" ")}</p>` : "")}
       ${sec("Match notes", notes.length || nx ? `<p>${notes.join(" ")}</p>${nx ? `<p class="lt-hide" data-key="pv|next|${esc(info.a)}">${nx}</p>` : ""}` : "")}
       <p class="mp-foot">Data from World Table Tennis and Eleven's records since 2021.${info.hub ? ` <a href="${esc(info.hub)}">Event page</a>` : ""}</p>`;
