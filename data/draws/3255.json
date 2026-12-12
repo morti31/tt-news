@@ -2,7 +2,7 @@
  "event": "WTT Finals Hong Kong",
  "wtt_event_id": "3255",
  "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255&selectedTab=Draws",
- "updated": "2026-12-12T09:20:00Z",
+ "updated": "2026-12-12T10:50:00Z",
  "events": {
   "women": {
    "name": "Women's singles",
@@ -406,7 +406,9 @@
          "seed": 7
         }
        ],
-       "when": "2026-12-12T10:00:00Z"
+       "when": "2026-12-12T10:00:00Z",
+       "score": "0-4 (8:11,4:11,10:12,2:11,0:0,0:0,0:0)",
+       "winner": 1
       },
       {
        "players": [
@@ -461,7 +463,11 @@
      "matches": [
       {
        "players": [
-        null,
+        {
+         "name": "Hugo Calderano",
+         "nat": "BRA",
+         "seed": 7
+        },
         {
          "name": "Wang Chuqin",
          "nat": "CHN",
