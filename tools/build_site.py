@@ -1393,7 +1393,7 @@ def corrections_page(items):
 <p class="lede">How Eleven puts mistakes right, and every correction we have made.</p></div></section>
 <div class="info-grid"><div class="info-body">
 <h2>Our approach</h2>
-<p>Eleven checks every name, score, date and quote against its source before a story is published. When something still turns out to be wrong, we correct it as quickly as we can and say so.</p>
+<p>Eleven checks every name, score, date and quote against its source before a story is published. When something still turns out to be wrong, we correct it as quickly as we can and say so. Corrections are handled by the editor, Tom Mortimer.</p>
 <h2>How we correct</h2>
 <p><strong>Factual errors</strong>, such as a wrong score, result, name, date, ranking or quote, or a quote credited to the wrong person, are corrected in the story. A note at the foot of the story says what was wrong and when it was fixed, and the correction is listed below.</p>
 <p><strong>Small slips</strong>, such as spelling, typing or style mistakes that do not change the meaning, are fixed without a note.</p>
@@ -1417,10 +1417,10 @@ def about_page():
 <p>Table tennis is one of the most played sports in the world, but its news is scattered. The biggest stories often break first in Chinese, Japanese or Korean, results sit on federation sites, and club competitions from the China Super League to the Bundesliga rarely reach English-language readers at all.</p>
 <p>Eleven brings that together: international tournaments, the English game, the major club leagues and equipment news, alongside live results, the ITTF world rankings and a schedule you can add to your own calendar.</p>
 <h2>How we report</h2>
-<p>We follow coverage from federations, organisers and media in English, Chinese, Japanese, Korean, German and French. Every story lists the sources it draws on so you can read the original reporting.</p>
+<p>We follow coverage from federations, organisers and media in English, Chinese, Japanese, Korean, German and French. When a story relies on a quote, figure or claim from an outlet, a federation or an official page, it links to that source in the text, so you can read the original.</p>
 <p>We keep what has been confirmed separate from what has been reported, and say who reported it. Rankings come from the official ITTF list, and fixtures from organisers' published schedules.</p>
 <h2>Who writes Eleven</h2>
-<p>Everything on Eleven is written and edited by the Eleven Team, and credited that way. Stories are checked against their sources before they are published.</p>
+<p>Eleven is edited by Tom Mortimer. Stories are written by the Eleven Team and credited that way, and are checked against their sources before they are published.</p>
 <h2>Corrections</h2>
 <p>If we get something wrong, we want to know. Tell us through the <a href="/contact.html">contact page</a> and we will check it and correct the story. Factual corrections are noted at the foot of the story and listed on our <a href="/corrections.html">corrections page</a>, which also explains how we handle them.</p>
 <h2>Photos and illustrations</h2>
@@ -1480,7 +1480,7 @@ def contact_page():
   <p class="form-done" id="form-done" role="status" hidden>Message sent. Thanks, we'll reply as soon as we can.</p>
 </form></div>
 <aside class="info-side">
-<section class="panel"><h2 class="panel-title">Corrections</h2><p class="author-bio">Choose "Correction", include the link to the story and tell us what needs fixing.</p></section>
+<section class="panel"><h2 class="panel-title">Corrections</h2><p class="author-bio">Choose "Correction", include the link to the story and tell us what needs fixing. Corrections and story tips go to the editor, Tom Mortimer.</p></section>
 <section class="panel" id="advertise"><h2 class="panel-title">Advertise with Eleven</h2><p class="author-bio">Eleven reaches table tennis players and fans across the UK and beyond. Choose "Advertising" and tell us what you have in mind.</p></section>
 </aside></div>
 </main>
