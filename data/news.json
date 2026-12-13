@@ -1,7 +1,320 @@
 {
-  "updated": "2026-12-13T08:38:00Z",
+  "updated": "2026-12-13T12:09:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "tleague-2026-27-nippon-life-beat-kanagawa-akae-zhu-yuling",
+      "category": "Clubs",
+      "league": "t-league",
+      "lang": "Japanese",
+      "kind": "Update",
+      "date": "2026-12-13",
+      "published": "2026-12-13T12:09:00Z",
+      "headline": "Kaho Akae beats Zhu Yuling as Nippon Life win 3-1 at Kanagawa in the T.League without Hina Hayata",
+      "summary": "Kaho Akae won the doubles and then beat the world No 12 Zhu Yuling as Nippon Life Red Elf defeated Kinoshita Abyell Kanagawa 3-1 on Sunday.",
+      "body": [
+        "Kaho Akae won twice, including a 3-1 victory over the world No 12, Zhu Yuling, as Nippon Life Red Elf beat Kinoshita Abyell Kanagawa 3-1 in Funabashi on Sunday. Akae, ranked 26th, finished the tie by taking the first two games 11-5 and, after Zhu pulled one back, the fourth 11-7.",
+        "She had opened it alongside Asuka Sasao, the pair beating Mirei Makino and Hana Sakurai in straight games, the second of them 11-0. Adriana Diaz levelled by beating Joo Cheonhui 3-1.",
+        "The turn came next. Miyu Nagasaki, the world No 17 and a double winner for Kanagawa the day before, led Rin Mende two games to one. Mende, 18 and ranked 84th, took the fourth on the sudden-death point, 11-10, and the fifth 14-12.",
+        "Nippon Life were without Hina Hayata after her run to the quarter-finals of the WTT Finals Hong Kong. They are third on 31 points, four behind Top Nagoya and Nippon Paint Mallets with three matches in hand on both, and host the Mallets on Friday at 9.30am UK time."
+      ],
+      "matches": [
+        {
+          "label": "Women's league",
+          "event": "Nojima T.League",
+          "sides": [
+            {
+              "name": "Kinoshita Abyell Kanagawa",
+              "nat": "JPN"
+            },
+            {
+              "name": "Nippon Life Red Elf",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Mirei Makino / Hana Sakurai"
+                },
+                {
+                  "name": "Asuka Sasao / Kaho Akae"
+                }
+              ],
+              "score": [
+                0,
+                2
+              ],
+              "games": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  0,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Adriana Diaz",
+                  "nat": "PUR"
+                },
+                {
+                  "name": "Joo Cheonhui",
+                  "nat": "KOR"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Miyu Nagasaki",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Rin Mende",
+                  "nat": "JPN"
+                }
+              ],
+              "score": [
+                2,
+                3
+              ],
+              "games": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  12,
+                  14
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhu Yuling",
+                  "nat": "MAC"
+                },
+                {
+                  "name": "Kaho Akae",
+                  "nat": "JPN"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  7,
+                  11
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "T.League: Kinoshita Abyell Kanagawa v Nippon Life Red Elf, official match page (Japanese)",
+          "url": "https://tleague.jp/schedule/detail.php?id=1365"
+        },
+        {
+          "name": "T.League: notice of Hina Hayata's absence, 13 December (Japanese)",
+          "url": "https://tleague.jp/team/red-elf/news/detail.php?id=5600"
+        }
+      ],
+      "league_table": {
+        "comp": "tleague-women",
+        "label": "T.League women's table",
+        "as_of": "After Sunday 13 December",
+        "page": "/clubs/t-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Top Otome Pingpongs Nagoya",
+                  "pts": 35,
+                  "p": 15,
+                  "w": 11,
+                  "l": 4,
+                  "for": 39,
+                  "against": 27,
+                  "diff": 12
+                },
+                {
+                  "pos": 2,
+                  "team": "Nippon Paint Mallets",
+                  "pts": 35,
+                  "p": 15,
+                  "w": 10,
+                  "l": 5,
+                  "for": 40,
+                  "against": 24,
+                  "diff": 16
+                },
+                {
+                  "pos": 3,
+                  "team": "Nippon Life Red Elf",
+                  "pts": 31,
+                  "p": 12,
+                  "w": 9,
+                  "l": 3,
+                  "for": 34,
+                  "against": 16,
+                  "diff": 18
+                },
+                {
+                  "pos": 4,
+                  "team": "Kinoshita Abyell Kanagawa",
+                  "pts": 23,
+                  "p": 15,
+                  "w": 7,
+                  "l": 8,
+                  "for": 29,
+                  "against": 36,
+                  "diff": -7
+                },
+                {
+                  "pos": 5,
+                  "team": "Kyushu Karina",
+                  "pts": 13,
+                  "p": 14,
+                  "w": 3,
+                  "l": 11,
+                  "for": 23,
+                  "against": 38,
+                  "diff": -15
+                },
+                {
+                  "pos": 6,
+                  "team": "Kyoto Kaguya Rise",
+                  "pts": 12,
+                  "p": 15,
+                  "w": 3,
+                  "l": 12,
+                  "for": 19,
+                  "against": 43,
+                  "diff": -24
+                }
+              ]
+            }
+          ],
+          "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-10T10:00:00Z",
+              "home": "Kyoto Kaguya Rise",
+              "away": "Kyushu Karina",
+              "score": [
+                0,
+                4
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-11T10:00:00Z",
+              "home": "Kyoto Kaguya Rise",
+              "away": "Nippon Life Red Elf",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T08:00:00Z",
+              "home": "Kinoshita Abyell Kanagawa",
+              "away": "Nippon Paint Mallets",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T07:00:00Z",
+              "home": "Kinoshita Abyell Kanagawa",
+              "away": "Nippon Life Red Elf",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "mltt-2026-27-week-8-blasters-beat-crocs-spinners-beat-chicago",
       "category": "Clubs",
@@ -630,6 +943,11 @@
           "id": "j2ERQ9Zs5X0",
           "title": "Wang Yidi v Miwa Harimoto, women's singles semi-final",
           "channel": "World Table Tennis"
+        },
+        {
+          "id": "Y-nIOU8v-IA",
+          "title": "Truls Moregardh v Shunsuke Togami, men's singles semi-final",
+          "channel": "World Table Tennis"
         }
       ],
       "sources": [
@@ -657,7 +975,8 @@
           "name": "Cube Soft (Japanese): Togami's on-court interview",
           "url": "https://news.cube-soft.jp/article/4123427"
         }
-      ]
+      ],
+      "modified": "2026-12-13T12:09:00Z"
     },
     {
       "id": "liang-jingkun-fakel-gazprom-debut-altai-3-2",
