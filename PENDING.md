@@ -6,13 +6,15 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 ## Open
 
-- [2026-12-12] Pro A women matchday 5 (11 December) scores for Saint-Denis v Alliance Nîmes/Montpellier and Lys Lille Métropole v Quimper (Quimper reportedly won, Le Télégramme; Lys 'missed the survival date', La Voix du Nord). Étival 1-3 Grand-Quevilly taken from Vosges Matin ('seul point' for Étival). Checked: web search, FFTT index page. Would confirm: FFTT results or club sites. Quick update on Poitiers' win published 12 December; checked again through web search, fftt.com/pro and Google News (Le Télégramme reports a Quimper recovery, no score seen). Ouest-France returns 403. Last checked: 2026-12-12 20:15 (web search, fftt.com/pro through the probe; Ouest-France's report on Quimper v Lille is closed to the fetch tool). Metz 3-2 Le Mans published.
+- [2026-12-12] Pro A women matchday 5 (11 December) scores for Saint-Denis v Alliance Nîmes/Montpellier and Lys Lille Métropole v Quimper (Quimper reportedly won, Le Télégramme; Lys 'missed the survival date', La Voix du Nord). Étival 1-3 Grand-Quevilly taken from Vosges Matin ('seul point' for Étival). Checked: web search, FFTT index page. Would confirm: FFTT results or club sites. Quick update on Poitiers' win published 12 December; checked again through web search, fftt.com/pro and Google News (Le Télégramme reports a Quimper recovery, no score seen). Ouest-France returns 403. Last checked: 2026-12-13 00:20 (web search, no score seen; earlier fftt.com/pro through the probe; Ouest-France's report on Quimper v Lille is closed to the fetch tool). Metz 3-2 Le Mans published.
 - [2026-12-12] PUT TO TOM: Zhang Jike has accused former China teammate Liu Dingshuo, on a livestream, of selling counterfeit goods, and raised a claim about a match at the 2019 Chinese National Championships; Chinese state outlets are asking for the facts (Sina: https://k.sina.com.cn/article_7879995911_1d5af3207068038ubn.html, https://k.sina.com.cn/article_7879995911_1d5af3207068038wgy.html). Unproven allegations about individuals in a personal feud, so not published. Would confirm: a Chinese Table Tennis Association statement or investigation. No statement seen in the scan or web search. Last checked: 2026-12-12 16:15.
 
 
 
 
 ## Waiting on events (will confirm themselves)
+
+- [2026-12-13] ESV Weil's first women's Bundesliga win of the season, 6-3 on 12 December (opponent by the fixtures: TTG Bingen/Münster-Sarmsheim), and an unnamed new signing from Japan (Schwarzwälder Bote, mostly paywalled: https://www.schwarzwaelder-bote.de/sport/sport-kreis-loerrach/tischtennis-1-bundesliga-damen-erster-saisonsieg-und-ein-neuzugang-aus-japan-fuer-den-esv-weil-79850212.html). Checked: web search, tt-damen-bundesliga.de; click-TT returned 403 and `dttbl-women.json` still showed it unplayed. Would confirm: the club sync result, a tischtennis.de report, or the club naming the player. Publish with Sunday's women's Bundesliga results. Last checked: 2026-12-13 00:20.
 
 
 

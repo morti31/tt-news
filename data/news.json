@@ -1,7 +1,263 @@
 {
-  "updated": "2026-12-12T20:10:00Z",
+  "updated": "2026-12-13T00:12:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "mltt-2026-27-week-8-chicago-wind-beat-bay-area-spinners-beat-florida",
+      "category": "Clubs",
+      "kind": "Update",
+      "league": "mltt",
+      "date": "2026-12-13",
+      "published": "2026-12-13T00:11:00Z",
+      "headline": "Chicago Wind beat Bay Area Blasters 13-8 in MLTT as Los Angeles Spinners crush Florida Crocs",
+      "summary": "Chicago turned round September's 16-5 defeat by Bay Area, and Los Angeles took 16 of 21 games against Florida as Major League Table Tennis opened its last weekend of 2026.",
+      "body": [
+        "Chicago Wind beat Bay Area Blasters 13-8 in Major League Table Tennis on Friday night in Los Angeles, turning round a 16-5 defeat by the same opponents in September. The league counts every game, with 21 to a match.",
+        "Los Angeles Spinners had the more lopsided night on their home weekend, beating Florida Crocs 16-5. Their roster for the three days at the Terasaki Budokan includes South Korea's An Jaehyun, the men's singles bronze medallist at the 2019 World Championships.",
+        "Chicago now have six wins and four defeats, Bay Area five and two, the Spinners four and three, and Florida five and two. The weekend runs until Sunday, when Bay Area meet the Spinners at 10.30pm UK time."
+      ],
+      "matches": [
+        {
+          "label": "MLTT, Week 8",
+          "event": "MLTT",
+          "sides": [
+            {
+              "name": "Bay Area Blasters"
+            },
+            {
+              "name": "Chicago Wind"
+            }
+          ],
+          "score": [
+            8,
+            13
+          ]
+        },
+        {
+          "label": "MLTT, Week 8",
+          "event": "MLTT",
+          "sides": [
+            {
+              "name": "Florida Crocs"
+            },
+            {
+              "name": "Los Angeles Spinners"
+            }
+          ],
+          "score": [
+            5,
+            16
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "MLTT results",
+          "url": "https://www.mltt.com/league/standings"
+        },
+        {
+          "name": "MLTT week 8 preview",
+          "url": "https://www.mltt.com/news/week-8-preview-california-showdown-headlines-mltts-final-weekend-of-2026"
+        }
+      ],
+      "league_table": {
+        "comp": "mltt",
+        "label": "Major League Table Tennis table",
+        "as_of": "After Friday's matches, 11 December",
+        "page": "/clubs/mltt.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "points"
+          ],
+          "groups": [
+            {
+              "name": "East Division",
+              "rows": [
+                {
+                  "team": "Florida Crocs",
+                  "p": 7,
+                  "w": 5,
+                  "l": 2,
+                  "for": 76,
+                  "against": 71,
+                  "pos": 1,
+                  "diff": 5
+                },
+                {
+                  "team": "Princeton Revolution",
+                  "p": 9,
+                  "w": 5,
+                  "l": 4,
+                  "for": 107,
+                  "against": 82,
+                  "pos": 2,
+                  "diff": 25
+                },
+                {
+                  "team": "Atlanta Blazers",
+                  "p": 12,
+                  "w": 5,
+                  "l": 7,
+                  "for": 104,
+                  "against": 148,
+                  "pos": 3,
+                  "diff": -44
+                },
+                {
+                  "team": "Carolina Gold Rush",
+                  "p": 6,
+                  "w": 4,
+                  "l": 2,
+                  "for": 83,
+                  "against": 43,
+                  "pos": 4,
+                  "diff": 40
+                },
+                {
+                  "team": "New York Slice",
+                  "p": 12,
+                  "w": 1,
+                  "l": 11,
+                  "for": 75,
+                  "against": 177,
+                  "pos": 5,
+                  "diff": -102
+                }
+              ]
+            },
+            {
+              "name": "West Division",
+              "rows": [
+                {
+                  "team": "Chicago Wind",
+                  "p": 10,
+                  "w": 6,
+                  "l": 4,
+                  "for": 114,
+                  "against": 96,
+                  "pos": 1,
+                  "diff": 18
+                },
+                {
+                  "team": "Bay Area Blasters",
+                  "p": 7,
+                  "w": 5,
+                  "l": 2,
+                  "for": 88,
+                  "against": 59,
+                  "pos": 2,
+                  "diff": 29
+                },
+                {
+                  "team": "Portland Paddlers",
+                  "p": 9,
+                  "w": 5,
+                  "l": 4,
+                  "for": 99,
+                  "against": 90,
+                  "pos": 3,
+                  "diff": 9
+                },
+                {
+                  "team": "Los Angeles Spinners",
+                  "p": 7,
+                  "w": 4,
+                  "l": 3,
+                  "for": 80,
+                  "against": 67,
+                  "pos": 4,
+                  "diff": 13
+                },
+                {
+                  "team": "Texas Smash",
+                  "p": 9,
+                  "w": 4,
+                  "l": 5,
+                  "for": 98,
+                  "against": 91,
+                  "pos": 5,
+                  "diff": 7
+                }
+              ]
+            }
+          ],
+          "note": "Eleven's table from MLTT's published results: wins first, then share of points won."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-12T00:00:00Z",
+              "home": "Bay Area Blasters",
+              "away": "Chicago Wind",
+              "score": [
+                8,
+                13
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T03:30:00Z",
+              "home": "Florida Crocs",
+              "away": "Los Angeles Spinners",
+              "score": [
+                5,
+                16
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T00:00:00Z",
+              "home": "Bay Area Blasters",
+              "away": "Florida Crocs",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T03:30:00Z",
+              "home": "Chicago Wind",
+              "away": "Los Angeles Spinners",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T19:00:00Z",
+              "home": "Chicago Wind",
+              "away": "Florida Crocs",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T22:30:00Z",
+              "home": "Bay Area Blasters",
+              "away": "Los Angeles Spinners",
+              "status": "scheduled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fftt-trophees-du-ping-2026-coton-felix-lebrun-performance-of-the-year",
+      "category": "International",
+      "kind": "Update",
+      "date": "2026-12-13",
+      "published": "2026-12-13T00:06:00Z",
+      "lang": "French",
+      "headline": "Flavien Coton edges Félix Lebrun to French table tennis performance of the year",
+      "summary": "Coton's four wins at the World Team Championships beat Lebrun's Europe Smash title by five votes at the French federation's awards in Paris.",
+      "body": [
+        "Flavien Coton has beaten Félix Lebrun to the French Table Tennis Federation's performance of the year, by 88 votes to 83 among the guests at Saturday's awards at Roland Garros in Paris.",
+        "Coton, 18, was chosen for his World Team Championships in London, where he beat Shunsuke Togami, Kanak Jha, João Geraldo and Hugo Calderano, then the world No 6. Lebrun's case was his Europe Smash title in Malmö, the first Grand Smash singles won by a Frenchman, to which he added the doubles with his brother Alexis. Coton was absent, and his Bruille teammate Léo de Nodrest collected the trophy.",
+        "Alexia Nodin, 16, won young player of the year ahead of Nina Guo Zheng with 55% of a public vote. Simon Gauzy and Quadri Aruna shared point of the year for a rally in the men's Pro A, and France's youth squad received an honorary award for a record 14 medals, seven of them gold, at the European Youth Championships."
+      ],
+      "sources": [
+        {
+          "name": "French Table Tennis Federation (French)",
+          "url": "https://www.fftt.com/actualites/federation/trophees-du-ping-2026-une-soiree-pour-celebrer-ceux-qui-font-rayonner-le-ping/"
+        }
+      ]
+    },
     {
       "id": "proa-women-2026-27-metz-3-2-le-mans-matchday-5",
       "category": "Clubs",
