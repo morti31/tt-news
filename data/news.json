@@ -1,7 +1,294 @@
 {
-  "updated": "2026-12-13T17:15:00Z",
+  "updated": "2026-12-13T20:30:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "ttbl-2026-27-matchday-10-dusseldorf-autumn-title-kallberg",
+      "category": "Clubs",
+      "league": "bundesliga",
+      "headline": "Källberg edges Meng as unbeaten Düsseldorf clinch the Bundesliga autumn title at Fulda",
+      "summary": "Anton Källberg won twice as Borussia Düsseldorf beat Fulda-Maberzell 3-1 for a tenth straight win, while Werder Bremen went second.",
+      "published": "2026-12-13T20:25:00Z",
+      "date": "2026-12-13",
+      "lang": "German",
+      "sources": [
+        {
+          "name": "Tischtennis Bundesliga: matchday 10 report (German)",
+          "url": "https://www.ttbl.de/news/post/duesseldorf-bleibt-das-mass-der-dinge-bremen-klettert-vorerst-auf-rang-zwei"
+        },
+        {
+          "name": "Tischtennis Bundesliga: table",
+          "url": "https://www.ttbl.de/bundesliga/table"
+        },
+        {
+          "name": "ITTF world ranking, week 50",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ]
+    },
+    {
+      "id": "dttbl-2026-27-weinheim-beat-kolbermoor-6-3-half-season-title",
+      "category": "Clubs",
+      "league": "bundesliga",
+      "kind": "Update",
+      "lang": "German",
+      "headline": "Weinheim beat Kolbermoor 6-3 to finish the first half top of the women's Bundesliga",
+      "summary": "TTC Weinheim handed Kolbermoor their first defeat of the season on Sunday and cannot now be caught before the halfway point.",
+      "published": "2026-12-13T20:20:00Z",
+      "date": "2026-12-13",
+      "matches": [
+        {
+          "label": "Women's Bundesliga",
+          "event": "Women's Bundesliga",
+          "sides": [
+            {
+              "name": "TTC Weinheim"
+            },
+            {
+              "name": "SV DJK Kolbermoor"
+            }
+          ],
+          "score": [
+            6,
+            3
+          ]
+        },
+        {
+          "label": "Women's Bundesliga",
+          "event": "Women's Bundesliga",
+          "sides": [
+            {
+              "name": "TTC Berlin Eastside"
+            },
+            {
+              "name": "TG Langenselbold"
+            }
+          ],
+          "score": [
+            6,
+            4
+          ]
+        },
+        {
+          "label": "Women's Bundesliga",
+          "event": "Women's Bundesliga",
+          "sides": [
+            {
+              "name": "TuS Fürstenfeldbruck"
+            },
+            {
+              "name": "ESV Weil"
+            }
+          ],
+          "score": [
+            5,
+            5
+          ]
+        }
+      ],
+      "body": [
+        "TTC Weinheim beat SV DJK Kolbermoor [6-3 on Sunday](https://www.hessenschau.de/sport/ergebnisse-tabellen/tischtennis-122.html) in the meeting at the top of the women's Bundesliga, ending the visitors' unbeaten start and [securing first place at the halfway stage](https://www.wnoz.de/sport/weinheim-und-bergstrasse/ttc-46-krallt-sich-beeindruckend-den-halbzeittitel-1219533.html). Weinheim have six wins and one draw from seven matches, and four points more than TSV Dachau, who have one first-half match left.",
+        "TTC Berlin Eastside, the champions, [beat TG Langenselbold 6-4](https://www.tg-langenselbold.de/teams/1-bundesliga) to move level on nine points with Dachau. TuS Fürstenfeldbruck and ESV Weil drew 5-5, giving Weil three points from the weekend after their [6-3 win over bottom club Bingen/Münster-Sarmsheim](https://www.tischtennis.de/news/wichtige-punkte-fuer-weil-im-kampf-um-den-klassenerhalt.html) on Saturday.",
+        "Weil, seventh, have also lined up a new player from Japan, the [Schwarzwälder Bote reported](https://www.schwarzwaelder-bote.de/sport/sport-kreis-loerrach/tischtennis-1-bundesliga-damen-esv-weil-beendet-vorrunde-mit-sieg-und-unentschieden-79852394.html). Dachau host Kolbermoor next Saturday, 19 December, at 1pm UK time, and Kolbermoor play Bingen/Münster-Sarmsheim the following day."
+      ],
+      "sources": [
+        {
+          "name": "hessenschau: women's Bundesliga results and table (German)",
+          "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/tischtennis-122.html"
+        },
+        {
+          "name": "WNOZ (German): Weinheim take the half-season title",
+          "url": "https://www.wnoz.de/sport/weinheim-und-bergstrasse/ttc-46-krallt-sich-beeindruckend-den-halbzeittitel-1219533.html"
+        },
+        {
+          "name": "TG Langenselbold: Bundesliga fixtures and results (German)",
+          "url": "https://www.tg-langenselbold.de/teams/1-bundesliga"
+        },
+        {
+          "name": "tischtennis.de (German): Weil beat Bingen",
+          "url": "https://www.tischtennis.de/news/wichtige-punkte-fuer-weil-im-kampf-um-den-klassenerhalt.html"
+        },
+        {
+          "name": "Schwarzwälder Bote (German): Weil's weekend",
+          "url": "https://www.schwarzwaelder-bote.de/sport/sport-kreis-loerrach/tischtennis-1-bundesliga-damen-esv-weil-beendet-vorrunde-mit-sieg-und-unentschieden-79852394.html"
+        }
+      ],
+      "league_table": {
+        "comp": "dttbl-women",
+        "label": "Women's Bundesliga table",
+        "as_of": "After Sunday's matches, 13 December",
+        "page": "/clubs/bundesliga.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "d",
+            "l",
+            "games",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "TTC Weinheim",
+                  "p": 7,
+                  "w": 6,
+                  "d": 1,
+                  "l": 0,
+                  "for": 41,
+                  "against": 13,
+                  "diff": 28,
+                  "pts": 13
+                },
+                {
+                  "pos": 2,
+                  "team": "TSV Dachau",
+                  "p": 6,
+                  "w": 4,
+                  "d": 1,
+                  "l": 1,
+                  "for": 30,
+                  "against": 19,
+                  "diff": 11,
+                  "pts": 9
+                },
+                {
+                  "pos": 3,
+                  "team": "TTC Berlin Eastside",
+                  "p": 7,
+                  "w": 4,
+                  "d": 1,
+                  "l": 2,
+                  "for": 34,
+                  "against": 25,
+                  "diff": 9,
+                  "pts": 9
+                },
+                {
+                  "pos": 4,
+                  "team": "SV DJK Kolbermoor",
+                  "p": 5,
+                  "w": 3,
+                  "d": 1,
+                  "l": 1,
+                  "for": 26,
+                  "against": 19,
+                  "diff": 7,
+                  "pts": 7
+                },
+                {
+                  "pos": 5,
+                  "team": "TG Langenselbold",
+                  "p": 7,
+                  "w": 2,
+                  "d": 1,
+                  "l": 4,
+                  "for": 27,
+                  "against": 32,
+                  "diff": -5,
+                  "pts": 5
+                },
+                {
+                  "pos": 6,
+                  "team": "TuS Fürstenfeldbruck",
+                  "p": 7,
+                  "w": 1,
+                  "d": 3,
+                  "l": 3,
+                  "for": 25,
+                  "against": 35,
+                  "diff": -10,
+                  "pts": 5
+                },
+                {
+                  "pos": 7,
+                  "team": "ESV Weil",
+                  "p": 7,
+                  "w": 1,
+                  "d": 2,
+                  "l": 4,
+                  "for": 25,
+                  "against": 37,
+                  "diff": -12,
+                  "pts": 4
+                },
+                {
+                  "pos": 8,
+                  "team": "TTG Bingen/Münster-Sarmsheim",
+                  "p": 6,
+                  "w": 0,
+                  "d": 0,
+                  "l": 6,
+                  "for": 8,
+                  "against": 36,
+                  "diff": -28,
+                  "pts": 0
+                }
+              ]
+            }
+          ],
+          "note": "Two points for a win, one for a draw."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-11T17:00:00Z",
+              "home": "TTC Berlin Eastside",
+              "away": "TuS Fürstenfeldbruck",
+              "score": [
+                5,
+                5
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T17:00:00Z",
+              "home": "ESV Weil",
+              "away": "TTG Bingen/Münster-Sarmsheim",
+              "score": [
+                6,
+                3
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T12:30:00Z",
+              "home": "TuS Fürstenfeldbruck",
+              "away": "ESV Weil",
+              "score": [
+                5,
+                5
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T13:00:00Z",
+              "home": "TTC Weinheim",
+              "away": "SV DJK Kolbermoor",
+              "score": [
+                6,
+                3
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T16:00:00Z",
+              "home": "TTC Berlin Eastside",
+              "away": "TG Langenselbold",
+              "score": [
+                6,
+                4
+              ],
+              "status": "finished"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "dttb-bundestag-2026-placeholder-player-fines-german-cup-reform",
       "category": "International",

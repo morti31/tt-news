@@ -1,7 +1,7 @@
 {
  "id": "dttbl-women",
  "auto": true,
- "updated": "2026-12-13T10:25:00Z",
+ "updated": "2026-12-13T20:25:00Z",
  "season": "2026-27",
  "source": {
   "name": "DTTB click-TT",
@@ -23,14 +23,14 @@
      {
       "pos": 1,
       "team": "TTC Weinheim",
-      "p": 6,
-      "w": 5,
+      "p": 7,
+      "w": 6,
       "d": 1,
       "l": 0,
-      "for": 35,
-      "against": 10,
-      "diff": 25,
-      "pts": 11
+      "for": 41,
+      "against": 13,
+      "diff": 28,
+      "pts": 13
      },
      {
       "pos": 2,
@@ -46,63 +46,63 @@
      },
      {
       "pos": 3,
-      "team": "SV DJK Kolbermoor",
-      "p": 4,
-      "w": 3,
+      "team": "TTC Berlin Eastside",
+      "p": 7,
+      "w": 4,
       "d": 1,
-      "l": 0,
-      "for": 23,
-      "against": 13,
-      "diff": 10,
-      "pts": 7
+      "l": 2,
+      "for": 34,
+      "against": 25,
+      "diff": 9,
+      "pts": 9
      },
      {
       "pos": 4,
-      "team": "TTC Berlin Eastside",
-      "p": 6,
+      "team": "SV DJK Kolbermoor",
+      "p": 5,
       "w": 3,
       "d": 1,
-      "l": 2,
-      "for": 28,
-      "against": 21,
+      "l": 1,
+      "for": 26,
+      "against": 19,
       "diff": 7,
       "pts": 7
      },
      {
       "pos": 5,
       "team": "TG Langenselbold",
-      "p": 6,
+      "p": 7,
       "w": 2,
       "d": 1,
-      "l": 3,
-      "for": 23,
-      "against": 26,
-      "diff": -3,
+      "l": 4,
+      "for": 27,
+      "against": 32,
+      "diff": -5,
       "pts": 5
      },
      {
       "pos": 6,
       "team": "TuS Fürstenfeldbruck",
-      "p": 6,
+      "p": 7,
       "w": 1,
-      "d": 2,
+      "d": 3,
       "l": 3,
-      "for": 20,
-      "against": 30,
+      "for": 25,
+      "against": 35,
       "diff": -10,
-      "pts": 4
+      "pts": 5
      },
      {
       "pos": 7,
       "team": "ESV Weil",
-      "p": 6,
+      "p": 7,
       "w": 1,
-      "d": 1,
+      "d": 2,
       "l": 4,
-      "for": 20,
-      "against": 32,
+      "for": 25,
+      "against": 37,
       "diff": -12,
-      "pts": 3
+      "pts": 4
      },
      {
       "pos": 8,
@@ -356,22 +356,31 @@
    "when": "2026-12-13T12:30:00Z",
    "home": "TuS Fürstenfeldbruck",
    "away": "ESV Weil",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    5,
+    5
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-13T13:00:00Z",
    "home": "TTC Weinheim",
    "away": "SV DJK Kolbermoor",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    6,
+    3
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-13T16:00:00Z",
    "home": "TTC Berlin Eastside",
    "away": "TG Langenselbold",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    6,
+    4
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-19T13:00:00Z",
