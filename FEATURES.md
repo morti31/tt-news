@@ -159,11 +159,10 @@ General list:
 1. [Both] Equal billing? (opinion with data: share of coverage given to men's and women's events at the last three majors)
 2. [Both] Why has table tennis been a niche sport forever? (feature: how the sport was built in the 1920s and 1930s, the Asian centre of gravity, Olympic inclusion in 1988 and why that did not make it mainstream in the West; history from the ITTF's own records and books on the sport's past)
 3. [New] Penhold or shakehand? (feature: how the two grips developed in China, Japan and Europe, who still uses penhold, with a count of grips in the world top 100)
-4. [Expert] Fakel Orenburg and the Russian Super League: Europe's other big club, its money, its foreign stars from Samsonov to Calderano, and what Liang Jingkun's arrival means (around Liang's expected debut, 12 to 15 December 2026)
-5. [Expert] How China picks its team: the National Championships, internal trials and the Super League, from the 1960s to today (publish around the National Championships in Fuzhou, 16 to 23 December 2026)
-6. [New] How the world ranking works: points, how long they count, the events that matter and why an Olympic champion can have no ranking at all (before WTT Champions Shanghai, January 2027)
-7. [Expert] Japan's rise: the JOC Elite Academy, the T.League and the generation of Harimoto and Matsushima, with Eleven's count of Japanese players in the world top 50 year by year (before WTT Champions Shanghai, January 2027)
-8. [New] Doubles explained: why partners alternate shots, why left-right pairs are prized and how the Olympic doubles changed (before the Singapore Smash, February 2027)
+4. [Expert] How China picks its team: the National Championships, internal trials and the Super League, from the 1960s to today (publish around the National Championships in Fuzhou, 16 to 23 December 2026)
+5. [New] How the world ranking works: points, how long they count, the events that matter and why an Olympic champion can have no ranking at all (before WTT Champions Shanghai, January 2027)
+6. [Expert] Japan's rise: the JOC Elite Academy, the T.League and the generation of Harimoto and Matsushima, with Eleven's count of Japanese players in the world top 50 year by year (before WTT Champions Shanghai, January 2027)
+7. [New] Doubles explained: why partners alternate shots, why left-right pairs are prized and how the Olympic doubles changed (before the Singapore Smash, February 2027)
 
 ## Done
 
@@ -189,6 +188,7 @@ General list:
 - 2026-12-07: Eight players, no defeats: how China made mixed team table tennis their own (`china-mixed-team-world-cup-dominance`) [Both] (date-pinned; requested by Tom)
 - 2026-12-09: WTT Finals Hong Kong women's and mixed preview: Sun Yingsha's 17-1, and the rest chasing her (`wtt-finals-hong-kong-2026-womens-mixed-doubles-preview`) [Both] (date-pinned preview; published after the first morning session, so it takes in Calderano and Takahashi's win over the defending mixed champions)
 - 2026-12-11: Five WTT Finals matches worth rewatching, from Xinxiang to Hong Kong (`wtt-finals-classic-matches-worth-rewatching`) [Both] (date-pinned lookback; opens on Hayata's win over Wang Manyu in Hong Kong that morning)
+- 2026-12-13: How a gas company built Europe's best table tennis club in Orenburg (`fakel-gazprom-orenburg-russian-table-tennis-club`) [Expert] (backlog item, opens on Liang Jingkun's Fakel debut in Verkhnyaya Pyshma on 12 December, the day before EU ministers meet on the ban on Russian teams)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
