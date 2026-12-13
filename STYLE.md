@@ -174,6 +174,17 @@ Eleven isn't in the hall, so every detail of colour has to be something we can c
 - **Official photos and highlights titles,** and what reports describe: the crowd, the celebration, the coach on the bench.
 - **Quotes,** following STYLE.md: several voices, winners and losers, sought out in Chinese, Japanese, German, French and Korean outlets.
 
+
+### 6. Say how the match went (Tom, 13 December 2026)
+
+Every key match in a review, and the form of the main players in a preview, should say how it was played, in plain statements with no attribution. Write "Sun dominated on her backhand", "Moregardh's chopping was consistent all the way through", "Sun was in control, then the momentum changed", not "reports said Sun dominated" or "according to...".
+
+- **Where it comes from:** the point-by-point data (who led and for how long, the runs that turned a game, how often a player won on her own serve or receive, a lead thrown away, the games that were close and the ones that weren't), the match card, and what published reports and interviews say about the play (a shot that decided it, a tactic that worked, a player's chopping, backhand or serve). Take the point from those sources and put it in Eleven's own words. Never copy a report's phrasing.
+- **Only what the sources support.** If the scoring shows a player won nine of the last ten points of the third game, "took control of the third game" is fine. A named shot, such as the backhand or the serve, goes in only when a report or the point data (serve and receive win rates) shows it. If neither does, describe the shape of the match instead (a fast start, a comeback, one long game that decided it). Don't invent colour.
+- **In a review:** one or two sentences per key match on its shape: who controlled it, where it turned, and what changed. Keep game scores to the three-per-article limit in rule 1 and describe the rest in words.
+- **In a preview:** use the same kind of detail from the players' recent matches ("both of her last two wins came from 0-2 down", "he has won most of the points on his own serve this week") so the reader knows how each player has been playing.
+- **Vary it.** Don't use the same phrase for two matches in a piece, and don't write a sentence of this kind for every match. Pick the ones where the shape of the play is the story.
+
 ### 6. One line of who each player is
 
 The first time a key player appears, give one fact beyond their ranking: their age, where they come from, what happened last time at this event, a recent title, a return from injury.
