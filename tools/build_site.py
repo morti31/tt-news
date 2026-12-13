@@ -1422,7 +1422,7 @@ def about_page():
 <h2>Who writes Eleven</h2>
 <p>Eleven is edited by Tom Mortimer. Stories are written by the Eleven Team and credited that way, and are checked against their sources before they are published.</p>
 <h2>The editor</h2>
-<p>Tom Mortimer is a freelance journalist based in Birmingham. He writes about football, European politics and the places where sport and state power meet, and has more than a decade of experience in journalism and digital publishing. He plays table tennis and is involved with the club at Stirchley Baths.</p>
+<p>Tom Mortimer is a freelance sports journalist based in Birmingham. His work has appeared in The Guardian, ESPN, The Independent, Sky Sports and the BBC. He writes about football, European politics and the places where sport and state power meet, and has more than a decade of experience in journalism and digital publishing. He plays table tennis recreationally and is involved with a club in Birmingham.</p>
 <h2>Corrections</h2>
 <p>If we get something wrong, we want to know. Tell us through the <a href="/contact.html">contact page</a> and we will check it and correct the story. Factual corrections are noted at the foot of the story and listed on our <a href="/corrections.html">corrections page</a>, which also explains how we handle them.</p>
 <h2>Photos and illustrations</h2>
