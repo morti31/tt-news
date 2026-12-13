@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-13T02:54:00Z",
+ "updated": "2026-12-13T03:25:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -20,13 +20,13 @@
     "rows": [
      {
       "team": "Florida Crocs",
-      "p": 7,
+      "p": 8,
       "w": 5,
-      "l": 2,
-      "for": 76,
-      "against": 71,
+      "l": 3,
+      "for": 80,
+      "against": 88,
       "pos": 1,
-      "diff": 5
+      "diff": -8
      },
      {
       "team": "Princeton Revolution",
@@ -74,24 +74,24 @@
     "name": "West Division",
     "rows": [
      {
+      "team": "Bay Area Blasters",
+      "p": 8,
+      "w": 6,
+      "l": 2,
+      "for": 105,
+      "against": 63,
+      "pos": 1,
+      "diff": 42
+     },
+     {
       "team": "Chicago Wind",
       "p": 10,
       "w": 6,
       "l": 4,
       "for": 114,
       "against": 96,
-      "pos": 1,
-      "diff": 18
-     },
-     {
-      "team": "Bay Area Blasters",
-      "p": 7,
-      "w": 5,
-      "l": 2,
-      "for": 88,
-      "against": 59,
       "pos": 2,
-      "diff": 29
+      "diff": 18
      },
      {
       "team": "Portland Paddlers",
@@ -621,7 +621,7 @@
     17,
     4
    ],
-   "status": "live",
+   "status": "finished",
    "venue": "Los Angeles"
   },
   {

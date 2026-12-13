@@ -1,7 +1,7 @@
 {
  "id": "kttp-men",
  "auto": true,
- "updated": "2026-12-12T03:49:00Z",
+ "updated": "2026-12-13T03:26:00Z",
  "season": "2026",
  "source": {
   "name": "KTTP",
@@ -139,14 +139,14 @@
      },
      {
       "pos": 21,
-      "team": "Hwang Jinha",
-      "club": "Boram Hallelujah",
+      "team": "Lim Dohyeong",
+      "club": "Korea Armed Forces (Sangmu)",
       "pts": 85
      },
      {
       "pos": 21,
-      "team": "Lim Dohyeong",
-      "club": "Korea Armed Forces (Sangmu)",
+      "team": "Hwang Jinha",
+      "club": "Boram Hallelujah",
       "pts": 85
      },
      {
@@ -4312,44 +4312,28 @@
  ],
  "events": [
   {
-   "name": "Series 1",
-   "champion": "Jang Woojin",
+   "name": "Finals",
+   "champion": "Park Ganghyeon",
    "runner_up": "Park Gyuhyeon",
    "third": [
-    "Woo Hyeonggyu",
-    "Jang Seongil"
+    "Gil Minseok",
+    "Kim Jangwon"
    ],
    "rounds": [
     {
      "name": "Round of 16",
      "matches": [
       {
-       "home": "Jang Woojin",
-       "away": "Cho Daeseong",
+       "home": "Jang Hanjae",
+       "away": "Park Gyeongtae",
        "score": [
         3,
-        0
+        1
        ]
       },
       {
-       "home": "Jung Yeonghun",
-       "away": "Kim Jangwon",
-       "score": [
-        0,
-        3
-       ]
-      },
-      {
-       "home": "Ho Jeongmun",
-       "away": "Baek Donghun",
-       "score": [
-        1,
-        3
-       ]
-      },
-      {
-       "home": "Jang Hanjae",
-       "away": "Woo Hyeonggyu",
+       "home": "Choi Jiuk",
+       "away": "Gil Minseok",
        "score": [
         1,
         3
@@ -4357,123 +4341,20 @@
       },
       {
        "home": "Park Ganghyeon",
-       "away": "Park Gyeongtae",
-       "score": [
-        2,
-        3
-       ]
-      },
-      {
-       "home": "Seo Jungwon",
-       "away": "Jang Seongil",
-       "score": [
-        1,
-        3
-       ]
-      },
-      {
-       "home": "Lim Yunoh",
-       "away": "Choi Jiuk",
+       "away": "Choi Inhyeok",
        "score": [
         3,
         0
-       ]
-      },
-      {
-       "home": "Choi Inhyeok",
-       "away": "Park Gyuhyeon",
-       "score": [
-        2,
-        3
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Quarter-finals",
-     "matches": [
-      {
-       "home": "Jang Woojin",
-       "away": "Kim Jangwon",
-       "score": [
-        3,
-        0
-       ]
-      },
-      {
-       "home": "Baek Donghun",
-       "away": "Woo Hyeonggyu",
-       "score": [
-        2,
-        3
-       ]
-      },
-      {
-       "home": "Park Gyeongtae",
-       "away": "Jang Seongil",
-       "score": [
-        1,
-        3
-       ]
-      },
-      {
-       "home": "Lim Yunoh",
-       "away": "Park Gyuhyeon",
-       "score": [
-        0,
-        3
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Semi-finals",
-     "matches": [
-      {
-       "home": "Jang Woojin",
-       "away": "Woo Hyeonggyu",
-       "score": [
-        3,
-        1
        ]
       },
       {
        "home": "Jang Seongil",
-       "away": "Park Gyuhyeon",
+       "away": "Woo Hyeonggyu",
        "score": [
         1,
         3
        ]
-      }
-     ]
-    },
-    {
-     "name": "Final",
-     "matches": [
-      {
-       "home": "Jang Woojin",
-       "away": "Park Gyuhyeon",
-       "score": [
-        3,
-        2
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Series 2",
-   "champion": "Park Ganghyeon",
-   "runner_up": "Woo Hyeonggyu",
-   "third": [
-    "Baek Donghun",
-    "Jang Hanjae"
-   ],
-   "rounds": [
-    {
-     "name": "Round of 16",
-     "matches": [
+      },
       {
        "home": "Park Gyuhyeon",
        "away": "Park Changgeon",
@@ -4483,7 +4364,7 @@
        ]
       },
       {
-       "home": "An Junyeong",
+       "home": "Nam Seongbeen",
        "away": "Baek Donghun",
        "score": [
         2,
@@ -4491,50 +4372,18 @@
        ]
       },
       {
-       "home": "Lim Yunoh",
-       "away": "Lee Sanghyeok",
+       "home": "Lee Hoyun",
+       "away": "Park Chanhyeok",
        "score": [
         3,
-        0
+        1
        ]
       },
       {
        "home": "Seo Jungwon",
-       "away": "Park Ganghyeon",
+       "away": "Kim Jangwon",
        "score": [
         0,
-        3
-       ]
-      },
-      {
-       "home": "Kim Ujin",
-       "away": "Jang Hanjae",
-       "score": [
-        0,
-        3
-       ]
-      },
-      {
-       "home": "Kim Minseo",
-       "away": "Hwang Jinha",
-       "score": [
-        3,
-        1
-       ]
-      },
-      {
-       "home": "Kim Jangwon",
-       "away": "Lee Hoyun",
-       "score": [
-        3,
-        1
-       ]
-      },
-      {
-       "home": "Park Chanhyeok",
-       "away": "Woo Hyeonggyu",
-       "score": [
-        2,
         3
        ]
       }
@@ -4544,32 +4393,32 @@
      "name": "Quarter-finals",
      "matches": [
       {
-       "home": "Park Gyuhyeon",
-       "away": "Baek Donghun",
-       "score": [
-        0,
-        3
-       ]
-      },
-      {
-       "home": "Lim Yunoh",
-       "away": "Park Ganghyeon",
+       "home": "Jang Hanjae",
+       "away": "Gil Minseok",
        "score": [
         2,
         3
        ]
       },
       {
-       "home": "Jang Hanjae",
-       "away": "Kim Minseo",
+       "home": "Park Ganghyeon",
+       "away": "Woo Hyeonggyu",
        "score": [
         3,
         2
        ]
       },
       {
-       "home": "Kim Jangwon",
-       "away": "Woo Hyeonggyu",
+       "home": "Park Gyuhyeon",
+       "away": "Baek Donghun",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "home": "Lee Hoyun",
+       "away": "Kim Jangwon",
        "score": [
         0,
         3
@@ -4581,19 +4430,19 @@
      "name": "Semi-finals",
      "matches": [
       {
-       "home": "Baek Donghun",
+       "home": "Gil Minseok",
        "away": "Park Ganghyeon",
        "score": [
-        0,
+        1,
         3
        ]
       },
       {
-       "home": "Jang Hanjae",
-       "away": "Woo Hyeonggyu",
+       "home": "Park Gyuhyeon",
+       "away": "Kim Jangwon",
        "score": [
-        2,
-        3
+        3,
+        1
        ]
       }
      ]
@@ -4603,158 +4452,7 @@
      "matches": [
       {
        "home": "Park Ganghyeon",
-       "away": "Woo Hyeonggyu",
-       "score": [
-        3,
-        0
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Series 3",
-   "champion": "Jang Hanjae",
-   "runner_up": "Cho Daeseong",
-   "third": [
-    "Kim Jangwon",
-    "Seo Jungwon"
-   ],
-   "rounds": [
-    {
-     "name": "Round of 16",
-     "matches": [
-      {
-       "home": "Woo Hyeonggyu",
-       "away": "Lee Hoyun",
-       "score": [
-        1,
-        3
-       ]
-      },
-      {
-       "home": "Park Cheolu",
-       "away": "Jang Hanjae",
-       "score": [
-        0,
-        3
-       ]
-      },
-      {
-       "home": "Kim Ujin",
-       "away": "Nam Seongbeen",
-       "score": [
-        2,
-        3
-       ]
-      },
-      {
-       "home": "Kim Daeu",
-       "away": "Kim Jangwon",
-       "score": [
-        2,
-        3
-       ]
-      },
-      {
-       "home": "Baek Donghun",
-       "away": "Park Chanhyeok",
-       "score": [
-        0,
-        3
-       ]
-      },
-      {
-       "home": "Lim Dohyeong",
-       "away": "Seo Jungwon",
-       "score": [
-        1,
-        3
-       ]
-      },
-      {
-       "home": "Park Gyeongtae",
-       "away": "Cho Daeseong",
-       "score": [
-        0,
-        3
-       ]
-      },
-      {
-       "home": "Kim Byunghyeon",
-       "away": "Park Ganghyeon",
-       "score": [
-        3,
-        0
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Quarter-finals",
-     "matches": [
-      {
-       "home": "Lee Hoyun",
-       "away": "Jang Hanjae",
-       "score": [
-        0,
-        3
-       ]
-      },
-      {
-       "home": "Nam Seongbeen",
-       "away": "Kim Jangwon",
-       "score": [
-        1,
-        3
-       ]
-      },
-      {
-       "home": "Park Chanhyeok",
-       "away": "Seo Jungwon",
-       "score": [
-        2,
-        3
-       ]
-      },
-      {
-       "home": "Cho Daeseong",
-       "away": "Kim Byunghyeon",
-       "score": [
-        3,
-        1
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Semi-finals",
-     "matches": [
-      {
-       "home": "Jang Hanjae",
-       "away": "Kim Jangwon",
-       "score": [
-        3,
-        0
-       ]
-      },
-      {
-       "home": "Seo Jungwon",
-       "away": "Cho Daeseong",
-       "score": [
-        0,
-        3
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Final",
-     "matches": [
-      {
-       "home": "Jang Hanjae",
-       "away": "Cho Daeseong",
+       "away": "Park Gyuhyeon",
        "score": [
         3,
         0
@@ -5094,49 +4792,168 @@
    ]
   },
   {
-   "name": "Finals",
-   "champion": "Park Ganghyeon",
-   "runner_up": "Park Gyuhyeon",
+   "name": "Series 3",
+   "champion": "Jang Hanjae",
+   "runner_up": "Cho Daeseong",
    "third": [
-    "Gil Minseok",
-    "Kim Jangwon"
+    "Kim Jangwon",
+    "Seo Jungwon"
    ],
    "rounds": [
     {
      "name": "Round of 16",
      "matches": [
       {
-       "home": "Jang Hanjae",
-       "away": "Park Gyeongtae",
-       "score": [
-        3,
-        1
-       ]
-      },
-      {
-       "home": "Choi Jiuk",
-       "away": "Gil Minseok",
+       "home": "Woo Hyeonggyu",
+       "away": "Lee Hoyun",
        "score": [
         1,
         3
        ]
       },
       {
-       "home": "Park Ganghyeon",
-       "away": "Choi Inhyeok",
+       "home": "Park Cheolu",
+       "away": "Jang Hanjae",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Kim Ujin",
+       "away": "Nam Seongbeen",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "home": "Kim Daeu",
+       "away": "Kim Jangwon",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "home": "Baek Donghun",
+       "away": "Park Chanhyeok",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Lim Dohyeong",
+       "away": "Seo Jungwon",
+       "score": [
+        1,
+        3
+       ]
+      },
+      {
+       "home": "Park Gyeongtae",
+       "away": "Cho Daeseong",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Kim Byunghyeon",
+       "away": "Park Ganghyeon",
+       "score": [
+        3,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Quarter-finals",
+     "matches": [
+      {
+       "home": "Lee Hoyun",
+       "away": "Jang Hanjae",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Nam Seongbeen",
+       "away": "Kim Jangwon",
+       "score": [
+        1,
+        3
+       ]
+      },
+      {
+       "home": "Park Chanhyeok",
+       "away": "Seo Jungwon",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "home": "Cho Daeseong",
+       "away": "Kim Byunghyeon",
+       "score": [
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Semi-finals",
+     "matches": [
+      {
+       "home": "Jang Hanjae",
+       "away": "Kim Jangwon",
        "score": [
         3,
         0
        ]
       },
       {
-       "home": "Jang Seongil",
-       "away": "Woo Hyeonggyu",
+       "home": "Seo Jungwon",
+       "away": "Cho Daeseong",
        "score": [
-        1,
+        0,
         3
        ]
-      },
+      }
+     ]
+    },
+    {
+     "name": "Final",
+     "matches": [
+      {
+       "home": "Jang Hanjae",
+       "away": "Cho Daeseong",
+       "score": [
+        3,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Series 2",
+   "champion": "Park Ganghyeon",
+   "runner_up": "Woo Hyeonggyu",
+   "third": [
+    "Baek Donghun",
+    "Jang Hanjae"
+   ],
+   "rounds": [
+    {
+     "name": "Round of 16",
+     "matches": [
       {
        "home": "Park Gyuhyeon",
        "away": "Park Changgeon",
@@ -5146,7 +4963,7 @@
        ]
       },
       {
-       "home": "Nam Seongbeen",
+       "home": "An Junyeong",
        "away": "Baek Donghun",
        "score": [
         2,
@@ -5154,18 +4971,50 @@
        ]
       },
       {
-       "home": "Lee Hoyun",
-       "away": "Park Chanhyeok",
+       "home": "Lim Yunoh",
+       "away": "Lee Sanghyeok",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "home": "Seo Jungwon",
+       "away": "Park Ganghyeon",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Kim Ujin",
+       "away": "Jang Hanjae",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Kim Minseo",
+       "away": "Hwang Jinha",
        "score": [
         3,
         1
        ]
       },
       {
-       "home": "Seo Jungwon",
-       "away": "Kim Jangwon",
+       "home": "Kim Jangwon",
+       "away": "Lee Hoyun",
        "score": [
-        0,
+        3,
+        1
+       ]
+      },
+      {
+       "home": "Park Chanhyeok",
+       "away": "Woo Hyeonggyu",
+       "score": [
+        2,
         3
        ]
       }
@@ -5175,32 +5024,32 @@
      "name": "Quarter-finals",
      "matches": [
       {
-       "home": "Jang Hanjae",
-       "away": "Gil Minseok",
+       "home": "Park Gyuhyeon",
+       "away": "Baek Donghun",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Lim Yunoh",
+       "away": "Park Ganghyeon",
        "score": [
         2,
         3
        ]
       },
       {
-       "home": "Park Ganghyeon",
-       "away": "Woo Hyeonggyu",
+       "home": "Jang Hanjae",
+       "away": "Kim Minseo",
        "score": [
         3,
         2
        ]
       },
       {
-       "home": "Park Gyuhyeon",
-       "away": "Baek Donghun",
-       "score": [
-        3,
-        1
-       ]
-      },
-      {
-       "home": "Lee Hoyun",
-       "away": "Kim Jangwon",
+       "home": "Kim Jangwon",
+       "away": "Woo Hyeonggyu",
        "score": [
         0,
         3
@@ -5212,19 +5061,19 @@
      "name": "Semi-finals",
      "matches": [
       {
-       "home": "Gil Minseok",
+       "home": "Baek Donghun",
        "away": "Park Ganghyeon",
        "score": [
-        1,
+        0,
         3
        ]
       },
       {
-       "home": "Park Gyuhyeon",
-       "away": "Kim Jangwon",
+       "home": "Jang Hanjae",
+       "away": "Woo Hyeonggyu",
        "score": [
-        3,
-        1
+        2,
+        3
        ]
       }
      ]
@@ -5234,10 +5083,161 @@
      "matches": [
       {
        "home": "Park Ganghyeon",
-       "away": "Park Gyuhyeon",
+       "away": "Woo Hyeonggyu",
        "score": [
         3,
         0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Series 1",
+   "champion": "Jang Woojin",
+   "runner_up": "Park Gyuhyeon",
+   "third": [
+    "Woo Hyeonggyu",
+    "Jang Seongil"
+   ],
+   "rounds": [
+    {
+     "name": "Round of 16",
+     "matches": [
+      {
+       "home": "Jang Woojin",
+       "away": "Cho Daeseong",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "home": "Jung Yeonghun",
+       "away": "Kim Jangwon",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "home": "Ho Jeongmun",
+       "away": "Baek Donghun",
+       "score": [
+        1,
+        3
+       ]
+      },
+      {
+       "home": "Jang Hanjae",
+       "away": "Woo Hyeonggyu",
+       "score": [
+        1,
+        3
+       ]
+      },
+      {
+       "home": "Park Ganghyeon",
+       "away": "Park Gyeongtae",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "home": "Seo Jungwon",
+       "away": "Jang Seongil",
+       "score": [
+        1,
+        3
+       ]
+      },
+      {
+       "home": "Lim Yunoh",
+       "away": "Choi Jiuk",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "home": "Choi Inhyeok",
+       "away": "Park Gyuhyeon",
+       "score": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Quarter-finals",
+     "matches": [
+      {
+       "home": "Jang Woojin",
+       "away": "Kim Jangwon",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "home": "Baek Donghun",
+       "away": "Woo Hyeonggyu",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "home": "Park Gyeongtae",
+       "away": "Jang Seongil",
+       "score": [
+        1,
+        3
+       ]
+      },
+      {
+       "home": "Lim Yunoh",
+       "away": "Park Gyuhyeon",
+       "score": [
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Semi-finals",
+     "matches": [
+      {
+       "home": "Jang Woojin",
+       "away": "Woo Hyeonggyu",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "home": "Jang Seongil",
+       "away": "Park Gyuhyeon",
+       "score": [
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Final",
+     "matches": [
+      {
+       "home": "Jang Woojin",
+       "away": "Park Gyuhyeon",
+       "score": [
+        3,
+        2
        ]
       }
      ]
