@@ -475,6 +475,10 @@ def top_stories(stories, now=None):
     raw = {s["id"]: s for s in NEWS.get("stories", [])}
     scored = []
     for i in stories:
+        # Major League Table Tennis (US) stories never lead the site (Tom, 13 December 2026); they stay in Latest and on their league page
+        if (raw.get(i["id"], {}).get("league") == "mltt" or i["id"].startswith("mltt-")
+                or re.search(r"\bMLTT\b|Major League Table Tennis", i.get("title") or raw.get(i["id"], {}).get("headline") or "")):
+            continue
         hub = HUBS.get(i["event"] or "")
         if hub and hub.get("schedule_id") in sched and sched[hub["schedule_id"]].get("prestige"):
             prestige = sched[hub["schedule_id"]]["prestige"]
