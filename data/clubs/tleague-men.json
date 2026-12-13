@@ -1,7 +1,7 @@
 {
  "id": "tleague-men",
  "auto": true,
- "updated": "2026-12-13T08:26:00Z",
+ "updated": "2026-12-13T10:56:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -21,39 +21,50 @@
     "rows": [
      {
       "pos": 1,
-      "team": "Kanazawa Port",
-      "pts": 30,
-      "p": 13,
-      "w": 9,
-      "l": 4,
-      "for": 34,
-      "against": 20,
-      "diff": 14
+      "team": "Kinoshita Meister Tokyo",
+      "pts": 33,
+      "p": 15,
+      "w": 10,
+      "l": 5,
+      "for": 36,
+      "against": 26,
+      "diff": 10
      },
      {
       "pos": 2,
-      "team": "Ryukyu Asteeda",
-      "pts": 30,
+      "team": "Kanazawa Port",
+      "pts": 31,
       "p": 14,
       "w": 9,
       "l": 5,
-      "for": 34,
+      "for": 36,
       "against": 23,
-      "diff": 11
+      "diff": 13
      },
      {
       "pos": 3,
-      "team": "Kinoshita Meister Tokyo",
-      "pts": 30,
-      "p": 14,
+      "team": "Ryukyu Asteeda",
+      "pts": 31,
+      "p": 15,
       "w": 9,
-      "l": 5,
-      "for": 33,
-      "against": 24,
-      "diff": 9
+      "l": 6,
+      "for": 36,
+      "against": 26,
+      "diff": 10
      },
      {
       "pos": 4,
+      "team": "T.T Saitama",
+      "pts": 25,
+      "p": 15,
+      "w": 7,
+      "l": 8,
+      "for": 31,
+      "against": 34,
+      "diff": -3
+     },
+     {
+      "pos": 5,
       "team": "Okayama Rivets",
       "pts": 24,
       "p": 16,
@@ -62,17 +73,6 @@
       "for": 31,
       "against": 36,
       "diff": -5
-     },
-     {
-      "pos": 5,
-      "team": "T.T Saitama",
-      "pts": 22,
-      "p": 14,
-      "w": 6,
-      "l": 8,
-      "for": 28,
-      "against": 32,
-      "diff": -4
      },
      {
       "pos": 6,
