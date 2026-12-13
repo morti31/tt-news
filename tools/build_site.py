@@ -512,11 +512,15 @@ def top_stories(stories, now=None):
     # A day preview stays in the top five until the day it previews is over, that is until its review is published
     # (Tom, 11 December 2026). Previews more than a day old are left to the normal ranking.
     yesterday = (now.date() - dt.timedelta(days=1)).isoformat()
-    reviewed = {(r.get("event"), r.get("day")) for r in raw.values() if r.get("kind") == "Review"}
+    def day_of(sid):   # the story's day, else the article's, else the number in the id ("...-day5-preview")
+        r = raw.get(sid, {})
+        m = re.search(r"-day(\d+)-(?:preview|review)$", sid)
+        return r.get("day") or (amap.get(sid) or {}).get("day") or (int(m.group(1)) if m else None)
+    reviewed = {(r.get("event"), day_of(r["id"])) for r in raw.values() if r.get("kind") == "Review"}
     for st in [x for x in out if raw.get(x["id"], {}).get("kind") == "Preview" and x["id"] not in SUPERSEDED]:
         r = raw[st["id"]]
         hub = HUBS.get(st["event"] or "")
-        if (r.get("date", "") >= yesterday and r.get("day") and (st["event"], r.get("day")) not in reviewed
+        if (r.get("date", "") >= yesterday and day_of(st["id"]) and (st["event"], day_of(st["id"])) not in reviewed
                 and not (hub and components.champions(hub.get("draw")))):
             k = out.index(st)
             if k >= 5:
