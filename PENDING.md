@@ -15,6 +15,9 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 ## Waiting on events (will confirm themselves)
 
+- [2026-12-13] Women's Bundesliga, 13 December: Fürstenfeldbruck 5-5 Weil and Weinheim 6-3 Kolbermoor (hessenschau.de only, seen 2026-12-13 17:15; Berlin v Langenselbold started 17:00 German time plus). Add to dttbl-women.json (results and table) and publish a league quick update once a second report (tischtennis.de) is out. Checked: web search, tt-damen-bundesliga.de, mytischtennis (429), click-TT (403).
+- [2026-12-13] TTBL matchday 10: Werder Bremen 3-1 Bad Königshofen (hessenschau.de) and Fulda-Maberzell v Borussia Düsseldorf (started 16.30 UTC). Publish once ttbl.de or tischtennis.de report them.
+
 - [2026-12-13] ESV Weil's first women's Bundesliga win of the season, 6-3 on 12 December (opponent by the fixtures: TTG Bingen/Münster-Sarmsheim), and an unnamed new signing from Japan (Schwarzwälder Bote, mostly paywalled: https://www.schwarzwaelder-bote.de/sport/sport-kreis-loerrach/tischtennis-1-bundesliga-damen-erster-saisonsieg-und-ein-neuzugang-aus-japan-fuer-den-esv-weil-79850212.html). Checked: web search, tt-damen-bundesliga.de; click-TT returned 403 and `dttbl-women.json` still showed it unplayed. Would confirm: the club sync result, a tischtennis.de report, or the club naming the player. Publish with Sunday's women's Bundesliga results. The 6-3 is now confirmed (tischtennis.de, https://www.tischtennis.de/news/wichtige-punkte-fuer-weil-im-kampf-um-den-klassenerhalt.html, and dttbl-women.json); no Japanese signing named there, so that part is still open. Last checked: 2026-12-13 12:15.
 
 
