@@ -1,7 +1,696 @@
 {
-  "updated": "2026-12-13T00:12:00Z",
+  "updated": "2026-12-13T08:38:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "mltt-2026-27-week-8-blasters-beat-crocs-spinners-beat-chicago",
+      "category": "Clubs",
+      "league": "mltt",
+      "kind": "Update",
+      "date": "2026-12-13",
+      "published": "2026-12-13T08:30:00Z",
+      "headline": "Bay Area Blasters beat Florida Crocs 17-4 in MLTT and Los Angeles Spinners defeat Chicago Wind",
+      "summary": "Bay Area Blasters beat Florida Crocs 17-4 and Los Angeles Spinners beat Chicago Wind 13-8 on Saturday in Major League Table Tennis.",
+      "body": [
+        "Bay Area Blasters beat Florida Crocs 17-4 in Los Angeles on Saturday, a day after losing to Chicago Wind. Florida, who lead the East Division, have now lost heavily twice this weekend, having gone down 16-5 to Los Angeles Spinners on Friday.",
+        "The Spinners followed that win by beating Chicago 13-8. Matches in the league are scored by total games won, with 21 played in each.",
+        "Bay Area top the West Division with six wins from eight, ahead of Chicago and the Spinners. The weekend's last match is Bay Area against the Spinners at 10.30pm UK time on Sunday, after Chicago meet Florida at 7pm."
+      ],
+      "matches": [
+        {
+          "label": "MLTT",
+          "event": "MLTT",
+          "sides": [
+            {
+              "name": "Bay Area Blasters"
+            },
+            {
+              "name": "Florida Crocs"
+            }
+          ],
+          "score": [
+            17,
+            4
+          ]
+        },
+        {
+          "label": "MLTT",
+          "event": "MLTT",
+          "sides": [
+            {
+              "name": "Chicago Wind"
+            },
+            {
+              "name": "Los Angeles Spinners"
+            }
+          ],
+          "score": [
+            8,
+            13
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "MLTT results",
+          "url": "https://www.mltt.com/league/standings"
+        }
+      ],
+      "league_table": {
+        "comp": "mltt",
+        "label": "Major League Table Tennis table",
+        "as_of": "After Saturday's matches, 12 December",
+        "page": "/clubs/mltt.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "points"
+          ],
+          "groups": [
+            {
+              "name": "East Division",
+              "rows": [
+                {
+                  "team": "Florida Crocs",
+                  "p": 8,
+                  "w": 5,
+                  "l": 3,
+                  "for": 80,
+                  "against": 88,
+                  "pos": 1,
+                  "diff": -8
+                },
+                {
+                  "team": "Princeton Revolution",
+                  "p": 9,
+                  "w": 5,
+                  "l": 4,
+                  "for": 107,
+                  "against": 82,
+                  "pos": 2,
+                  "diff": 25
+                },
+                {
+                  "team": "Atlanta Blazers",
+                  "p": 12,
+                  "w": 5,
+                  "l": 7,
+                  "for": 104,
+                  "against": 148,
+                  "pos": 3,
+                  "diff": -44
+                },
+                {
+                  "team": "Carolina Gold Rush",
+                  "p": 6,
+                  "w": 4,
+                  "l": 2,
+                  "for": 83,
+                  "against": 43,
+                  "pos": 4,
+                  "diff": 40
+                },
+                {
+                  "team": "New York Slice",
+                  "p": 12,
+                  "w": 1,
+                  "l": 11,
+                  "for": 75,
+                  "against": 177,
+                  "pos": 5,
+                  "diff": -102
+                }
+              ]
+            },
+            {
+              "name": "West Division",
+              "rows": [
+                {
+                  "team": "Bay Area Blasters",
+                  "p": 8,
+                  "w": 6,
+                  "l": 2,
+                  "for": 105,
+                  "against": 63,
+                  "pos": 1,
+                  "diff": 42
+                },
+                {
+                  "team": "Chicago Wind",
+                  "p": 11,
+                  "w": 6,
+                  "l": 5,
+                  "for": 122,
+                  "against": 109,
+                  "pos": 2,
+                  "diff": 13
+                },
+                {
+                  "team": "Los Angeles Spinners",
+                  "p": 8,
+                  "w": 5,
+                  "l": 3,
+                  "for": 93,
+                  "against": 75,
+                  "pos": 3,
+                  "diff": 18
+                },
+                {
+                  "team": "Portland Paddlers",
+                  "p": 9,
+                  "w": 5,
+                  "l": 4,
+                  "for": 99,
+                  "against": 90,
+                  "pos": 4,
+                  "diff": 9
+                },
+                {
+                  "team": "Texas Smash",
+                  "p": 9,
+                  "w": 4,
+                  "l": 5,
+                  "for": 98,
+                  "against": 91,
+                  "pos": 5,
+                  "diff": 7
+                }
+              ]
+            }
+          ],
+          "note": "Eleven's table from MLTT's published results: wins first, then share of points won."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-12T00:00:00Z",
+              "home": "Bay Area Blasters",
+              "away": "Chicago Wind",
+              "score": [
+                8,
+                13
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T03:30:00Z",
+              "home": "Florida Crocs",
+              "away": "Los Angeles Spinners",
+              "score": [
+                5,
+                16
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T00:00:00Z",
+              "home": "Bay Area Blasters",
+              "away": "Florida Crocs",
+              "score": [
+                17,
+                4
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T03:30:00Z",
+              "home": "Chicago Wind",
+              "away": "Los Angeles Spinners",
+              "score": [
+                8,
+                13
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T19:00:00Z",
+              "home": "Chicago Wind",
+              "away": "Florida Crocs",
+              "status": "scheduled"
+            },
+            {
+              "when": "2026-12-13T22:30:00Z",
+              "home": "Bay Area Blasters",
+              "away": "Los Angeles Spinners",
+              "status": "scheduled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tleague-2026-27-kinoshita-tokyo-come-from-2-0-down-beat-ryukyu-top",
+      "category": "Clubs",
+      "league": "t-league",
+      "lang": "Japanese",
+      "date": "2026-12-13",
+      "published": "2026-12-13T08:26:00Z",
+      "kind": "Update",
+      "headline": "Kinoshita Meister Tokyo come from 2-0 down to beat Ryukyu Asteeda and go top of the T.League",
+      "summary": "Park Ganghyeon won the Victory Match as Kinoshita Meister Tokyo beat Ryukyu Asteeda 3-2 on Sunday, the day T.T Saitama beat Kanazawa Port by the same score.",
+      "body": [
+        "Kinoshita Meister Tokyo were two matches down to Ryukyu Asteeda in Funabashi on Sunday, having lost the doubles and then seen Hiroto Shinozuka edge Ryuusei Kawakami 12-10 in a fifth game.",
+        "Park Ganghyeon beat Kuo Guan-Hong 3-2, Kazuhiro Yoshimura saved the tie by beating Cho Seungmin 12-10 in the fifth, and Park returned to win the one-game Victory Match against Kuo 11-7. The tie lasted two hours and 39 minutes.",
+        "T.T Saitama then beat Kanazawa Port 3-2 in Kasukabe. Taimu Arinobu levelled by beating Yuma Tanigaki 3-1, and Kakeru Sone beat Tanigaki in the Victory Match.",
+        "The results put Kinoshita first on 33 points, two ahead of Kanazawa and Ryukyu. Kanazawa have a match in hand. The top two at the end of the regular season meet in the play-off final."
+      ],
+      "matches": [
+        {
+          "label": "T.League men",
+          "event": "T.League",
+          "sides": [
+            {
+              "name": "Kinoshita Meister Tokyo"
+            },
+            {
+              "name": "Ryukyu Asteeda"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "T.League men",
+          "event": "T.League",
+          "sides": [
+            {
+              "name": "T.T Saitama"
+            },
+            {
+              "name": "Kanazawa Port"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "T.League: Kinoshita Meister Tokyo v Ryukyu Asteeda, official match page (Japanese)",
+          "url": "https://tleague.jp/schedule/detail.php?id=1363"
+        },
+        {
+          "name": "T.League: T.T Saitama v Kanazawa Port, official match page (Japanese)",
+          "url": "https://tleague.jp/schedule/detail.php?id=1364"
+        }
+      ],
+      "league_table": {
+        "comp": "tleague-men",
+        "label": "T.League men's table",
+        "as_of": "After Sunday's two men's matches, 13 December",
+        "page": "/clubs/t-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Kinoshita Meister Tokyo",
+                  "pts": 33,
+                  "p": 15,
+                  "w": 10,
+                  "l": 5,
+                  "for": 36,
+                  "against": 26,
+                  "diff": 10
+                },
+                {
+                  "pos": 2,
+                  "team": "Kanazawa Port",
+                  "pts": 31,
+                  "p": 14,
+                  "w": 9,
+                  "l": 5,
+                  "for": 36,
+                  "against": 23,
+                  "diff": 13
+                },
+                {
+                  "pos": 3,
+                  "team": "Ryukyu Asteeda",
+                  "pts": 31,
+                  "p": 15,
+                  "w": 9,
+                  "l": 6,
+                  "for": 36,
+                  "against": 26,
+                  "diff": 10
+                },
+                {
+                  "pos": 4,
+                  "team": "T.T Saitama",
+                  "pts": 25,
+                  "p": 15,
+                  "w": 7,
+                  "l": 8,
+                  "for": 31,
+                  "against": 34,
+                  "diff": -3
+                },
+                {
+                  "pos": 5,
+                  "team": "Okayama Rivets",
+                  "pts": 24,
+                  "p": 16,
+                  "w": 7,
+                  "l": 9,
+                  "for": 31,
+                  "against": 36,
+                  "diff": -5
+                },
+                {
+                  "pos": 6,
+                  "team": "Shizuoka Jade",
+                  "pts": 11,
+                  "p": 15,
+                  "w": 3,
+                  "l": 12,
+                  "for": 19,
+                  "against": 44,
+                  "diff": -25
+                }
+              ]
+            }
+          ],
+          "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-12T03:00:00Z",
+              "home": "Kinoshita Meister Tokyo",
+              "away": "Shizuoka Jade",
+              "score": [
+                4,
+                0
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-12T05:00:00Z",
+              "home": "T.T Saitama",
+              "away": "Okayama Rivets",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T02:00:00Z",
+              "home": "Kinoshita Meister Tokyo",
+              "away": "Ryukyu Asteeda",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-13T05:00:00Z",
+              "home": "T.T Saitama",
+              "away": "Kanazawa Port",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wtt-finals-hong-kong-2026-calderano-beats-wang-chuqin-sun-wang-yidi-final",
+      "category": "International",
+      "headline": "WTT Finals Hong Kong: Calderano outlasts Wang Chuqin as Sun Yingsha and Wang Yidi reach the final",
+      "summary": "Hugo Calderano beat Wang Chuqin 4-3 and meets Shunsuke Togami for the men's title, while Sun Yingsha faces Wang Yidi in the women's final.",
+      "published": "2026-12-13T08:20:00Z",
+      "date": "2026-12-13",
+      "event": "wtt-finals-hong-kong-2026",
+      "top": true,
+      "matches": [
+        {
+          "label": "Men's singles, semi-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Hugo Calderano",
+              "nat": "BRA"
+            },
+            {
+              "name": "Wang Chuqin",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ],
+          "games": [
+            [
+              11,
+              2
+            ],
+            [
+              13,
+              11
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              11,
+              9
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, semi-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Sun Yingsha",
+              "nat": "CHN"
+            },
+            {
+              "name": "Kuai Man",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "games": [
+            [
+              10,
+              12
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              4
+            ]
+          ]
+        },
+        {
+          "label": "Women's singles, semi-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Wang Yidi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Miwa Harimoto",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "games": [
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              13,
+              11
+            ]
+          ]
+        },
+        {
+          "label": "Men's singles, semi-final",
+          "event": "WTT Finals Hong Kong",
+          "sides": [
+            {
+              "name": "Shunsuke Togami",
+              "nat": "JPN"
+            },
+            {
+              "name": "Truls Moregardh",
+              "nat": "SWE"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "games": [
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              11,
+              8
+            ]
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "Mo5fYwcOa4o",
+          "title": "Hugo Calderano v Wang Chuqin, men's singles semi-final",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "gvKbHlHWJyY",
+          "title": "Kuai Man v Sun Yingsha, women's singles semi-final",
+          "channel": "World Table Tennis"
+        },
+        {
+          "id": "j2ERQ9Zs5X0",
+          "title": "Wang Yidi v Miwa Harimoto, women's singles semi-final",
+          "channel": "World Table Tennis"
+        }
+      ],
+      "sources": [
+        {
+          "name": "WTT: WTT Finals Hong Kong 2026, draw, official results and point by point (event 3255)",
+          "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255"
+        },
+        {
+          "name": "NetEase (Chinese): Wang Chuqin beaten by Calderano, Wang Hao's timeout",
+          "url": "https://www.163.com/dy/article/LE1M3K1B0553AOVQ.html"
+        },
+        {
+          "name": "Sina (Chinese): Deng Yaping on Wang Chuqin's defeat",
+          "url": "https://finance.sina.cn/2026-12-13/detail-inkcypvh4585587.d.html"
+        },
+        {
+          "name": "NetEase (Chinese): Sun Yingsha after beating Kuai Man",
+          "url": "https://www.163.com/dy/article/LE1EK6S405566VBM.html"
+        },
+        {
+          "name": "Sina (Chinese): Wang Yidi after beating Harimoto",
+          "url": "https://k.sina.cn/article_2195648472_82deefd800103dzbn.html"
+        },
+        {
+          "name": "Cube Soft (Japanese): Togami's on-court interview",
+          "url": "https://news.cube-soft.jp/article/4123427"
+        }
+      ]
+    },
+    {
+      "id": "liang-jingkun-fakel-gazprom-debut-altai-3-2",
+      "category": "Clubs",
+      "lang": "Chinese",
+      "date": "2026-12-13",
+      "published": "2026-12-13T08:16:00Z",
+      "kind": "Update",
+      "headline": "Liang Jingkun loses first match for Fakel Gazprom Orenburg, then helps them beat Altai 3-2",
+      "summary": "Liang Jingkun lost 3-0 and then won 3-2 on his Russian league debut as Fakel Gazprom Orenburg came from two matches down to beat Altai.",
+      "body": [
+        "Liang Jingkun's first match in the Russian league ended in a 3-0 defeat. He lost all three games 11-9 to Moshkov as Fakel Gazprom Orenburg fell two matches behind Altai on 12 December.",
+        "The Chinese player came back out for the fourth match and beat Kotov 3-2, and Orenburg took the fifth to win the tie 3-2.",
+        "Liang, a four-time world singles bronze medallist, [agreed last month to play for the club](/news/liang-jingkun-joins-fakel-gazprom-orenburg-russia.html), describing the move as a week-long friendly exchange. The league's current round, in Verkhnyaya Pyshma, runs until 16 December."
+      ],
+      "tags": [
+        "Liang Jingkun"
+      ],
+      "sources": [
+        {
+          "name": "Sina (Chinese): Liang Jingkun's Russian league debut",
+          "url": "https://k.sina.cn/article_7879995911_1d5af3207068039jmh.html"
+        },
+        {
+          "name": "Sina (Chinese): Liang's two matches on debut",
+          "url": "https://sports.sina.cn/2026-12-13/detail-inkcycfr3760593.d.html?vt=4"
+        },
+        {
+          "name": "56.ru (Russian): Fakel Gazprom sign Liang Jingkun",
+          "url": "https://56.ru/text/sport/2026/12/11/76825026/"
+        }
+      ]
+    },
     {
       "id": "mltt-2026-27-week-8-chicago-wind-beat-bay-area-spinners-beat-florida",
       "category": "Clubs",
@@ -701,7 +1390,6 @@
           "url": "https://k.sina.cn/article_7879995911_1d5af3207068039fhf.html"
         }
       ],
-      "top": true,
       "matches": [
         {
           "label": "Men's singles, quarter-final",
@@ -1554,7 +2242,7 @@
       "body": [
         "Kinoshita Meister Tokyo beat Shizuoka Jade 4-0 in front of 1,092 people in Funabashi on Saturday. Koki Niwa and Yan An took the doubles, and Park Ganghyeon edged Hinata Mochida 3-2.",
         "Ryuusei Kawakami, 17, then settled the tie by beating Sho Suzuki 3-1. It was his turn back at club level after playing for Japan at the Mixed Team World Cup, and he said he had not felt entirely right. \"Even so, I'm glad I managed to win properly,\" he said (translated from Japanese). Ryoichi Yoshiyama completed the whitewash against Yuto Abe, winning the last two games on the sudden-death point.",
-        "The win keeps Meister third on 26 points, behind Kanazawa Port and Ryukyu Asteeda, who both have 30."
+        "The win takes Meister to 30 points, third on the table and level with Kanazawa Port and Ryukyu Asteeda."
       ],
       "matches": [
         {
@@ -1616,13 +2304,13 @@
                 {
                   "pos": 3,
                   "team": "Kinoshita Meister Tokyo",
-                  "pts": 26,
-                  "p": 13,
-                  "w": 8,
+                  "pts": 30,
+                  "p": 14,
+                  "w": 9,
                   "l": 5,
-                  "for": 29,
+                  "for": 33,
                   "against": 24,
-                  "diff": 5
+                  "diff": 9
                 },
                 {
                   "pos": 4,
@@ -1650,12 +2338,12 @@
                   "pos": 6,
                   "team": "Shizuoka Jade",
                   "pts": 11,
-                  "p": 14,
+                  "p": 15,
                   "w": 3,
-                  "l": 11,
+                  "l": 12,
                   "for": 19,
-                  "against": 40,
-                  "diff": -21
+                  "against": 44,
+                  "diff": -25
                 }
               ]
             }
@@ -1695,7 +2383,14 @@
             }
           ]
         }
-      }
+      },
+      "corrections": [
+        {
+          "date": "2026-12-13",
+          "text": "An earlier version said the win kept Kinoshita Meister Tokyo third on 26 points, and showed a table without the result. It took them to 30 points."
+        }
+      ],
+      "modified": "2026-12-13T08:20:00Z"
     },
     {
       "id": "dttbl-2026-27-berlin-eastside-5-5-furstenfeldbruck-walkovers",
