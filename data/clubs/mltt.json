@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-13T07:25:00Z",
+ "updated": "2026-12-13T19:29:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -639,8 +639,11 @@
    "when": "2026-12-13T19:00:00Z",
    "home": "Chicago Wind",
    "away": "Florida Crocs",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    4,
+    0
+   ],
+   "status": "live",
    "venue": "Los Angeles"
   },
   {
