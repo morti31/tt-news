@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-13T03:25:00Z",
+ "updated": "2026-12-13T04:25:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -628,8 +628,11 @@
    "when": "2026-12-13T03:30:00Z",
    "home": "Chicago Wind",
    "away": "Los Angeles Spinners",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    4,
+    3
+   ],
+   "status": "live",
    "venue": "Los Angeles"
   },
   {
