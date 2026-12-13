@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-13T21:59:00Z",
+ "updated": "2026-12-13T23:00:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -19,24 +19,24 @@
     "name": "East Division",
     "rows": [
      {
-      "team": "Florida Crocs",
-      "p": 8,
-      "w": 5,
-      "l": 3,
-      "for": 80,
-      "against": 88,
-      "pos": 1,
-      "diff": -8
-     },
-     {
       "team": "Princeton Revolution",
       "p": 9,
       "w": 5,
       "l": 4,
       "for": 107,
       "against": 82,
-      "pos": 2,
+      "pos": 1,
       "diff": 25
+     },
+     {
+      "team": "Florida Crocs",
+      "p": 9,
+      "w": 5,
+      "l": 4,
+      "for": 84,
+      "against": 105,
+      "pos": 2,
+      "diff": -21
      },
      {
       "team": "Atlanta Blazers",
@@ -74,24 +74,24 @@
     "name": "West Division",
     "rows": [
      {
+      "team": "Chicago Wind",
+      "p": 12,
+      "w": 7,
+      "l": 5,
+      "for": 139,
+      "against": 113,
+      "pos": 1,
+      "diff": 26
+     },
+     {
       "team": "Bay Area Blasters",
       "p": 8,
       "w": 6,
       "l": 2,
       "for": 105,
       "against": 63,
-      "pos": 1,
-      "diff": 42
-     },
-     {
-      "team": "Chicago Wind",
-      "p": 11,
-      "w": 6,
-      "l": 5,
-      "for": 122,
-      "against": 109,
       "pos": 2,
-      "diff": 13
+      "diff": 42
      },
      {
       "team": "Los Angeles Spinners",
@@ -643,15 +643,18 @@
     17,
     4
    ],
-   "status": "live",
+   "status": "finished",
    "venue": "Los Angeles"
   },
   {
    "when": "2026-12-13T22:30:00Z",
    "home": "Bay Area Blasters",
    "away": "Los Angeles Spinners",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    1,
+    2
+   ],
+   "status": "live",
    "venue": "Los Angeles"
   },
   {
