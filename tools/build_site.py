@@ -875,8 +875,8 @@ def article_page(a, others, brief=False):
     paras = "\n".join(x for x in ps if x)
     sources = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["name"])}</a></li>' for s in a["sources"])
     # From 13 December 2026 (Tom) articles link their sources inside the text, as the BBC and the Guardian do, and have no Sources list.
-    # Older articles keep the list until their text carries its own links.
-    if a.get("published", a.get("date", ""))[:10] >= INLINE_SOURCES_FROM or re.search(r"\]\(https?://", json.dumps(a.get("body") or [])):
+    # Older articles keep the list until every source is linked in their text.
+    if a.get("published", a.get("date", ""))[:10] >= INLINE_SOURCES_FROM or all(s["url"] in json.dumps(a.get("body") or []) for s in a["sources"]):
         sources = ""
     cur = a.get("story_id") or a["slug"]
     pool = [i for i in STORIES if i["id"] != cur and i["slug"] != a["slug"]]

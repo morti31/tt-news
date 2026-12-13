@@ -75,6 +75,8 @@ def build(page, site, authors, avatar, linkify):
         au = authors["team"]
         keys = "".join(f"<li>{linkify(k)}</li>" for k in g.get("key_points", []))
         sources = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["name"])}</a></li>' for s in g.get("sources", []))
+        if all(s["url"] in json.dumps(g.get("body") or []) for s in g.get("sources", [])):   # every source is linked in the text (Tom, 13 December 2026)
+            sources = ""
         url = f"{site}/guide/{slug}.html"
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"][:110], "description": g.get("description") or g["summary"],
               "author": [{"@type": "Organization", "name": au["name"], "url": site}],
