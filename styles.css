@@ -240,6 +240,7 @@ h1, h2, h3, .wordmark, .foot-mark { font-family: "Bricolage Grotesque", system-u
 .article-hero figcaption a { color: #fff; }
 .article-body p { font-size: 18px; line-height: 1.75; margin: 0 0 1.15em; max-width: 68ch; }
 .article-sources { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.article-end { margin-top: 24px; padding-top: 0; border-top: 0; }
 .article-sources h2 { font-size: 18px; font-weight: 800; margin: 0 0 8px; }
 .article-sources ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
 .article-sources li { margin: 4px 0; }

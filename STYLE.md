@@ -282,3 +282,8 @@ The scores strip's "On now" cards link, best first, to Eleven's event page, Elev
 
 ## Event links
 Link events as /events/<id> with no .html, and use an id that exists in data/events.json (for example /events/singles-world-cup-2027 for the Montpellier World Cup). Check the id before linking.
+
+## Sources are linked inside the text (Tom, 13 December 2026)
+
+Articles published from 13 December 2026 have no "Sources" list at the bottom. Link to the source inside the sentence it supports, as the BBC and the Guardian do: a quote, a figure, a ranking, a result or a claim gets `[the words that carry it](https://...)` on the most natural two to five words, such as the outlet or the page that published it ("told [WTT](https://...)", "[the organisers' results page](https://...)", "[Sina Sports reported](https://...)"). Link each source once, at its first useful mention, and prefer the original page (the federation, organiser, player's own post or the outlet that ran the interview) over an aggregator. Don't write "as reported by" and don't bunch links at the end. Every quote and every number that isn't common knowledge needs its link. Still fill in `sources` in the article JSON: it is the record used for checking and for the build, and isn't shown on pages that carry inline links. Older articles keep their Sources list until their text has its own links.
+

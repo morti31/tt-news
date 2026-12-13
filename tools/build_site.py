@@ -450,6 +450,9 @@ def lead_story(stories):
     return lid
 
 
+INLINE_SOURCES_FROM = "2026-12-13"   # articles published from this day have no Sources list; they link inside the text
+
+
 def top_stories(stories, now=None):
     """Top stories by weight, not just time.
 
@@ -871,6 +874,10 @@ def article_page(a, others, brief=False):
     ps.insert(min(2, len(ps)), components.videos(vids[1:]))
     paras = "\n".join(x for x in ps if x)
     sources = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["name"])}</a></li>' for s in a["sources"])
+    # From 13 December 2026 (Tom) articles link their sources inside the text, as the BBC and the Guardian do, and have no Sources list.
+    # Older articles keep the list until their text carries its own links.
+    if a.get("published", a.get("date", ""))[:10] >= INLINE_SOURCES_FROM or re.search(r"\]\(https?://", json.dumps(a.get("body") or [])):
+        sources = ""
     cur = a.get("story_id") or a["slug"]
     pool = [i for i in STORIES if i["id"] != cur and i["slug"] != a["slug"]]
     tops = [i for i in TOP if i["id"] != cur and i["slug"] != a["slug"]][:5]
@@ -930,7 +937,7 @@ def article_page(a, others, brief=False):
   {explainers.combined(explainers.for_story(a, ev), explainers.analysis(next((it["all"] for it in TAG_ITEMS if it["url"] == f"/news/{a['slug']}.html"), []), exclude=f"/news/{a['slug']}.html", n=1))}
   {chop_note(a)}
   {correction_note(a)}
-  <section class="article-sources"><h2>Sources</h2><ul>{sources}</ul></section>
+  {f'<section class="article-sources"><h2>Sources</h2><ul>{sources}</ul></section>' if sources else '<div class="article-sources article-end"></div>'}
   {build_tags.topics(TG, TAGFULL.get(a.get("story_id") or a["slug"], []))}
   <section class="comments" id="comments" data-pagefind-ignore><h2>Comments <span class="cm-count"></span></h2>
     <ol class="cm-list"><li class="small">Loading comments…</li></ol>
