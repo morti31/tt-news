@@ -1,7 +1,7 @@
 {
  "id": "tleague-men",
  "auto": true,
- "updated": "2026-12-13T05:25:00Z",
+ "updated": "2026-12-13T08:26:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -535,8 +535,11 @@
    "when": "2026-12-13T05:00:00Z",
    "home": "T.T Saitama",
    "away": "Kanazawa Port",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    3,
+    2
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-19T03:30:00Z",
