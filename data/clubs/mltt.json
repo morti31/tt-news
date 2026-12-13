@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-12T07:19:00Z",
+ "updated": "2026-12-13T00:54:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -617,8 +617,11 @@
    "when": "2026-12-13T00:00:00Z",
    "home": "Bay Area Blasters",
    "away": "Florida Crocs",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    6,
+    1
+   ],
+   "status": "live",
    "venue": "Los Angeles"
   },
   {
