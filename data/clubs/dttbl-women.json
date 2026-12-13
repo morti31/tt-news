@@ -1,7 +1,7 @@
 {
  "id": "dttbl-women",
  "auto": true,
- "updated": "2026-12-12T08:20:00Z",
+ "updated": "2026-12-13T10:25:00Z",
  "season": "2026-27",
  "source": {
   "name": "DTTB click-TT",
@@ -95,25 +95,25 @@
      {
       "pos": 7,
       "team": "ESV Weil",
-      "p": 5,
-      "w": 0,
+      "p": 6,
+      "w": 1,
       "d": 1,
       "l": 4,
-      "for": 14,
-      "against": 29,
-      "diff": -15,
-      "pts": 1
+      "for": 20,
+      "against": 32,
+      "diff": -12,
+      "pts": 3
      },
      {
       "pos": 8,
       "team": "TTG Bingen/Münster-Sarmsheim",
-      "p": 5,
+      "p": 6,
       "w": 0,
       "d": 0,
-      "l": 5,
-      "for": 5,
-      "against": 30,
-      "diff": -25,
+      "l": 6,
+      "for": 8,
+      "against": 36,
+      "diff": -28,
       "pts": 0
      }
     ]
@@ -346,8 +346,11 @@
    "when": "2026-12-12T17:00:00Z",
    "home": "ESV Weil",
    "away": "TTG Bingen/Münster-Sarmsheim",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    6,
+    3
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-13T12:30:00Z",
