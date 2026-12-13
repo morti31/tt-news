@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-12T08:12:00Z",
+ "updated": "2026-12-13T17:28:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -32,6 +32,17 @@
      },
      {
       "pos": 2,
+      "team": "Werder Bremen",
+      "p": 10,
+      "w": 7,
+      "l": 3,
+      "for": 24,
+      "against": 17,
+      "diff": 7,
+      "pts": 14
+     },
+     {
+      "pos": 3,
       "team": "1. FC Saarbrücken",
       "p": 9,
       "w": 6,
@@ -39,17 +50,6 @@
       "for": 20,
       "against": 14,
       "diff": 6,
-      "pts": 12
-     },
-     {
-      "pos": 3,
-      "team": "Werder Bremen",
-      "p": 9,
-      "w": 6,
-      "l": 3,
-      "for": 21,
-      "against": 16,
-      "diff": 5,
       "pts": 12
      },
      {
@@ -132,12 +132,12 @@
      {
       "pos": 11,
       "team": "TSV Bad Königshofen",
-      "p": 9,
+      "p": 10,
       "w": 2,
-      "l": 7,
-      "for": 15,
-      "against": 24,
-      "diff": -9,
+      "l": 8,
+      "for": 16,
+      "against": 27,
+      "diff": -11,
       "pts": 4
      },
      {
@@ -821,8 +821,11 @@
    "when": "2026-12-13T14:00:00Z",
    "home": "Werder Bremen",
    "away": "TSV Bad Königshofen",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    1
+   ],
+   "status": "finished",
    "round": "Matchday 10",
    "venue": "Bremen"
   },

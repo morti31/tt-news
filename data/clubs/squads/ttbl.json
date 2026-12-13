@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-11T20:16:33Z",
+ "updated": "2026-12-13T17:28:55Z",
  "source": {
   "name": "TTBL",
   "url": "https://www.ttbl.de/bundesliga/teams"
@@ -32,6 +32,28 @@
     }
    ],
    "coach": "Danny Heister"
+  },
+  {
+   "team": "Werder Bremen",
+   "players": [
+    {
+     "name": "Kirill Gerassimenko",
+     "nat": "KAZ"
+    },
+    {
+     "name": "Mattias Karlsson",
+     "nat": "SWE"
+    },
+    {
+     "name": "Irvin Bertrand",
+     "nat": "FRA"
+    },
+    {
+     "name": "Marcelo Aguirre",
+     "nat": "ITA"
+    }
+   ],
+   "coach": "Cristian Tamas"
   },
   {
    "team": "1. FC Saarbrücken",
@@ -74,28 +96,6 @@
     }
    ],
    "coach": "Zhi Wang"
-  },
-  {
-   "team": "Werder Bremen",
-   "players": [
-    {
-     "name": "Kirill Gerassimenko",
-     "nat": "KAZ"
-    },
-    {
-     "name": "Mattias Karlsson",
-     "nat": "SWE"
-    },
-    {
-     "name": "Irvin Bertrand",
-     "nat": "FRA"
-    },
-    {
-     "name": "Marcelo Aguirre",
-     "nat": "ITA"
-    }
-   ],
-   "coach": "Cristian Tamas"
   },
   {
    "team": "TTF Ochsenhausen",
