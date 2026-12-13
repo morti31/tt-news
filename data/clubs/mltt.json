@@ -1,7 +1,7 @@
 {
  "id": "mltt",
  "auto": true,
- "updated": "2026-12-13T06:25:00Z",
+ "updated": "2026-12-13T07:25:00Z",
  "season": "2026-27",
  "source": {
   "name": "MLTT",
@@ -85,12 +85,22 @@
      },
      {
       "team": "Chicago Wind",
-      "p": 10,
+      "p": 11,
       "w": 6,
-      "l": 4,
-      "for": 114,
-      "against": 96,
+      "l": 5,
+      "for": 122,
+      "against": 109,
       "pos": 2,
+      "diff": 13
+     },
+     {
+      "team": "Los Angeles Spinners",
+      "p": 8,
+      "w": 5,
+      "l": 3,
+      "for": 93,
+      "against": 75,
+      "pos": 3,
       "diff": 18
      },
      {
@@ -100,18 +110,8 @@
       "l": 4,
       "for": 99,
       "against": 90,
-      "pos": 3,
-      "diff": 9
-     },
-     {
-      "team": "Los Angeles Spinners",
-      "p": 7,
-      "w": 4,
-      "l": 3,
-      "for": 80,
-      "against": 67,
       "pos": 4,
-      "diff": 13
+      "diff": 9
      },
      {
       "team": "Texas Smash",
@@ -632,7 +632,7 @@
     8,
     13
    ],
-   "status": "live",
+   "status": "finished",
    "venue": "Los Angeles"
   },
   {
