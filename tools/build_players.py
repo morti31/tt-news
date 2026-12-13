@@ -1021,7 +1021,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             return ("" if n_.startswith(("WTT", "ITTF-ATTU", "ITTF")) or "Smash" in n_ else "the ") + ev_link(eid)
         his_ = {"W": "Her", "F": "Her"}.get(p.get("gender") or "", "His")
         if hist_ranks and len(hist_ranks) >= 8 and (not rk or r_best < rk["rank"]):
-            sents.append(f"{his_} highest singles ranking on Eleven's records is No. {r_best}, in {dt.date.fromisoformat(first):%B %Y}.")
+            sents.append(f"{his_} highest singles ranking since {dt.date.fromisoformat(hist_ranks[0][0]):%B %Y} is No. {r_best}, in {dt.date.fromisoformat(first):%B %Y}.")
         yr_ = str(today_.year)
         s_y = [m for m in singles if (m.get("d") or "")[:4] == yr_]
         d_y = [m for m in doubles if (m.get("d") or "")[:4] == yr_]

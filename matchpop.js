@@ -419,7 +419,7 @@
       ${sec(`${yr} highlights`, hl)}
       ${sec("At this event before", past.length ? `<p>${past.join(" ")}</p>` : "")}
       ${sec("Match notes", notes.length || nx ? `<p>${notes.join(" ")}</p>${nx ? `<p class="lt-hide" data-key="pv|next|${esc(info.a)}">${nx}</p>` : ""}` : "")}
-      <p class="mp-foot">Data from World Table Tennis and Eleven's records since 2021.${info.hub ? ` <a href="${esc(info.hub)}">Event page</a>` : ""}</p>`;
+      <p class="mp-foot">Data from World Table Tennis, covering matches since 2021.${info.hub ? ` <a href="${esc(info.hub)}">Event page</a>` : ""}</p>`;
   }
 
   // Fixture cards and event-page schedule rows with two named singles players open a preview

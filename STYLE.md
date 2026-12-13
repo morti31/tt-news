@@ -100,7 +100,7 @@ A run of points won in a row is a detail, never the lead. It can lead (headline 
 | scare | A favourite taken to a decider by someone ranked three or more times lower | survives a scare, is pushed to the limit, is taken the distance |
 | streak | A winning run reaches 10, 15, 20..., or a run of 10 or more ends | a 20th straight win, extends unbeaten run, ends X's 21-match winning run |
 | revenge | Beats someone who beat them in the past 12 months | gains revenge for last month's defeat in Chongqing |
-| first | First win over a current top-10 player in Eleven's records (from 2021), or a first title or final (check) | maiden title, breakthrough win, first win over a top-10 player |
+| first | First win over a current top-10 player since 2021, or a first title or final (check) | maiden title, breakthrough win, first win over a top-10 player |
 | perfect week | Wins the title without dropping a game in the event | wins the title without dropping a game all week |
 | champion out | The defending champion or top seed loses (check the draw and last year's event page; not labelled automatically) | defending champion crashes out, top seed falls |
 
@@ -287,3 +287,8 @@ Link events as /events/<id> with no .html, and use an id that exists in data/eve
 
 Articles published from 13 December 2026 have no "Sources" list at the bottom. Link to the source inside the sentence it supports, as the BBC and the Guardian do: a quote, a figure, a ranking, a result or a claim gets `[the words that carry it](https://...)` on the most natural two to five words, such as the outlet or the page that published it ("told [WTT](https://...)", "[the organisers' results page](https://...)", "[Sina Sports reported](https://...)"). Link each source once, at its first useful mention, and prefer the original page (the federation, organiser, player's own post or the outlet that ran the interview) over an aggregator. Don't write "as reported by" and don't bunch links at the end. Every quote and every number that isn't common knowledge needs its link. Still fill in `sources` in the article JSON: it is the record used for checking and for the build, and isn't shown on pages that carry inline links. Older articles keep their Sources list until their text has its own links.
 
+
+
+## Don't attribute our own stats (Tom, 13 December 2026)
+
+Never write "according to Eleven's records", "in Eleven's records", "Eleven's results database" or similar. State the stat plainly and give the period it covers instead: "won four of their five meetings since 2021", "has won 25 of 28 singles matches this year". Where a count only runs from 2021 (match data) say "since 2021"; where a claim like "first final" can't be checked beyond the data, drop "first" unless a published source confirms it.
