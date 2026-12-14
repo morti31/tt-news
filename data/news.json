@@ -1,7 +1,435 @@
 {
-  "updated": "2026-12-14T16:20:00Z",
+  "updated": "2026-12-14T21:10:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "ttbl-2026-27-matchday-10-dortmund-3-2-grenzau-geraldo",
+      "category": "Clubs",
+      "headline": "João Geraldo wins twice as Borussia Dortmund edge Grenzau 3-2 in the Bundesliga",
+      "summary": "Borussia Dortmund beat TTC Grenzau 3-2 on Monday, with Geraldo winning his singles and then the deciding doubles alongside Anders Lind.",
+      "published": "2026-12-14T21:10:00Z",
+      "date": "2026-12-14",
+      "kind": "Update",
+      "league": "bundesliga",
+      "lang": "German",
+      "sources": [
+        {
+          "name": "TTBL (German): Borussia Dortmund v TTC Grenzau match page",
+          "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/10/9908ad7a-ac2b-4bff-9595-2bf8966cb4f8"
+        }
+      ],
+      "body": [
+        "João Geraldo won twice as Borussia Dortmund beat TTC Grenzau 3-2 in the Tischtennis Bundesliga on Monday, a tie that went to the [deciding doubles](https://www.ttbl.de/bundesliga/gameday/2026-2027/10/9908ad7a-ac2b-4bff-9595-2bf8966cb4f8). Geraldo beat England's Liam Pitchford 3-0 in singles, then joined Anders Lind to beat Pitchford and Martin Allegro 3-0.",
+        "Feng Yi-Hsin twice brought Grenzau level. He beat Lind, the world No 18, taking the fifth game 11-4, and later recovered from 2-1 down against Wim Verdonschot to make it 2-2, winning both of the last two games 11-9. Verdonschot had given Dortmund the lead with a 3-1 win over Maciej Kubik.",
+        "Dortmund are seventh with five wins from 10 matches, two points behind the top four. Grenzau, beaten for the fourth match running, are 10th with three wins. Both play again in matchday 11: Grenzau host Bad Homburg on Friday and Dortmund visit Bad Königshofen on Saturday."
+      ],
+      "matches": [
+        {
+          "label": "Men's Bundesliga, matchday 10",
+          "event": "Tischtennis Bundesliga",
+          "sides": [
+            {
+              "name": "Borussia Dortmund"
+            },
+            {
+              "name": "TTC Grenzau"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Wim Verdonschot",
+                  "nat": "GER"
+                },
+                {
+                  "name": "Maciej Kubik",
+                  "nat": "POL"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Anders Lind",
+                  "nat": "DEN"
+                },
+                {
+                  "name": "Feng Yi-Hsin",
+                  "nat": "TPE"
+                }
+              ],
+              "score": [
+                2,
+                3
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  4,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "João Geraldo",
+                  "nat": "POR"
+                },
+                {
+                  "name": "Liam Pitchford",
+                  "nat": "ENG"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  13,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wim Verdonschot",
+                  "nat": "GER"
+                },
+                {
+                  "name": "Feng Yi-Hsin",
+                  "nat": "TPE"
+                }
+              ],
+              "score": [
+                2,
+                3
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "João Geraldo / Anders Lind"
+                },
+                {
+                  "name": "Martin Allegro / Liam Pitchford"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "league_table": {
+        "comp": "ttbl",
+        "label": "Tischtennis Bundesliga table",
+        "as_of": "After Monday's match, 14 December",
+        "page": "/clubs/bundesliga.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "games",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Borussia Düsseldorf",
+                  "p": 10,
+                  "w": 10,
+                  "l": 0,
+                  "for": 30,
+                  "against": 7,
+                  "diff": 23,
+                  "pts": 20
+                },
+                {
+                  "pos": 2,
+                  "team": "Werder Bremen",
+                  "p": 10,
+                  "w": 7,
+                  "l": 3,
+                  "for": 24,
+                  "against": 17,
+                  "diff": 7,
+                  "pts": 14
+                },
+                {
+                  "pos": 3,
+                  "team": "1. FC Saarbrücken",
+                  "p": 9,
+                  "w": 6,
+                  "l": 3,
+                  "for": 20,
+                  "against": 14,
+                  "diff": 6,
+                  "pts": 12
+                },
+                {
+                  "pos": 4,
+                  "team": "TTF Ochsenhausen",
+                  "p": 9,
+                  "w": 6,
+                  "l": 3,
+                  "for": 19,
+                  "against": 15,
+                  "diff": 4,
+                  "pts": 12
+                },
+                {
+                  "pos": 5,
+                  "team": "TTC Bad Homburg",
+                  "p": 10,
+                  "w": 6,
+                  "l": 4,
+                  "for": 22,
+                  "against": 20,
+                  "diff": 2,
+                  "pts": 12
+                },
+                {
+                  "pos": 6,
+                  "team": "Post SV Mühlhausen",
+                  "p": 9,
+                  "w": 5,
+                  "l": 4,
+                  "for": 19,
+                  "against": 19,
+                  "diff": 0,
+                  "pts": 10
+                },
+                {
+                  "pos": 7,
+                  "team": "Borussia Dortmund",
+                  "p": 10,
+                  "w": 5,
+                  "l": 5,
+                  "for": 20,
+                  "against": 20,
+                  "diff": 0,
+                  "pts": 10
+                },
+                {
+                  "pos": 8,
+                  "team": "TTC Bergneustadt",
+                  "p": 9,
+                  "w": 3,
+                  "l": 6,
+                  "for": 19,
+                  "against": 22,
+                  "diff": -3,
+                  "pts": 6
+                },
+                {
+                  "pos": 9,
+                  "team": "TTC Fulda-Maberzell",
+                  "p": 10,
+                  "w": 3,
+                  "l": 7,
+                  "for": 20,
+                  "against": 23,
+                  "diff": -3,
+                  "pts": 6
+                },
+                {
+                  "pos": 10,
+                  "team": "TTC Grenzau",
+                  "p": 10,
+                  "w": 3,
+                  "l": 7,
+                  "for": 18,
+                  "against": 27,
+                  "diff": -9,
+                  "pts": 6
+                },
+                {
+                  "pos": 11,
+                  "team": "TSV Bad Königshofen",
+                  "p": 10,
+                  "w": 2,
+                  "l": 8,
+                  "for": 16,
+                  "against": 27,
+                  "diff": -11,
+                  "pts": 4
+                },
+                {
+                  "pos": 12,
+                  "team": "ASC Grünwettersbach",
+                  "p": 10,
+                  "w": 2,
+                  "l": 8,
+                  "for": 12,
+                  "against": 28,
+                  "diff": -16,
+                  "pts": 4
+                }
+              ]
+            }
+          ],
+          "note": "Two points for a win. Places 1 to 4 go through to the play-offs."
+        },
+        "round": {
+          "name": "Matchday 10",
+          "matches": [
+            {
+              "when": "2026-12-11T18:00:00Z",
+              "home": "ASC Grünwettersbach",
+              "away": "TTC Bad Homburg",
+              "score": [
+                0,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-13T14:00:00Z",
+              "home": "Werder Bremen",
+              "away": "TSV Bad Königshofen",
+              "score": [
+                3,
+                1
+              ],
+              "status": "finished",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-13T16:30:00Z",
+              "home": "TTC Fulda-Maberzell",
+              "away": "Borussia Düsseldorf",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-14T18:00:00Z",
+              "home": "Borussia Dortmund",
+              "away": "TTC Grenzau",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-15T18:00:00Z",
+              "home": "TTF Ochsenhausen",
+              "away": "Post SV Mühlhausen",
+              "status": "scheduled",
+              "round": "Matchday 10"
+            },
+            {
+              "when": "2026-12-16T18:30:00Z",
+              "home": "TTC Bergneustadt",
+              "away": "1. FC Saarbrücken",
+              "status": "scheduled",
+              "round": "Matchday 10"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "ittf-warns-ttfi-suspension-ad-hoc-committee-december-2026",
       "category": "International",
