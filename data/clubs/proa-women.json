@@ -1,9 +1,9 @@
 {
  "id": "proa-women",
  "auto": false,
- "updated": "2026-12-12T00:08:04Z",
+ "updated": "2026-12-14T16:20:00Z",
  "season": "2026-27",
- "status": "Regular season, matchday 5 played on 11 December (four of six ties recorded); matchday 6 on 18 December",
+ "status": "Regular season, matchday 5 played on 11 December; matchday 6 on 18 December",
  "source": {
   "name": "FFTT",
   "url": "https://www.fftt.com/championnats-pro-a-pro-b/"
@@ -26,17 +26,17 @@
       "l": 1
      },
      {
-      "pos": 1,
-      "team": "Metz TT",
+      "pos": 2,
+      "team": "Saint-Denis",
       "p": 5,
       "w": 4,
       "l": 1
      },
      {
       "pos": 3,
-      "team": "Saint-Denis",
-      "p": 4,
-      "w": 3,
+      "team": "Metz TT",
+      "p": 5,
+      "w": 4,
       "l": 1
      },
      {
@@ -76,24 +76,24 @@
      },
      {
       "pos": 9,
-      "team": "Alliance Nîmes/Montpellier",
-      "p": 4,
-      "w": 1,
-      "l": 3
-     },
-     {
-      "pos": 9,
-      "team": "Lys Lille Métropole",
-      "p": 4,
-      "w": 1,
-      "l": 3
-     },
-     {
-      "pos": 9,
       "team": "Quimper",
-      "p": 4,
-      "w": 1,
+      "p": 5,
+      "w": 2,
       "l": 3
+     },
+     {
+      "pos": 10,
+      "team": "Alliance Nîmes/Montpellier",
+      "p": 5,
+      "w": 1,
+      "l": 4
+     },
+     {
+      "pos": 11,
+      "team": "Lys Lille Métropole",
+      "p": 5,
+      "w": 1,
+      "l": 4
      },
      {
       "pos": 12,
@@ -105,7 +105,7 @@
     ]
    }
   ],
-  "note": "Won and lost from match reports. Teams on the same record share a place here; the official table separates them on points. Matchday 5: Saint-Denis v Nîmes/Montpellier and Lys Lille Métropole v Quimper were played on 11 December; their scores are not yet confirmed, so those four teams show four games."
+  "note": "Won and lost after matchday 5. Order of the top three and bottom four as the FFTT gives it; teams on the same record otherwise share a place."
  },
  "matches": [
   {
@@ -415,8 +415,11 @@
    "when": "2026-12-11T18:00:00Z",
    "home": "Saint-Denis",
    "away": "Alliance Nîmes/Montpellier",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    0
+   ],
+   "status": "finished",
    "round": "Matchday 5"
   },
   {
@@ -434,8 +437,11 @@
    "when": "2026-12-11T18:00:00Z",
    "home": "Lys Lille Métropole",
    "away": "Quimper",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    2,
+    3
+   ],
+   "status": "finished",
    "round": "Matchday 5"
   },
   {

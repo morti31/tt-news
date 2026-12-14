@@ -1,7 +1,313 @@
 {
-  "updated": "2026-12-14T12:10:00Z",
+  "updated": "2026-12-14T16:20:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "ittf-warns-ttfi-suspension-ad-hoc-committee-december-2026",
+      "category": "International",
+      "date": "2026-12-14",
+      "published": "2026-12-14T16:16:00Z",
+      "headline": "ITTF warns India's table tennis federation it could be suspended over court-ordered handover",
+      "summary": "The ITTF has given India's federation until 18 December to respond after it told staff not to cooperate with the court-backed ad hoc committee.",
+      "sources": [
+        {
+          "name": "The Times of India: ITTF warns TTFI of suspension over non-compliance with Delhi HC order",
+          "url": "https://timesofindia.indiatimes.com/sports/more-sports/others/ittf-warns-ttfi-of-suspension-over-non-compliance-with-delhi-hc-order/articleshow/136732624.cms"
+        },
+        {
+          "name": "DT Next: Sports Ministry suspends TTFI over governance issues",
+          "url": "https://www.dtnext.in/news/sports/sports-ministry-suspends-ttfi-over-governance-issues"
+        },
+        {
+          "name": "The Bridge: Indu Puri to lead TTFI ad-hoc committee",
+          "url": "https://thebridge.in/table-tennis/table-tennis-indu-puri-to-lead-ttfi-ad-hoc-committee-57729"
+        },
+        {
+          "name": "The Tribune: Delhi HC suspends table tennis body (February 2022)",
+          "url": "https://www.tribuneindia.com/news/sports/big-win-for-manika-batra-delhi-hc-suspends-tt-body-369227/amp"
+        }
+      ]
+    },
+    {
+      "id": "proa-women-2026-27-avezou-beats-hursey-saint-denis-quimper",
+      "category": "Clubs",
+      "kind": "Update",
+      "league": "pro-a",
+      "date": "2026-12-11",
+      "published": "2026-12-14T16:12:00Z",
+      "lang": "French",
+      "headline": "Agathe Avezou, ranked 247th, stuns Anna Hursey as Saint-Denis win 3-0 in French Pro A",
+      "summary": "France's Agathe Avezou beat the world No 39, Anna Hursey of Wales, 14-12 in the fifth game as Saint-Denis swept Alliance Nîmes/Montpellier.",
+      "body": [
+        "Agathe Avezou, ranked 247th in the world, beat Wales's Anna Hursey, the world No 39, 14-12 in the fifth game to help Saint-Denis to a [3-0 win over Alliance Nîmes/Montpellier](https://www.fftt.com/actualites/pro-a-pro-b/pro-a-avezou-bocquet-lutz-les-exploits-qui-ont-marque-la-5e-journee/) on Friday 11 December. Li Jie had already beaten Giorgia Piccolin in a one-sided opener, and Hana Arapovic finished the tie by beating Léana Hochart in five.",
+        "Elsewhere on matchday five, Quimper won 3-2 at Lys Lille Métropole, even though Lille's Yuna Ojio beat both Audrey Zarif and Isa Cok. At Joué-lès-Tours, 16-year-old Lou-Anne Bocquet, ranked 403rd, beat Singapore's Zeng Jian in a 3-0 win over Entente Saint-Pierraise.",
+        "Saint-Denis are second behind Grand-Quevilly, with Metz third; all three have four wins from five. They host Lys Lille Métropole on Friday 18 December."
+      ],
+      "matches": [
+        {
+          "label": "Women's Pro A",
+          "event": "Pro A",
+          "sides": [
+            {
+              "name": "Saint-Denis"
+            },
+            {
+              "name": "Alliance Nîmes/Montpellier"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Women's Pro A",
+          "event": "Pro A",
+          "sides": [
+            {
+              "name": "Lys Lille Métropole"
+            },
+            {
+              "name": "Quimper"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "FFTT (French): Avezou, Bocquet, Lutz, the performances of matchday five",
+          "url": "https://www.fftt.com/actualites/pro-a-pro-b/pro-a-avezou-bocquet-lutz-les-exploits-qui-ont-marque-la-5e-journee/"
+        }
+      ],
+      "league_table": {
+        "comp": "proa-women",
+        "label": "Pro A women's table",
+        "as_of": "After matchday five, 11 December",
+        "page": "/clubs/pro-a.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Grand-Quevilly",
+                  "p": 5,
+                  "w": 4,
+                  "l": 1
+                },
+                {
+                  "pos": 2,
+                  "team": "Saint-Denis",
+                  "p": 5,
+                  "w": 4,
+                  "l": 1
+                },
+                {
+                  "pos": 3,
+                  "team": "Metz TT",
+                  "p": 5,
+                  "w": 4,
+                  "l": 1
+                },
+                {
+                  "pos": 4,
+                  "team": "Le Mans",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 4,
+                  "team": "Étival",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 4,
+                  "team": "Joué-lès-Tours",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 4,
+                  "team": "Poitiers",
+                  "p": 5,
+                  "w": 3,
+                  "l": 2
+                },
+                {
+                  "pos": 8,
+                  "team": "Saint-Quentin",
+                  "p": 5,
+                  "w": 2,
+                  "l": 3
+                },
+                {
+                  "pos": 9,
+                  "team": "Quimper",
+                  "p": 5,
+                  "w": 2,
+                  "l": 3
+                },
+                {
+                  "pos": 10,
+                  "team": "Alliance Nîmes/Montpellier",
+                  "p": 5,
+                  "w": 1,
+                  "l": 4
+                },
+                {
+                  "pos": 11,
+                  "team": "Lys Lille Métropole",
+                  "p": 5,
+                  "w": 1,
+                  "l": 4
+                },
+                {
+                  "pos": 12,
+                  "team": "Entente Saint-Pierraise",
+                  "p": 5,
+                  "w": 0,
+                  "l": 5
+                }
+              ]
+            }
+          ],
+          "note": "Won and lost after matchday 5. Order of the top three and bottom four as the FFTT gives it; teams on the same record otherwise share a place."
+        },
+        "round": {
+          "name": "Matchday 5",
+          "matches": [
+            {
+              "when": "2026-12-11T18:00:00Z",
+              "home": "Saint-Denis",
+              "away": "Alliance Nîmes/Montpellier",
+              "score": [
+                3,
+                0
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:00:00Z",
+              "home": "Lys Lille Métropole",
+              "away": "Quimper",
+              "score": [
+                2,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Metz TT",
+              "away": "Le Mans",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Étival",
+              "away": "Grand-Quevilly",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Saint-Quentin",
+              "away": "Poitiers",
+              "score": [
+                2,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            },
+            {
+              "when": "2026-12-11T18:30:00Z",
+              "home": "Joué-lès-Tours",
+              "away": "Entente Saint-Pierraise",
+              "score": [
+                3,
+                0
+              ],
+              "status": "finished",
+              "round": "Matchday 5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wtt-champions-shanghai-2027-first-entry-list-sun-yingsha-wang-chuqin",
+      "category": "International",
+      "kind": "Update",
+      "date": "2026-12-14",
+      "published": "2026-12-14T16:08:00Z",
+      "lang": "Chinese",
+      "headline": "Sun Yingsha, Wang Chuqin and Matsushima on first entry list for WTT Champions Shanghai",
+      "summary": "The first names for WTT Champions Shanghai, from 19 to 24 January 2027, include world No 1s Sun Yingsha and Sora Matsushima and China's Wang Chuqin.",
+      "body": [
+        "The [first entry list for WTT Champions Shanghai](https://k.sina.cn/article_1699432410_654b47da02001yk7d.html), published on Monday, names the five highest-ranked entrants in each singles draw. The men's five are Sora Matsushima, Tomokazu Harimoto, Wang Chuqin, Félix Lebrun and Lin Yun-ju.",
+        "The women's five are Sun Yingsha, Wang Manyu, Miwa Harimoto, Kuai Man and Wang Yidi.",
+        "The tournament, at the Shanghai Oriental Sports Center from 19 to 24 January, opens the WTT Champions season, with 1,000 ranking points for each singles winner. Japan's [expected party of eight](https://www.sohu.com/a/1114108534_122556454) also includes Shunsuke Togami, Hina Hayata and Satsuki Odo, [which would keep them away from the All Japan Championships](/news/all-japan-2027-top-eight-expected-miss-wtt-champions-shanghai.html)."
+      ],
+      "event": "wtt-champions-shanghai-2027",
+      "sources": [
+        {
+          "name": "Xinhua via Sina (Chinese): first entry list for WTT Champions Shanghai 2027",
+          "url": "https://k.sina.cn/article_1699432410_654b47da02001yk7d.html"
+        },
+        {
+          "name": "Sohu (Chinese): Japan's entrants for WTT Champions Shanghai",
+          "url": "https://www.sohu.com/a/1114108534_122556454"
+        }
+      ]
+    },
+    {
+      "id": "wang-zhi-saarbrucken-german-table-tennis-coach-of-the-year-2026",
+      "category": "Clubs",
+      "kind": "Update",
+      "league": "bundesliga",
+      "date": "2026-12-14",
+      "published": "2026-12-14T16:04:00Z",
+      "lang": "German",
+      "headline": "Saarbrücken's Wang Zhi is voted German table tennis coach of the year for 2026",
+      "summary": "Wang Zhi, who led 1. FC Saarbrücken to the Champions League, German league and German Cup treble in 2026, has won the coaches' association award.",
+      "body": [
+        "Wang Zhi, the head coach of 1. FC Saarbrücken, has been [voted coach of the year for 2026](https://www.tischtennis.de/news/wang-zhi-ist-trainer-des-jahres.html) by a jury convened by the German table tennis coaches' association, the VDTT. Sabine Winter's coaching team were next, followed by Dustin Gesinghaus.",
+        "Wang has been in charge since November 2020. Saarbrücken have won the Champions League four years running from 2023, and this year added the German championship and German Cup to it.",
+        "\"My thanks go above all to the team, who have achieved something unbelievable, and to the club that put this team together,\" he said (translated from German). He will be presented with the award on 3 January at the men's German Cup finals in Neu-Ulm."
+      ],
+      "sources": [
+        {
+          "name": "tischtennis.de (German): Wang Zhi is coach of the year",
+          "url": "https://www.tischtennis.de/news/wang-zhi-ist-trainer-des-jahres.html"
+        }
+      ]
+    },
     {
       "id": "eu-ministers-approve-russian-team-sport-ban-table-tennis-december-2026",
       "kind": "Update",
@@ -12,6 +318,7 @@
       "summary": "EU foreign ministers have approved sanctions barring Russian teams from sporting events in the bloc, with individual players expected to compete only as neutrals once the measures are formally adopted.",
       "body": [
         "EU foreign ministers approved the 22nd package of sanctions on Russia in Brussels on Monday 14 December, diplomats told [Germany's DPA news agency](https://www.yahoo.com/news/politics/articles/eu-foreign-ministers-approve-sanctions-101825963.html). Russian teams are to be barred from sporting events in the EU, and individual Russians are set to be allowed to compete only as neutral athletes, without their flag. Official Russian symbols will be banned at events. Formal adoption is still pending, though it is considered a formality, and the measures [are not yet in force](https://political.org/2026/12/14/eu-countries-politically-agree-on-22nd-russia-sanctions-package-diplomats-say/).",
+        "The measures [are due to be brought in later this week](https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o). Russian nationals will also be barred from holding governing posts or voting rights in international, EU or national sports federations based in Europe.",
         "Before the meeting Kaja Kallas, the EU's foreign policy chief, wrote that the package [introduces visa bans for Russian athletes](https://x.com/kajakallas/status/2132389319088198031) and former combatants. How that will work alongside neutral entry is not yet clear. Of medals and honours won in sport, [she told reporters](https://www.yahoo.com/news/politics/articles/eu-foreign-ministers-approve-sanctions-101825963.html): \"That's why we can't really give them this glory while the war is going on, and they are killing people every day.\"",
         "In table tennis, the first events in reach are [WTT Contender Lille](/schedule.html) from 2 February and the [ITTF World Cup in Montpellier](/events/singles-world-cup-2027.html) from 29 March. Vladimir Sidorenko, the men's world No 19, and Elizabet Abraamian, the women's No 25, are Russia's highest-ranked players. Eleven reported last week when [EU ambassadors agreed the package](/news/eu-envoys-agree-sanctions-russian-teams-sport-ban-table-tennis-december-2026.html), and set out [what the draft would mean for the sport](/news/eu-sanctions-draft-russian-athletes-table-tennis-flags-events.html)."
       ],
@@ -27,6 +334,10 @@
         {
           "name": "Kaja Kallas on X",
           "url": "https://x.com/kajakallas/status/2132389319088198031"
+        },
+        {
+          "name": "BBC Sport: EU sanctions on Russia include ban on athletes",
+          "url": "https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o"
         }
       ],
       "tags": [
@@ -35,7 +346,8 @@
       ],
       "supersedes": [
         "eu-envoys-agree-sanctions-russian-teams-sport-ban-table-tennis-december-2026"
-      ]
+      ],
+      "modified": "2026-12-14T16:20:00Z"
     },
     {
       "id": "rankings-roundup-2026-12-14",
@@ -66,7 +378,8 @@
           "name": "Hochi Shimbun via docomo (Japanese): Togami rises to career-high ninth",
           "url": "https://topics.smt.docomo.ne.jp/amp/article/hochi/sports/hochi-20261214-OHT1T51238"
         }
-      ]
+      ],
+      "top": true
     },
     {
       "id": "mltt-2026-27-week-8-blasters-beat-spinners-chicago-beat-florida",
@@ -735,7 +1048,6 @@
       "published": "2026-12-13T14:35:00Z",
       "date": "2026-12-13",
       "event": "wtt-finals-hong-kong-2026",
-      "top": true,
       "matches": [
         {
           "label": "Men's singles final",
@@ -2222,7 +2534,7 @@
       "league_table": {
         "comp": "proa-women",
         "label": "Pro A women's table",
-        "as_of": "After Friday's matchday five, two scores still to be confirmed",
+        "as_of": "After matchday five, 11 December",
         "page": "/clubs/pro-a.html",
         "table": {
           "columns": [
@@ -2242,17 +2554,17 @@
                   "l": 1
                 },
                 {
-                  "pos": 1,
-                  "team": "Metz TT",
+                  "pos": 2,
+                  "team": "Saint-Denis",
                   "p": 5,
                   "w": 4,
                   "l": 1
                 },
                 {
                   "pos": 3,
-                  "team": "Saint-Denis",
-                  "p": 4,
-                  "w": 3,
+                  "team": "Metz TT",
+                  "p": 5,
+                  "w": 4,
                   "l": 1
                 },
                 {
@@ -2292,24 +2604,24 @@
                 },
                 {
                   "pos": 9,
-                  "team": "Alliance Nîmes/Montpellier",
-                  "p": 4,
-                  "w": 1,
-                  "l": 3
-                },
-                {
-                  "pos": 9,
-                  "team": "Lys Lille Métropole",
-                  "p": 4,
-                  "w": 1,
-                  "l": 3
-                },
-                {
-                  "pos": 9,
                   "team": "Quimper",
-                  "p": 4,
-                  "w": 1,
+                  "p": 5,
+                  "w": 2,
                   "l": 3
+                },
+                {
+                  "pos": 10,
+                  "team": "Alliance Nîmes/Montpellier",
+                  "p": 5,
+                  "w": 1,
+                  "l": 4
+                },
+                {
+                  "pos": 11,
+                  "team": "Lys Lille Métropole",
+                  "p": 5,
+                  "w": 1,
+                  "l": 4
                 },
                 {
                   "pos": 12,
@@ -2321,7 +2633,7 @@
               ]
             }
           ],
-          "note": "Won and lost from match reports. Teams on the same record share a place here; the official table separates them on points. Matchday 5: Saint-Denis v Nîmes/Montpellier and Lys Lille Métropole v Quimper were played on 11 December; their scores are not yet confirmed, so those four teams show four games."
+          "note": "Won and lost after matchday 5. Order of the top three and bottom four as the FFTT gives it; teams on the same record otherwise share a place."
         },
         "round": {
           "name": "Matchday 5",
@@ -2330,14 +2642,22 @@
               "when": "2026-12-11T18:00:00Z",
               "home": "Saint-Denis",
               "away": "Alliance Nîmes/Montpellier",
-              "status": "scheduled",
+              "score": [
+                3,
+                0
+              ],
+              "status": "finished",
               "round": "Matchday 5"
             },
             {
               "when": "2026-12-11T18:00:00Z",
               "home": "Lys Lille Métropole",
               "away": "Quimper",
-              "status": "scheduled",
+              "score": [
+                2,
+                3
+              ],
+              "status": "finished",
               "round": "Matchday 5"
             },
             {
@@ -3102,7 +3422,7 @@
       "league_table": {
         "comp": "proa-women",
         "label": "Pro A women's table",
-        "as_of": "After Friday's matchday five, two scores still to be confirmed",
+        "as_of": "After matchday five, 11 December",
         "page": "/clubs/pro-a.html",
         "table": {
           "columns": [
@@ -3122,17 +3442,17 @@
                   "l": 1
                 },
                 {
-                  "pos": 1,
-                  "team": "Metz TT",
+                  "pos": 2,
+                  "team": "Saint-Denis",
                   "p": 5,
                   "w": 4,
                   "l": 1
                 },
                 {
                   "pos": 3,
-                  "team": "Saint-Denis",
-                  "p": 4,
-                  "w": 3,
+                  "team": "Metz TT",
+                  "p": 5,
+                  "w": 4,
                   "l": 1
                 },
                 {
@@ -3172,24 +3492,24 @@
                 },
                 {
                   "pos": 9,
-                  "team": "Alliance Nîmes/Montpellier",
-                  "p": 4,
-                  "w": 1,
-                  "l": 3
-                },
-                {
-                  "pos": 9,
-                  "team": "Lys Lille Métropole",
-                  "p": 4,
-                  "w": 1,
-                  "l": 3
-                },
-                {
-                  "pos": 9,
                   "team": "Quimper",
-                  "p": 4,
-                  "w": 1,
+                  "p": 5,
+                  "w": 2,
                   "l": 3
+                },
+                {
+                  "pos": 10,
+                  "team": "Alliance Nîmes/Montpellier",
+                  "p": 5,
+                  "w": 1,
+                  "l": 4
+                },
+                {
+                  "pos": 11,
+                  "team": "Lys Lille Métropole",
+                  "p": 5,
+                  "w": 1,
+                  "l": 4
                 },
                 {
                   "pos": 12,
@@ -3201,7 +3521,7 @@
               ]
             }
           ],
-          "note": "Won and lost from match reports. Teams on the same record share a place here; the official table separates them on points. Matchday 5: Saint-Denis v Nîmes/Montpellier and Lys Lille Métropole v Quimper were played on 11 December; their scores are not yet confirmed, so those four teams show four games."
+          "note": "Won and lost after matchday 5. Order of the top three and bottom four as the FFTT gives it; teams on the same record otherwise share a place."
         },
         "round": {
           "name": "Matchday 5",
@@ -3210,14 +3530,22 @@
               "when": "2026-12-11T18:00:00Z",
               "home": "Saint-Denis",
               "away": "Alliance Nîmes/Montpellier",
-              "status": "scheduled",
+              "score": [
+                3,
+                0
+              ],
+              "status": "finished",
               "round": "Matchday 5"
             },
             {
               "when": "2026-12-11T18:00:00Z",
               "home": "Lys Lille Métropole",
               "away": "Quimper",
-              "status": "scheduled",
+              "score": [
+                2,
+                3
+              ],
+              "status": "finished",
               "round": "Matchday 5"
             },
             {
