@@ -147,10 +147,10 @@ def build(page, site, tg, items, R, hubs):
 </main>'''
         title = f'{t["name"]}: table tennis news, results and reports | Eleven'
         desc = f'{t["name"]}: the latest table tennis news, results and previews from Eleven, with {n} {"story" if n == 1 else "stories"} so far, newest first.'
-        robots = None if n >= 2 else "noindex,follow"
+        robots = None if n >= 3 else "noindex,follow"   # three stories or more (Tom, 14 December 2026)
         open(os.path.join(ROOT, "tag", slug + ".html"), "w", encoding="utf-8").write(page(title, desc, f"{site}/tag/{slug}.html", body, robots=robots))
         built.append((slug, n))
-        if n >= 2:
+        if n >= 3:
             urls.append((f"{site}/tag/{slug}.html", today))
     # Topics index, grouped by kind
     groups = ""

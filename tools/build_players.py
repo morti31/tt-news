@@ -1100,7 +1100,9 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         xp_ = explainers.combined(explainers.pick(["player"] + (["player-kit"] if p.get("equipment") else [])),
                                   explainers.analysis(tags=[p["slug"]], words=[p["name"]], keys=["player:" + p["name"], "page:players"], n=2))
         body = body.replace("</main>", f'{xp_}<p class="small pl-src">{src_line}</p></main>', 1) + components.SCRIPT
-        thin = False   # every profile is indexed and in the sitemap, however light (Tom, 30 November 2026)
+        # Stub profiles outside the world top 400 are kept out of search for now (Tom, 14 December 2026, after AdSense's
+        # "low-value content" refusal); full profiles and ranked top-400 stubs stay indexed. To be reviewed in April 2027.
+        thin = bool(p.get("stub") or p.get("generated")) and not (rk and int(rk.get("rank") or 999) <= 400)
         # Search wording: people search "<name> ranking", "<name> age" and "<name> table tennis" (Search Console, Nov 2026)
         title = (f'{p["name"]}: world ranking No. {rk["rank"]}, results and profile | Eleven' if rk
                  else f'{p["name"]}: world ranking, results and profile | Eleven')

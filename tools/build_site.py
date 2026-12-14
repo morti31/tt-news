@@ -1323,6 +1323,13 @@ def tag_links():
     return {"p": pl, "c": co}
 
 
+def hub_held(ev, schedule):
+    """Minor events (under 3 stars) more than a month away are kept out of search until a month before they start
+    (Tom, 14 December 2026, AdSense "low-value content"): their pages are dates and little else that far out."""
+    import poster_tiers   # the stars shown on the site: Feeder 1, Contender 2, Star Contender 3, Champions and continental 4
+    return poster_tiers.stars(ev) < 3 and (ev.get("start") or "") > (dt.date.today() + dt.timedelta(days=30)).isoformat()
+
+
 def build_hubs(arts):
     """Event hub pages, their calendars, the events index and data/event-index.json."""
     os.makedirs(os.path.join(ROOT, "events"), exist_ok=True)
@@ -1347,13 +1354,13 @@ def build_hubs(arts):
         poster = build_events.poster(ev)
         open(os.path.join(ROOT, "events", ev["id"] + ".html"), "w", encoding="utf-8").write(
             page(f'{g["seo_title"]} | Eleven' if g.get("seo_title") else f'{ev["name"]} {ev["year"]}: results, draw and schedule | Eleven', desc, f'{SITE}/events/{ev["id"]}.html', body,
-                 event_ld(ev, poster), og_image=SITE + poster if poster else None))
+                 event_ld(ev, poster), og_image=SITE + poster if poster else None, robots="noindex,follow" if hub_held(ev, schedule) else None))
         if ev.get("start"):
             open(os.path.join(ROOT, "events", ev["id"] + ".ics"), "w", encoding="utf-8", newline="").write(build_events.calendar(ev, schedule, SITE, stamp))
     open(os.path.join(ROOT, "events", "index.html"), "w", encoding="utf-8").write(
         page("Tournaments | Eleven", "Every major table tennis tournament: WTT events, World Championships, World Cups and continental championships, with draws, results, schedules and news.", f"{SITE}/events/", build_events.index_page(EVENTS, today)))
     json.dump(build_events.event_index(EVENTS), open(os.path.join(ROOT, "data", "event-index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    return [ev["id"] for ev in EVENTS["events"]]
+    return [ev["id"] for ev in EVENTS["events"] if not hub_held(ev, schedule)]
 
 
 def long_day(iso):
