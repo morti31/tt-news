@@ -2036,3 +2036,10 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .pl-latest li { display: grid; grid-template-columns: 4.2em 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line, #e3e5e8); }
 .pl-latest time { font-weight: 700; font-size: 14px; color: var(--muted, #626a76); padding-top: 2px; }
 .pl-latest p { margin: 0; line-height: 1.5; }
+
+/* Support calls to action (Tom, 14 December 2026) */
+.support-cta { margin: 14px 0 0; padding: 12px 14px; font-size: 14px; line-height: 1.45; background: rgba(255, 107, 26, .07); border-radius: 8px; }
+.support-cta a, .support-strip a { font-weight: 700; color: #C2410C; white-space: nowrap; }
+.support-cta a::after, .support-strip a::after { content: " \2192"; }
+.support-strip { border-top: 1px solid var(--line, #e5e5e5); }
+.support-strip p { margin: 0; padding: 14px 0; font-size: 14px; text-align: center; }
