@@ -1431,26 +1431,24 @@ def corrections_page(items):
 def about_page():
     body = f"""<main class="wrap info-wrap">
 <section class="sched-head"><div><h1>About Eleven</h1>
-<p class="lede">Table tennis news, results, rankings and fixtures from around the world, in one place and in English.</p></div></section>
+<p class="lede">Table tennis news from around the world, for people who love the sport.</p></div></section>
 <div class="info-grid"><div class="info-body">
-<h2>Why Eleven exists</h2>
-<p>Table tennis is one of the most played sports in the world, but its news is scattered. The biggest stories often break first in Chinese, Japanese or Korean, results sit on federation sites, and club competitions from the China Super League to the Bundesliga rarely reach English-language readers at all.</p>
-<p>Eleven brings that together: international tournaments, the English game, the major club leagues and equipment news, alongside live results, the ITTF world rankings and a schedule you can add to your own calendar.</p>
-<h2>How we report</h2>
-<p>We follow coverage from federations, organisers and media in English, Chinese, Japanese, Korean, German and French. When a story relies on a quote, figure or claim from an outlet, a federation or an official page, it links to that source in the text, so you can read the original.</p>
-<p>We keep what has been confirmed separate from what has been reported, and say who reported it. Rankings come from the official ITTF list, and fixtures from organisers' published schedules.</p>
-<h2>Who writes Eleven</h2>
-<p>Eleven is edited by Tom Mortimer. Stories are written by the Eleven Team and credited that way, and are checked against their sources before they are published.</p>
-<h2>The editor</h2>
-<p>Tom Mortimer is a freelance sports journalist based in Birmingham. His work has appeared in The Guardian, ESPN, The Independent, Sky Sports and the BBC. He writes about football, European politics and the places where sport and state power meet, and has more than a decade of experience in journalism and digital publishing. He plays table tennis recreationally and is involved with a club in Birmingham.</p>
-<h2>Corrections</h2>
-<p>If we get something wrong, we want to know. Tell us through the <a href="/contact.html">contact page</a> and we will check it and correct the story. Factual corrections are noted at the foot of the story and listed on our <a href="/corrections.html">corrections page</a>, which also explains how we handle them.</p>
+<h2>A note from the editor</h2>
+<p>I started Eleven because I couldn't find what I wanted to read. I've spent years as a sports journalist, writing for The Guardian, ESPN, The Independent, Sky Sports and the BBC, and I play table tennis recreationally at a club in Birmingham. But following the sport in English meant chasing results across federation sites, translating Chinese and Japanese reports, and missing most of the club game entirely.</p>
+<p>So Eleven puts it in one place: the big tournaments, the leagues in China, Germany, Japan and France, the English game, rankings, live scores and a calendar you can add to your phone. It's free to read. No betting ads, ever. We won't sell your data or anything like that. Just pure table tennis, for the fans.</p>
+<p class="info-sign"><em>Tom Mortimer, editor</em></p>
+<h2>How we work</h2>
+<p>We read coverage in English, Chinese, Japanese, Korean, German and French, and link to the original whenever a story relies on someone else's reporting. If something has been reported but not confirmed, we say so. Rankings come from the official ITTF list, and fixtures from organisers' published schedules.</p>
+<h2>Spotted a mistake?</h2>
+<p>Tell us through the <a href="/contact.html">contact page</a> and we'll fix it and note the change at the foot of the story. Every correction is listed on the <a href="/corrections.html">corrections page</a>.</p>
+<h2>Support Eleven</h2>
+<p>Eleven is independent, with no publisher behind it. If you enjoy it and want to help keep it going, you can <a href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener">buy me a coffee on Ko-fi</a>. Reading and sharing it helps just as much.</p>
 <h2>Photos and illustrations</h2>
 <p>Photos are used under Creative Commons and other free licences, with the photographer and licence credited on each image. Illustrations are drawn for Eleven.</p>
 </div>
 </div>
 </main>"""
-    return page("About | Eleven", "About Eleven: table tennis news, results, rankings and fixtures from around the world.", f"{SITE}/about.html", body)
+    return page("About | Eleven", "About Eleven: independent table tennis news, results, rankings and fixtures from around the world, for the fans.", f"{SITE}/about.html", body)
 
 
 def privacy_page():
