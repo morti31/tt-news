@@ -319,5 +319,29 @@ def lima():
     b.append(ball(380, 270, arc_from=(150, 294)))
     svg("lima", "Line drawing of Lima Cathedral on the Plaza de Armas, with yellow colonial balconies and a table tennis table in front", "\n".join(b), defs)
 
-houston(); wellingborough(); montpellier(); dimpled(); tashkent(); lima()
+def stockholm():
+    """Stockholm City Hall across the water, for the 1967 World Championships."""
+    defs = hatch("h1", 4, 45, 0.6) + hatch("h2", 6, 0, 0.5)
+    b = []
+    # long brick wing and tower
+    b.append('<path d="M70 232 L70 150 L90 134 L330 134 L350 150 L350 232 Z" stroke-width="1.6"/>')
+    b.append('<path d="M90 134 L90 150 L70 150 M90 150 L330 150 L330 134 M330 150 L350 150" stroke-width=".8"/>')
+    b.append('<rect x="70" y="200" width="280" height="32" fill="url(#h1)" stroke-width="1"/>')
+    b.append(windows_grid(90, 156, 240, 42, 14, 2, 4, False))
+    b.append('<path d="M350 232 L354 70 L406 70 L410 232 Z" stroke-width="1.6"/>')
+    b.append('<path d="M382 72 L406 72 L410 232 L386 232 Z" fill="url(#h2)" stroke-width=".8"/>')
+    b.append('<path d="M360 70 L360 48 L400 48 L400 70 M364 48 Q380 20 396 48 M380 26 L380 10" stroke-width="1.4"/>')
+    b.append('<path d="M372 10 L388 10 M374 5 L378 10 M380 2 L380 10 M386 5 L382 10" stroke-width="1"/>')
+    for y in (92, 112):
+        b.append(f'<line x1="373" y1="{y}" x2="373" y2="{y+10}" stroke-width="2"/>')
+    # quay and water
+    b.append('<line x1="0" y1="232" x2="640" y2="232" stroke-width="1.4"/>')
+    for i, y in enumerate((244, 254, 262)):
+        for x in range(30 + i * 34, 600, 118):
+            b.append(f'<path d="M{x} {y} q10 -4 20 0 t20 0" stroke-width=".6"/>')
+    b.append(table(160, 290, 320, legs=True))
+    b.append(ball(400, 262, arc_from=(210, 284)))
+    svg("stockholm", "Line drawing of Stockholm City Hall across the water, with a table tennis table in front", "\n".join(b), defs)
+
+houston(); wellingborough(); montpellier(); dimpled(); tashkent(); lima(); stockholm()
 print("done")
