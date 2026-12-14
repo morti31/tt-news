@@ -943,6 +943,7 @@ def article_page(a, others, brief=False):
   {explainers.combined(explainers.for_story(a, ev), explainers.analysis(next((it["all"] for it in TAG_ITEMS if it["url"] == f"/news/{a['slug']}.html"), []), exclude=f"/news/{a['slug']}.html", n=1))}
   {chop_note(a)}
   {correction_note(a)}
+  <p class="support-cta"><b>Free, independent, no betting ads.</b> Support from readers keeps Eleven running. <a href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener">Support Eleven</a></p>
   {f'<section class="article-sources"><h2>Sources</h2><ul>{sources}</ul></section>' if sources else '<div class="article-sources article-end"></div>'}
   {build_tags.topics(TG, TAGFULL.get(a.get("story_id") or a["slug"], []))}
   <section class="comments" id="comments" data-pagefind-ignore><h2>Comments <span class="cm-count"></span></h2>

@@ -670,6 +670,7 @@ def hub(ev, items, schedule, today, news):
 </div>
 <aside class="article-side">
   <section class="panel hub-facts"><h2 class="panel-title">Event guide</h2><dl>{facts}</dl></section>
+  <p class="support-cta"><b>Free, independent, no betting ads.</b> Support from readers keeps Eleven running. <a href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener">Support Eleven</a></p>
   <div class="ad ad-side" data-ad="sidebar"></div>
   <section class="panel"><h2 class="panel-title">Coming up</h2><ul id="events" class="events" data-count="5"></ul>
     <a class="panel-link" href="/events/">All events</a></section>

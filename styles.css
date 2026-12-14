@@ -2043,3 +2043,11 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .support-cta a::after, .support-strip a::after { content: " \2192"; }
 .support-strip { border-top: 1px solid var(--line, #e5e5e5); }
 .support-strip p { margin: 0; padding: 14px 0; font-size: 14px; text-align: center; }
+
+.support-card { display: none; margin-top: 24px; padding: 16px; background: rgba(255, 107, 26, .07); border-radius: 8px; }
+.support-card .rule-title { margin-top: 0; }
+.support-card p { margin: 8px 0 12px; font-size: 14px; line-height: 1.5; }
+.support-btn { display: inline-block; padding: 8px 14px; border-radius: 6px; background: #C2410C; color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+.support-btn:hover { background: #9a3412; }
+.article-body ~ .support-cta { margin: 24px 0; }
+@media (min-width: 981px) { .support-card { display: block; } .tops .support-cta { display: none; } }
