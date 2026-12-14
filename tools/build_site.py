@@ -1297,6 +1297,14 @@ def write_redirects():
     for ev in EVENTS["events"]:
         if ev["id"] not in used and (ev.get("start") or "") >= "2024":
             moves[ev["id"]] = f'/events/{ev["id"]}.html'
+    # An undated event tag (/tag/wtt-feeder-chennai) goes to its latest dated tag page (/tag/wtt-feeder-chennai-2026):
+    # Google found the undated forms in old links and reports them as 404s (Search Console, December 2026)
+    latest = {}
+    for s_ in used:
+        m_ = re.match(r"(.+)-(20\d\d)$", s_)
+        if m_ and m_.group(1) not in used and m_.group(1) not in moves:
+            latest[m_.group(1)] = max(latest.get(m_.group(1), ""), s_)
+    moves.update({base: f"/tag/{s_}" for base, s_ in latest.items()})
     json.dump(moves, open(os.path.join(ROOT, "data", "tag-redirects.json"), "w", encoding="utf-8"), separators=(",", ":"))
     # A quick update that grew into a full article keeps its story id but moves to the article's slug: the old
     # /news/<story id> address (shared, indexed) would otherwise be a 404. Only stories with an article are listed,
