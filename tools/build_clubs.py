@@ -651,9 +651,13 @@ def build(page, site, stories):
     for lg in LEAGUES:
         body, season = league_page(lg, stories, now)
         what = "table, results and fixtures" if len(lg["comps"]) == 1 else "men's and women's tables, results and fixtures"
+        title = f'{lg["name"]} {season}: tables, results and fixtures | Eleven'
+        desc = f'{lg["name"]} {season} ({lg["country"]}): {what}, plus the latest news.'
+        if lg["slug"] == "british-league":   # people search "british league table tennis" (Search Console, Dec 2026)
+            title = f"British League table tennis {season}: men's and women's tables and results | Eleven"
+            desc = f"British League table tennis {season} (the British Clubs League): {what}, plus the latest news."
         open(os.path.join(ROOT, "clubs", f'{lg["slug"]}.html'), "w", encoding="utf-8").write(page(
-            f'{lg["name"]} {season}: tables, results and fixtures | Eleven',
-            f'{lg["name"]} {season} ({lg["country"]}): {what}, plus the latest news.',
+            title, desc,
             f'{site}/clubs/{lg["slug"]}.html', body))
         urls.append((f'{site}/clubs/{lg["slug"]}.html', today))
     import club_pages

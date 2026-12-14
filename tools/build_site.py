@@ -1167,7 +1167,7 @@ def main():
         items.sort(key=lambda x: x[0], reverse=True)
         desc = f'The official ITTF world table tennis rankings, {R["label"].split(", ", 1)[1]}: every ranked man and woman with points and movement.'
         open(os.path.join(ROOT, "rankings.html"), "w", encoding="utf-8").write(
-            page("World rankings: men, women and doubles | Eleven", desc, f"{SITE}/rankings.html", build_rankings.body(R, items, tag_links()).replace('<main class="wrap rk">', '<main class="wrap rk">' + components.subnav("players", "/rankings.html"), 1)))
+            page("Table tennis world rankings (ITTF and WTT): men, women and doubles | Eleven", desc, f"{SITE}/rankings.html", build_rankings.body(R, items, tag_links()).replace('<main class="wrap rk">', '<main class="wrap rk">' + components.subnav("players", "/rankings.html"), 1)))
     open(os.path.join(ROOT, "contact.html"), "w", encoding="utf-8").write(contact_page())
     open(os.path.join(ROOT, "privacy.html"), "w", encoding="utf-8").write(privacy_page())
     corr = [(f"/news/{a['slug']}.html", a["title"], a.get("corrections") or []) for a in arts]

@@ -1,0 +1,57 @@
+{
+ "seo_title": "Europe Top 16 Cup 2027: dates, format and contenders",
+ "seo_desc": "The Europe Top 16 Cup runs from 28 to 31 January 2027 in Montreux: how players got in last time, the 2026 champions and Europe's top-ranked contenders.",
+ "strip": [["2", "titles"], ["16", "players in each main draw (2026)"], ["4", "days"]],
+ "lead": [
+  "The Europe Top 16 Cup 2027 runs from 28 to 31 January 2027 in Montreux, Switzerland. It is an invitation event for Europe's leading players, with a men's singles and a women's singles title.",
+  "The ETTU has not yet published the 2027 field."
+ ],
+ "sections": [
+  {
+   "id": "format",
+   "title": "How players got in last time",
+   "short": "Qualification",
+   "top": true,
+   "paras": [
+    "In 2026 each singles event had a main draw of 16, played as a straight knockout. Fourteen players went in directly on the European (ETTU) ranking, and eight more played a qualifying tournament for the last two places.",
+    "The reigning European champion and the Top 16 holder also had places without using up a ranking spot. If the same rule applies in 2027, that covers the European champions [Félix Lebrun](/players/felix-lebrun.html) and [Elizabet Abraamian](/players/elizabet-abraamian.html), and the holders [Alexis Lebrun](/players/alexis-lebrun.html) and [Sabine Winter](/players/sabine-winter.html)."
+   ],
+   "note": "These are the 2026 rules. The ETTU has not published them for 2027."
+  },
+  {
+   "id": "champions-2026",
+   "title": "2026 champions",
+   "top": true,
+   "paras": ["Alexis Lebrun kept the men's title in February 2026. Winter won the women's title, taking the final against [Bernadette Szőcs](/players/bernadette-szocs.html) 11-4, 11-4, 11-4."],
+   "table": {
+    "head": ["Event", "Champion", "Runner-up", "Final"],
+    "rows": [
+     ["Men's singles", "Alexis Lebrun (FRA)", "Darko Jorgić (SLO)", "3-1"],
+     ["Women's singles", "Sabine Winter (GER)", "Bernadette Szőcs (ROU)", "3-0"]
+    ]
+   }
+  },
+  {
+   "id": "contenders",
+   "title": "Europe's highest-ranked players",
+   "short": "Contenders",
+   "dynamic": "europe",
+   "paras": ["The leading Europeans in the world ranking. Places in Montreux are decided by the separate European ranking, so this is a guide to the likely field, not the entry list."]
+  },
+  {
+   "id": "history",
+   "title": "Records",
+   "paras": [
+    "Jan-Ove Waldner and Timo Boll share the men's record of seven titles. Beatrix Kisházi holds the women's record with four."
+   ]
+  }
+ ],
+ "sources": [
+  ["ETTU: 2027 CCB Europe Top 16 Cup", "https://www.ettu.org/event/2027-ccb-europe-top-16-cup/"],
+  ["ETTU: Europe's elite set for Montreux (2026 qualification)", "https://www.ettu.org/europes-elite-set-for-montreux-as-55th-ccb-europe-top-16-cup-approaches/"],
+  ["ETTU: Europe Top 16 history", "https://www.ettu.org/europe-top-16/"],
+  ["The Star: 2026 finals", "https://www.thestar.com.my/news/world/2026/02/09/france039s-alexis-lebrun-defends-european-top-16-title"],
+  ["Wikipedia: 2026 Europe Top 16 Cup", "https://en.wikipedia.org/wiki/2026_Europe_Top_16_Cup"]
+ ],
+ "countdown": "2027-01-28T09:00:00Z"
+}

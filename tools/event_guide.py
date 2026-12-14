@@ -13,6 +13,7 @@ from html import escape as e
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 COUNTRY = {"United States": "USA"}
+EUROPE = set("ALB AND ARM AUT AZE BEL BIH BLR BUL CRO CYP CZE DEN ENG ESP EST FIN FRA GBR GEO GER GRE HUN IRL ISL ISR ITA KOS LAT LIE LTU LUX MDA MKD MLT MNE MON NED NIR NOR POL POR ROU RUS SCO SLO SMR SRB SUI SVK SWE TUR UKR WAL".split())
 
 
 def load(eid):
@@ -65,6 +66,8 @@ def _dynamic(kind, ev):
         pass
     if kind == "rankings":
         cols = [("Men", r.get("men", [])[:10]), ("Women", r.get("women", [])[:10])]
+    elif kind == "europe":
+        cols = [(g, [x for x in r.get(k, []) if x.get("nat") in EUROPE][:10]) for g, k in (("Men", "men"), ("Women", "women"))]
     else:
         code = COUNTRY.get(ev.get("country"), "")
         cols = [("Men", [x for x in r.get("men", []) if x.get("nat") == code][:5]), ("Women", [x for x in r.get("women", []) if x.get("nat") == code][:5])]

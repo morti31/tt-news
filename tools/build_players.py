@@ -1113,6 +1113,14 @@ def build(page, site, tag_items, hubs, R, roster, tg):
         if rk:
             lead += f', ranked world No. {rk["rank"]}{f" in {sing} singles" if sing else ""}'
         desc = lead + ". Results, titles, rankings and news on Eleven."
+        if rk:
+            # "<name> ranking" is the search: answer it in the first words (Search Console, Dec 2026)
+            as_of = dt.date.fromisoformat(RANK_DATE[:10]).strftime("%B %Y") if RANK_DATE else ""
+            desc = f'{p["name"]} is world No. {rk["rank"]}{f" in {sing} singles" if sing else ""}{f" ({as_of} ITTF ranking)" if as_of else ""}. '
+            if country:
+                who = f"{a_}-year-old from" if a_ else "Table tennis player from"
+                desc += f'{who} {country.replace("Chinese Taipei", "Taiwan")}. '
+            desc += "Results, titles and news on Eleven."
         person = {"@context": "https://schema.org", "@type": "ProfilePage", "url": f"{site}/players/{p['slug']}.html",
                   "mainEntity": {k: v for k, v in {"@type": "Person", "name": p["name"], "birthDate": born or None,
                                                    "nationality": p.get("nat") or None, "jobTitle": "Table tennis player",
