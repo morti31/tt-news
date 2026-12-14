@@ -1,7 +1,75 @@
 {
-  "updated": "2026-12-13T20:30:00Z",
+  "updated": "2026-12-14T00:10:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "chile-national-championships-2026-rios-gomez-singles-titles",
+      "category": "International",
+      "kind": "Update",
+      "lang": "Spanish",
+      "headline": "Valentina Rios and Gustavo Gomez win Chile's national table tennis titles",
+      "summary": "Rios and Gomez each won their singles final 3-0 in Santiago to qualify directly for the 2027 South American Championships in Brazil.",
+      "published": "2026-12-14T00:10:00Z",
+      "date": "2026-12-14",
+      "matches": [
+        {
+          "label": "Women's singles final",
+          "event": "Chilean National Championships",
+          "sides": [
+            {
+              "name": "Valentina Rios",
+              "nat": "CHI"
+            },
+            {
+              "name": "Sofia Vega",
+              "nat": "CHI"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Men's singles final",
+          "event": "Chilean National Championships",
+          "sides": [
+            {
+              "name": "Gustavo Gomez",
+              "nat": "CHI"
+            },
+            {
+              "name": "Eusebio Vos",
+              "nat": "CHI"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        }
+      ],
+      "body": [
+        "Valentina Rios and Gustavo Gomez are Chile's national champions after [winning their singles finals 3-0](https://fechiteme.cl/ns/2026/12/13/valentina-rios-y-gustavo-gomez-campeones-nacionales-2026-%F0%9F%87%A8%F0%9F%87%B1%F0%9F%8F%93/) at the Olympic Training Centre in Santiago. Rios beat Sofia Vega of Valparaíso, and Gomez beat Eusebio Vos.",
+        "Both titles carry a direct place at the South American Championships in Brazil in March 2027, a tournament that is in turn a qualifier for the 2027 Pan American Games in Lima.",
+        "The champions both came home from September's South American Games in Santa Fe with gold. Gomez, 32 and ranked 118th in the world, [won the mixed doubles with Daniela Ortega](https://www.latercera.com/el-deportivo/noticia/daniela-ortega-y-gustavo-gomez-le-dan-el-oro-a-chile-en-el-tenis-de-mesa-de-los-juegos-suramericanos-2026/), and Rios, 24 and ranked 169th, was in the [Chile side that took the women's team title](https://www.emol.com/noticias/Deportes/2026/09/26/1212506/tenisdemesa-femenino-odesur-oro-medalllero.html).",
+        "Ortega and Felipe Olivares won the bronze medals in Santiago."
+      ],
+      "sources": [
+        {
+          "name": "Chilean Table Tennis Federation: national champions 2026 (Spanish)",
+          "url": "https://fechiteme.cl/ns/2026/12/13/valentina-rios-y-gustavo-gomez-campeones-nacionales-2026-%F0%9F%87%A8%F0%9F%87%B1%F0%9F%8F%93/"
+        },
+        {
+          "name": "La Tercera: mixed doubles gold at the South American Games (Spanish)",
+          "url": "https://www.latercera.com/el-deportivo/noticia/daniela-ortega-y-gustavo-gomez-le-dan-el-oro-a-chile-en-el-tenis-de-mesa-de-los-juegos-suramericanos-2026/"
+        },
+        {
+          "name": "Emol: Chile's women win South American Games team gold (Spanish)",
+          "url": "https://www.emol.com/noticias/Deportes/2026/09/26/1212506/tenisdemesa-femenino-odesur-oro-medalllero.html"
+        }
+      ]
+    },
     {
       "id": "ttbl-2026-27-matchday-10-dusseldorf-autumn-title-kallberg",
       "category": "Clubs",
