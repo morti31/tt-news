@@ -260,7 +260,7 @@
   }
   let curCat = "All";
   function drawWatch(pick, hub) {
-    $("watch").innerHTML = `<div class="wrap"><div class="sec-head"><h2 id="watch-h">Watch</h2>${hub ? `<a href="${esc(hub.url)}">${esc(hub.name)} ${esc(hub.year)} highlights</a>` : ""}</div>
+    $("watch").innerHTML = `<div class="wrap"><div class="sec-head"><h2 id="watch-h">Watch</h2>${hub ? `<a href="${esc(hub.url)}">${esc(hub.name)} ${esc(hub.year)} highlights</a>` : ""}</div><p class="sec-intro">Highlights and full matches from the past few days.</p>
       <div class="rail">${pick.map((v) => `<figure class="video">
         <button type="button" class="yt" data-yt="${esc(v.id)}" aria-label="Play video: ${esc(v.title)}">
           <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span>
@@ -293,7 +293,7 @@
         <span class="cl-tile-when">${!recent && r.start <= today ? '<span class="live-dot"></span>On now' : esc(recent ? "Finished " + fmt(r.end) : span(r))}</span>
         ${r.pick ? `<span class="cl-tile-pick">${recent ? "" : '<span class="small-label">Pick of the round</span>'}${esc(r.pick)}</span>` : ""}</span></a>`;
     const first = up.length ? "up" : "past";
-    $("club-row").innerHTML = `<div class="sec-head"><h2 id="clrow-h">Club competitions</h2><a href="/clubs/">All leagues</a></div>
+    $("club-row").innerHTML = `<div class="sec-head"><h2 id="clrow-h">Club competitions</h2><a href="/clubs/">All leagues</a></div><p class="sec-intro">The weekly leagues in China, Germany, Japan, France and beyond.</p>
       <div class="ev-tabs" role="tablist" aria-label="Club competitions">
         <button type="button" role="tab" data-ev="up" aria-selected="${first === "up"}"${up.length ? "" : " disabled"}>Upcoming</button>
         <button type="button" role="tab" data-ev="past" aria-selected="${first === "past"}"${past.length ? "" : " disabled"}>Recent</button></div>
@@ -316,7 +316,7 @@
     const tile = (h, recent) => `<a class="ev-tile" href="${esc(h.url)}"><picture>${h.tile && h.tile_w ? `<source type="image/webp" srcset="${esc(h.tile_w)}">` : ""}<img src="${esc(h.tile || h.poster)}" alt="" loading="lazy"></picture>
         <h3>${esc(h.name)}</h3><span>${recent ? `Finished ${fmt(h.end)} · Results` : h.start <= today ? "On now" : `${fmt(h.start)} to ${fmt(h.end)}`}</span></a>`;
     const first = up.length ? "up" : "past";
-    $("ev-row").innerHTML = `<div class="sec-head"><h2 id="evrow-h">Major events</h2><a href="/events/">All events</a></div>
+    $("ev-row").innerHTML = `<div class="sec-head"><h2 id="evrow-h">Major events</h2><a href="/events/">All events</a></div><p class="sec-intro">The biggest dates of the season.</p>
       <div class="ev-tabs" role="tablist" aria-label="Major events">
         <button type="button" role="tab" data-ev="up" aria-selected="${first === "up"}"${up.length ? "" : " disabled"}>Upcoming</button>
         <button type="button" role="tab" data-ev="past" aria-selected="${first === "past"}"${past.length ? "" : " disabled"}>Recent</button></div>
@@ -475,7 +475,7 @@
   function renderFeatures() {
     const fs = [...data.features].sort((a, b) => b.published.localeCompare(a.published)).slice(0, 3);
     if (!fs.length) return;
-    $("feat-row").innerHTML = `<div class="sec-head"><h2 id="feat-h">Analysis</h2><a href="/features/">All analysis</a></div><div class="feat-grid" style="--n:${fs.length}">` +
+    $("feat-row").innerHTML = `<div class="sec-head"><h2 id="feat-h">Analysis</h2><a href="/features/">All analysis</a></div><p class="sec-intro">Longer reads on the players, the tactics and the history behind the results.</p><div class="feat-grid" style="--n:${fs.length}">` +
       fs.map((f) => `<article class="feat"><a href="${esc(f.url)}">${f.cover ? `<img src="${esc(f.cover)}" alt="" loading="lazy">` : ""}
         <span class="kicker" style="color:var(--ball)">${esc(f.kind)}</span><h3>${esc(f.title)}</h3><p>${esc(f.standfirst)}</p><span class="meta">By ${esc(f.author)}</span></a></article>`).join("") + "</div>";
   }
@@ -488,3 +488,11 @@
   window.addEventListener("hashchange", () => { fromHash(); window.scrollTo(0, 0); });
   fromHash();
 })();
+
+// From the editor: a short note above Latest, from data/editor.json {"text", "until": "YYYY-MM-DD"} (Tom writes it; hidden when empty or past its date)
+fetch("/data/editor.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).then((n) => {
+  const el = document.getElementById("ed-note");
+  if (!el || !n || !n.text || (n.until && n.until < new Date().toISOString().slice(0, 10))) return;
+  el.innerHTML = '<p class="ed-kicker">From the editor</p><p>' + n.text.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])) + '</p><p class="ed-sign">Tom Mortimer</p>';
+  el.hidden = false;
+}).catch(() => {});

@@ -56,7 +56,7 @@ NAV = """<header class="masthead"><div class="wrap masthead-inner">
 
 FOOT = """<div class="wrap ad-wrap"><div class="ad ad-leader" data-ad="bottom"></div></div>
 <footer class="footer"><div class="wrap"><p class="foot-mark">Eleven<span class="ball" aria-hidden="true"></span></p>
-<nav class="foot-links" aria-label="Footer"><a href="/about.html">About</a><a href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener">Support Eleven</a><a href="/contact.html">Contact</a><a href="/events/">Tournaments</a><a href="/news/">News</a><a href="/guide/">Guide</a><a href="/schedule.html">Calendar</a><a href="/contact.html#advertise">Advertise</a><a href="/corrections.html">Corrections</a><a href="/privacy.html">Privacy</a><a href="/privacy.html" data-consent-open>Privacy settings</a></nav>
+<nav class="foot-links" aria-label="Footer"><a href="/about.html">About</a><a href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener">Support Eleven</a><a href="/contact.html?topic=Club%20news">Send us club news</a><a href="/contact.html">Contact</a><a href="/events/">Tournaments</a><a href="/news/">News</a><a href="/guide/">Guide</a><a href="/schedule.html">Calendar</a><a href="/contact.html#advertise">Advertise</a><a href="/corrections.html">Corrections</a><a href="/privacy.html">Privacy</a><a href="/privacy.html" data-consent-open>Privacy settings</a></nav>
 <p>Table tennis news, results and fixtures from around the world.</p></div></footer>"""
 
 
@@ -1493,7 +1493,7 @@ def contact_page():
   <label>Your name<input name="name" required autocomplete="name"></label>
   <label>Email<input name="email" type="email" required autocomplete="email" placeholder="name@example.com"></label>
   <label>What's it about?<select name="topic">
-    <option>General enquiry</option><option>Story tip</option><option>Correction</option><option>Advertising</option></select></label>
+    <option>General enquiry</option><option>Story tip</option><option>Club news</option><option>Correction</option><option>Advertising</option></select></label>
   <label>Message<textarea name="message" rows="6" required></textarea></label>
   <p class="form-error" id="form-error" role="alert" hidden></p>
   <button class="btn btn-primary" type="submit">Send message</button>

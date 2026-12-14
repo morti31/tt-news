@@ -691,6 +691,11 @@ h1, h2, h3 { font-family: var(--head-font); letter-spacing: -.02em; }
 
 /* Section headings: bold title over a heavy rule */
 .sec-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px solid var(--ink); padding-bottom: 8px; margin: 0; }
+.sec-intro { margin: 8px 0 4px; font-size: 14px; color: var(--muted, #666); }
+.ed-note { margin: 0 0 20px; padding: 14px 16px; border-left: 4px solid var(--ball, #ff6b1a); background: rgba(255, 107, 26, .07); border-radius: 0 8px 8px 0; }
+.ed-note p { margin: 0 0 6px; font-size: 15px; line-height: 1.5; }
+.ed-note .ed-kicker { font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--ball, #ff6b1a); }
+.ed-note .ed-sign { margin: 0; font-size: 13px; font-style: italic; }
 .sec-head h2 { font-size: 22px; font-weight: 800; margin: 0; }
 .sec-head a { font-size: 13px; font-weight: 700; text-decoration: none; }
 .rule-title, .panel-title { font: 800 13px var(--head-font); letter-spacing: .08em; text-transform: uppercase; margin: 0 0 8px; padding-bottom: 8px; border-bottom: 3px solid var(--ink); }

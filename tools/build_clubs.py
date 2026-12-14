@@ -527,7 +527,7 @@ def hub(stories, now):
     clubs_news = [s for s in stories if s.get("category") == "Clubs"]
     chips = "".join(f'<a href="/clubs/{lg["slug"]}.html"><span class="fi fi-{lg["flag"]}" aria-hidden="true"></span>{e(lg["name"])}</a>' for lg in LEAGUES)
     return f'''<main class="wrap cl-page">
-<section class="sched-head"><div><h1>Club game</h1><p class="lede">Tables, results, fixtures and news from the leagues where the world's best play: Germany, China, Japan, France, Britain, Europe, the United States and India.</p></div></section>
+<section class="sched-head"><div><h1>Club game</h1><p class="lede">Tables, results, fixtures and news from the leagues where the world's best play: Germany, China, Japan, France, Britain, Europe, the United States and India.</p><p class="sec-intro">Play for a club or follow a league we don't cover? <a href="/contact.html?topic=Club%20news">Send us your club's news</a>.</p></div></section>
 <nav class="cl-chips" aria-label="Leagues">{chips}</nav>
 {explainers.combined(explainers.pick(["clubs"]), explainers.analysis(words=explainers.HUB_WORDS["clubs"], keys=["page:clubs"], n=2), "top")}
 <div class="cl-hub-top">
