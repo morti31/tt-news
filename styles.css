@@ -2043,8 +2043,10 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .sup-ico { width: 38px; height: 38px; flex: none; display: block; }
 .support-cta a, .support-strip a { font-weight: 700; color: #C2410C; white-space: nowrap; }
 .support-cta a::after, .support-strip a::after { content: " \2192"; }
-.support-strip { border-top: 1px solid var(--line, #e5e5e5); }
-.support-strip p { margin: 0; padding: 14px 0; font-size: 14px; text-align: center; }
+.support-strip { background: #FDF0E7; border-top: 1px solid #C2410C; }
+.support-strip .wrap { display: flex; gap: 12px; align-items: center; justify-content: center; padding-top: 12px; padding-bottom: 12px; }
+.support-strip .sup-ico { width: 34px; height: 34px; }
+.support-strip p { margin: 0; padding: 0; font-size: 14px; text-align: left; }
 
 .support-card { display: none; margin-top: 8px; padding: 16px; background: #FDF0E7; border-left: 4px solid #C2410C; }
 .sup-head { display: flex; gap: 12px; align-items: center; }
@@ -2055,3 +2057,4 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .article-body ~ .support-cta { margin: 24px 0; }
 @media (min-width: 981px) { .support-card { display: block; } .tops .support-cta { display: none; } }
 @media (prefers-color-scheme: dark) { .support-cta, .support-card { background: #2a1a12; } .support-cta a, .sup-head h2 { color: #fdba74; } }
+@media (prefers-color-scheme: dark) { .support-strip { background: #2a1a12; } .support-strip a { color: #fdba74; } }
