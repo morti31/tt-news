@@ -50,12 +50,13 @@ NAV = """<header class="masthead"><div class="wrap masthead-inner">
 <li><a href="/">Home</a></li><li><a href="/events/">Tournaments</a></li><li><a href="/rankings.html">Players</a></li><li><a href="/clubs/">Club game</a></li>
 <li><a href="/features/">Analysis</a></li><li><a href="/guide/">Guide</a></li>
 </ul></nav>
+<a class="kofi-btn" href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener" aria-label="Support Eleven on Ko-fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span>Support</span></a>
 <a class="sx-btn" href="/search.html" data-search-open aria-label="Search Eleven"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></a>
 </div></header>"""
 
 FOOT = """<div class="wrap ad-wrap"><div class="ad ad-leader" data-ad="bottom"></div></div>
 <footer class="footer"><div class="wrap"><p class="foot-mark">Eleven<span class="ball" aria-hidden="true"></span></p>
-<nav class="foot-links" aria-label="Footer"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/events/">Tournaments</a><a href="/news/">News</a><a href="/guide/">Guide</a><a href="/schedule.html">Calendar</a><a href="/contact.html#advertise">Advertise</a><a href="/corrections.html">Corrections</a><a href="/privacy.html">Privacy</a><a href="/privacy.html" data-consent-open>Privacy settings</a></nav>
+<nav class="foot-links" aria-label="Footer"><a href="/about.html">About</a><a href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener">Support Eleven</a><a href="/contact.html">Contact</a><a href="/events/">Tournaments</a><a href="/news/">News</a><a href="/guide/">Guide</a><a href="/schedule.html">Calendar</a><a href="/contact.html#advertise">Advertise</a><a href="/corrections.html">Corrections</a><a href="/privacy.html">Privacy</a><a href="/privacy.html" data-consent-open>Privacy settings</a></nav>
 <p>Table tennis news, results and fixtures from around the world.</p></div></footer>"""
 
 
