@@ -2040,7 +2040,7 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 /* Support calls to action (Tom, 14 December 2026) */
 .support-cta { display: flex; gap: 12px; align-items: center; margin: 14px 0 0; padding: 12px 14px; font-size: 14px; line-height: 1.45; background: #FDF0E7; border-left: 4px solid #C2410C; }
 .support-cta p { margin: 0; }
-.sup-ico { width: 38px; height: 38px; flex: none; display: block; }
+.sup-ico { width: 44px; height: 44px; flex: none; display: block; }
 .support-cta a, .support-strip a { font-weight: 700; color: #C2410C; white-space: nowrap; }
 .support-cta a::after, .support-strip a::after { content: " \2192"; }
 .support-strip { background: #FDF0E7; border-top: 1px solid #C2410C; }
