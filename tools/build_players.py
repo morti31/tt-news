@@ -1118,8 +1118,8 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             as_of = dt.date.fromisoformat(RANK_DATE[:10]).strftime("%B %Y") if RANK_DATE else ""
             desc = f'{p["name"]} is world No. {rk["rank"]}{f" in {sing} singles" if sing else ""}{f" ({as_of} ITTF ranking)" if as_of else ""}. '
             if country:
-                who = f"{a_}-year-old from" if a_ else "Table tennis player from"
-                desc += f'{who} {country.replace("Chinese Taipei", "Taiwan")}. '
+                from_ = f"{a_}-year-old from" if a_ else "Table tennis player from"
+                desc += f'{from_} {country.replace("Chinese Taipei", "Taiwan")}. '
             desc += "Results, titles and news on Eleven."
         person = {"@context": "https://schema.org", "@type": "ProfilePage", "url": f"{site}/players/{p['slug']}.html",
                   "mainEntity": {k: v for k, v in {"@type": "Person", "name": p["name"], "birthDate": born or None,
