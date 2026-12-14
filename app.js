@@ -467,7 +467,7 @@
   });
   const fromHash = () => {
     const h = decodeURIComponent(location.hash.slice(1));
-    const cat = ["International", "England", "Clubs", "Equipment"].includes(h) ? h : "All";
+    const cat = ["Clubs", "Equipment"].includes(h) ? h : "All";
     document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.cat === cat)));
     show(cat);
   };
