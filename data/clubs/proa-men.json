@@ -1,9 +1,9 @@
 {
  "id": "proa-men",
  "auto": false,
- "updated": "2026-12-07T08:32:34Z",
+ "updated": "2026-12-15T00:20:00Z",
  "season": "2026-27",
- "status": "Regular season, matchday 7 played on 24 November (Chartres were docked their 3-2 win over Roanne and their matchday 6 result after fielding John Oyebode, who has been excluded for the season); matchday 8 on 14 December",
+ "status": "Regular season, matchday 7 played on 24 November (Chartres were docked their 3-2 win over Roanne and their matchday 6 result after fielding John Oyebode, who has been excluded for the season); matchday 8 played on 14 December; matchday 9 from 5 January",
  "source": {
   "name": "FFTT",
   "url": "https://www.fftt.com/championnats-pro-a-pro-b/"
@@ -21,83 +21,83 @@
     "rows": [
      {
       "pos": 1,
-      "team": "Loire Nord TT (Roanne)",
-      "p": 7,
-      "w": 6,
-      "l": 1,
-      "pts": 24
-     },
-     {
-      "pos": 1,
       "team": "GV Hennebont",
-      "p": 7,
-      "w": 5,
+      "p": 8,
+      "w": 6,
+      "l": 2,
+      "pts": 28
+     },
+     {
+      "pos": 2,
+      "team": "Loire Nord TT (Roanne)",
+      "p": 8,
+      "w": 6,
       "l": 2,
       "pts": 24
      },
      {
-      "pos": 3,
-      "team": "SPO Rouen",
-      "p": 7,
+      "pos": 2,
+      "team": "Bruille",
+      "p": 8,
       "w": 5,
-      "l": 2,
-      "pts": 21
+      "l": 3,
+      "pts": 24
      },
      {
-      "pos": 4,
-      "team": "Bruille",
-      "p": 7,
-      "w": 4,
+      "pos": 2,
+      "team": "TFTT Thorigné-Fouillard",
+      "p": 8,
+      "w": 5,
       "l": 3,
-      "pts": 20
+      "pts": 24
      },
      {
       "pos": 5,
-      "team": "TFTT Thorigné-Fouillard",
-      "p": 7,
-      "w": 4,
+      "team": "SPO Rouen",
+      "p": 8,
+      "w": 5,
       "l": 3,
-      "pts": 19
+      "pts": 22
      },
      {
       "pos": 6,
       "team": "Alliance Nîmes/Montpellier",
-      "p": 7,
+      "p": 8,
       "w": 3,
-      "l": 4,
-      "pts": 18
+      "l": 5,
+      "pts": 19
      },
      {
       "pos": 7,
       "team": "Loups d'Angers",
-      "p": 7,
+      "p": 8,
       "w": 4,
-      "l": 3,
-      "pts": 16
+      "l": 4,
+      "pts": 18
+     },
+     {
+      "pos": 8,
+      "team": "La Romagne",
+      "p": 8,
+      "w": 2,
+      "l": 6,
+      "pts": 14
      },
      {
       "pos": 8,
       "team": "TT Saint-Denis",
-      "p": 7,
+      "p": 8,
       "w": 3,
-      "l": 4,
+      "l": 5,
       "pts": 14
-     },
-     {
-      "pos": 9,
-      "team": "La Romagne",
-      "p": 7,
-      "w": 1,
-      "l": 6,
-      "pts": 10
      },
      {
       "pos": 10,
       "team": "Chartres",
-      "p": 7,
-      "w": 0,
+      "p": 8,
+      "w": 1,
       "l": 7,
-      "pts": 4
+      "pts": 8
      }
     ]
    }
@@ -503,44 +503,59 @@
    "when": "2026-12-14T18:30:00Z",
    "home": "Bruille",
    "away": "SPO Rouen",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    1
+   ],
+   "status": "finished",
    "round": "Matchday 8"
   },
   {
    "when": "2026-12-14T18:30:00Z",
    "home": "GV Hennebont",
    "away": "TT Saint-Denis",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    0
+   ],
+   "status": "finished",
    "round": "Matchday 8"
   },
   {
    "when": "2026-12-14T18:30:00Z",
    "home": "Alliance Nîmes/Montpellier",
    "away": "Chartres",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    1,
+    3
+   ],
+   "status": "finished",
    "round": "Matchday 8"
   },
   {
    "when": "2026-12-14T18:30:00Z",
    "home": "Loire Nord TT (Roanne)",
    "away": "La Romagne",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    0,
+    3
+   ],
+   "status": "finished",
    "round": "Matchday 8"
   },
   {
    "when": "2026-12-14T18:30:00Z",
    "home": "TFTT Thorigné-Fouillard",
    "away": "Loups d'Angers",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    2
+   ],
+   "status": "finished",
    "round": "Matchday 8"
   },
   {
-   "when": null,
+   "when": "2027-01-05T18:30:00Z",
    "home": "SPO Rouen",
    "away": "GV Hennebont",
    "score": null,
@@ -692,6 +707,30 @@
   {
    "name": "Radio Intensité: C'Chartres Pro A calendar for 2027",
    "url": "https://www.intensite.net/pro-a-le-calendrier-2027-du-c-chartres-tennis-de-table-devoile"
+  },
+  {
+   "name": "FFTT: Pro A men, matchday 8, Roanne 0-3 La Romagne",
+   "url": "https://www.fftt.com/pro/proam/match/6498707"
+  },
+  {
+   "name": "FFTT: Hennebont 3-0 Saint-Denis",
+   "url": "https://www.fftt.com/pro/proam/match/6498705"
+  },
+  {
+   "name": "FFTT: Nîmes/Montpellier 1-3 Chartres",
+   "url": "https://www.fftt.com/pro/proam/match/6498706"
+  },
+  {
+   "name": "FFTT: Thorigné 3-2 Angers",
+   "url": "https://www.fftt.com/pro/proam/match/6498708"
+  },
+  {
+   "name": "FFTT: Bruille 3-1 SPO Rouen",
+   "url": "https://www.fftt.com/pro/proam/match/6498704"
+  },
+  {
+   "name": "SPO Rouen (French): Pro A table from the FFTT",
+   "url": "https://sporouen-tennisdetable.fr/classement-pro-a/"
   }
  ]
 }

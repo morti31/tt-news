@@ -10,7 +10,7 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 
 
-- [2026-12-13] A China Super League club, described as last season's runners-up and with Huang Youzheng in its squad, has posted an appeal for sponsors after running out of money, and says it will pay wages first to keep its place (Sohu and Dongqiudi, via the 13 December scan; club not named in the headlines). Checked: web search, no article text or club statement found. Would confirm: the club's own post or a named report giving the club. Last checked: 2026-12-14 12:15.
+- [2026-12-13] A China Super League club, described as last season's runners-up and with Huang Youzheng in its squad, has posted an appeal for sponsors after running out of money, and says it will pay wages first to keep its place (Sohu and Dongqiudi, via the 13 December scan; club not named in the headlines). Checked: web search, no article text or club statement found. Would confirm: the club's own post or a named report giving the club. Last checked: 2026-12-15 00:15.
 
 - [2026-12-13] PUT TO TOM: Enya Hu, described by Badische Zeitung as still a child, is playing first-division women's Bundesliga for ESV Weil and impressed in the 12-13 December weekend (https://www.badische-zeitung.de/esv-weil-macht-wichtigen-schritt-zum-klassenerhalt-auch-dank-eines-teenagers, paywalled). Age rule: age not confirmed, so nothing published about her. Would confirm: her age and results from the club or tischtennis.de.
 
@@ -19,7 +19,7 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 - [2026-12-14] EU sanctions package (ban on Russian teams and flags in the EU): approved by foreign ministers on 14 December (published as a quick update); formal adoption and publication in the Official Journal still to come. When confirmed, check the sports clauses in the legal text (neutral entry against the visa bans Kallas mentioned), update the story, the Singles World Cup guide and player notes. BBC says the measures are due later this week and also bar Russians from governing posts in Europe-based federations (added to the story). Last checked: 2026-12-14 16:20.
 
 
-- [2026-12-13] ESV Weil have a new player from Japan coming (Schwarzwälder Bote, partly paywalled; mentioned in the 13 December women's Bundesliga update). Name not found. Would confirm: the club or tischtennis.de naming her. Last checked: 2026-12-14 12:15.
+- [2026-12-13] ESV Weil have a new player from Japan coming (Schwarzwälder Bote, partly paywalled; mentioned in the 13 December women's Bundesliga update). Name not found. Would confirm: the club or tischtennis.de naming her. Last checked: 2026-12-15 00:15.
 
 
 

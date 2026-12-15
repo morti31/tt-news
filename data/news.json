@@ -1,7 +1,297 @@
 {
-  "updated": "2026-12-14T21:10:00Z",
+  "updated": "2026-12-15T00:22:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "proa-men-2026-27-la-romagne-beat-roanne-hennebont-top",
+      "category": "Clubs",
+      "kind": "Update",
+      "league": "pro-a",
+      "date": "2026-12-14",
+      "published": "2026-12-15T00:20:00Z",
+      "lang": "French",
+      "headline": "La Romagne beat leaders Roanne 3-0 to leave Hennebont clear at the top of French Pro A",
+      "summary": "La Romagne, who had won only once in seven matches, beat joint leaders Roanne 3-0 away on Monday, while Hennebont's 3-0 defeat of Saint-Denis put them four points clear at the top of the men's Pro A.",
+      "body": [
+        "La Romagne won 3-0 at Roanne on Monday to take only their second victory of the men's Pro A season. Roanne began the night level on points with Hennebont at the top and had lost once in seven matches.",
+        "Hennebont [beat Saint-Denis 3-0](https://www.fftt.com/pro/proam/match/6498705) at home and lead on 28 points, four ahead of Roanne, Bruille and Thorigné-Fouillard. Bruille beat the champions, SPO Rouen, 3-1, with Flavien Coton [winning both his matches](https://sporouen-tennisdetable.fr/%f0%9f%94%b5%f0%9f%9f%a1-pro-a-les-coyotes-sinclinent-a-bruille/), including a five-game decider against Thibault Poret. Rouen were without Esteban Dorr.",
+        "Chartres, bottom of the table, won 3-1 away to Alliance Nîmes/Montpellier, who played without Félix and Alexis Lebrun a day after the WTT Finals ended. Félix Lebrun watched from the bench. Bence Majoros [won the deciding point](https://www.lechorepublicain.fr/montpellier-34000/sports/chartres-bat-nimes-montpellier-felix-lebrun-spectateur-du-succes_15109036/) for Chartres, whose only previous win on the table, against Roanne, was overturned because they had fielded a suspended player.",
+        "Thorigné-Fouillard beat Angers 3-2 in the other tie. The Pro A now breaks until 5 January, when Rouen host Hennebont."
+      ],
+      "sources": [
+        {
+          "name": "FFTT: Pro A men, matchday 8, Roanne 0-3 La Romagne",
+          "url": "https://www.fftt.com/pro/proam/match/6498707"
+        },
+        {
+          "name": "FFTT: Hennebont 3-0 Saint-Denis",
+          "url": "https://www.fftt.com/pro/proam/match/6498705"
+        },
+        {
+          "name": "FFTT: Nîmes/Montpellier 1-3 Chartres",
+          "url": "https://www.fftt.com/pro/proam/match/6498706"
+        },
+        {
+          "name": "FFTT: Thorigné 3-2 Angers",
+          "url": "https://www.fftt.com/pro/proam/match/6498708"
+        },
+        {
+          "name": "FFTT: Bruille 3-1 SPO Rouen",
+          "url": "https://www.fftt.com/pro/proam/match/6498704"
+        },
+        {
+          "name": "L'Écho Républicain (French): Chartres win at Nîmes/Montpellier",
+          "url": "https://www.lechorepublicain.fr/montpellier-34000/sports/chartres-bat-nimes-montpellier-felix-lebrun-spectateur-du-succes_15109036/"
+        },
+        {
+          "name": "SPO Rouen (French): defeat at Bruille",
+          "url": "https://sporouen-tennisdetable.fr/%f0%9f%94%b5%f0%9f%9f%a1-pro-a-les-coyotes-sinclinent-a-bruille/"
+        },
+        {
+          "name": "SPO Rouen (French): Pro A table from the FFTT",
+          "url": "https://sporouen-tennisdetable.fr/classement-pro-a/"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Men's Pro A",
+          "sides": [
+            {
+              "name": "La Romagne"
+            },
+            {
+              "name": "Loire Nord TT (Roanne)"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Men's Pro A",
+          "sides": [
+            {
+              "name": "GV Hennebont"
+            },
+            {
+              "name": "TT Saint-Denis"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Men's Pro A",
+          "sides": [
+            {
+              "name": "Bruille"
+            },
+            {
+              "name": "SPO Rouen"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Men's Pro A",
+          "sides": [
+            {
+              "name": "Chartres"
+            },
+            {
+              "name": "Alliance Nîmes/Montpellier"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Men's Pro A",
+          "sides": [
+            {
+              "name": "TFTT Thorigné-Fouillard"
+            },
+            {
+              "name": "Loups d'Angers"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        }
+      ],
+      "league_table": {
+        "comp": "proa-men",
+        "label": "Pro A men's table",
+        "as_of": "After Monday's matches, 14 December",
+        "page": "/clubs/pro-a.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "GV Hennebont",
+                  "p": 8,
+                  "w": 6,
+                  "l": 2,
+                  "pts": 28
+                },
+                {
+                  "pos": 2,
+                  "team": "Loire Nord TT (Roanne)",
+                  "p": 8,
+                  "w": 6,
+                  "l": 2,
+                  "pts": 24
+                },
+                {
+                  "pos": 2,
+                  "team": "Bruille",
+                  "p": 8,
+                  "w": 5,
+                  "l": 3,
+                  "pts": 24
+                },
+                {
+                  "pos": 2,
+                  "team": "TFTT Thorigné-Fouillard",
+                  "p": 8,
+                  "w": 5,
+                  "l": 3,
+                  "pts": 24
+                },
+                {
+                  "pos": 5,
+                  "team": "SPO Rouen",
+                  "p": 8,
+                  "w": 5,
+                  "l": 3,
+                  "pts": 22
+                },
+                {
+                  "pos": 6,
+                  "team": "Alliance Nîmes/Montpellier",
+                  "p": 8,
+                  "w": 3,
+                  "l": 5,
+                  "pts": 19
+                },
+                {
+                  "pos": 7,
+                  "team": "Loups d'Angers",
+                  "p": 8,
+                  "w": 4,
+                  "l": 4,
+                  "pts": 18
+                },
+                {
+                  "pos": 8,
+                  "team": "La Romagne",
+                  "p": 8,
+                  "w": 2,
+                  "l": 6,
+                  "pts": 14
+                },
+                {
+                  "pos": 8,
+                  "team": "TT Saint-Denis",
+                  "p": 8,
+                  "w": 3,
+                  "l": 5,
+                  "pts": 14
+                },
+                {
+                  "pos": 10,
+                  "team": "Chartres",
+                  "p": 8,
+                  "w": 1,
+                  "l": 7,
+                  "pts": 8
+                }
+              ]
+            }
+          ],
+          "note": "Pro A awards points for each team match according to the score, so teams with the same record can have different totals."
+        },
+        "round": {
+          "name": "Matchday 8",
+          "matches": [
+            {
+              "when": "2026-12-14T18:30:00Z",
+              "home": "Bruille",
+              "away": "SPO Rouen",
+              "score": [
+                3,
+                1
+              ],
+              "status": "finished",
+              "round": "Matchday 8"
+            },
+            {
+              "when": "2026-12-14T18:30:00Z",
+              "home": "GV Hennebont",
+              "away": "TT Saint-Denis",
+              "score": [
+                3,
+                0
+              ],
+              "status": "finished",
+              "round": "Matchday 8"
+            },
+            {
+              "when": "2026-12-14T18:30:00Z",
+              "home": "Alliance Nîmes/Montpellier",
+              "away": "Chartres",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 8"
+            },
+            {
+              "when": "2026-12-14T18:30:00Z",
+              "home": "Loire Nord TT (Roanne)",
+              "away": "La Romagne",
+              "score": [
+                0,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 8"
+            },
+            {
+              "when": "2026-12-14T18:30:00Z",
+              "home": "TFTT Thorigné-Fouillard",
+              "away": "Loups d'Angers",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished",
+              "round": "Matchday 8"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "ttbl-2026-27-matchday-10-dortmund-3-2-grenzau-geraldo",
       "category": "Clubs",
