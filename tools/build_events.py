@@ -702,6 +702,8 @@ def index_page(data, today):
         return f"{a.day} {a:%b}" if a == b else f"{a.day} {a:%b} to {b.day} {b:%b}"
 
     def stars(ev):
+        if ev.get("tier") in ("continental", "national"):   # no star rating on continental and national events (Tom, 15 December 2026)
+            return ""
         n = poster_tiers.stars(ev)
         full = int(n)
         return (f'<span class="ev-stars" aria-label="{n:g} stars">' + "★" * full + ('<i class="half">★</i>' if n > full else "")
