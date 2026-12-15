@@ -30911,7 +30911,21 @@
   "hand": null,
   "grip": null,
   "style": null,
-  "stats": [],
+  "stats": [
+   {
+    "SubeventCode": "MS",
+    "StartDate": "01/01/2026 00:00:00",
+    "best_rank": "616",
+    "best_rank_year": "2025",
+    "best_rank_month": "11",
+    "total_matches": "18",
+    "total_wins": "11",
+    "total_losses": "7",
+    "tournament_wins": "0",
+    "finals_wins": "0",
+    "finals_losses": "0"
+   }
+  ],
   "checked": "2026-12-14"
  },
  "145796": {
@@ -37362,7 +37376,34 @@
   "hand": null,
   "grip": null,
   "style": null,
-  "stats": [],
+  "stats": [
+   {
+    "SubeventCode": "MS",
+    "StartDate": "01/01/2026 00:00:00",
+    "best_rank": "954",
+    "best_rank_year": "2026",
+    "best_rank_month": "9",
+    "total_matches": "72",
+    "total_wins": "41",
+    "total_losses": "31",
+    "tournament_wins": "0",
+    "finals_wins": "0",
+    "finals_losses": "0"
+   },
+   {
+    "SubeventCode": "MT",
+    "StartDate": "01/01/2026 00:00:00",
+    "best_rank": null,
+    "best_rank_year": null,
+    "best_rank_month": null,
+    "total_matches": "3",
+    "total_wins": "2",
+    "total_losses": "1",
+    "tournament_wins": "0",
+    "finals_wins": "0",
+    "finals_losses": "0"
+   }
+  ],
   "checked": "2026-12-14"
  },
  "201055": {
