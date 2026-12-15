@@ -619,7 +619,9 @@ def hub(ev, items, schedule, today, news):
 <p>{e(it.get("standfirst") or it.get("summary", ""))}</p><time>{e(byline)}</time></a></li>''' for it, url, pub, byline in items)
     news_sec = f'<section class="hub-sec" id="news"><h2 class="section-title">News</h2><ul class="archive hub-news">{stories}</ul></section>' if items else ""
     fixtures = "" if mc else _fixtures(ev, schedule)
-    squads = squads_sec(ev, st) or (entries_sec(ev, st) if st != "past" or not ev.get("draw") else "")
+    squads = squads_sec(ev, st)
+    if not squads or "hub-empty" in squads:  # a team and singles event with only a player list shows the list, not "Squads will appear"
+        squads = (entries_sec(ev, st) if st != "past" or not ev.get("draw") else "") or squads
     groups = groups_sec(ev)
     rules = rules_sec(ev)
     prizes, rankings, pheads = prize_sec(ev, _all_events())
