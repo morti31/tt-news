@@ -7638,7 +7638,9 @@
    "start": "2026-12-16",
    "end": "2026-12-23",
    "events": "Team and singles",
-   "coords": "26.07° N  119.30° E"
+   "coords": "26.07° N  119.30° E",
+   "landmark": "beijing-temple-of-heaven.jpg",
+   "iso": "156"
   },
   {
    "id": "all-japan-championships-2027",
@@ -7654,7 +7656,10 @@
    "start": "2027-01-19",
    "end": "2027-01-24",
    "events": "Singles, doubles and mixed",
-   "coords": "35.68° N  139.69° E"
+   "coords": "35.68° N  139.69° E",
+   "landmark": "tokyo-tower.jpg",
+   "iso": "392",
+   "label_side": "right"
   },
   {
    "id": "german-national-championships-2027",
@@ -7670,7 +7675,9 @@
    "start": "2027-05-06",
    "end": "2027-05-09",
    "events": "Singles, doubles and mixed",
-   "coords": "50.98° N  11.03° E"
+   "coords": "50.98° N  11.03° E",
+   "landmark": "berlin-brandenburg-gate.jpg",
+   "iso": "276"
   }
  ]
 }

@@ -167,6 +167,10 @@ def credit(ev):
     """HTML credit line for the photo used on an event's poster (posters with no photo say so)."""
     if look(ev) in ("arena", "court", "ticket", "atlas"):
         return "Poster by Eleven."
+    if look(ev) == "national":
+        name, url, what = LANDMARKS[ev["landmark"]]
+        return (f'Poster by Eleven. {e(what)}. Photo: <a href="{url}" rel="noopener">{e(name)}</a>, '
+                f'<a href="https://unsplash.com/license" rel="noopener">Unsplash Licence</a>')
     name, url, _ = PHOTOS[_variant(ev)[4]]
     return (f'Poster by Eleven. Photo: <a href="{url}" rel="noopener">{e(name)}</a>, '
             f'<a href="https://unsplash.com/license" rel="noopener">Unsplash Licence</a>')
@@ -458,6 +462,8 @@ def look(ev):
     """Which composition an event (or a league or topic poster) gets."""
     if ev.get("look"):
         return ev["look"]
+    if ev.get("tier") == "national" and ev.get("landmark"):
+        return "national"
     if tiered(ev):
         return {3: "three", 4: "four", 4.5: "five_vermilion", 5: "five_mirror"}.get(poster_tiers.stars(ev), "ticket")
     s, tier = ev.get("series", ""), ev.get("tier")
@@ -684,6 +690,67 @@ def landmark(ev, uid):
     return b
 
 
+_OUTLINES = None
+
+
+def _outline(iso, kind):
+    global _OUTLINES
+    if _OUTLINES is None:
+        _OUTLINES = json.load(open(os.path.join(ROOT, "data", "national_outlines.json"), encoding="utf-8"))
+    return _OUTLINES[iso][kind]
+
+
+def national(ev, uid, square=False):
+    """National championships: the country's landmark full bleed in gold, the country name large, and the country's
+    outline in front with the host city marked. Needs ev landmark, iso (ISO 3166 numeric) and, optionally, label_side."""
+    gold, deep = "#e2bf63", "#14100a"
+    w, h = (TW, TH) if square else (W, H)
+    defs, noise = grain(uid, .07)
+    sh = _outline(ev["iso"], "sq" if square else "wide")
+    cx, cy = map(float, sh["city"])
+    L = 70 if square else 110
+    name = ev["country"].upper()
+    size = fit(name, (w - 2 * L) if square else 760, 190, -0.005)
+    b = [f'<defs>{defs}{_duo(uid, "#c99a2e", deep, lift=.55)}'
+         f'<linearGradient id="{uid}-sh" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="{deep}" stop-opacity=".15"/><stop offset="1" stop-color="{deep}" stop-opacity=".97"/></linearGradient>'
+         f'<linearGradient id="{uid}-sl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{deep}" stop-opacity=".85"/><stop offset=".55" stop-color="{deep}" stop-opacity=".25"/><stop offset="1" stop-color="{deep}" stop-opacity=".7"/></linearGradient>'
+         f'<radialGradient id="{uid}-pad"><stop offset="0" stop-color="{deep}" stop-opacity=".85"/><stop offset=".7" stop-color="{deep}" stop-opacity=".6"/><stop offset="1" stop-color="{deep}" stop-opacity="0"/></radialGradient>'
+         f'<filter id="{uid}-glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
+         f'<image href="{landmark_href(ev["landmark"])}" x="0" y="0" width="{w}" height="{h}" preserveAspectRatio="{ev.get("align", "xMidYMid")} slice" filter="url(#{uid}-duo)"/>',
+         f'<rect width="{w}" height="{h}" fill="url(#{uid}-sh)"/>', f'<rect width="{w}" height="{h}" fill="url(#{uid}-sl)"/>',
+         f'<rect x="40" y="40" width="{w - 80}" height="{h - 80}" fill="none" stroke="{gold}" stroke-opacity=".8" stroke-width="2"/>']
+    b.append(wordmark(w - L, 120, "#fff", 26, "end"))
+    b.append("".join(f'<text x="{L + i * 40}" y="128" font-family="Bricolage Grotesque" font-size="34" fill="{gold if i < ev.get("stars", 3) else "none"}" stroke="{gold}" stroke-width="1.2">★</text>' for i in range(5)))
+    y = 180 + size * .78
+    b.append(t(name, L - 6, y, size, gold, 800, track=-0.005, stretch=75))
+    b.append(t("NATIONAL CHAMPIONSHIPS", L, y + (66 if square else 78), 46 if square else 60, "#fff", 700, track=0.01, stretch=80))
+    b.append(t(f'{ev["city"]} {ev["year"]}', L, y + (118 if square else 140), 36 if square else 40, "#fff", 300))
+    # the map: a dark pad behind it, a faint gold fill, a glowing bright outline
+    mx, my, mr = (730, 540, 330) if square else (1220, 370, 330)
+    b.append(f'<circle cx="{mx}" cy="{my}" r="{mr}" fill="url(#{uid}-pad)"/>')
+    b.append(f'<path d="{sh["d"]}" fill="{gold}" fill-opacity=".2" stroke="{gold}" stroke-width="3.6" stroke-linejoin="round" filter="url(#{uid}-glow)"/>')
+    b.append(f'<path d="{sh["d"]}" fill="none" stroke="#fff3cf" stroke-width="1.6" stroke-linejoin="round"/>')
+    b.append(f'<circle cx="{cx}" cy="{cy}" r="19" fill="none" stroke="#ff6b1a" stroke-width="2.4"/><circle cx="{cx}" cy="{cy}" r="9" fill="#ff6b1a"/>')
+    right = ev.get("label_side") == "right"
+    lab = t(ev["city"].upper(), cx + 30 if right else cx - 30, cy + 7, 20, "#fff", 700, anchor="start" if right else "end", track=0.12)
+    b.append(f'<g stroke="{deep}" stroke-width="5" stroke-linejoin="round" paint-order="stroke">{lab}</g>')
+    base = h - (150 if square else 160)
+    b.append(f'<rect x="{L}" y="{base}" width="{w - 2 * L}" height="1" fill="#fff" fill-opacity=".35"/>')
+    cols = (("Dates", date_range(ev)), ("Venue", ev.get("venue") or place(ev)), ("Events", ev["events"]))
+    if square:
+        cols = cols[:2]
+    for i, (k, v) in enumerate(cols):
+        x = L + i * ((w - 2 * L) / 2.4 if square else (w - 2 * L) / 3)
+        b.append(label(k, x, base + 44, "#fff", 13, opacity=.6))
+        b.append(t(v, x, base + 80, 22 if square else 24, "#fff", 600))
+    b.append(noise)
+    return b
+
+
+def national_sq(ev, uid):
+    return national(ev, uid, True)
+
+
 def ladder(ev, uid):
     """World rankings: the ranking drawn as bars, the longest first, on paper stock."""
     ink, paper, c = "#121417", "#f3f1ec", "#2f5fd0"
@@ -728,6 +795,8 @@ def bulletin(ev, uid):
 def tile_for(ev, uid):
     """Square version: the photo looks keep the photo panel; ticket and atlas use a colour panel with their motif."""
     lk = look(ev)
+    if lk == "national":
+        return national_sq(ev, uid)
     if lk == "five_lacquer":
         return poster_tiers.square_lacquer(ev, uid)
     if lk == "five_mirror":
@@ -774,14 +843,14 @@ import poster_tiers   # noqa: E402
 poster_tiers.bind(_sys.modules[__name__])
 
 STYLES = {"five_lacquer": poster_tiers.five_lacquer, "square_lacquer": poster_tiers.square_lacquer, "five_vermilion": poster_tiers.five_vermilion, "square_vermilion": poster_tiers.square_vermilion, "five_gilt": poster_tiers.five_gilt, "square_gilt": poster_tiers.square_gilt, "five_mirror": poster_tiers.five_mirror, "square_mirror": poster_tiers.square_mirror, "five_ink": poster_tiers.five_ink, "square_ink": poster_tiers.square_ink, "three": poster_tiers.three, "four": poster_tiers.four, "five": poster_tiers.five, "grid": grid, "arena": arena, "court": court, "tile": tile, "split": split, "ticket": ticket, "atlas": atlas,
-          "landmark": landmark, "ladder": ladder, "bulletin": bulletin, "tile_for": tile_for}
+          "landmark": landmark, "national": national, "national_sq": national_sq, "ladder": ladder, "bulletin": bulletin, "tile_for": tile_for}
 
 
 def svg(ev, style):
     uid = f'{ev["id"]}-{style}'
     body = "\n".join(STYLES[style](ev, uid))
     lbl = f'{ev["series"]} {ev["city"]} {ev["year"]} poster by Eleven'
-    w, h = (TW, TH) if style in ("tile", "tile_for", "square_ink", "square_lacquer", "square_vermilion", "square_gilt", "square_mirror") else (W, H)
+    w, h = (TW, TH) if style in ("tile", "tile_for", "square_ink", "square_lacquer", "square_vermilion", "square_gilt", "square_mirror", "national_sq") else (W, H)
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{e(lbl)}">\n{body}\n</svg>\n'
 
 
