@@ -110,7 +110,7 @@ def page(title, desc, path, body, active=""):
                                        ("calendar", "/calendar.html", "Calendar"), ("reading", "/reading.html", "Reading"),
                                        ("legends", "/legends.html", "Legends"), ("glossary", "/glossary.html", "Glossary")))
     return f"""<!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="msvalidate.01" content="9736D4E3948B763256126CA8386775B4"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{SITE}{path}"><link rel="sitemap" type="application/xml" href="/chop-sitemap.xml">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:site_name" content="The Chop">
