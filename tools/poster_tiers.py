@@ -75,8 +75,16 @@ def foil(uid, key, cols, vertical=False):
     return f'<linearGradient id="{uid}-{key}" x1="0" y1="0" x2="{x2}" y2="{y2}">{stops}</linearGradient>'
 
 
+def shown(ev):
+    """Stars drawn on the poster: none for continental and national events (Tom, 15 December 2026). stars() still
+    sets the look and the schedule's internal rating."""
+    return 0 if ev.get("tier") in ("continental", "national") else stars(ev)
+
+
 def star_row(x, y, n, size, fill, gap=1.35, anchor="start", total=None, empty=None):
-    """n filled stars (of `total`, the rest drawn as outlines if `empty` is a colour)."""
+    """n filled stars (of `total`, the rest drawn as outlines if `empty` is a colour). Nothing when n is 0."""
+    if not n:
+        return ""
     total = total or math.ceil(n)
     w = size * gap * (total - 1) + size
     x0 = x - w if anchor == "end" else x - w / 2 if anchor == "middle" else x
@@ -175,7 +183,7 @@ def three(ev, uid):
          f'<g clip-path="url(#{uid}-s)"><image href="{P.photo_href(photo)}" x="-220" y="0" width="{S + 440}" height="{H}" preserveAspectRatio="xMidYMid slice" filter="url(#{uid}-duo)"/></g>',
          f'<rect x="{S}" y="0" width="3" height="{H}" fill="url(#{uid}-sv)"/>',
          wordmark(R, 96, "#fff", 26),
-         star_row(L, 98, 3, 30, f"url(#{uid}-sv)", total=5, empty="#ffffff55"),
+         star_row(L, 98, 0 if ev.get("tier") in ("continental", "national") else 3, 30, f"url(#{uid}-sv)", total=5, empty="#ffffff55"),
          label(f'{ev.get("name", "")} {ev.get("year", "")}'.strip(), L, 160, "#fff", 16, opacity=.7)]
     y = 196 + hs * .73
     b.append(t(head, L, y, hs, f"url(#{uid}-sv)", 600, track=0.06, stretch=85))
@@ -210,7 +218,7 @@ def four(ev, uid):
          # frame: a fine gold rule inset, a silver one inside it
          f'<rect x="40" y="40" width="{W - 80}" height="{H - 80}" fill="none" stroke="url(#{uid}-gd)" stroke-width="2"/>',
          f'<rect x="52" y="52" width="{W - 104}" height="{H - 104}" fill="none" stroke="url(#{uid}-sv)" stroke-opacity=".45" stroke-width="1"/>',
-         star_row(L, 142, 4, 30, f"url(#{uid}-gd)", total=5, empty="#ffffff40"),
+         star_row(L, 142, shown(ev) and 4, 30, f"url(#{uid}-gd)", total=5, empty="#ffffff40"),
          wordmark(R, 140, "#fff", 26),
          label(f'{ev.get("name", "")} {ev.get("year", "")}'.strip(), L, 200, "#fff", 16, opacity=.65)]
     y = 236 + hs * .73
@@ -309,7 +317,7 @@ def square(ev, uid):
              f'<rect width="{TW}" height="{TH}" fill="url(#{uid}-fade)"/>']
         if four_:
             b.append(f'<rect x="30" y="30" width="{TW - 60}" height="{TH - 60}" fill="none" stroke="url(#{uid}-gd)" stroke-width="2"/>')
-        b.append(star_row(L, 120, n, 30, f"url(#{uid}-{'gd' if four_ else 'sv'})", total=5, empty="#ffffff45"))
+        b.append(star_row(L, 120, shown(ev) and n, 30, f"url(#{uid}-{'gd' if four_ else 'sv'})", total=5, empty="#ffffff45"))
         b.append(wordmark(R, 118, "#fff", 26))
         hs, cs = fit(head, (R - L) * .86, 84 if four_ else 58, 0.08), fit(city, R - L, 200, -0.005)
         y = 520 + hs * .73
@@ -325,7 +333,7 @@ def square(ev, uid):
 
 def ticket_marks(ev, uid, X0, Y0, S, ink):
     """1-2 stars: the ticket keeps its look and gains its stars, top right of the main ticket."""
-    return [star_row(S - 60, Y0 + 66, stars(ev), 26, ink, anchor="end", total=5, empty=ink + "40")]
+    return [star_row(S - 60, Y0 + 66, shown(ev), 26, ink, anchor="end", total=5, empty=ink + "40")]
 
 
 # ---------------------------------------------------------------- 5 stars, alternative: ink, paper and cinnabar
@@ -402,7 +410,7 @@ def five_ink(ev, uid, scheme="paper"):
     if emb:
         b.append(laurel(L + 52, 170, 52, AC))
         top = 270
-    b.append(star_row(L, top, stars(ev), 40, AC, gap=1.3))
+    b.append(star_row(L, top, shown(ev), 40, AC, gap=1.3))
     yh = top + 30 + hs * .73
     b.append(t(head, L, yh, hs, AC, 700, track=0.06, stretch=85))
     b.append(f'<rect x="{L}" y="{yh + 26:.0f}" width="64" height="2" fill="{FG}"/>')
@@ -415,7 +423,7 @@ def five_ink(ev, uid, scheme="paper"):
     b.append(label("Venue", L + 330, yb + 42, LAB, 13, opacity=1))
     for j, ln in enumerate(P._wrap(P.place(ev), 22)[:2]):
         b.append(t(ln, L + 330, yb + 76 + j * 28, 24, FG, 500))
-    b.append(_seal(PX1 - 150, H - 240, 120, stars(ev), ev.get("year", ""), SEAL, SINK))
+    b.append(_seal(PX1 - 150, H - 240, 120, shown(ev), ev.get("year", ""), SEAL, SINK))
     b.append(wordmark(PX1 - 18, 70, FG, 24))
     b.append(noise)
     return b
@@ -437,14 +445,14 @@ def square_ink(ev, uid, scheme="paper"):
          _enso(R - 90, 170, 80, 20, AC)]
     if emblem_kind(ev):
         b.append(laurel(L + 70, 80 + PH / 2, 52, "#f3ede1"))
-    b.append(star_row(L, 80 + PH + 64, stars(ev), 32, AC, gap=1.3))
+    b.append(star_row(L, 80 + PH + 64, shown(ev), 32, AC, gap=1.3))
     y = 80 + PH + 84 + hs * .73
     b.append(t(head, L, y, hs, AC, 700, track=0.06, stretch=85))
     y2 = y + 30 + cs * .73
     b.append(t(city, L - cs * .02, y2, cs, FG, 800, track=-0.005, stretch=75))
     b.append(t(P.date_range(ev), L, y2 + 64, 30, FG, 500))
     b.append(label(P.place(ev), L, y2 + 104, LAB, 17, opacity=1))
-    b.append(_seal(R - 116, TH - 196, 116, stars(ev), ev.get("year", ""), SEAL, SINK))
+    b.append(_seal(R - 116, TH - 196, 116, shown(ev), ev.get("year", ""), SEAL, SINK))
     b.append(noise)
     return b
 
@@ -501,12 +509,12 @@ def five_mirror(ev, uid, scheme="gilt"):
          _enso(PX0 + 170, H - 230, 115, 24, AC),
          f'<line x1="{W - 96}" y1="90" x2="{W - 96}" y2="{H - 90}" stroke="{AC}" stroke-width="3"/>',
          f'<g transform="translate({W - 70} 90) rotate(90)">{t((ev.get("name", "") + " " + str(ev.get("year", ""))).upper(), 0, 0, 15, LAB, 600, track=0.42)}</g>',
-         _seal(PX0 + 40, 130, 120, stars(ev), ev.get("year", ""), SEAL, SINK)]
+         _seal(PX0 + 40, 130, 120, shown(ev), ev.get("year", ""), SEAL, SINK)]
     top = 170
     if emblem_kind(ev):
         b.append(laurel(L + 52, 170, 52, AC))
         top = 290
-    b.append(star_row(L, top, stars(ev), 40, AC, gap=1.3))
+    b.append(star_row(L, top, shown(ev), 40, AC, gap=1.3))
     yh = top + 30 + hs * .73
     b.append(t(head, L, yh, hs, AC, 700, track=0.06, stretch=85))
     b.append(f'<rect x="{L}" y="{yh + 26:.0f}" width="64" height="2" fill="{FG}"/>')
@@ -534,7 +542,7 @@ def square_mirror(ev, uid, scheme="gilt"):
     L, R = 80, TW - 80
     hs, cs = fit(head, R - 220 - L, 60, 0.12), fit(city, R - L, 170, -0.005)
     b = [f'<rect width="{TW}" height="{TH}" fill="{BG}"/>']
-    b.append(star_row(L, 120, stars(ev), 32, AC, gap=1.3))
+    b.append(star_row(L, 120, shown(ev), 32, AC, gap=1.3))
     y = 140 + hs * .73
     b.append(t(head, L, y, hs, AC, 700, track=0.06, stretch=85))
     y2 = y + 30 + cs * .73
@@ -549,6 +557,6 @@ def square_mirror(ev, uid, scheme="gilt"):
           _enso(L + 90, PY + PH - 70, 70, 18, AC)]
     if emblem_kind(ev):
         b.append(laurel(R - 70, PY + PH / 2, 46, "#f3ede1"))
-    b.append(_seal(R - 116, 70, 116, stars(ev), ev.get("year", ""), SEAL, SINK))
+    b.append(_seal(R - 116, 70, 116, shown(ev), ev.get("year", ""), SEAL, SINK))
     b.append(noise)
     return b

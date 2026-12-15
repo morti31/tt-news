@@ -720,7 +720,6 @@ def national(ev, uid, square=False):
          f'<rect width="{w}" height="{h}" fill="url(#{uid}-sh)"/>', f'<rect width="{w}" height="{h}" fill="url(#{uid}-sl)"/>',
          f'<rect x="40" y="40" width="{w - 80}" height="{h - 80}" fill="none" stroke="{gold}" stroke-opacity=".8" stroke-width="2"/>']
     b.append(wordmark(w - L, 120, "#fff", 26, "end"))
-    b.append("".join(f'<text x="{L + i * 40}" y="128" font-family="Bricolage Grotesque" font-size="34" fill="{gold if i < ev.get("stars", 3) else "none"}" stroke="{gold}" stroke-width="1.2">★</text>' for i in range(5)))
     y = 180 + size * .78
     b.append(t(name, L - 6, y, size, gold, 800, track=-0.005, stretch=75))
     b.append(t("NATIONAL CHAMPIONSHIPS", L, y + (66 if square else 78), 46 if square else 60, "#fff", 700, track=0.01, stretch=80))
@@ -824,7 +823,7 @@ def tile_for(ev, uid):
         b.append(f'<path d="M{L} {PH - 60} H{R}" stroke="{paper}" stroke-opacity=".6" stroke-width="3" stroke-dasharray="3 16" stroke-linecap="round"/>')
         b.append(t(ev["series"].replace("WTT ", "").upper(), L, 150, 70, paper, 800, track=0.02, stretch=75))
         if tiered(ev):
-            b.append(poster_tiers.star_row(R, 150, poster_tiers.stars(ev), 30, paper, anchor="end", total=5, empty=paper + "55"))
+            b.append(poster_tiers.star_row(R, 150, poster_tiers.shown(ev), 30, paper, anchor="end", total=5, empty=paper + "55"))
     b.append(t(ev["year"], R, PH - 40 if lk == "atlas" else PH - 110, 150, "#fff", 300, "end", -0.03))
     b.append(label(ev["series"], L, PH + 72, ink, 24, opacity=1))
     base = PH + 112 + size * 0.73
