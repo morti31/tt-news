@@ -15,6 +15,7 @@ A guide file:
 }
 """
 import glob, html, json, os, re, datetime as dt
+import components
 
 e = html.escape
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -102,6 +103,7 @@ def build(page, site, authors, avatar, linkify):
   <div class="article-body guide-body">
 {body_html(g, linkify)}
   </div>
+  {components.SUPPORT_CTA}
   {nxt_html}
   {f'<section class="article-sources"><h2>Sources and further reading</h2><ul>{sources}</ul></section>' if sources else ""}
 </article>
@@ -129,7 +131,6 @@ def build(page, site, authors, avatar, linkify):
         shelves.append(f'<section class="shelf" id="{e(sh["key"])}"><div class="shelf-head"><span class="shelf-num">{e(sh["num"])}</span>'
                        f'<div><h2>{e(sh["title"])}</h2><p>{e(sh["intro"])}</p></div></div><ol class="gcards">{"".join(cards)}</ol></section>')
     path = "".join(f'<li><a href="#{e(sh["key"])}"><b>{e(sh["num"])}</b>{e(sh["title"])}</a></li>' for sh in plan["shelves"])
-    import components
     body = f"""<main class="wrap guide-home">{components.subnav("guide", "/guide/")}
 <section class="sched-head"><div><h1>The Guide</h1>
 <p class="lede">{e(plan.get("intro", ""))}</p></div></section>

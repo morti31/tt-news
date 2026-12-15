@@ -434,3 +434,7 @@ if(scroll)(list.closest('section')||host).scrollIntoView({block:'start'});}
 nav.addEventListener('click',function(ev){var b=ev.target.closest('.pg-step');if(b&&!b.disabled)go(cur+(+b.dataset.d),true);});
 sel.addEventListener('change',function(){go(+sel.value,true);});
 list.pagerGo=go;go(0,false);});})();</script>"""
+
+
+# The reader-support box (Ko-fi), shown straight after the text of news, analysis and guide pages
+SUPPORT_CTA = '<aside class="support-cta"><svg class="sup-ico" viewBox="0 0 40 40" aria-hidden="true"><g class="sup-fg" transform="rotate(40 20 20)"><ellipse cx="20" cy="14" rx="11" ry="11.5"/><path d="M17 24h6l-.6 13a2.4 2.4 0 0 1-4.8 0z"/></g><circle cx="35.5" cy="5.5" r="3.4" fill="#FF6B1A"/></svg><p><b>Keep Eleven going.</b> Free, independent, no betting ads. Support from readers keeps the site running. <a href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener">Support Eleven</a></p></aside>'
