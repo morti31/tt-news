@@ -678,7 +678,7 @@ def hub(ev, items, schedule, today, news):
     <a class="panel-link" href="/events/">All events</a></section>
 </aside></div>
 {f'<div class="hub-full">{below_html}</div>' if below_html else ""}
-{explainers.combined(explainers.for_event(ev), explainers.analysis(tags=[ev["id"]], words=[ev["name"]], keys=[f'event:{ev["name"]} {ev.get("series", "")} {ev.get("group", "")}'], n=2))}
+{explainers.combined(explainers.for_event(ev), explainers.analysis(tags=[ev["id"]], words=[ev["name"]], keys=[f'event:{ev["name"]} {ev.get("series", "")} {ev.get("group", "")}'] + ([f'country:{ev["country"]}'] if ev.get("tier") == "national" else []), n=2))}
 </main>
 {components.SCRIPT if (vids or ev.get("draw") or mc) else ""}
 {'<script src="/livetext.js" defer></script>' if live_sec else ""}

@@ -154,6 +154,20 @@ def set_items(items, feats):
                  for it in items if it["url"] in feats), key=lambda it: it.get("published") or "", reverse=True)
 
 
+# Country names and demonyms, so a national championship page finds the Analysis pieces about that country's game without
+# anyone tagging them: "country:China" scores a piece whose title or summary names the country in its title (UPDATE.md, "Analysis on event pages").
+COUNTRY_WORDS = {
+    "China": ("china", "chinese"), "Japan": ("japan", "japanese"), "Germany": ("germany", "german"), "France": ("france", "french"),
+    "Sweden": ("sweden", "swedish"), "South Korea": ("korea", "korean"), "Chinese Taipei": ("taiwan", "taiwanese", "chinese taipei"),
+    "England": ("england", "english"), "Hungary": ("hungary", "hungarian"), "India": ("india", "indian"),
+}
+
+
+def _names_country(it, country):
+    txt = it["title"].lower()   # the title only: a summary that mentions a country in passing is a weak match
+    return any(re.search(r"\b" + re.escape(w) + r"\b", txt) for w in COUNTRY_WORDS.get(country, (country.lower(),)))
+
+
 def _rel_score(it, keys):
     r, s = it.get("related") or {}, 0
     for k in keys:
@@ -169,6 +183,8 @@ def _rel_score(it, keys):
             s += 5
         elif kind == "league" and val in (r.get("leagues") or []):
             s += 6
+        elif kind == "country" and _names_country(it, val):
+            s += 3
     return s
 
 

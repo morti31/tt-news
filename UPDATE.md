@@ -316,6 +316,10 @@ Every individual event of 3 stars and up (Star Contender, Champions, Grand Smash
 `{"event", "updated": "YYYY-MM-DD", "note"?, "source": {"name", "url"}, "story"?: "/news/<slug>.html", "lists": [{"event": "Men's singles", "unordered"?: true (no 1, 2, 3 numbering, for a partial list), "basis"?: "how the field was chosen", "players": [{"name": "A" or "A / B" for doubles, "nat": "JPN" or "KOR/JPN", "points"?: 1234, "how"?: "Defending champion" or "Wild card"}]}], "withdrawn": [{"event", "name", "replaced_by"?, "date"?, "note"?}]}`.
 Names exactly as Eleven's profiles or the rankings have them (the build adds the world ranking and profile link). When a player withdraws, add them to `withdrawn` (the list strikes them through), add the replacement to the list, and update the player's profile notes. Once the draw is out the draw shows the field; the Players section stays until the event ends. **In every news run, run `python3 tools/check_entries.py`**: it lists events starting in the next 21 days with neither a player list nor a draw. For each one, look for the published field (WTT event page "Player List" tab, WTT and ITTF news, federations) and add what has been named. If nothing has been published yet, leave it and check again next run. (Tom, 7 December 2026: the WTT Finals field was announced on 23 November but never reached the event page.)
 
+## Analysis on event pages
+
+An event page picks up to two Analysis pieces by score: the piece's `related.events` naming the event (5), the event's name in the title or summary (1 each word), and, on national championship pages, the country named in the piece's title (3, from `COUNTRY_WORDS` in tools/explainers.py; add a country there when a new national hub is added). So a new national page finds its country's pieces without tagging. To pin a piece to a page, add the event name to its `related.events`. (Tom, 15 December 2026.)
+
 ## Team tournament squads
 
 Every team tournament page (World Team Championships, Mixed Team World Cup, European Team Championships and any event with "Team" in its name or events) has a Squads section. It reads `data/squads/<event id>.json`:
