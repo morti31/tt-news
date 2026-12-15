@@ -47,6 +47,8 @@ def stars(ev):
         return 4.5
     if tier == "world":
         return 5
+    if tier == "national":
+        return ev.get("stars", 3)   # national championships: 4 for China and Japan, 3 for the rest
     return 2
 
 

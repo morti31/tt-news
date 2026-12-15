@@ -3,7 +3,8 @@
  "groups": [
   "WTT Series",
   "Majors",
-  "Continental"
+  "Continental",
+  "National"
  ],
  "events": [
   {
@@ -7621,6 +7622,55 @@
    "region": "Asia",
    "coords": "22.82° N  108.37° E",
    "venue": "Guangxi Sports Center"
+  },
+  {
+   "id": "chinese-national-championships-2026",
+   "schedule_id": "chinese-national-championships-2026",
+   "name": "Chinese National Championships",
+   "group": "National",
+   "tier": "national",
+   "stars": 4,
+   "series": "National Championships",
+   "city": "Fuzhou",
+   "country": "China",
+   "venue": "Straits Olympic Sports Centre",
+   "year": "2026",
+   "start": "2026-12-16",
+   "end": "2026-12-23",
+   "events": "Team and singles",
+   "coords": "26.07° N  119.30° E"
+  },
+  {
+   "id": "all-japan-championships-2027",
+   "schedule_id": "all-japan-championships-2027",
+   "name": "All-Japan Championships",
+   "group": "National",
+   "tier": "national",
+   "stars": 4,
+   "series": "National Championships",
+   "city": "Tokyo",
+   "country": "Japan",
+   "year": "2027",
+   "start": "2027-01-19",
+   "end": "2027-01-24",
+   "events": "Singles, doubles and mixed",
+   "coords": "35.68° N  139.69° E"
+  },
+  {
+   "id": "german-national-championships-2027",
+   "schedule_id": "german-national-championships-2027",
+   "name": "German National Championships",
+   "group": "National",
+   "tier": "national",
+   "stars": 3,
+   "series": "National Championships",
+   "city": "Erfurt",
+   "country": "Germany",
+   "year": "2027",
+   "start": "2027-05-06",
+   "end": "2027-05-09",
+   "events": "Singles, doubles and mixed",
+   "coords": "50.98° N  11.03° E"
   }
  ]
 }

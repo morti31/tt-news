@@ -14,7 +14,7 @@ import teams
 e = html.escape
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 TIER_NAMES = {"world": "World event", "smash": "Grand Smash", "champions": "WTT Champions level", "continental": "Continental championships",
-              "star": "WTT Star Contender", "contender": "WTT Contender", "club": "Club competition"}
+              "star": "WTT Star Contender", "contender": "WTT Contender", "club": "Club competition", "national": "National championships"}
 
 
 # Events without the top players: off the homepage's "Major events" row, and no champions panel under the top stories
@@ -684,7 +684,7 @@ def hub(ev, items, schedule, today, news):
     return body
 
 
-TIERS = {"world": "#d4213d", "smash": "#f37021", "champions": "#3a66e0", "continental": "#12917a", "star": "#2aa198", "contender": "#6b7586", "club": "#23895c"}
+TIERS = {"world": "#d4213d", "smash": "#f37021", "champions": "#3a66e0", "continental": "#12917a", "star": "#2aa198", "contender": "#6b7586", "club": "#23895c", "national": "#b8862a"}
 
 
 def index_page(data, today):

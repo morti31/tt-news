@@ -1050,6 +1050,39 @@
       "series": "WTT",
       "type": "Season finals",
       "prestige": 3.5
+    },
+    {
+      "id": "chinese-national-championships-2026",
+      "name": "Chinese National Championships",
+      "start": "2026-12-16",
+      "end": "2026-12-23",
+      "city": "Fuzhou",
+      "country": "China",
+      "series": "National",
+      "type": "National championships",
+      "prestige": 4
+    },
+    {
+      "id": "all-japan-championships-2027",
+      "name": "All-Japan Championships",
+      "start": "2027-01-19",
+      "end": "2027-01-24",
+      "city": "Tokyo",
+      "country": "Japan",
+      "series": "National",
+      "type": "National championships",
+      "prestige": 4
+    },
+    {
+      "id": "german-national-championships-2027",
+      "name": "German National Championships",
+      "start": "2027-05-06",
+      "end": "2027-05-09",
+      "city": "Erfurt",
+      "country": "Germany",
+      "series": "National",
+      "type": "National championships",
+      "prestige": 3
     }
   ],
   "tbc": [

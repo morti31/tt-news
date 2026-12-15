@@ -26,6 +26,7 @@ TIERS = {
     "star": ("#2aa198", "#073532"),
     "contender": ("#6b7586", "#1a1e26"),
     "club": ("#23895c", "#06291b"),
+    "national": ("#b8862a", "#2b1d05"),
 }
 
 
@@ -486,11 +487,11 @@ def rotation_colour(ev):
         evs = json.load(open(os.path.join(ROOT, "data", "events.json"), encoding="utf-8"))["events"]
         groups = {}
         for x in sorted((x for x in evs if tiered(x)), key=lambda x: (x.get("start") or "", x["id"])):
-            k = x.get("tier") if x.get("tier") in ("contender", "star", "champions", "continental") else None
+            k = x.get("tier") if x.get("tier") in ("contender", "star", "champions", "continental", "national") else None
             if k:
                 groups.setdefault(k, []).append(x["id"])
         for k, ids in groups.items():
-            off = {"contender": 0, "star": 3, "champions": 5, "continental": 6}[k]
+            off = {"contender": 0, "star": 3, "champions": 5, "continental": 6, "national": 1}[k]
             for i, xid in enumerate(ids):
                 _ROT[xid] = ROTATION[(i * 3 + off) % len(ROTATION)]   # step 3: neighbours differ strongly
     return _ROT.get(ev["id"], ROTATION[sum(map(ord, ev["id"])) % len(ROTATION)])
@@ -502,7 +503,7 @@ def colours(ev):
             return FEEDER_GREY
         if ev.get("series") in SERIES_COLOURS:
             return SERIES_COLOURS[ev["series"]]
-        if ev.get("tier") in ("contender", "star", "champions", "continental"):
+        if ev.get("tier") in ("contender", "star", "champions", "continental", "national"):
             return rotation_colour(ev)
     if ev.get("series") in SERIES_COLOURS:
         return SERIES_COLOURS[ev["series"]]
