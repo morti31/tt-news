@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-14T21:06:00Z",
+ "updated": "2026-12-15T21:13:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -43,6 +43,17 @@
      },
      {
       "pos": 3,
+      "team": "TTF Ochsenhausen",
+      "p": 10,
+      "w": 7,
+      "l": 3,
+      "for": 22,
+      "against": 16,
+      "diff": 6,
+      "pts": 14
+     },
+     {
+      "pos": 4,
       "team": "1. FC Saarbrücken",
       "p": 9,
       "w": 6,
@@ -50,17 +61,6 @@
       "for": 20,
       "against": 14,
       "diff": 6,
-      "pts": 12
-     },
-     {
-      "pos": 4,
-      "team": "TTF Ochsenhausen",
-      "p": 9,
-      "w": 6,
-      "l": 3,
-      "for": 19,
-      "against": 15,
-      "diff": 4,
       "pts": 12
      },
      {
@@ -76,17 +76,6 @@
      },
      {
       "pos": 6,
-      "team": "Post SV Mühlhausen",
-      "p": 9,
-      "w": 5,
-      "l": 4,
-      "for": 19,
-      "against": 19,
-      "diff": 0,
-      "pts": 10
-     },
-     {
-      "pos": 7,
       "team": "Borussia Dortmund",
       "p": 10,
       "w": 5,
@@ -94,6 +83,17 @@
       "for": 20,
       "against": 20,
       "diff": 0,
+      "pts": 10
+     },
+     {
+      "pos": 7,
+      "team": "Post SV Mühlhausen",
+      "p": 10,
+      "w": 5,
+      "l": 5,
+      "for": 20,
+      "against": 22,
+      "diff": -2,
       "pts": 10
      },
      {
@@ -857,8 +857,11 @@
    "when": "2026-12-15T18:00:00Z",
    "home": "TTF Ochsenhausen",
    "away": "Post SV Mühlhausen",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    1
+   ],
+   "status": "finished",
    "round": "Matchday 10",
    "venue": "Ochsenhausen"
   },
