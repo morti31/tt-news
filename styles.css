@@ -2058,3 +2058,5 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 @media (min-width: 981px) { .support-card { display: block; } .tops .support-cta { display: none; } }
 @media (prefers-color-scheme: dark) { .support-cta, .support-card { background: #2a1a12; } .support-cta a, .sup-head h2 { color: #fdba74; } }
 @media (prefers-color-scheme: dark) { .support-strip { background: #2a1a12; } .support-strip a { color: #fdba74; } }
+.sup-fg { fill: #17202b; }
+@media (prefers-color-scheme: dark) { .sup-fg { fill: #f3efe4; } }

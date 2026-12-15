@@ -670,7 +670,7 @@ def hub(ev, items, schedule, today, news):
 </div>
 <aside class="article-side">
   <section class="panel hub-facts"><h2 class="panel-title">Event guide</h2><dl>{facts}</dl></section>
-  <aside class="support-cta"><svg class="sup-ico" viewBox="0 0 40 40" aria-hidden="true"><g transform="rotate(-35 20 20)"><path d="M16.5 27h7l1 11h-9z" fill="#fff" stroke="#17202b" stroke-width=".6"/><path d="M16.2 31h7.6l.4 3h-8.4z" fill="#2563EB"/><path d="M20 2c8 0 12.5 5.5 12.5 12S27 27.5 20 27.5 7.5 21 7.5 14 12 2 20 2z" fill="#17202b"/><path d="M20 2c8 0 12.5 5.5 12.5 12S27 27.5 20 27.5 7.5 21 7.5 14 12 2 20 2z" fill="none" stroke="#2563EB" stroke-width="1.3"/></g><path d="M3 9q5-6 10 0" fill="none" stroke="#FF8A3D" stroke-width="1.2" stroke-dasharray="1.5 1.8"/><circle cx="14.5" cy="10.5" r="3.6" fill="#FF8A3D"/></svg><p><b>Keep Eleven going.</b> Free, independent, no betting ads. Support from readers keeps the site running. <a href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener">Support Eleven</a></p></aside>
+  <aside class="support-cta"><svg class="sup-ico" viewBox="0 0 40 40" aria-hidden="true"><g class="sup-fg" transform="rotate(40 20 20)"><ellipse cx="20" cy="14" rx="11" ry="11.5"/><path d="M17 24h6l-.6 13a2.4 2.4 0 0 1-4.8 0z"/></g><circle cx="35.5" cy="5.5" r="3.4" fill="#FF6B1A"/></svg><p><b>Keep Eleven going.</b> Free, independent, no betting ads. Support from readers keeps the site running. <a href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener">Support Eleven</a></p></aside>
   <div class="ad ad-side" data-ad="sidebar"></div>
   <section class="panel"><h2 class="panel-title">Coming up</h2><ul id="events" class="events" data-count="5"></ul>
     <a class="panel-link" href="/events/">All events</a></section>
