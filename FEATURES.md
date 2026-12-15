@@ -107,7 +107,6 @@ These calendar pieces take priority over the general list on their dates: when a
 ## Up next
 
 Date-pinned calendar pieces (run on or near the date given):
-- [Both] (talking-points) WTT Finals Hong Kong 2026: what we learned (publish 14 or 15 December)
 - [Expert] (talking-points) Tactics room: one WTT Finals final broken down rally by rally from Eleven's point-by-point data (publish 16 December)
 - [Both] (season) 2026 in numbers: titles by country, the biggest ranking climbers, who played the most matches (publish 18 December)
 - [Both] (season) The rise of 2026: the young players who broke into the world top 50 (publish 20 December)
@@ -131,6 +130,8 @@ Date-pinned calendar pieces (run on or near the date given):
 - [Expert] (lookbacks) World Championships series, part three: the countries that won world titles outside China, with Eleven's count by decade (publish about 15 May 2027)
 - [Both] (previews) World Championships Astana: ones to watch and form guide, men and women (publish about 19 May 2027)
 - [Both] (talking-points) World Championships Astana: what we learned (after it ends)
+- [Both] (previews) WTT Finals Hong Kong 2027: ones to watch, men, women and mixed (publish two to five days before the 2027 Finals)
+- [Both] (talking-points) WTT Finals Hong Kong 2027: what we learned (within two days of the 2027 Finals ending)
 
 Recurring formats (use when no calendar piece is due, and after events):
 - [Expert] (talking-points) Tactics room: one big match broken down from the point-by-point data, after any Grand Smash or Champions final worth it
@@ -189,6 +190,7 @@ General list:
 - 2026-12-09: WTT Finals Hong Kong women's and mixed preview: Sun Yingsha's 17-1, and the rest chasing her (`wtt-finals-hong-kong-2026-womens-mixed-doubles-preview`) [Both] (date-pinned preview; published after the first morning session, so it takes in Calderano and Takahashi's win over the defending mixed champions)
 - 2026-12-11: Five WTT Finals matches worth rewatching, from Xinxiang to Hong Kong (`wtt-finals-classic-matches-worth-rewatching`) [Both] (date-pinned lookback; opens on Hayata's win over Wang Manyu in Hong Kong that morning)
 - 2026-12-13: How a gas company built Europe's best table tennis club in Orenburg (`fakel-gazprom-orenburg-russian-table-tennis-club`) [Expert] (backlog item, opens on Liang Jingkun's Fakel debut in Verkhnyaya Pyshma on 12 December, the day before EU ministers meet on the ban on Russian teams)
+- 2026-12-15: WTT Finals Hong Kong 2026: what we learned from the tightest season finale yet (`wtt-finals-hong-kong-2026-talking-points`) [Both] (date-pinned talking points)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
