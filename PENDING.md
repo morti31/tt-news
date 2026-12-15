@@ -14,7 +14,7 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 - [2026-12-13] PUT TO TOM: Enya Hu, described by Badische Zeitung as still a child, is playing first-division women's Bundesliga for ESV Weil and impressed in the 12-13 December weekend (https://www.badische-zeitung.de/esv-weil-macht-wichtigen-schritt-zum-klassenerhalt-auch-dank-eines-teenagers, paywalled). Age rule: age not confirmed, so nothing published about her. Would confirm: her age and results from the club or tischtennis.de.
 
-- [2026-12-15] Sohu (aggregator, 15 December, "2026全锦赛与乒超总决赛赛程公布，樊振东确认缺席") says Fan Zhendong is confirmed absent from the Chinese Nationals (16-23 December) and the China Super League finals (25-27 December). Checked: search returns only the 2025 equivalent (Boll's remark of 23 December 2025); no 2026 text or federation, club or player statement found. Would confirm: CTTA or Düsseldorf statement, or Fan's name missing from the published nationals and CSL finals line-ups. Last checked: 2026-12-15 12:15.
+- [2026-12-15] Sohu (aggregator, 15 December, "2026全锦赛与乒超总决赛赛程公布，樊振东确认缺席") says Fan Zhendong is confirmed absent from the Chinese Nationals (16-23 December) and the China Super League finals (25-27 December). Checked: search returns only the 2025 equivalent (Boll's remark of 23 December 2025); no 2026 text or federation, club or player statement found. Would confirm: CTTA or Düsseldorf statement, or Fan's name missing from the published nationals and CSL finals line-ups. Last checked: 2026-12-15 16:25.
 
 ## Waiting on events (will confirm themselves)
 
