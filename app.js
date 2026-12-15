@@ -229,15 +229,15 @@
     try {
       const f = await fetch("data/wtt-highlights.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {}));
       const all = (f.videos || []).filter((v) => v.id && v.tag);
-      const tag = all.length && all[0].tag;
+      const squash = (x) => String(x).toLowerCase().replace(/\s/g, "");
+      // WTT's hashtags name the host city ("WTTMuscat 2026"); the ITTF's round-ups name the event ("ITTF Mixed Team World Cup 2026").
+      // The latest tournament is the one whose event page started last: the file's order can't say, because clips from a channel
+      // YouTube gave no dates for sort below the other channel's, so the ITTF's older round-ups could lead over WTT's newer ones.
+      const hubFor = (t) => { const key = squash(t); return Object.values(hubs).filter((h) => h.start && h.start <= today && !h.minor && key.includes(String(h.year)) && (key.includes(squash(h.city)) || key.includes(squash(h.name)))).sort((a, b) => b.start.localeCompare(a.start))[0]; };
+      let tag = all.length && all[0].tag, best = "";
+      for (const t of new Set(all.map((v) => v.tag))) { const h = hubFor(t); if (h && h.start > best) { best = h.start; tag = t; } }
       const vids = tag ? all.filter((v) => v.tag === tag) : [];
-      if (vids.length >= 2) {
-        const key = tag.toLowerCase().replace(/\s/g, "");
-        // WTT's hashtags name the host city ("WTTMuscat 2026"); the ITTF's round-ups name the event ("ITTF Mixed Team World Cup 2026")
-        const squash = (x) => String(x).toLowerCase().replace(/\s/g, "");
-        const hub = started.find((h) => key.includes(String(h.year)) && (key.includes(squash(h.city)) || key.includes(squash(h.name))));
-        return drawWatch(pickFour(vids), hub || null);
-      }
+      if (vids.length >= 2) return drawWatch(pickFour(vids), hubFor(tag) || null);
     } catch (e) { /* use the hand-picked list */ }
     // 3. Last resort: the hand-picked list in news.json
     const fresh = plusDays(today, -14);
