@@ -259,7 +259,7 @@ def squads_sec(ev, st):
 
 def entries_sec(ev, st):
     """Who is playing an individual event, from data/entries/<event id>.json (UPDATE.md, "Entry lists"): one list per
-    event (men's singles, women's singles, mixed doubles ...) in the order the organiser gives, with how each player
+    event (men's singles, women's singles, mixed doubles ...) in the order the organiser gives (numbered unless the list has "unordered": true), with how each player
     qualified, world ranking and profile link, then withdrawals and replacements. Shown before and during the event;
     once the draw is out the draw section carries the same names, and the list stays as a record."""
     try:
@@ -294,7 +294,7 @@ def entries_sec(ev, st):
             gone = " en-out" if (L["event"], p["name"]) in out else ""
             how = f'<span class="en-how">{e(p["how"])}</span>' if p.get("how") else ""
             pts = f'<span class="en-pts">{p["points"]:,} pts</span>' if isinstance(p.get("points"), int) else ""
-            rows.append(f'<li class="en-row{gone}"><span class="en-n">{i}</span><span class="en-who">{" / ".join(cells)}</span>{pts}{how}</li>')
+            rows.append(f'<li class="en-row{gone}"><span class="en-n">{"" if L.get("unordered") else i}</span><span class="en-who">{" / ".join(cells)}</span>{pts}{how}</li>')
         basis = f'<p class="small">{_md(L["basis"])}</p>' if L.get("basis") else ""
         lists.append(f'<div class="en-list"><h3>{e(L["event"])}</h3>{basis}<ul class="en-rows">{"".join(rows)}</ul></div>')
     wd = "".join(f'<li>{e(w["name"])} ({e(w.get("event", ""))}){", replaced by " + e(w["replaced_by"]) if w.get("replaced_by") else ""}'
