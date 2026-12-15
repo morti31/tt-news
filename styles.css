@@ -2043,7 +2043,7 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .sup-ico { width: 44px; height: 44px; flex: none; display: block; }
 .support-cta a, .support-strip a { font-weight: 700; color: #C2410C; white-space: nowrap; }
 .support-cta a::after, .support-strip a::after { content: " \2192"; }
-.support-strip { background: #FDF0E7; border-top: 1px solid #C2410C; }
+.support-strip { margin-top: 40px; background: #FDF0E7; border-top: 1px solid #C2410C; }
 .support-strip .wrap { display: flex; gap: 12px; align-items: center; justify-content: center; padding-top: 12px; padding-bottom: 12px; }
 .support-strip .sup-ico { width: 34px; height: 34px; }
 .support-strip p { margin: 0; padding: 0; font-size: 14px; text-align: left; }
