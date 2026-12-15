@@ -1,7 +1,7 @@
 {
  "event": "chinese-national-championships-2026",
  "updated": "2026-12-15",
- "note": "A provisional list of the players named in the organisers' entry announcement, with the province each represents where it was given. The announcement says the official entries and team line-ups depend on the Chinese Table Tennis Association's final information, and the draw is still to be published. 27 provincial delegations, 69 teams and about 350 players are entered.",
+ "note": "A provisional list of the players named in the organisers' entry announcement, with the province each represents where it was given. The announcement says the official entries and team line-ups depend on the Chinese Table Tennis Association's final information, and the draw is still to be published. 27 provincial delegations, 69 teams and about 350 players are entered. Southeast Net (Fujian Daily group) confirmed on 15 December that Wen Ruibo leads Henan's men and that Tianjin's women are led by Liu Weishan, the defending women's singles champion.",
  "source": {
   "name": "Fuzhou News: 2026 National Championships entry announcement (14 December)",
   "url": "https://news.fznews.com.cn/fzyw/20261214/0lh3468N25.shtml"
@@ -94,7 +94,7 @@
     {
      "name": "Wen Ruibo",
      "nat": "CHN",
-     "how": "Named as a singles contender"
+     "how": "Henan"
     },
     {
      "name": "Li Hechen",
@@ -129,6 +129,11 @@
      "how": "Beijing"
     },
     {
+     "name": "Liu Weishan",
+     "nat": "CHN",
+     "how": "Tianjin; defending women's singles champion"
+    },
+    {
      "name": "Zhu Ziyu",
      "nat": "CHN",
      "how": "Hebei"
@@ -144,16 +149,6 @@
      "how": "Named as a young player to watch"
     },
     {
-     "name": "Zhu Qihui",
-     "nat": "CHN",
-     "how": "Named as a young player to watch"
-    },
-    {
-     "name": "Hu Yi",
-     "nat": "CHN",
-     "how": "Named as a young player to watch"
-    },
-    {
      "name": "Jiang Yiyi",
      "nat": "CHN",
      "how": "Named as a young player to watch"
@@ -162,5 +157,6 @@
    "unordered": true
   }
  ],
- "withdrawn": []
+ "withdrawn": [],
+ "story": "/news/chinese-national-championships-2026-day-one-preview-order-of-play.html"
 }
