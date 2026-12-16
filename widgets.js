@@ -2,32 +2,59 @@
 // Each renders only if its container exists on the page.
 // Live stream player: WTT's YouTube broadcast for an event, or the latest session to watch back
 window.ElevenStream = function (el) {
-  const q = el.dataset.streamQ, link = el.dataset.link || "";
+  const q = el.dataset.streamQ, src = el.dataset.streamSrc || "", link = el.dataset.link || "";
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // "LIVE! | Infinity Arena I WTT Champions Montpellier 2026 | Session 1" -> "Session 1"
-  const part = (t) => (String(t).split("|").map((x) => x.trim()).filter((x) => /session|day|final/i.test(x)).join(", ")) || "Full session";
+  const part = (t) => {
+    const bits = String(t).split("|").map((x) => x.trim()).filter((x) => /session|day|final/i.test(x)).map((x) => x.replace(/^DAY (\d+)$/, "Day $1"));
+    const ss = /\bSS(\d)\b/.exec(t);   // fan streams end "... SS1" for the morning session
+    if (ss) bits.push("session " + ss[1]);
+    return bits.join(", ") || "Full session";
+  };
+  const hide = () => { el.hidden = true; el.innerHTML = ""; };
+  let tables = [];
+  function draw(s, i) {
+    const live = s.status === "live", soon = s.status === "upcoming", v = tables[i] || s;
+    const head = live ? '<span class="st-badge"><span class="live-dot"></span>Live</span>Watch live' : soon ? "Coming up on the stream" : "Catch up on the action";
+    const thumb = `https://i.ytimg.com/vi/${esc(v.id)}/${live ? "hqdefault_live" : "hqdefault"}.jpg`;
+    const tabs = tables.length > 1 && tables.some((t) => t.table) ? `<span class="st-tables">${tables.map((t, j) => `<button type="button" class="st-tab${j === i ? " on" : ""}" data-i="${j}">Table ${esc(t.table || j + 1)}</button>`).join("")}</span>` : "";
+    el.innerHTML = `<div class="stream${live ? " is-live" : ""}">
+      <button type="button" class="st-play" data-yt="${esc(v.id)}" aria-label="Play: ${esc(v.title)}"><img src="${thumb}" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"></span></button>
+      <div class="st-cap"><b>${head}</b><span>${esc(part(v.title))}${soon && v.scheduled && !src ? ` · ${esc(v.scheduled)}` : ""}</span>${tabs}
+      <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">${esc(s.channel || "World Table Tennis")} on YouTube</a></div></div>`;
+    el.dataset.state = JSON.stringify(s);
+    el.hidden = false;
+  }
   async function tick() {
     if (document.hidden || el.querySelector("iframe")) return;
     let s;
-    try { s = await fetch(`/api/stream?q=${encodeURIComponent(q)}`).then((r) => r.json()); } catch (e) { return; }
-    if (!s || !s.id || s.status === "none") { el.hidden = true; return; }
-    const live = s.status === "live", soon = s.status === "upcoming";
-    const head = live ? '<span class="st-badge"><span class="live-dot"></span>Live</span>Watch live' : soon ? "Coming up on the stream" : "Catch up on the action";
-    const thumb = `https://i.ytimg.com/vi/${esc(s.id)}/${live ? "hqdefault_live" : "hqdefault"}.jpg`;
-    el.innerHTML = `<div class="stream${live ? " is-live" : ""}">
-      <button type="button" class="st-play" data-yt="${esc(s.id)}" aria-label="Play: ${esc(s.title)}"><img src="${thumb}" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"></span></button>
-      <div class="st-cap"><b>${head}</b><span>${esc(part(s.title))}${soon && s.scheduled ? ` · ${esc(s.scheduled)}` : ""}</span>
-      <a href="https://www.youtube.com/watch?v=${esc(s.id)}" target="_blank" rel="noopener">World Table Tennis on YouTube</a></div></div>`;
-    el.hidden = false;
+    try { s = await fetch(`/api/stream?q=${encodeURIComponent(q)}${src ? "&src=" + encodeURIComponent(src) : ""}`).then((r) => r.json()); } catch (e) { return; }
+    if (!s || !s.id || s.status === "none") { hide(); return; }
+    // streams from a channel other than WTT's or the ITTF's show only while live or about to start
+    if (src && s.status === "replay") { hide(); return; }
+    tables = [s, ...(s.more || [])];
+    draw(s, 0);
   }
   el.addEventListener("click", (ev) => {
+    const t = ev.target.closest(".st-tab");
+    if (t) { draw(JSON.parse(el.dataset.state), +t.dataset.i); return; }
     const b = ev.target.closest(".st-play");
     if (!b) return;
     const f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1&rel=0";
+    f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1&rel=0&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
     f.title = b.getAttribute("aria-label");
     f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share";
     f.allowFullscreen = true;
+    if (src) {
+      // if YouTube refuses to play it here (blocked from embedding, taken down), take the player off the page
+      f.addEventListener("load", () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1 }), "*"); } catch (e) {} });
+      const onMsg = (m) => {
+        if (m.source !== f.contentWindow) return;
+        let d; try { d = typeof m.data === "string" ? JSON.parse(m.data) : m.data; } catch (e) { return; }
+        if (d && d.event === "onError") { window.removeEventListener("message", onMsg); hide(); }
+      };
+      window.addEventListener("message", onMsg);
+    }
     b.replaceWith(f);
   });
   tick();

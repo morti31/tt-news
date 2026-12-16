@@ -138,7 +138,7 @@
         <span class="lab sub">Day ${dnum} of ${n}${onHub.venue ? ` · ${esc(onHub.venue)}` : ""}</span>`}
         <div class="days">${days}</div>
         <a class="onnow-link" href="${esc(onHub.url)}">${onHub.group === "National" ? "Results, groups and format" : "Draw, results and schedule"}</a></div>
-      <div class="onnow-live"><div class="onnow-stream" data-stream-q="${esc(onHub.stream_q || onHub.city)}" hidden></div>
+      <div class="onnow-live"><div class="onnow-stream" data-stream-q="${esc(onHub.stream_q || onHub.city)}"${onHub.stream_src ? ` data-stream-src="${esc(onHub.stream_src)}"` : ""} hidden></div>
         <div id="${boxId}" class="onnow-box"><span class="lab">Live and latest</span><div class="lv-strip"><p class="lv-wait">Scores appear here when play starts.</p></div></div></div>
     </div>`;
     if (onHub.wtt) liveScores(onHub, $(boxId), primary);

@@ -354,6 +354,9 @@ async function captured(eventId, code, env, origin, ctx) {
 // ---- WTT's YouTube streams: what's live now, or the latest finished stream to watch back
 const CHANNEL = "https://www.youtube.com/@WTTGlobal";
 const ITTF_CHANNEL = "https://www.youtube.com/@ITTFWorld";  // streams the ITTF-run events (Mixed Team World Cup, World Championships)
+// Other channels an event page may use for its stream, by key ("stream_src" on the hub in data/events.json).
+// The worker only ever fetches the channels named here.
+const EXTRA_CHANNELS = { malong: ["https://www.youtube.com/@malongfanmadechannel", "MALONG Fanmade Channel"] };
 const YT_HEADERS = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36", "Accept-Language": "en-GB,en;q=0.9" };
 
 async function page(url, ctx, ttl) {
@@ -385,10 +388,21 @@ function streamList(html) {
   }).filter((v) => v.id);
 }
 
-async function stream(ctx, q) {
-  // q: words that identify the event in WTT's stream titles, e.g. "Montpellier"
-  const lists = await Promise.all([[CHANNEL, "World Table Tennis"], [ITTF_CHANNEL, "ITTF"]].map(async ([c, name]) => {
-    try { return streamList(await page(`${c}/streams`, ctx, 60)).map((v) => ({ ...v, channel: name })); } catch (e) { return []; }
+async function embeddable(ctx, id) {
+  // YouTube's oEmbed answers 401 or 404 when a video can't be embedded or has gone, so the page shows nothing then
+  const key = new Request("https://eleven.internal/embed/" + id), hit = await caches.default.match(key);
+  if (hit) return (await hit.text()) === "1";
+  const r = await fetch(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${id}`, { headers: YT_HEADERS }).catch(() => null);
+  const ok = !!(r && r.ok);
+  ctx.waitUntil(caches.default.put(key, new Response(ok ? "1" : "0", { headers: { "Cache-Control": `max-age=${ok ? 600 : 120}` } })));
+  return ok;
+}
+
+async function stream(ctx, q, src) {
+  // q: words that identify the event in the stream titles, e.g. "Montpellier"; src: a key of EXTRA_CHANNELS
+  const chans = src && EXTRA_CHANNELS[src] ? [EXTRA_CHANNELS[src]] : [[CHANNEL, "World Table Tennis"], [ITTF_CHANNEL, "ITTF"]];
+  const lists = await Promise.all(chans.map(async ([c, name]) => {
+    try { return streamList(await page(`${c}/streams`, ctx, 60)).map((v) => ({ ...v, channel: name, url: c })); } catch (e) { return []; }
   }));
   const all = lists.flat();
   const words = String(q || "").toLowerCase().split(/[\s,]+/).filter(Boolean);
@@ -397,6 +411,18 @@ async function stream(ctx, q) {
   // so match with the year first and without it if nothing matches
   let list = all.filter(has(words));
   if (!list.length) list = all.filter(has(words.filter((w) => !/^\d{4}$/.test(w))));
+  if (src) {
+    // a channel outside WTT and the ITTF: only streams that can be played on Eleven; one per table, tables in order
+    const table = (v) => +((/\bLIVE\s*(\d+)\b/i.exec(v.title) || [])[1] || 0);
+    list = list.map((v) => ({ ...v, table: table(v) || null }));
+    const ok = await Promise.all(list.slice(0, 12).map((v) => embeddable(ctx, v.id)));
+    list = list.slice(0, 12).filter((v, i) => ok[i]);
+    const live = list.filter((v) => v.live).sort((a, b) => (a.table || 9) - (b.table || 9));
+    if (live.length) return { status: "live", ...live[0], more: live.slice(1, 6) };
+    const next = list.filter((v) => v.upcoming).sort((a, b) => (a.table || 9) - (b.table || 9));
+    if (next.length) return { status: "upcoming", ...next[0], more: next.slice(1, 6) };
+    return { status: "none" };
+  }
   const live = list.filter((v) => v.live);
   if (live.length) return { status: "live", ...live[0], more: live.slice(1, 4) };
   const done = list.find((v) => !v.upcoming && !v.live);  // newest finished stream first, as the tab lists them
@@ -638,7 +664,7 @@ export default {
     }
     if (url.pathname === "/api/stream") {
       try {
-        return json(await stream(ctx, url.searchParams.get("q")), 200, 60);
+        return json(await stream(ctx, url.searchParams.get("q"), url.searchParams.get("src")), 200, 60);
       } catch (err) {
         return json({ status: "none", detail: String(err.message || err) }, 200, 30);
       }

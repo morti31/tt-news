@@ -109,7 +109,7 @@ def index_entry(ev):
     bg, rule, ink = TINTS.get(c, ("#f1f3f7", "#dde1e8", "#111418"))
     return {"url": f"/events/{ev['id']}.html", "name": ev["name"], "year": ev["year"], "poster": poster(ev), "tile": tile(ev), "poster_w": webp(ev["id"], 640), "poster_w2": webp(ev["id"], 1280), "tile_w": webp(ev["id"] + "-sq", 640),
             "wtt": ev.get("wtt_id"), "series": ev["series"], **({"minor": 1} if ev.get("series") in MINOR else {}), "city": ev["city"], "venue": ev.get("venue"), "start": ev.get("start"),
-            "end": ev.get("end"), "group": ev["group"], "stream_q": ev.get("stream_q") or f'{ev["city"]} {ev["year"]}', "colour": c, "tint": bg, "tint_rule": rule, "tint_ink": ink,
+            "end": ev.get("end"), "group": ev["group"], "stream_q": ev.get("stream_q") or f'{ev["city"]} {ev["year"]}', **({"stream_src": ev["stream_src"]} if ev.get("stream_src") else {}), "colour": c, "tint": bg, "tint_rule": rule, "tint_ink": ink,
             "champions": components.champions(ev.get("draw"))}
 
 
@@ -571,6 +571,9 @@ def hub(ev, items, schedule, today, news):
     # only from the day before the first day (Asian events start the previous evening UK time), never weeks ahead
     import datetime as _dt
     _eve = (_dt.date.fromisoformat(ev["start"]) - _dt.timedelta(days=1)).isoformat() if ev.get("start") else "9999"
+    if ev.get("stream_src") and not ev.get("wtt_id") and st != "past" and today >= _eve:
+        # an event WTT doesn't run, streamed by another channel (worker.js EXTRA_CHANNELS): the stream only, hidden unless playable
+        live_sec = f'<section class="hub-sec hub-stream-sec" id="watch-live"><div id="stream" class="hub-stream" data-stream-q="{e(ev.get("stream_q") or ev["name"] + " " + str(ev["year"]))}" data-stream-src="{e(ev["stream_src"])}" hidden></div></section>'
     if ev.get("wtt_id") and st != "past" and today >= _eve:
         # The stream (live, else the latest session to catch up on) sits first, outside the live scores, so it stays
         # on the page between matches; the live text follows the scores
