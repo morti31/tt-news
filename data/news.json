@@ -1,15 +1,97 @@
 {
-  "updated": "2026-12-16T08:12:00Z",
+  "updated": "2026-12-16T16:45:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "chinese-national-championships-2026-day1-review",
+      "day": 1,
+      "category": "International",
+      "kind": "Review",
+      "lang": "Chinese",
+      "headline": "Chinese National Championships day one: Beijing's youngsters stretch Henan as Fujian win at home",
+      "summary": "Beijing's second team took all three matches past three games before Henan won 3-0, while Fujian's men and women both opened with 3-0 wins in Fuzhou.",
+      "published": "2026-12-16T16:32:00Z",
+      "date": "2026-12-16",
+      "event": "chinese-national-championships-2026",
+      "sources": [
+        {
+          "name": "Southeast Net: Fujian teams open with wins (16 December, Chinese)",
+          "url": "https://fjnews.fjsen.com/wap/2026-12/16/content_32300537.htm"
+        },
+        {
+          "name": "Southeast Net: championships open in Fuzhou (16 December, Chinese)",
+          "url": "http://fjnews.fjsen.com/2026-12/16/content_32300281.htm"
+        },
+        {
+          "name": "Sina Sports: Wen Ruibo's first match (16 December, Chinese)",
+          "url": "https://k.sina.com.cn/article_7879995911_1d5af320706803a5in.html"
+        }
+      ],
+      "top": true
+    },
+    {
+      "id": "chinese-national-championships-2026-day2-preview",
+      "day": 2,
+      "category": "International",
+      "kind": "Preview",
+      "lang": "Chinese",
+      "headline": "Chinese National Championships day two preview: Henan and Sichuan meet for top spot",
+      "summary": "Henan and Sichuan, both unbeaten, play for first place in Group F on Thursday, when Fujian's men and women also contest group deciders.",
+      "published": "2026-12-16T16:37:00Z",
+      "date": "2026-12-17",
+      "event": "chinese-national-championships-2026",
+      "sources": [
+        {
+          "name": "Southeast Net: Fujian teams open with wins (16 December, Chinese)",
+          "url": "https://fjnews.fjsen.com/wap/2026-12/16/content_32300537.htm"
+        },
+        {
+          "name": "AiScore: team event scores (unofficial)",
+          "url": "https://www.aiscore.com/table-tennis/tournament-/m2q10see81spk6x"
+        },
+        {
+          "name": "Sohu: day one schedule and broadcasters (16 December, Chinese)",
+          "url": "https://www.sohu.com/a/1115467970_121146018"
+        }
+      ]
+    },
+    {
+      "id": "liang-jingkun-beats-jorgic-fakel-gazprom-ummc-2026",
+      "category": "Clubs",
+      "lang": "Chinese",
+      "kind": "Update",
+      "date": "2026-12-16",
+      "published": "2026-12-16T16:42:00Z",
+      "headline": "Liang Jingkun beats Darko Jorgic to end Russian visit with five wins from seven",
+      "summary": "Liang Jingkun beat Darko Jorgic 3-0 and Nikita Artemenko 3-2, but Fakel Gazprom Orenburg lost 3-2 to UMMC in the Russian Premier League on Tuesday.",
+      "body": [
+        "Liang Jingkun [beat Darko Jorgic 11-8, 11-9, 11-8](https://k.sina.com.cn/article_7879995911_1d5af320706803a512.html) in the last match of his visit to Russia, taking his record for Fakel Gazprom Orenburg to five wins and two defeats. Jorgic, [the world No 16](https://www.worldtabletennis.com/rankings), had been unbeaten in the round.",
+        "The Chinese player also beat Nikita Artemenko 3-2 on Tuesday, but [UMMC won the tie 3-2](https://orenburg.media/?p=574040) in Verkhnyaya Pyshma. It was Orenburg's first defeat in six ties, leaving them second at the halfway stage of the season.",
+        "It is a sharp turnaround from [his debut on Saturday](/news/liang-jingkun-fakel-gazprom-debut-altai-3-2.html), which began with a 3-0 defeat. The league's next round is in Orenburg from 10 to 15 February."
+      ],
+      "tags": [
+        "Liang Jingkun",
+        "Darko Jorgic"
+      ],
+      "sources": [
+        {
+          "name": "Sina Sports (Chinese): Liang ends his Russian visit",
+          "url": "https://k.sina.com.cn/article_7879995911_1d5af320706803a512.html"
+        },
+        {
+          "name": "Orenburg Media (Russian): Fakel Gazprom's half-season",
+          "url": "https://orenburg.media/?p=574040"
+        }
+      ]
+    },
     {
       "id": "chinese-national-championships-2026-day1-results",
       "category": "International",
       "event": "chinese-national-championships-2026",
       "day": 1,
       "lang": "Chinese",
-      "headline": "Henan, Sichuan and Guangxi win twice as the Chinese National Championships team groups begin",
-      "summary": "Henan beat Beijing 2 and Anhui without losing a match, Sichuan and Guangxi also won both their men's team ties, and Hunan edged Shanghai 2 3-2 on the opening day in Fuzhou.",
+      "headline": "Henan and Fujian start with wins as the Chinese National Championships team groups begin",
+      "summary": "Henan won both their men's ties, Sichuan and Guangxi did the same, and Fujian's and Jilin's women beat Hainan 3-0 on the opening day in Fuzhou.",
       "published": "2026-12-16T10:45:00Z",
       "date": "2026-12-16",
       "matches": [
@@ -1556,9 +1638,51 @@
             3,
             0
           ]
+        },
+        {
+          "label": "Women's team, group stage",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Fujian",
+              "nat": "CHN"
+            },
+            {
+              "name": "Hainan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Women's team, group stage",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Jilin",
+              "nat": "CHN"
+            },
+            {
+              "name": "Hainan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
         }
       ],
       "sources": [
+        {
+          "name": "Southeast Net: Fujian teams open with wins (16 December, Chinese)",
+          "url": "https://fjnews.fjsen.com/wap/2026-12/16/content_32300537.htm"
+        },
         {
           "name": "Sina Sports: Henan men 3-0 Anhui men, men's team Group F (16 December, Chinese)",
           "url": "https://k.sina.cn/article_7879995911_1d5af320706803a4dh.html"
@@ -1572,7 +1696,7 @@
         "Wen Ruibo",
         "Niu Guankai"
       ],
-      "modified": "2026-12-16T12:55:00Z"
+      "modified": "2026-12-16T16:32:00Z"
     },
     {
       "id": "ttbl-2026-27-matchday-10-ochsenhausen-muhlhausen-movileanu-match-points",
@@ -2339,8 +2463,7 @@
           "name": "Table Tennis World (China Sports Daily group) via Tencent News: team and singles schedule (8 December, Chinese)",
           "url": "https://news.qq.com/rain/a/20261208A0CQPR00"
         }
-      ],
-      "top": true
+      ]
     },
     {
       "id": "singles-world-cup-montpellier-2027-tickets-on-sale",
@@ -29542,6 +29665,18 @@
       "ended": "2026-12-23",
       "url": "https://eleventabletennis.com/events/chinese-national-championships-2026",
       "matches": [
+        {
+          "round": "Women's team, group stage",
+          "winner": "Fujian",
+          "loser": "Hainan",
+          "score": "3-0"
+        },
+        {
+          "round": "Women's team, group stage",
+          "winner": "Jilin",
+          "loser": "Hainan",
+          "score": "3-0"
+        },
         {
           "round": "Men's team, group stage",
           "winner": "Chongqing",
