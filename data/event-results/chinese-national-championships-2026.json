@@ -14,6 +14,10 @@
   {
    "name": "Southeast Net (Fujian Daily group): opening day report",
    "url": "http://fjnews.fjsen.com/2026-12/16/content_32300281.htm"
+  },
+  {
+   "name": "Southeast Net: Fujian teams open with wins",
+   "url": "https://fjnews.fjsen.com/wap/2026-12/16/content_32300537.htm"
   }
  ],
  "sessions": {
@@ -94,6 +98,15 @@
     "Qinghai",
     "Shanxi",
     "Zhejiang 2"
+   ]
+  },
+  {
+   "event": "Women's team",
+   "name": null,
+   "teams": [
+    "Fujian",
+    "Hainan",
+    "Jilin"
    ]
   }
  ],
@@ -476,6 +489,34 @@
    "score": [
     3,
     1
+   ],
+   "rubbers": []
+  },
+  {
+   "date": "2026-12-16",
+   "round": 2,
+   "event": "Women's team",
+   "sides": [
+    "Fujian",
+    "Hainan"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "rubbers": []
+  },
+  {
+   "date": "2026-12-16",
+   "round": 1,
+   "event": "Women's team",
+   "sides": [
+    "Jilin",
+    "Hainan"
+   ],
+   "score": [
+    3,
+    0
    ],
    "rubbers": []
   }
@@ -1301,6 +1342,30 @@
    "sides": [
     "Hubei",
     "Gansu"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Henan",
+    "Sichuan"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Anhui",
+    "Beijing 2"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Women's team",
+   "sides": [
+    "Fujian",
+    "Jilin"
    ]
   }
  ]
