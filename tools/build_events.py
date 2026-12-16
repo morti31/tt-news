@@ -565,7 +565,7 @@ def hub(ev, items, schedule, today, news):
     # until then every result is listed at the same size
     genders = {components._gender(m) for m in matches}
     board = components.scoreboard(matches) if {"M", "W"} <= genders else (
-        '<section class="scoreboard" aria-label="Results"><div class="sb-more">' + "".join(components._compact(m) for m in matches) + "</div></section>")
+        '<section class="scoreboard" aria-label="Results"><div class="sb-more">' + "".join(components.compact_with_rubbers(m) for m in matches) + "</div></section>")
     # Live scores straight from WTT while the event is on (refreshed in the browser by /live.js)
     live_sec = ""
     # only from the day before the first day (Asian events start the previous evening UK time), never weeks ahead

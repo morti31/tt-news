@@ -66,6 +66,13 @@ def _chips(games):
     return '<span class="chips">' + "".join(f'<span class="chip">{g[0]}–{g[1]}</span>' for g in games) + "</span>"
 
 
+def _tag(p):
+    """The small tag after a name: the player's team in a domestic tie (a province or club), else the country code."""
+    if p.get("team"):
+        return f' <small>{e(p["team"])}</small>'
+    return f' <small>{flag(p["nat"])}{e(p["nat"])}</small>' if p.get("nat") else ""
+
+
 def _compact(m, label=None):
     w = _winner(m.get("score"))
     a, b = m["sides"]
@@ -73,9 +80,9 @@ def _compact(m, label=None):
     lab = label if label is not None else m.get("label", "")
     return f"""<div class="sb-row">
   {f'<span class="sb-row-label">{e(lab)}</span>' if lab else ""}
-  <span class="sb-row-a{" won" if w == 0 else ""}">{e(a["name"])}{f' <small>{flag(a["nat"])}{e(a["nat"])}</small>' if a.get("nat") else ""}</span>
+  <span class="sb-row-a{" won" if w == 0 else ""}">{e(a["name"])}{_tag(a)}</span>
   <span class="sb-row-score">{score}</span>
-  <span class="sb-row-b{" won" if w == 1 else ""}">{e(b["name"])}{f' <small>{flag(b["nat"])}{e(b["nat"])}</small>' if b.get("nat") else ""}</span>
+  <span class="sb-row-b{" won" if w == 1 else ""}">{e(b["name"])}{_tag(b)}</span>
   {_chips(m.get("games"))}
 </div>"""
 
@@ -90,20 +97,30 @@ def _gender(m):
 
 
 def _with_team_nats(r, m):
-    """Players in a team tie inherit their team's country, so each match shows a flag."""
+    """Players in a team tie inherit their team's country, so each match shows a flag. In a domestic tie
+    (match "domestic": true, e.g. provinces at the Chinese National Championships) they show their team's name instead."""
     sides = []
     for i, p in enumerate(r["sides"]):
         p = dict(p)
         if not p.get("nat") and m["sides"][i].get("nat"):
             p["nat"] = m["sides"][i]["nat"]
+        if m.get("domestic") and not p.get("team"):
+            p["team"] = m["sides"][i]["name"]
         sides.append(p)
     return {**r, "sides": sides}
 
 
 def _detail(m):
     if m.get("rubbers"):
-        return '<div class="sb-rubbers">' + "".join(_compact(_with_team_nats(r, m), label="") for r in m["rubbers"]) + "</div>"
+        tie = f'{m["sides"][0]["name"]} v {m["sides"][1]["name"]}'
+        return ('<div class="sb-rubbers">' + "".join(_compact(_with_team_nats(r, m), label=f"{tie}, match {i + 1}")
+                                                    for i, r in enumerate(m["rubbers"])) + "</div>")
     return _games_table(m)
+
+
+def compact_with_rubbers(m):
+    """A result row, followed by each match of a team tie so it is clear they belong to the tie."""
+    return _compact(m) + (_detail(m) if m.get("rubbers") else "")
 
 
 def _headline(m, i=0, show_event=True, with_detail=True):
@@ -149,7 +166,7 @@ def scoreboard(matches):
         f'<h3 class="sb-sub">{e(h.get("label", ""))}: match by match</h3>{_detail(h)}' for h in heads if _detail(h))
     more = ""
     if rest or moved:
-        more = '<div class="sb-more"><h2 class="sb-more-title">More results</h2>' + moved + "".join(_compact(x) for x in rest) + "</div>"
+        more = '<div class="sb-more"><h2 class="sb-more-title">More results</h2>' + moved + "".join(compact_with_rubbers(x) for x in rest) + "</div>"
     event = next((h.get("event") for h in heads if h.get("event")), None)
     strip = f'<div class="sb-event">{e(event)}</div>' if pair and event else ""
     return f"""<section class="scoreboard{" sb-pair" if pair else ""}" aria-label="Results">

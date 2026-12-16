@@ -9,7 +9,7 @@
       "day": 1,
       "lang": "Chinese",
       "headline": "Niu Guankai and Wen Ruibo lead Henan to a 3-0 start at the Chinese National Championships",
-      "summary": "Henan's men beat Anhui 3-0 in their first Group F tie in Fuzhou without dropping a game, with Niu Guankai and Wen Ruibo winning the first two rubbers.",
+      "summary": "Henan's men beat Anhui 3-0 in their first Group F tie in Fuzhou without dropping a game: Niu Guankai, Wen Ruibo and Zhai Jiale each won 3-0.",
       "published": "2026-12-16T10:45:00Z",
       "date": "2026-12-16",
       "matches": [
@@ -29,6 +29,93 @@
           "score": [
             3,
             0
+          ],
+          "domestic": true,
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Niu Guankai"
+                },
+                {
+                  "name": "Ni Shunyu"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wen Ruibo"
+                },
+                {
+                  "name": "Ren Juexi"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhai Jiale"
+                },
+                {
+                  "name": "Yan Qifeng"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  3
+                ]
+              ]
+            }
           ]
         }
       ],
@@ -41,7 +128,8 @@
       "tags": [
         "Wen Ruibo",
         "Niu Guankai"
-      ]
+      ],
+      "modified": "2026-12-16T11:35:00Z"
     },
     {
       "id": "ttbl-2026-27-matchday-10-ochsenhausen-muhlhausen-movileanu-match-points",
@@ -28015,6 +28103,27 @@
           "round": "Men's team, Group F",
           "winner": "Henan",
           "loser": "Anhui",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, Group F",
+          "tie": "Henan 3-0 Anhui, match 1",
+          "winner": "Niu Guankai",
+          "loser": "Ni Shunyu",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, Group F",
+          "tie": "Henan 3-0 Anhui, match 2",
+          "winner": "Wen Ruibo",
+          "loser": "Ren Juexi",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, Group F",
+          "tie": "Henan 3-0 Anhui, match 3",
+          "winner": "Zhai Jiale",
+          "loser": "Yan Qifeng",
           "score": "3-0"
         }
       ]

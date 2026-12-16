@@ -92,8 +92,10 @@ window.ElevenStream = function (el) {
     (news.results || []).forEach((r) => r.matches.forEach((m) => {
       const sc = /^(\d+)-(\d+)$/.exec(m.score || "");
       if (!sc || !m.loser) return;
-      cards.push(`<a class="score-card" href="${esc(r.url)}" target="_blank" rel="noopener">
-        <span class="ev" title="${esc(r.event)}">${esc(m.round)}</span><span class="where">${esc(r.event)}</span>
+      // A match inside a team tie carries "tie" ("Henan 3-0 Anhui, match 1"), shown in place of the event name
+      const own = /eleventabletennis\.com|^\//.test(r.url || "");
+      cards.push(`<a class="score-card${m.tie ? " rubber-card" : ""}" href="${esc(r.url)}"${own ? "" : ' target="_blank" rel="noopener"'}>
+        <span class="ev" title="${esc(r.event)}">${esc(m.round)}</span><span class="where">${esc(m.tie || r.event)}</span>
         <span class="row won"><span>${withFlag(m.winner)}</span><b>${sc[1]}</b></span>
         <span class="row"><span>${withFlag(m.loser)}</span><b>${sc[2]}</b></span></a>`);
     }));
