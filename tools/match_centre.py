@@ -87,6 +87,9 @@ def _parse_score(score, winner):
 
 def rows(ev, schedule):
     """Every known match of the event as a dict, with a time where one is known."""
+    if ev.get("results_file"):   # an event WTT doesn't run: results kept by hand (tools/event_results.py)
+        import event_results
+        return event_results.rows(ev), []
     wtt = ev.get("wtt_id") or ev.get("draw")
     draw = None
     if ev.get("draw"):
@@ -264,6 +267,8 @@ def _player(p, won):
 
 
 def _row(r, wtt):
+    if r.get("block"):   # a collapsed list of matches under a heading (event_results: matches not yet placed in a tie)
+        return f'<li class="mc-sess"><span>{e(r["block"])}</span></li>' + rubbers_html(r, wtt)
     t = _uk(r["when"])
     played = r["sets"] is not None and r["winner"] in (0, 1)
     ps = r["players"] + [None] * (2 - len(r["players"]))
@@ -274,7 +279,7 @@ def _row(r, wtt):
     attrs = f' data-key="{e(r["key"])}"' if r["key"] else ""
     if r["code"] and r["key"]:
         attrs += f' data-match="{e(str(wtt))}|{e(r["code"])}" tabindex="0" role="button"'
-    status = "Result" if played else f"{t:%H:%M}"
+    status = "Result" if played else ("TBC" if r.get("tbc") else f"{t:%H:%M}")
     if r.get("team"):   # a team tie: no point by point of its own; its matches open one by one below it
         attrs = f' data-key="{e(r["key"])}"' if r["key"] else ""
         attrs += f' data-tie="{e(str(wtt))}|{e(r["code"])}"' if r.get("code") else ""
@@ -292,10 +297,13 @@ def _row(r, wtt):
 def rubbers_html(r, wtt):
     """The matches inside a team tie, under its row: each one opens point by point. Filled in again live by /live.js."""
     rubs = r.get("rubbers") or []
+    if not rubs and r.get("rub_note"):   # hand-kept results with no match-by-match scores: nothing to open
+        return ""
     items = "".join(_rubber(x, wtt) for x in rubs)
     n = len(rubs)
-    summary = f"{n} match{'es' if n != 1 else ''}, point by point" if n else "Matches appear here as they are played"
-    return (f'<li class="mc-rubs-wrap" data-g="{_gender(r["event"])}" data-tie-of="{e(r.get("code") or "")}"><details class="mc-rubs"{" open" if n and not r.get("winner") in (0, 1) else ""}>'
+    point = "" if r.get("rub_note") is not None else ", point by point"
+    summary = f"{n} match{'es' if n != 1 else ''}{point}" if n else (r.get("rub_note") or "Matches appear here as they are played")
+    return (f'<li class="mc-rubs-wrap" data-g="{_gender(r["event"])}" data-tie-of="{e(r.get("code") or "")}"><details class="mc-rubs"{" open" if n and not r.get("winner") in (0, 1) and not r.get("block") else ""}>'
             f'<summary>{e(summary)}</summary><ol class="mc-rub-list">{items}</ol></details></li>')
 
 
@@ -304,9 +312,19 @@ def _rubber(x, wtt):
     side = lambda i: f'<span class="mc-p{" won" if w == i else ""}"><span class="nm">{e(x["sides"][i]["name"])}</span></span>'
     games = "".join(f'<span><i class="{"w" if g[0] > g[1] else ""}">{g[0]}</i><i class="{"w" if g[1] > g[0] else ""}">{g[1]}</i></span>' for g in x.get("games") or [])
     sc = "".join(f'<b class="{"won" if w == i else ""}">{x["score"][i]}</b>' for i in (0, 1))
-    return (f'<li class="mc-rub" data-match="{e(str(wtt))}|{e(x["code"])}" tabindex="0" role="button">'
+    attrs = f' data-match="{e(str(wtt))}|{e(x["code"])}" tabindex="0" role="button"' if x.get("code") else ""
+    return (f'<li class="mc-rub"{attrs}>'
             f'<span class="mc-label">{e(x.get("kind") or "")}</span><span class="mc-main">{side(0)}{side(1)}</span>'
             f'<span class="mc-sets">{sc}</span><span class="mc-games">{games}</span></li>')
+
+
+def _foot(ev):
+    if ev.get("results_file"):
+        import event_results
+        return ('Team ties are listed in order of play, each with its matches beneath it where they are known. TBC: the time is not published yet. '
+                + event_results.note(ev))
+    return ('<span data-tz-note>Times are UK time.</span> Times are approximate: matches can start late or run over, so a match may not have started '
+            'when its time passes. Tap a played match for point by point. Order of play and results from World Table Tennis.')
 
 
 def section(ev, schedule, today_iso=None):
@@ -346,7 +364,8 @@ def section(ev, schedule, today_iso=None):
             first = _uk(ss[0]["start"]) - dt.timedelta(minutes=5)
             early = [r for r in by_day[d] if _uk(r["when"]) < first]
             items = [_row(r, wtt) for r in early] + items
-        note = "" if by_day[d] else '<p class="mc-empty">The matches for this day appear here once WTT publishes the order of play, usually the evening before.</p>'
+        note = "" if by_day[d] else ('<p class="mc-empty">The matches for this day appear here once the organisers or score services publish them.</p>' if ev.get("results_file") else
+                                     '<p class="mc-empty">The matches for this day appear here once WTT publishes the order of play, usually the evening before.</p>')
         panels.append(f'<div class="mc-day" role="tabpanel" data-day="{d.isoformat()}"{"" if d == pick else " hidden"}><ol class="mc-list">{"".join(items)}</ol>{note}</div>')
 
     names = {}
@@ -369,5 +388,5 @@ def section(ev, schedule, today_iso=None):
 <div class="mc-head"><h2 class="section-title" id="matches-h">Matches</h2>{filt}</div>
 <div class="mc-tabs" role="tablist" aria-label="Day">{"".join(tabs)}</div>
 {"".join(panels)}
-<p class="small mc-note"><span data-tz-note>Times are UK time.</span> Times are approximate: matches can start late or run over, so a match may not have started when its time passes. Tap a played match for point by point. Order of play and results from World Table Tennis.</p>
+<p class="small mc-note">{_foot(ev)}</p>
 </section>'''

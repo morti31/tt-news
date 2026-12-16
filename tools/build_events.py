@@ -602,7 +602,7 @@ def hub(ev, items, schedule, today, news):
         paras = "".join(f"<p>{_md(p)}</p>" for p in ev["story"])
         story_sec = f'<section class="hub-sec hub-story" id="story"><h2 class="section-title">How it was won</h2>{paras}</section>'
     # Matches: every match by day, with times, scores and point by point (replaces the results board and schedule)
-    mc = match_centre.section(ev, schedule, today) if ev.get("start") and (ev.get("wtt_id") or ev.get("draw")) else ""
+    mc = match_centre.section(ev, schedule, today) if ev.get("start") and (ev.get("wtt_id") or ev.get("draw") or ev.get("results_file")) else ""
     results = "" if mc else (f'<section class="hub-sec" id="results"><h2 class="section-title">Results</h2>{board}</section>' if matches else "")
     draw = components.draw(ev.get("draw"))
     draw = f'<section class="hub-sec" id="draw">{draw}</section>' if draw else ""
@@ -613,7 +613,7 @@ def hub(ev, items, schedule, today, news):
                 vseen.add(v["id"])
                 vids.append(v)
     # Always present, so the homepage's Highlights link lands here even before the first video
-    watch = (f'<section class="hub-sec" id="watch">{components.videos(vids)}</section>' if vids else "" if st == "past" else
+    watch = (f'<section class="hub-sec" id="watch">{components.videos(vids)}</section>' if vids else "" if (st == "past" or ev.get("tier") == "national") else
              '<section class="hub-sec" id="watch"><h2 class="section-title">Highlights</h2><p class="hub-empty">WTT highlights will appear here as matches are played.</p></section>')
     stories = "".join(f'''<li class="archive-item"><a href="{e(url)}"><h3>{e(it.get("title") or it.get("headline"))}</h3>
 <p>{e(it.get("standfirst") or it.get("summary", ""))}</p><time>{e(byline)}</time></a></li>''' for it, url, pub, byline in items)
@@ -622,9 +622,12 @@ def hub(ev, items, schedule, today, news):
     squads = squads_sec(ev, st)
     if not squads or "hub-empty" in squads:  # a team and singles event with only a player list shows the list, not "Squads will appear"
         squads = (entries_sec(ev, st) if st != "past" or not ev.get("draw") else "") or squads
-    groups = groups_sec(ev)
-    rules = rules_sec(ev)
+    import event_results
+    groups = groups_sec(ev) or event_results.groups_sec(ev)
+    rules = rules_sec(ev) or event_results.rules_sec(ev)
     prizes, rankings, pheads = prize_sec(ev, _all_events())
+    if ev.get("tier") == "national":   # domestic events give no world ranking points (explained under How it works)
+        rankings, pheads = "", {**pheads, "points": "None (domestic event)"}
     empty = "" if (mc or groups or results or draw or fixtures or items or champ_sec or story_sec or squads) else '<p class="hub-empty">The draw, schedule and news will appear here as the event approaches.</p>'
     import event_guide
     guide = event_guide.render(ev, st)

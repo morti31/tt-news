@@ -668,6 +668,8 @@ h1, h2, h3 { font-family: var(--head-font); letter-spacing: -.02em; }
 .onnow-title > .lab:first-child { color: #fff; }
 .onnow h2 { margin: 8px 0 8px; font: 800 72px/.88 "Bricolage Grotesque", system-ui, sans-serif; font-stretch: 75%; font-variation-settings: "wdth" 75; text-transform: uppercase; letter-spacing: -.01em; }
 .onnow h2 a { text-decoration: none; }
+.onnow h2.long { font-size: 48px; line-height: .95; max-width: 11em; }
+@media (max-width: 700px) { .onnow h2.long { font-size: 34px; } }
 .days { display: flex; margin-top: 14px; border-top: 1px solid currentColor; }
 .days div { flex: 1; padding: 7px 8px 6px; border-left: 1px solid var(--tint-rule); }
 .days div:first-child { border-left: 0; }

@@ -131,10 +131,13 @@
     el.style.cssText = `--tint:${onHub.tint};--tint-rule:${onHub.tint_rule};--tint-ink:${onHub.tint_ink};--tier:${onHub.colour}`;
     el.innerHTML = `<div class="wrap onnow-inner">
       <div class="onnow-title"><span class="lab"><span class="live-dot"></span>On now · ${esc(onHub.series)}</span>
-        <h2><a href="${esc(onHub.url)}">${esc(onHub.city)}</a></h2>
-        <span class="lab sub">Day ${dnum} of ${n}${onHub.venue ? ` · ${esc(onHub.venue)}` : ""}</span>
+        ${onHub.group === "National"   // a national championship: name the competition (the city alone doesn't say which country's)
+          ? `<h2 class="long"><a href="${esc(onHub.url)}">${esc(onHub.name)}</a></h2>
+        <span class="lab sub">${esc(onHub.city)} · Day ${dnum} of ${n}</span>`
+          : `<h2><a href="${esc(onHub.url)}">${esc(onHub.city)}</a></h2>
+        <span class="lab sub">Day ${dnum} of ${n}${onHub.venue ? ` · ${esc(onHub.venue)}` : ""}</span>`}
         <div class="days">${days}</div>
-        <a class="onnow-link" href="${esc(onHub.url)}">Draw, results and schedule</a></div>
+        <a class="onnow-link" href="${esc(onHub.url)}">${onHub.group === "National" ? "Results, groups and format" : "Draw, results and schedule"}</a></div>
       <div class="onnow-live"><div class="onnow-stream" data-stream-q="${esc(onHub.stream_q || onHub.city)}" hidden></div>
         <div id="${boxId}" class="onnow-box"><span class="lab">Live and latest</span><div class="lv-strip"><p class="lv-wait">Scores appear here when play starts.</p></div></div></div>
     </div>`;
