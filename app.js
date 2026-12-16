@@ -6,8 +6,19 @@
   const today = new Date().toISOString().slice(0, 10);
 
   let data;
+  // The newest scores, straight from GitHub: the update runs push them there minutes after a match, while the
+  // site deploy takes 20 to 40 minutes. Falls back to the copy in news-lite.json if GitHub is slow or unreachable.
+  const freshResults = async () => {
+    try {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 4000);
+      const j = await fetch("https://raw.githubusercontent.com/morti31/tt-news/main/data/results-live.json", { cache: "no-cache", signal: ctl.signal }).then((r) => (r.ok ? r.json() : null));
+      clearTimeout(t);
+      return j && Array.isArray(j.results) ? j.results : null;
+    } catch (e) { return null; }
+  };
   try {
     data = await fetch("data/news-lite.json", { cache: "no-cache" }).then((r) => r.json());
+    { const fr = await freshResults(); if (fr) data.results = fr; }
     const opt = (u) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
     const [sch, arts, hubs, top, feats, tagmap, leadInfo] = await Promise.all([opt("data/schedule.json"), opt("data/article-index.json"), opt("data/event-index.json"), opt("data/top-stories.json"), opt("data/features.json"), opt("data/tags.json"), opt("data/lead.json")]);
     data.lead = (leadInfo && leadInfo.lead) || null;   // the build's choice: "top" story unless a newer one overtakes it
@@ -173,6 +184,10 @@
         <span class="row won"><span>${esc(m.winner)}</span><b>${sc[1]}</b></span><span class="row"><span>${esc(m.loser)}</span><b>${sc[2]}</b></span></a>`;
     }).filter(Boolean).slice(0, 8);
     if (cards.length) box.innerHTML = `<div class="lv-grp"><span class="lab">Latest results</span><div class="lv-strip one">${cards.join("")}</div></div>`;
+    if (!box.dataset.poll) {
+      box.dataset.poll = "1";
+      setInterval(async () => { if (document.hidden) return; const fr = await freshResults(); if (fr) { data.results = fr; hubResults(onHub, box); } }, 120000);
+    }
   }
   async function liveScores(onHub, box, primary) {
     const tick = async () => {

@@ -48,6 +48,17 @@ window.ElevenStream = function (el) {
 
   let news = {}, sched = {};
   try { news = await fetch("/data/news-lite.json", { cache: "no-cache" }).then((r) => r.json()); } catch (e) {}
+  // The newest scores, straight from GitHub: the update runs push them there minutes after a match, while the
+  // site deploy takes 20 to 40 minutes. Falls back to the copy in news-lite.json if GitHub is slow or unreachable.
+  const freshResults = async () => {
+    try {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 4000);
+      const j = await fetch("https://raw.githubusercontent.com/morti31/tt-news/main/data/results-live.json", { cache: "no-cache", signal: ctl.signal }).then((r) => (r.ok ? r.json() : null));
+      clearTimeout(t);
+      return j && Array.isArray(j.results) ? j.results : null;
+    } catch (e) { return null; }
+  };
+  { const fr = await freshResults(); if (fr) news.results = fr; }
   try { sched = await fetch("/data/schedule.json", { cache: "no-cache" }).then((r) => r.json()); } catch (e) {}
   const events = sched.events || news.events || [];
   let hubs = {};

@@ -1,0 +1,29 @@
+name: Live results file
+# Keeps data/results-live.json (the score strip's results) in step with data/news.json within a minute of a push.
+# The homepage reads it from raw.githubusercontent.com, so scores appear without waiting for the full deploy.
+on:
+  push:
+    branches: [main]
+    paths: [data/news.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: results-live
+  cancel-in-progress: true
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/results_live.py
+      - name: Commit (skipping other workflows)
+        run: |
+          git diff --quiet data/results-live.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/results-live.json
+          git commit -m "Live results [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
