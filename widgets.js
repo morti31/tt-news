@@ -107,7 +107,7 @@ window.ElevenStream = function (el) {
         .sort((a, b) => (b.published || b.date).localeCompare(a.published || a.date))[0];
     };
     const target = (e) => {
-      if (hubs[e.id]) return { url: hubs[e.id].url, sub: "Draw, results and schedule" };
+      if (hubs[e.id]) return { url: hubs[e.id].url, sub: hubs[e.id].group === "National" ? "Results, groups and format" : "Draw, results and schedule" };
       const lp = leaguePage(e);
       if (lp) return { url: lp, sub: "Fixtures and results" };
       const st = storyFor(e);
@@ -189,6 +189,31 @@ window.ElevenStream = function (el) {
     window.addEventListener("resize", edges);
     new MutationObserver(edges).observe(strip, { childList: true });
     edges();
+
+    // Events WTT doesn't run, streamed by another channel ("stream_src" on the hub): a "Watch live" card leads the
+    // strip while a stream is live and playable, and goes when it ends
+    const streamHubs = events.filter((e) => e.start <= today && e.end >= today && hubs[e.id] && hubs[e.id].stream_src && !hubs[e.id].wtt).map((e) => [e.id, hubs[e.id]]);
+    if (streamHubs.length) {
+      const watchCards = async () => {
+        if (document.hidden) return;
+        for (const [id, hub] of streamHubs) {
+          let st = null;
+          try { st = await fetch(`/api/stream?q=${encodeURIComponent(hub.stream_q || hub.city)}&src=${encodeURIComponent(hub.stream_src)}`).then((r) => r.json()); } catch (e) { continue; }
+          const old = document.getElementById("wc-" + id);
+          // while the Watch live card shows, it stands in for the event's own "On now" card
+          const onCard = [...$("ticker").querySelectorAll(".live-card")].find((c) => c.dataset.url === hub.url);
+          if (!st || st.status !== "live") { if (old) old.remove(); if (onCard) onCard.hidden = false; continue; }
+          if (onCard) onCard.hidden = true;
+          if (old) continue;
+          const n = 1 + (st.more || []).length;
+          $("ticker").insertAdjacentHTML("afterbegin", `<div class="score-card watch-card" id="wc-${esc(id)}"><a class="wc-stream" href="${esc(hub.url)}#watch-live"><span class="ev"><span class="live-dot"></span>Watch live</span><span class="where">${esc(hub.name)}</span><span class="row won"><span>${n > 1 ? `${n} tables live` : "Live stream"}</span><b>▶</b></span></a><a class="wc-sub" href="${esc(hub.url)}">${hub.group === "National" ? "Results, groups and format" : "Draw, results and schedule"}</a></div>`);
+          $("ticker").closest(".ticker").hidden = false;
+          $("ticker").scrollLeft = 0;
+        }
+      };
+      watchCards();
+      setInterval(watchCards, 60000);
+    }
 
     // Matches in play (and the latest finished ones) from WTT, for events with an Eleven event page
     // An event stays here for three days after it ends, so its finals open point by point too
