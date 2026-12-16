@@ -2078,3 +2078,6 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 @media (prefers-color-scheme: dark) { .support-strip { background: #2a1a12; } .support-strip a { color: #fdba74; } }
 .sup-fg { fill: #17202b; }
 @media (prefers-color-scheme: dark) { .sup-fg { fill: #f3efe4; } }
+
+/* Club pages: the stream player at a reading size, not the full page width */
+.cl-page .hub-stream { max-width: 760px; }
