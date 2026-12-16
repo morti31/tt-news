@@ -164,7 +164,14 @@ def main():
     if not vids:
         print("nothing read: leaving the file as it is")
         return 1 if not os.path.exists(OUT) else 0
-    vids.sort(key=lambda v: v["sort"], reverse=True)   # stable: ties keep WTT ahead of the ITTF
+    # An undated clip only has an upper bound on its age, which can put an old tournament above the latest one
+    # (the ITTF's Mixed Team World Cup clips outranked the WTT Finals, December 2026). Rank tournaments by their
+    # newest clip with a real date first; anything just posted is in the RSS feed, so it has one.
+    newest = {}
+    for v in vids:
+        if v.get("date"):
+            newest[v["tag"]] = max(newest.get(v["tag"], ""), v["date"])
+    vids.sort(key=lambda v: (newest.get(v["tag"], ""), v["sort"]), reverse=True)   # stable: ties keep WTT ahead of the ITTF
     for v in vids:
         del v["sort"]
     out = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "channel": "World Table Tennis and ITTF", "videos": vids[:60]}

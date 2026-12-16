@@ -1,7 +1,748 @@
 {
-  "updated": "2026-12-15T16:25:00Z",
+  "updated": "2026-12-16T00:35:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "ttbl-2026-27-matchday-10-ochsenhausen-muhlhausen-movileanu-match-points",
+      "category": "Clubs",
+      "league": "bundesliga",
+      "date": "2026-12-15",
+      "published": "2026-12-16T00:30:00Z",
+      "lang": "German",
+      "headline": "Movileanu saves three match points as Ochsenhausen beat Mühlhausen in the Bundesliga",
+      "summary": "Darius Movileanu won five straight points from 7-10 down in the fifth game to beat Ovidiu Ionescu and give Ochsenhausen a 3-1 win over Mühlhausen.",
+      "matches": [
+        {
+          "label": "Matchday 10",
+          "event": "Tischtennis Bundesliga",
+          "sides": [
+            {
+              "name": "TTF Ochsenhausen",
+              "nat": "GER"
+            },
+            {
+              "name": "Post SV Mühlhausen",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Darius Movileanu",
+                  "nat": "ROU"
+                },
+                {
+                  "name": "Ivo Quett",
+                  "nat": "GER"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Tiago Abiodun",
+                  "nat": "POR"
+                },
+                {
+                  "name": "Ovidiu Ionescu",
+                  "nat": "ROU"
+                }
+              ],
+              "score": [
+                2,
+                3
+              ],
+              "games": [
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  3,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shunsuke Togami",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Steffen Mengel",
+                  "nat": "GER"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  12,
+                  14
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Darius Movileanu",
+                  "nat": "ROU"
+                },
+                {
+                  "name": "Ovidiu Ionescu",
+                  "nat": "ROU"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  12,
+                  10
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "TTBL (German): Movileanu ends Ochsenhausen's losing run",
+          "url": "https://ttbl.de/news/post/movileanu-beendet-ochsenhausener-niederlagenserie"
+        }
+      ],
+      "tags": [
+        "Darius Movileanu",
+        "Shunsuke Togami",
+        "TTF Ochsenhausen"
+      ]
+    },
+    {
+      "id": "ettu-champions-league-women-2026-27-stage-2-round-3",
+      "category": "Clubs",
+      "league": "champions-league",
+      "date": "2026-12-15",
+      "published": "2026-12-16T00:25:00Z",
+      "headline": "Goda wins six games as Metz join Tarnobrzeg on top of the ETTU Champions League Women",
+      "summary": "Metz beat Cartagena 12-3 and Tarnobrzeg won 11-4 at Saint-Quentin to share the lead, as Berlin eastside recorded their first Stage 2 win.",
+      "matches": [
+        {
+          "label": "Stage 2, round 3",
+          "event": "ETTU Champions League Women",
+          "sides": [
+            {
+              "name": "Metz TT",
+              "nat": "FRA"
+            },
+            {
+              "name": "UCAM Cartagena",
+              "nat": "ESP"
+            }
+          ],
+          "score": [
+            12,
+            3
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Hana Goda",
+                  "nat": "EGY"
+                },
+                {
+                  "name": "Tin-Tin Ho",
+                  "nat": "ENG"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Charlotte Lutz",
+                  "nat": "FRA"
+                },
+                {
+                  "name": "Maria Xiao",
+                  "nat": "ESP"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  6,
+                  11
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Sarah De Nutte",
+                  "nat": "LUX"
+                },
+                {
+                  "name": "Angela Rodriguez",
+                  "nat": "ESP"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  12,
+                  14
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  12,
+                  10
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Hana Goda",
+                  "nat": "EGY"
+                },
+                {
+                  "name": "Maria Xiao",
+                  "nat": "ESP"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Charlotte Lutz",
+                  "nat": "FRA"
+                },
+                {
+                  "name": "Tin-Tin Ho",
+                  "nat": "ENG"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Stage 2, round 3",
+          "event": "ETTU Champions League Women",
+          "sides": [
+            {
+              "name": "Saint-Quentin TT",
+              "nat": "FRA"
+            },
+            {
+              "name": "KTS Enea Siarkopol Tarnobrzeg",
+              "nat": "POL"
+            }
+          ],
+          "score": [
+            4,
+            11
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Mo Zhang",
+                  "nat": "CAN"
+                },
+                {
+                  "name": "Han Ying",
+                  "nat": "GER"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  13
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Polina Mikhailova",
+                  "nat": "RUS"
+                },
+                {
+                  "name": "Xiaoxin Yang",
+                  "nat": "MON"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  14,
+                  12
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Camille Lutz",
+                  "nat": "FRA"
+                },
+                {
+                  "name": "Fu Yu",
+                  "nat": "POR"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  14,
+                  12
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Mo Zhang",
+                  "nat": "CAN"
+                },
+                {
+                  "name": "Xiaoxin Yang",
+                  "nat": "MON"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  10,
+                  12
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Polina Mikhailova",
+                  "nat": "RUS"
+                },
+                {
+                  "name": "Han Ying",
+                  "nat": "GER"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  3,
+                  11
+                ],
+                [
+                  6,
+                  11
+                ],
+                [
+                  11,
+                  13
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Stage 2, round 3",
+          "event": "ETTU Champions League Women",
+          "sides": [
+            {
+              "name": "TTC Berlin eastside",
+              "nat": "GER"
+            },
+            {
+              "name": "SKST Plus Hodonín",
+              "nat": "CZE"
+            }
+          ],
+          "score": [
+            13,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Nina Mittelham",
+                  "nat": "GER"
+                },
+                {
+                  "name": "Karin Grofova",
+                  "nat": "SVK"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shan Xiaona",
+                  "nat": "GER"
+                },
+                {
+                  "name": "Vlada Voronina"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Sabina Surjan",
+                  "nat": "SRB"
+                },
+                {
+                  "name": "Liao Ting Yao"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Nina Mittelham",
+                  "nat": "GER"
+                },
+                {
+                  "name": "Vlada Voronina"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  14,
+                  12
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shan Xiaona",
+                  "nat": "GER"
+                },
+                {
+                  "name": "Karin Grofova",
+                  "nat": "SVK"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETTU: Tarnobrzeg and Metz share the lead as Berlin eastside bounce back",
+          "url": "https://www.ettu.org/kts-enea-siarkopol-tarnobrzeg-and-metz-tt-share-the-lead-as-ttc-berlin-eastside-bounce-back/"
+        },
+        {
+          "name": "ETTU Champions League Women",
+          "url": "https://www.ettu.org/european-champions-league-women/"
+        }
+      ],
+      "tags": [
+        "Hana Goda",
+        "Han Ying",
+        "Tin-Tin Ho"
+      ]
+    },
+    {
+      "id": "ioc-coventry-eu-russian-flag-ban-letter-table-tennis-december-2026",
+      "kind": "Update",
+      "category": "International",
+      "date": "2026-12-15",
+      "published": "2026-12-15T19:40:00Z",
+      "headline": "IOC president Coventry lobbies the EU over Russian flag ban that reaches table tennis",
+      "summary": "Kirsty Coventry says the IOC has written to the European Union and is waiting for a reply about restrictions that would leave Russian table tennis players competing as neutrals in the bloc.",
+      "body": [
+        "Kirsty Coventry, the president of the International Olympic Committee, said on Tuesday that the IOC [has written to the European Union](https://www.straitstimes.com/sport/ioc-president-says-she-has-asked-eu-to-lift-russia-ban) about its new restrictions on Russian sport. The letter went to Ursula von der Leyen, the European Commission president, in early December, warned of a \"dangerous precedent regarding government interference in sports\" and had not been answered.",
+        "\"We want to ensure that all athletes have equal access to fair and safe environments, and we will continue to do that,\" Coventry said after an IOC executive board meeting in Lausanne.",
+        "EU foreign ministers [approved the sanctions package on Monday](/news/eu-ministers-approve-russian-team-sport-ban-table-tennis-december-2026.html), with formal adoption still to come. It would bar Russian teams and national symbols from sporting events in the 27 member states, leaving individuals to play as neutrals. The IOC lifted its own restrictions on Russia in July.",
+        "For table tennis, the first events in reach include [WTT Contender Lille](/schedule.html) in February and the [ITTF World Cup in Montpellier](/events/singles-world-cup-2027) from 29 March. Vladimir Sidorenko, the men's world No 19, is Russia's highest-ranked man, and Elizabet Abraamian, the No 25, its leading woman."
+      ],
+      "sources": [
+        {
+          "name": "The Straits Times (AFP): IOC president says she has asked EU to lift Russia ban",
+          "url": "https://www.straitstimes.com/sport/ioc-president-says-she-has-asked-eu-to-lift-russia-ban"
+        }
+      ],
+      "tags": [
+        "Vladimir Sidorenko",
+        "Elizabet Abraamian"
+      ]
+    },
     {
       "id": "chinese-national-championships-2026-day1-preview",
       "day": 1,
@@ -26,7 +767,8 @@
           "name": "Table Tennis World (China Sports Daily group) via Tencent News: team and singles schedule (8 December, Chinese)",
           "url": "https://news.qq.com/rain/a/20261208A0CQPR00"
         }
-      ]
+      ],
+      "top": true
     },
     {
       "id": "singles-world-cup-montpellier-2027-tickets-on-sale",
@@ -1196,8 +1938,7 @@
           "name": "Hochi Shimbun via docomo (Japanese): Togami rises to career-high ninth",
           "url": "https://topics.smt.docomo.ne.jp/amp/article/hochi/sports/hochi-20261214-OHT1T51238"
         }
-      ],
-      "top": true
+      ]
     },
     {
       "id": "mltt-2026-27-week-8-blasters-beat-spinners-chicago-beat-florida",
