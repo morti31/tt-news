@@ -1,7 +1,7 @@
 {
  "event": "chinese-national-championships-2026",
- "updated": "2026-12-16T16:45:00Z",
- "note": "Day one results come from AiScore's unofficial live scores, and Henan v Anhui also from Sina Sports. No official results service publishes scores in English, and the organisers have not published full results online. Eleven checks every score against official Chinese reports as they appear and corrects any that differ.",
+ "updated": "2026-12-16T22:45:00Z",
+ "note": "Day one results come from AiScore's unofficial live scores, and Henan v Anhui also from Sina Sports. No official results service publishes scores in English, and the organisers have not published full results online. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
  "sources": [
   {
    "name": "AiScore: The National Table Tennis Championship, Team",
@@ -29,8 +29,8 @@
   }
  ],
  "sessions": {
-  "1": "2026-12-16T09:00:00Z",
-  "2": "2026-12-16T11:30:00Z"
+  "1": "2026-12-16T01:00:00Z",
+  "2": "2026-12-16T09:00:00Z"
  },
  "groups": [
   {
@@ -95,7 +95,7 @@
    "teams": [
     "Hainan",
     "Jiangsu",
-    "Shaanxi or Shanxi"
+    "Shaanxi"
    ]
   },
   {
@@ -121,7 +121,7 @@
  "ties": [
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Fujian",
@@ -135,7 +135,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Guangdong 2",
@@ -149,7 +149,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Jilin",
@@ -163,7 +163,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Jiangsu",
@@ -177,7 +177,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Yunnan",
@@ -191,7 +191,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Beijing 2",
@@ -205,7 +205,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Anhui",
@@ -219,7 +219,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Guangxi",
@@ -233,7 +233,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Hunan",
@@ -247,7 +247,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Qinghai",
@@ -261,7 +261,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 1,
+   "round": 2,
    "event": "Men's team",
    "sides": [
     "Zhejiang 2",
@@ -275,7 +275,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Sichuan",
@@ -289,7 +289,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Anhui",
@@ -376,7 +376,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Hunan",
@@ -390,7 +390,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Yunnan",
@@ -404,7 +404,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Qinghai",
@@ -418,7 +418,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Shanxi",
@@ -432,7 +432,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Guangxi",
@@ -446,7 +446,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Jiangxi",
@@ -460,7 +460,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Guizhou",
@@ -474,10 +474,10 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
-    "Shaanxi or Shanxi",
+    "Shaanxi",
     "Hainan"
    ],
    "score": [
@@ -488,7 +488,7 @@
   },
   {
    "date": "2026-12-16",
-   "round": 2,
+   "round": 1,
    "event": "Men's team",
    "sides": [
     "Chongqing",
@@ -1347,7 +1347,7 @@
    "event": "Men's team",
    "sides": [
     "Jiangsu",
-    "Shaanxi or Shanxi"
+    "Shaanxi"
    ],
    "when": "2026-12-17T01:00:00Z",
    "round": 3
@@ -1392,5 +1392,8 @@
    "when": "2026-12-17T01:00:00Z",
    "round": 3
   }
+ ],
+ "corrections": [
+  "16 December: the men's day one ties were listed under the wrong round (round 1 and round 2 swapped) and the session times were eight hours out; the team from AiScore's 'Shanxi' that beat Hainan and plays Jiangsu is Shaanxi (陕西), its squad differing from Shanxi's (山西), whose players Han Qiyao, Wang Tingyu and Liu Guancheng played against Zhejiang 2 and Liaoning 2."
  ]
 }
