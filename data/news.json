@@ -3,6 +3,47 @@
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
+      "id": "chinese-national-championships-2026-henan-beat-anhui",
+      "category": "International",
+      "event": "chinese-national-championships-2026",
+      "day": 1,
+      "lang": "Chinese",
+      "headline": "Niu Guankai and Wen Ruibo lead Henan to a 3-0 start at the Chinese National Championships",
+      "summary": "Henan's men beat Anhui 3-0 in their first Group F tie in Fuzhou without dropping a game, with Niu Guankai and Wen Ruibo winning the first two rubbers.",
+      "published": "2026-12-16T10:45:00Z",
+      "date": "2026-12-16",
+      "matches": [
+        {
+          "label": "Men's team, Group F",
+          "event": "Chinese National Championships, Fuzhou",
+          "sides": [
+            {
+              "name": "Henan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Anhui",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sina Sports: Henan men 3-0 Anhui men, men's team Group F (16 December, Chinese)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803a4dh.html"
+        }
+      ],
+      "tags": [
+        "Wen Ruibo",
+        "Niu Guankai"
+      ]
+    },
+    {
       "id": "ttbl-2026-27-matchday-10-ochsenhausen-muhlhausen-movileanu-match-points",
       "category": "Clubs",
       "league": "bundesliga",
@@ -27965,6 +28006,19 @@
     }
   ],
   "results": [
+    {
+      "event": "Chinese National Championships",
+      "ended": "2026-12-23",
+      "url": "https://eleventabletennis.com/events/chinese-national-championships-2026",
+      "matches": [
+        {
+          "round": "Men's team, Group F",
+          "winner": "Henan",
+          "loser": "Anhui",
+          "score": "3-0"
+        }
+      ]
+    },
     {
       "event": "WTT Finals Hong Kong",
       "ended": "2026-12-13",
