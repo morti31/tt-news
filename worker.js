@@ -356,7 +356,14 @@ const CHANNEL = "https://www.youtube.com/@WTTGlobal";
 const ITTF_CHANNEL = "https://www.youtube.com/@ITTFWorld";  // streams the ITTF-run events (Mixed Team World Cup, World Championships)
 // Other channels an event page may use for its stream, by key ("stream_src" on the hub in data/events.json).
 // The worker only ever fetches the channels named here.
-const EXTRA_CHANNELS = { malong: ["https://www.youtube.com/@malongfanmadechannel", "MALONG Fanmade Channel"] };
+const EXTRA_CHANNELS = {
+  malong: ["https://www.youtube.com/@malongfanmadechannel", "MALONG Fanmade Channel"],
+  ettu: ["https://www.youtube.com/@ettutvofficial", "ETTU"],   // ETTU's own channel: every Champions League tie, live
+};
+// Club names as words to look for in a stream title: accents and punctuation gone, short and generic words dropped
+const NAME_STOP = new Set(["club", "table", "tennis", "sport", "sports", "team", "real", "plus", "metropole", "bordtennis", "tischtennis"]);
+const nameWords = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/ł/g, "l").replace(/ø/g, "o").replace(/ß/g, "ss")
+  .split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !NAME_STOP.has(w) && !/^\d+$/.test(w));
 const YT_HEADERS = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36", "Accept-Language": "en-GB,en;q=0.9" };
 
 async function page(url, ctx, ttl) {
@@ -428,8 +435,9 @@ async function startTime(ctx, v) {
   return iso || pacificToIso(v.scheduled);
 }
 
-async function stream(ctx, q, src) {
-  // q: words that identify the event in the stream titles, e.g. "Montpellier"; src: a key of EXTRA_CHANNELS
+async function stream(ctx, q, src, teams) {
+  // q: words that identify the event in the stream titles, e.g. "Montpellier"; src: a key of EXTRA_CHANNELS;
+  // teams: "Home|Away" to find one club tie, matched when each club has a name word in the title
   const chans = src && EXTRA_CHANNELS[src] ? [EXTRA_CHANNELS[src]] : [[CHANNEL, "World Table Tennis"], [ITTF_CHANNEL, "ITTF"]];
   const lists = await Promise.all(chans.map(async ([c, name]) => {
     try { return streamList(await page(`${c}/streams`, ctx, 60)).map((v) => ({ ...v, channel: name, url: c })); } catch (e) { return []; }
@@ -441,16 +449,27 @@ async function stream(ctx, q, src) {
   // so match with the year first and without it if nothing matches
   let list = all.filter(has(words));
   if (!list.length) list = all.filter(has(words.filter((w) => !/^\d{4}$/.test(w))));
+  if (teams) {
+    const sides = String(teams).split("|").map(nameWords).filter((w) => w.length);
+    list = sides.length === 2 ? list.filter((v) => { const t = nameWords(v.title).join(" "); return sides.every((ws) => ws.some((w) => t.includes(w))); }) : [];
+  }
   if (src) {
     // a channel outside WTT and the ITTF: only streams that can be played on Eleven; one per table, tables in order
     const table = (v) => +((/\bLIVE\s*(\d+)\b/i.exec(v.title) || [])[1] || 0);
-    list = list.map((v) => ({ ...v, table: table(v) || null }));
+    // "Etival ASRTT VS Metz TT | ETTU Champions League Women | Round 4": the tie names the stream
+    const label = (v) => { const head = v.title.split("|")[0].trim(); return /\bvs?\.?\b/i.test(head) ? head.replace(/\s+vs?\.?\s+/i, " v ").replace(/\s{2,}/g, " ")
+      : /champions league|europe cup|national|LIVE/i.test(head) ? null : head.replace(/\s{2,}/g, " v "); };
+    const comp = (v) => (v.title.split("|").map((x) => x.trim()).find((x) => /champions league|europe cup|trophy/i.test(x)) || "").replace(/^HYLO\s+/i, "");
+    list = list.map((v) => ({ ...v, table: table(v) || null, label: label(v), comp: comp(v) || null, at: v.upcoming ? pacificToIso(v.scheduled) : null }));
+    // live first, then the soonest scheduled, before the embed check (the tab lists the latest-scheduled first)
+    list = list.filter((v) => v.live || v.upcoming).sort((a, b) => (b.live - a.live) || String(a.at || "9").localeCompare(String(b.at || "9")));
     const ok = await Promise.all(list.slice(0, 12).map((v) => embeddable(ctx, v.id)));
     list = list.slice(0, 12).filter((v, i) => ok[i]);
     const live = list.filter((v) => v.live).sort((a, b) => (a.table || 9) - (b.table || 9));
     if (live.length) return { status: "live", ...live[0], more: live.slice(1, 6) };
-    const next = list.filter((v) => v.upcoming).sort((a, b) => (a.table || 9) - (b.table || 9));
-    if (next.length) return { status: "upcoming", ...next[0], start: await startTime(ctx, next[0]), more: next.slice(1, 6) };
+    // the Live tab lists the latest-scheduled stream first: start with the soonest
+    const next = list.filter((v) => v.upcoming).sort((a, b) => String(a.at || "9").localeCompare(String(b.at || "9")) || (a.table || 9) - (b.table || 9));
+    if (next.length) return { status: "upcoming", ...next[0], start: await startTime(ctx, next[0]), more: next.slice(1).filter((v) => v.at === next[0].at).slice(0, 5) };
     return { status: "none" };
   }
   const live = list.filter((v) => v.live);
@@ -694,7 +713,7 @@ export default {
     }
     if (url.pathname === "/api/stream") {
       try {
-        return json(await stream(ctx, url.searchParams.get("q"), url.searchParams.get("src")), 200, 60);
+        return json(await stream(ctx, url.searchParams.get("q"), url.searchParams.get("src"), url.searchParams.get("teams")), 200, 60);
       } catch (err) {
         return json({ status: "none", detail: String(err.message || err) }, 200, 30);
       }

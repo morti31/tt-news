@@ -146,6 +146,48 @@
     const st = el.querySelector(".onnow-stream");
     if (st && window.ElevenStream) window.ElevenStream(st);
   }
+  // ---- Champions League: on days with ties, its own panel with ETTU's YouTube stream (one button per tie on at once) and
+  // the day's ties. It sits low down the page, like a Feeder, until the Final 4 (semi-finals and final), when it leads the
+  // page, unless a tournament already leads it (then it drops back down)
+  async function renderCL() {
+    let rows = [];
+    try { rows = await fetch("/data/club-strip.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : [])); } catch (e) { return; }
+    const localDay = (r) => (r.day ? r.when.slice(0, 10) : new Date(new Date(r.when).getTime() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10));
+    const localToday = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+    const ties = rows.filter((r) => r.lg === "champions-league" && localDay(r) === localToday).sort((a, b) => a.when.localeCompare(b.when) || a.comp.localeCompare(b.comp));
+    if (!ties.length) return;
+    const final4 = ties.some((r) => /semi|final/i.test(r.round) && !/quarter/i.test(r.round));
+    const el = document.createElement("section");
+    el.id = "onnow-cl"; el.className = "onnow onnow-second onnow-cl"; el.setAttribute("aria-label", "Champions League today");
+    el.style.cssText = "--tint:#0b2f6b;--tint-rule:rgba(255,255,255,.22);--tint-ink:#fff;--tier:#0b2f6b";
+    const rounds = [...new Set(ties.map((r) => `${r.comp === "Women" ? "Women's" : "Men's"} ${r.round.charAt(0).toLowerCase() + r.round.slice(1)}`))].join(" · ");
+    const card = (r) => {
+      const t = r.day ? "Time to be confirmed" : new Date(r.when).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZoneName: "short" });
+      const hw = r.score && r.score[0] > r.score[1];
+      return `<a class="score-card" href="/clubs/champions-league#fixtures"><span class="ev">${r.comp === "Women" ? "Women" : "Men"}</span><span class="where">${esc(r.round)}</span>
+        <span class="row${r.score && hw ? " won" : ""}"><span>${esc(r.home)}</span><b>${r.score ? r.score[0] : ""}</b></span><span class="row${r.score && !hw ? " won" : ""}"><span>${esc(r.away)}</span><b>${r.score ? r.score[1] : ""}</b></span>
+        <span class="done-at">${r.score ? "Full time" : esc(t)}</span></a>`;
+    };
+    el.innerHTML = `<div class="wrap onnow-inner">
+      <div class="onnow-title"><span class="lab"><span class="live-dot"></span>On now · Club competition</span>
+        <h2 class="long"><a href="/clubs/champions-league">Champions League</a></h2>
+        <span class="lab sub">${esc(rounds)}</span>
+        <a class="onnow-link" href="/clubs/champions-league">Results, fixtures and tables</a></div>
+      <div class="onnow-live"><div class="onnow-stream" data-stream-q="Champions League" data-stream-src="ettu" hidden></div>
+        <div class="onnow-box"><div class="lv-grp lv-res"><span class="lab">Today's ties</span><div class="lv-strip" style="--n:${Math.min(4, ties.length)}">${ties.map(card).join("")}</div></div></div></div>
+    </div>`;
+    const place = () => {
+      const anchor = $("feat-row") && $("feat-row").closest("main");
+      const top = final4 && !(onHub && window.__panelHigh);
+      if (top && topNext) topNext.parentNode.insertBefore(el, topNext);
+      else if (anchor) anchor.parentNode.insertBefore(el, anchor);   // after the other low panels: they were placed before it
+    };
+    place();
+    document.addEventListener("onnow-placed", place);   // a tournament rising to the top sends the Final 4 panel back down
+    el.hidden = curCat !== "All";
+    const st = el.querySelector(".onnow-stream");
+    if (st && window.ElevenStream) window.ElevenStream(st);
+  }
   // ---- Champions: once a big event is over, the news leads again and the winners get their own panel
   // under the top stories for three days (or until the next big event starts)
   const FLAGS = {"CHN": "cn", "TPE": "tw", "RUS": "ru", "JPN": "jp", "KOR": "kr", "PRK": "kp", "HKG": "hk", "MAC": "mo", "SGP": "sg", "IND": "in", "IRI": "ir", "KAZ": "kz", "UZB": "uz", "THA": "th", "MAS": "my", "INA": "id", "VIE": "vn", "PHI": "ph", "QAT": "qa", "KSA": "sa", "UAE": "ae", "BRN": "bh", "EGY": "eg", "NGR": "ng", "ALG": "dz", "TUN": "tn", "MAR": "ma", "RSA": "za", "FRA": "fr", "GER": "de", "SWE": "se", "DEN": "dk", "NOR": "no", "FIN": "fi", "ENG": "gb-eng", "SCO": "gb-sct", "WAL": "gb-wls", "GBR": "gb", "IRL": "ie", "POR": "pt", "ESP": "es", "ITA": "it", "AUT": "at", "SUI": "ch", "BEL": "be", "NED": "nl", "LUX": "lu", "POL": "pl", "CZE": "cz", "SVK": "sk", "SLO": "si", "CRO": "hr", "SRB": "rs", "BIH": "ba", "MNE": "me", "MKD": "mk", "GRE": "gr", "TUR": "tr", "ROU": "ro", "HUN": "hu", "BUL": "bg", "UKR": "ua", "MDA": "md", "LTU": "lt", "LAT": "lv", "EST": "ee", "ISR": "il", "BRA": "br", "ARG": "ar", "CHI": "cl", "PER": "pe", "COL": "co", "VEN": "ve", "ECU": "ec", "URU": "uy", "PAR": "py", "MEX": "mx", "CUB": "cu", "DOM": "do", "PUR": "pr", "GUA": "gt", "CAN": "ca", "USA": "us", "AUS": "au", "NZL": "nz", "FIJ": "fj", "ANG": "ao", "ANT": "ag", "BEN": "bj", "BLR": "by", "CIV": "ci", "CMR": "cm", "COD": "cd", "CGO": "cg", "CRC": "cr", "GHA": "gh", "GUI": "gn", "MAD": "mg", "MLT": "mt", "MON": "mc", "MRI": "mu", "NCL": "nc", "NRU": "nr", "PNG": "pg", "PYF": "pf", "TAH": "pf", "SEN": "sn", "SLE": "sl", "SYR": "sy", "TOG": "tg", "TTO": "tt", "ARM": "am", "AZE": "az", "GEO": "ge", "BAN": "bd", "PAK": "pk", "SRI": "lk", "NEP": "np", "KUW": "kw", "IRQ": "iq", "JOR": "jo", "LBN": "lb", "OMA": "om", "YEM": "ye", "KGZ": "kg", "TJK": "tj", "TKM": "tm", "MGL": "mn", "CAM": "kh", "LAO": "la", "MYA": "mm", "BRU": "bn", "MDV": "mv", "ISL": "is", "CYP": "cy", "ALB": "al", "KOS": "xk", "AND": "ad", "SMR": "sm", "LIE": "li", "GIB": "gi", "JEY": "je", "GGY": "gg", "IMN": "im", "FRO": "fo", "KEN": "ke", "UGA": "ug", "TAN": "tz", "ZAM": "zm", "ZIM": "zw", "ETH": "et", "SUD": "sd", "LBA": "ly", "BOT": "bw", "NAM": "na", "MOZ": "mz", "GAB": "ga", "CAF": "cf", "CHA": "td", "NIG": "ne", "MLI": "ml", "BUR": "bf", "GAM": "gm", "LBR": "lr", "SEY": "sc", "RWA": "rw", "BDI": "bi", "DJI": "dj", "SOM": "so", "ERI": "er", "MTN": "mr", "CPV": "cv", "STP": "st", "GEQ": "gq", "COM": "km", "LES": "ls", "SWZ": "sz", "MAW": "mw", "BOL": "bo", "PAN": "pa", "HON": "hn", "ESA": "sv", "NCA": "ni", "JAM": "jm", "BAR": "bb", "HAI": "ht", "GUY": "gy", "SUR": "sr", "BAH": "bs", "CAY": "ky", "BER": "bm", "ARU": "aw", "GRN": "gd", "LCA": "lc", "VIN": "vc", "SKN": "kn", "DMA": "dm", "ISV": "vi", "IVB": "vg", "SAM": "ws", "TGA": "to", "VAN": "vu", "SOL": "sb", "GUM": "gu", "COK": "ck", "ASA": "as", "KIR": "ki", "TUV": "tv", "PLW": "pw", "FSM": "fm", "MHL": "mh", "TLS": "tl", "BHU": "bt", "AFG": "af", "PLE": "ps"};
@@ -186,7 +228,7 @@
       return `<a class="score-card" href="${esc(onHub.url)}#results"><span class="ev">${esc(m.round)}${m.tie ? ` · ${esc(m.tie)}` : ""}</span>
         <span class="row won"><span>${esc(m.winner)}</span><b>${sc[1]}</b></span><span class="row"><span>${esc(m.loser)}</span><b>${sc[2]}</b></span></a>`;
     }).filter(Boolean).slice(0, 8);
-    if (cards.length) box.innerHTML = `<div class="lv-grp lv-res"><span class="lab">Latest results</span><div class="lv-strip">${cards.join("")}</div></div>`;
+    if (cards.length) box.innerHTML = `<div class="lv-grp lv-res"><span class="lab">Latest results</span><div class="lv-strip" style="--n:${Math.min(4, cards.length)}">${cards.join("")}</div></div>`;
     if (!box.dataset.poll) {
       box.dataset.poll = "1";
       setInterval(async () => { if (document.hidden) return; const fr = await freshResults(); if (fr) { data.results = fr; hubResults(onHub, box); } }, 120000);
@@ -482,6 +524,7 @@
     const home = cat === "All";
     $("onnow").hidden = !home || !onHub;
     if ($("onnow2")) $("onnow2").hidden = !home;
+    if ($("onnow-cl")) $("onnow-cl").hidden = !home;
     if ($("champs")) $("champs").hidden = !home || !finished;
     // the "on now" section carries the live scores, so the scores strip steps aside on the homepage
     document.body.classList.toggle("has-onnow", home && !!onHub);
@@ -513,6 +556,7 @@
         <span class="kicker" style="color:var(--ball)">${esc(f.kind)}</span><h3>${esc(f.title)}</h3><p>${esc(f.standfirst)}</p><span class="meta">By ${esc(f.author)}</span></a></article>`).join("") + "</div>";
   }
   renderOnNow();
+  renderCL();
   renderChampions();
   renderFeatures();
   renderWatch();

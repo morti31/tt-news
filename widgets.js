@@ -2,7 +2,7 @@
 // Each renders only if its container exists on the page.
 // Live stream player: WTT's YouTube broadcast for an event, or the latest session to watch back
 window.ElevenStream = function (el) {
-  const q = el.dataset.streamQ, src = el.dataset.streamSrc || "", link = el.dataset.link || "";
+  const q = el.dataset.streamQ || "", src = el.dataset.streamSrc || "", teams = el.dataset.streamTeams || "", link = el.dataset.link || "";
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // "LIVE! | Infinity Arena I WTT Champions Montpellier 2026 | Session 1" -> "Session 1"
   const part = (t) => {
@@ -23,10 +23,13 @@ window.ElevenStream = function (el) {
     const live = s.status === "live", soon = s.status === "upcoming", v = tables[i] || s;
     const head = live ? '<span class="st-badge"><span class="live-dot"></span>Live</span>Watch live' : soon ? "Coming up on the stream" : "Catch up on the action";
     const thumb = `https://i.ytimg.com/vi/${esc(v.id)}/${live ? "hqdefault_live" : "hqdefault"}.jpg`;
-    const tabs = tables.length > 1 && tables.some((t) => t.table) ? `<span class="st-tables">${tables.map((t, j) => `<button type="button" class="st-tab${j === i ? " on" : ""}" data-i="${j}">Table ${esc(t.table || j + 1)}</button>`).join("")}</span>` : "";
+    // one button per stream on at once: tables at a tournament, ties at a club competition
+    const tabName = (t, j) => (t.table ? `Table ${t.table}` : t.label || `Match ${j + 1}`);
+    const tabs = tables.length > 1 ? `<span class="st-tables">${tables.map((t, j) => `<button type="button" class="st-tab${j === i ? " on" : ""}" data-i="${j}">${esc(tabName(t, j))}</button>`).join("")}</span>` : "";
+    const what = v.label ? `${v.label}${v.comp ? " · " + v.comp : ""}` : part(v.title);
     el.innerHTML = `<div class="stream${live ? " is-live" : ""}">
       <button type="button" class="st-play" data-yt="${esc(v.id)}" aria-label="Play: ${esc(v.title)}"><img src="${thumb}" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"></span></button>
-      <div class="st-cap"><b>${head}</b><span>${esc(part(v.title))}${soon && s.start ? ` · <b class="st-start">Starts ${esc(startsAt(s.start))}</b>` : soon && v.scheduled && !src ? ` · ${esc(v.scheduled)}` : ""}</span>${tabs}
+      <div class="st-cap"><b>${head}</b><span>${esc(what)}${soon && s.start ? ` · <b class="st-start">Starts ${esc(startsAt(s.start))}</b>` : soon && v.scheduled && !src ? ` · ${esc(v.scheduled)}` : ""}</span>${tabs}
       <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">${esc(s.channel || "World Table Tennis")} on YouTube</a></div></div>`;
     el.dataset.state = JSON.stringify(s);
     el.hidden = false;
@@ -34,7 +37,7 @@ window.ElevenStream = function (el) {
   async function tick() {
     if (document.hidden || el.querySelector("iframe")) return;
     let s;
-    try { s = await fetch(`/api/stream?q=${encodeURIComponent(q)}${src ? "&src=" + encodeURIComponent(src) : ""}`).then((r) => r.json()); } catch (e) { return; }
+    try { s = await fetch(`/api/stream?q=${encodeURIComponent(q)}${src ? "&src=" + encodeURIComponent(src) : ""}${teams ? "&teams=" + encodeURIComponent(teams) : ""}`).then((r) => r.json()); } catch (e) { return; }
     if (!s || !s.id || s.status === "none") { hide(); return; }
     // streams from a channel other than WTT's or the ITTF's show only while live or about to start
     if (src && s.status === "replay") { hide(); return; }
@@ -66,6 +69,12 @@ window.ElevenStream = function (el) {
   tick();
   setInterval(tick, 60000);
 };
+
+// Club competition pages carry their stream players as [data-stream-auto] (live.js starts the event-page ones)
+(function () {
+  const go = () => document.querySelectorAll("[data-stream-auto]").forEach((el) => window.ElevenStream(el));
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
+})();
 
 (async function () {
   const $ = (id) => document.getElementById(id);
@@ -199,6 +208,13 @@ window.ElevenStream = function (el) {
     // Events WTT doesn't run, streamed by another channel ("stream_src" on the hub): a "Watch live" card leads the
     // strip while a stream is live and playable, and goes when it ends
     const streamHubs = events.filter((e) => e.start <= today && e.end >= today && hubs[e.id] && hubs[e.id].stream_src && !hubs[e.id].wtt).map((e) => [e.id, hubs[e.id]]);
+    // the Champions League on days with ties: ETTU's own YouTube streams
+    try {
+      const cl = await fetch("/data/club-strip.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : []));
+      const near = (r) => Math.abs(new Date(r.when).getTime() - Date.now()) < 864e5;
+      if (cl.some((r) => r.lg === "champions-league" && near(r)))
+        streamHubs.push(["champions-league", { url: "/clubs/champions-league", name: "Champions League", stream_q: "Champions League", stream_src: "ettu", group: "Club", sub: "Results, fixtures and tables", unit: "ties" }]);
+    } catch (e) {}
     if (streamHubs.length) {
       const watchCards = async () => {
         if (document.hidden) return;
@@ -207,17 +223,18 @@ window.ElevenStream = function (el) {
           try { st = await fetch(`/api/stream?q=${encodeURIComponent(hub.stream_q || hub.city)}&src=${encodeURIComponent(hub.stream_src)}`).then((r) => r.json()); } catch (e) { continue; }
           const old = document.getElementById("wc-" + id);
           // while the Watch live card shows, it stands in for the event's own "On now" card
-          const onCard = [...$("ticker").querySelectorAll(".live-card")].find((c) => c.dataset.url === hub.url);
+          const onCard = [...$("ticker").querySelectorAll(".live-card")].find((c) => c.dataset.url === hub.url || (c.getAttribute("href") || "").replace(/\.html$/, "") === hub.url);
           if (!st || st.status !== "live") { if (old) old.remove(); if (onCard) onCard.hidden = false; continue; }
           if (onCard) onCard.hidden = true;
           if (old) continue;
           const n = 1 + (st.more || []).length;
-          $("ticker").insertAdjacentHTML("afterbegin", `<div class="score-card watch-card" id="wc-${esc(id)}"><a class="wc-stream" href="${esc(hub.url)}#watch-live"><span class="ev"><span class="live-dot"></span>Watch live</span><span class="where">${esc(hub.name)}</span><span class="row won"><span>${n > 1 ? `${n} tables live` : "Live stream"}</span><b>▶</b></span></a><a class="wc-sub" href="${esc(hub.url)}">${hub.group === "National" ? "Results, groups and format" : "Draw, results and schedule"}</a></div>`);
+          $("ticker").insertAdjacentHTML("afterbegin", `<div class="score-card watch-card" id="wc-${esc(id)}"><a class="wc-stream" href="${esc(hub.url)}#watch-live"><span class="ev"><span class="live-dot"></span>Watch live</span><span class="where">${esc(hub.name)}</span><span class="row won"><span>${n > 1 ? `${n} ${hub.unit || "tables"} live` : "Live stream"}</span><b>▶</b></span></a><a class="wc-sub" href="${esc(hub.url)}">${hub.sub || (hub.group === "National" ? "Results, groups and format" : "Draw, results and schedule")}</a></div>`);
           $("ticker").closest(".ticker").hidden = false;
           $("ticker").scrollLeft = 0;
         }
       };
       watchCards();
+      setTimeout(watchCards, 4000); setTimeout(watchCards, 12000);   // the strip is rebuilt as its other feeds arrive
       setInterval(watchCards, 60000);
     }
 

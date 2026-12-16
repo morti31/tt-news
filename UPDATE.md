@@ -387,3 +387,12 @@ WTT's start times are planned slots and don't move when a match overruns. fixtur
 ## Streams from other channels (events WTT doesn't run)
 
 A hub can take its live stream from a channel other than WTT's or the ITTF's: set `"stream_src"` to a key of `EXTRA_CHANNELS` in worker.js (the worker only fetches channels listed there) and `"stream_q"` to words in the stream titles. The event page and the homepage On now panel then show the channel's live or upcoming streams for the event, one button per table ("LIVE 1", "LIVE 2"... in the title), and nothing otherwise: no replays, nothing that YouTube won't let Eleven embed (checked with oEmbed), and the player removes itself if YouTube refuses to play it. Tom chose the MALONG Fanmade Channel (`"malong"`) for the 2026 Chinese National Championships only (16 December 2026). Its stream titles ("LIVE 1 | DAY 2 | ... SS1") also show the day's sessions and tables, which the Chinese Nationals scheduled task uses as a source for session times.
+
+## Champions League streams (ETTU on YouTube)
+
+ETTU streams every Champions League tie (men's and women's) on its official YouTube channel, ETTU OFFICIAL (@ettutvofficial, `"ettu"` in worker.js EXTRA_CHANNELS); ETTU.tv's own player (Stupa Sports, Mux) has no embed option. Tom asked for these streams on 16 December 2026. Stream titles read "Home VS Away | HYLO ETTU Champions League Men | R16 L2"; the worker labels each stream by its tie and matches a tie with `teams=Home|Away` (each club needs one name word in the title, accents and generic words ignored).
+- Champions League page: a player at the top (STREAM_SEC in tools/build_clubs.py), one button per tie on at once.
+- Club pages: a player for the club's Champions League tie from the day before to three days ahead (tools/club_pages.py).
+- Homepage: on days with ties, a "Champions League" On now panel (renderCL in app.js) with the stream and the day's ties from data/club-strip.json. It sits low down the page like a Feeder, and leads the page only for the Final 4 (a round naming a semi-final or final) when no tournament already leads it; a tournament rising to the top sends it back down.
+- Score strip: a red "Watch live" card while any tie is live (widgets.js), in place of the league's usual On now card.
+As with every stream from another channel: shown only while live or about to start (with its start time), never a stream YouTube won't embed, and the player removes itself if YouTube refuses to play it (geo-blocked countries where a broadcaster holds the rights).

@@ -1957,9 +1957,10 @@ html.spoil .lv-card:not(.rv) .lv-ctx{display:none}
 .onnow-box .lv-res .lv-strip { grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr)); }
 @media (min-width: 761px) {
   .onnow-inner:has(.onnow-stream .stream) .lv-res { grid-column: 1 / -1; grid-row: 4; padding-top: 14px; border-top: 1px solid var(--tint-rule); margin: 0 0 22px !important; }
-  .onnow-inner:has(.onnow-stream .stream) .lv-res .lv-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .onnow-inner:has(.onnow-stream .stream) .lv-res .lv-strip { grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr)); }
 }
 @media (max-width: 600px) { .onnow-box .lv-res .lv-strip > :nth-child(n+5) { display: none; } }
+.onnow-cl .onnow-title .lab.sub { display: block; margin-bottom: 12px; line-height: 1.6; }
 
 /* Live text (livetext.js): a running account of a tournament on event pages and in the homepage's "On now" panel */
 .lt .section-title { display: flex; align-items: center; gap: 12px; }

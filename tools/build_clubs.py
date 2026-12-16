@@ -419,6 +419,11 @@ def knockouts_html(comps):
     return f'<section class="hub-sec" id="knockouts"><h2 class="section-title">Knockout draws</h2>{"".join(out)}</section>' if out else ""
 
 
+# Leagues whose matches stream on YouTube from an official channel (worker.js EXTRA_CHANNELS): a player at the top of the
+# league page, shown only while a match is live or about to start (widgets.js ElevenStream)
+STREAM_SEC = {"champions-league": '<section class="hub-sec hub-stream-sec" id="watch-live"><div class="hub-stream" data-stream-auto data-stream-src="ettu" data-stream-q="Champions League" hidden></div></section>'}
+
+
 def league_page(lg, stories, now):
     comps = [(cid, tag, title, load(cid)) for cid, tag, title in lg["comps"]]
     mixed = len(comps) == 1
@@ -450,6 +455,7 @@ def league_page(lg, stories, now):
 <header class="hub-head cl-head"><div><span class="ev-group"><span class="fi fi-{lg["flag"]}" aria-hidden="true"></span> {e(lg["country"])}</span>
 <h1>{e(lg["name"])} {e(season)}</h1><p class="cl-status">{e(status_of(lg))}</p></div></header>
 <nav class="hub-jump" aria-label="On this page">{jump}</nav>
+{STREAM_SEC.get(lg["slug"], "")}
 {explainers.combined(explainers.pick(["league:champions-league"], n=1) if lg["slug"] == "champions-league" else explainers.pick(["league:" + lg["slug"], "league"], n=2), explainers.analysis(tags=[lg["slug"]], words=[lg["name"]] + lg.get("aliases", []), keys=["league:" + lg["slug"]], n=1), "top")}
 {champs}
 <div class="cl-hub-top"><section class="hub-sec" id="results"><h2 class="section-title">Results</h2>{grouped(res, mixed) or '<p class="cl-none">No results yet this season.</p>'}{more}</section>

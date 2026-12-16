@@ -80,6 +80,12 @@ def page(c, leagues, load, load_squads, match_row, player_link):
                 if mine(t["team"]):
                     squads.append((label, t, sq.get("source") or {}))
                     coach_sq = coach_sq or t.get("coach")
+    # a Champions League tie from yesterday to three days ahead: ETTU streams it on YouTube, so the page carries a player
+    # for it (shown only while it is live or about to start; worker.js matches the stream by the two clubs' names)
+    soon = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=1)).strftime("%Y-%m-%d"), (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=3)).strftime("%Y-%m-%d")
+    cl_tie = sorted([m for m, lab in fix if lab.startswith("Champions League") and soon[0] <= (m.get("when") or "")[:10] <= soon[1]], key=lambda m: m.get("when") or "")
+    stream_sec = (f'<section class="hub-sec hub-stream-sec" id="watch-live"><div class="hub-stream" data-stream-auto data-stream-src="ettu" '
+                  f'data-stream-teams="{e(cl_tie[0]["home"])}|{e(cl_tie[0]["away"])}" hidden></div></section>') if cl_tie else ""
     res.sort(key=lambda x: x[0].get("when") or "", reverse=True)
     fix = sorted([x for x in fix if (x[0].get("when") or "9999") >= now[:10]], key=lambda x: x[0].get("when") or "9999")
     # ---- facts
@@ -103,6 +109,7 @@ def page(c, leagues, load, load_squads, match_row, player_link):
 <p class="crumbs"><a href="/">Home</a> / <a href="/clubs/">Club game</a> / {e(c["name"])}</p>
 <header class="hub-head cl-head"><div><span class="ev-group">{f'<span class="fi fi-{flag}" aria-hidden="true"></span> ' if flag else ""}{e(c.get("country") or "")}</span>
 <h1>{e(c["name"])}</h1></div></header>
+{stream_sec}
 <div class="cl-club-top">{f'<dl class="pl-facts">{dl}</dl>' if dl else ""}{about}</div>
 {sec("honours", "Honours", f'<ul class="pl-list">{hon}</ul>' if hon else "")}
 {sec("europe", "In Europe", f'<ul class="pl-list">{eur}</ul>' if eur else "")}

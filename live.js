@@ -176,7 +176,7 @@
   // has its result and opens point by point
   if (!document.querySelector("[data-wtt-live]")) document.querySelectorAll(".mc[data-wtt]").forEach((el) => get(el.dataset.wtt, true).then((d) => { overlay(d, el.dataset.wtt); if (window.ElevenReplay) window.ElevenReplay.note(d); replays(); }).catch(() => {}));
 
-  document.querySelectorAll("[data-stream-q]").forEach((el) => { if (window.ElevenStream && !el.closest(".onnow")) window.ElevenStream(el); });
+  document.querySelectorAll("[data-stream-q]").forEach((el) => { if (window.ElevenStream && !el.closest(".onnow") && !el.hasAttribute("data-stream-auto")) window.ElevenStream(el); });
 
   // Scores strip: matches in play lead the strip, linking to the event page
   window.ElevenLive = { get, card };
