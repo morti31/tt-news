@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-15T21:13:00Z",
+ "updated": "2026-12-16T21:50:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -55,12 +55,12 @@
      {
       "pos": 4,
       "team": "1. FC Saarbrücken",
-      "p": 9,
+      "p": 10,
       "w": 6,
-      "l": 3,
-      "for": 20,
-      "against": 14,
-      "diff": 6,
+      "l": 4,
+      "for": 22,
+      "against": 17,
+      "diff": 5,
       "pts": 12
      },
      {
@@ -99,13 +99,13 @@
      {
       "pos": 8,
       "team": "TTC Bergneustadt",
-      "p": 9,
-      "w": 3,
+      "p": 10,
+      "w": 4,
       "l": 6,
-      "for": 19,
-      "against": 22,
-      "diff": -3,
-      "pts": 6
+      "for": 22,
+      "against": 24,
+      "diff": -2,
+      "pts": 8
      },
      {
       "pos": 9,
@@ -869,8 +869,11 @@
    "when": "2026-12-16T18:30:00Z",
    "home": "TTC Bergneustadt",
    "away": "1. FC Saarbrücken",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    2
+   ],
+   "status": "finished",
    "round": "Matchday 10",
    "venue": "Bergneustadt"
   },
