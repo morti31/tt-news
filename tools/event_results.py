@@ -45,7 +45,7 @@ def _gname(d, g):
     if g.get("name"):
         return g["name"]
     named = [x for x in d.get("groups") or [] if x.get("event") == g.get("event")]
-    return "group stage"
+    return "Group stage"
 
 
 def rows(ev):
@@ -87,7 +87,7 @@ def rows(ev):
     for f in d.get("fixtures") or []:
         g = _group_of(d, f["sides"][0], f["event"])
         out.append({"when": f.get("when") or f'{f["date"]}T01:00:00Z', "table": "", "code": None, "event": f["event"],
-                    "round": f.get("stage") or _gname(d, g), "players": [side(n) for n in f["sides"]],
+                    "round": f.get("stage") or (f'{_gname(d, g)}, round {f["round"]}' if f.get("round") else _gname(d, g)), "players": [side(n) for n in f["sides"]],
                     "key": _key(f["sides"]) + "|" + f["date"], "sets": None, "games": [], "winner": None, "team": "team" in f["event"].lower(),
                     "rubbers": [], "tbc": not f.get("when")})
     return sorted(out, key=lambda r: r["when"])
@@ -130,9 +130,10 @@ def groups_sec(ev):
 
 DEFAULT_FORMAT = [
     "<b>Who plays.</b> Provincial and city teams from 27 delegations: 69 men's and women's teams and about 350 players. Strong provinces enter more than one team, so \"Beijing 2\" is Beijing's second team.",
-    "<b>Team event first.</b> The team events start on 16 December with groups, and only the group winners are sure of going through. The knockout stage runs from 18 December and both team finals are on 20 December.",
+    "<b>Team event first.</b> The team groups are played over three rounds on 16 and 17 December. Sixteen teams in each event reach the knockout stage, but only group winners are sure of a place, and the knockout draw is made on the evening of 17 December.",
     "<b>A tie</b> is played in the Swaythling Cup format: three players a side, up to five singles matches, and the first team to win three takes the tie. Each team's top two players can play twice. Each match is best of five games.",
-    "<b>Singles.</b> The early rounds of the men's and women's singles are played alongside the team groups, and the main draw starts on 19 December. Both singles finals are on the evening of 23 December. The doubles titles were decided in Changsha in July.",
+    "<b>Singles.</b> Qualifying rounds run alongside the team event from 16 to 18 December, and the main draw starts on 19 December. The doubles titles were decided in Changsha in July.",
+    "<b>Timetable</b> (UK time; Fuzhou is eight hours ahead). Play runs in two sessions a day, from about 01:00 and 09:00. 18 December: team last 16 (01:00) and quarter-finals (09:00). 19 December: women's team semi-finals (02:00), men's team semi-finals (09:00). 20 December: women's team final (02:00), men's team final (09:00). 21 December: singles second round and last 32. 22 December: singles last 16 and quarter-finals. 23 December: singles semi-finals (02:00 men, 04:00 women), men's final (10:00), women's final (12:00).",
     "<b>Ranking points.</b> None. The National Championships are a domestic event and do not count towards the ITTF world rankings. The title still carries weight: the field includes several of the world's top 25 players, among them Kuai Man, Chen Yi, Wen Ruibo and Zhou Qihao.",
 ]
 
