@@ -128,6 +128,7 @@
         <div id="${boxId}" class="onnow-box"><span class="lab">Live and latest</span><div class="lv-strip"><p class="lv-wait">Scores appear here when play starts.</p></div></div></div>
     </div>`;
     if (onHub.wtt) liveScores(onHub, $(boxId), primary);
+    else hubResults(onHub, $(boxId));
     const st = el.querySelector(".onnow-stream");
     if (st && window.ElevenStream) window.ElevenStream(st);
   }
@@ -158,6 +159,20 @@
         <h2><a href="${esc(h.url)}">${esc(h.name)} ${esc(h.year)}: the champions</a></h2></div>
       <div class="champs">${cards}</div>
       <p class="champs-links">${report ? `<a href="${esc(url(report))}">Finals report</a>` : ""}<a href="${esc(h.url)}#draw">Results and draw</a><a href="${esc(h.url)}#watch">Highlights</a>${nextTxt}</p>`;
+  }
+  // Events WTT doesn't run (national championships and the like) have no live feed: show the latest results the
+  // update runs put in news.json "results" for this event, team ties first with their matches after them
+  function hubResults(onHub, box) {
+    const id = (onHub.url || "").replace(/\.html$/, "").split("/").pop();
+    const r = (data.results || []).find((x) => (x.url || "").replace(/\.html$/, "").endsWith("/" + id));
+    if (!r || !box) return;
+    const cards = r.matches.map((m) => {
+      const sc = /^(\d+)-(\d+)$/.exec(m.score || "");
+      if (!sc || !m.loser) return "";
+      return `<a class="score-card" href="${esc(onHub.url)}#results"><span class="ev">${esc(m.round)}${m.tie ? ` · ${esc(m.tie)}` : ""}</span>
+        <span class="row won"><span>${esc(m.winner)}</span><b>${sc[1]}</b></span><span class="row"><span>${esc(m.loser)}</span><b>${sc[2]}</b></span></a>`;
+    }).filter(Boolean).slice(0, 8);
+    if (cards.length) box.innerHTML = `<div class="lv-grp"><span class="lab">Latest results</span><div class="lv-strip one">${cards.join("")}</div></div>`;
   }
   async function liveScores(onHub, box, primary) {
     const tick = async () => {
