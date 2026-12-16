@@ -12,6 +12,12 @@ window.ElevenStream = function (el) {
     return bits.join(", ") || "Full session";
   };
   const hide = () => { el.hidden = true; el.innerHTML = ""; };
+  // "Thu 01:00 GMT": when a scheduled stream starts, in the reader's own time zone ("today" when it is today)
+  const startsAt = (iso) => {
+    const d = new Date(iso), same = d.toDateString() === new Date().toDateString();
+    const t = d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZoneName: "short" });
+    return `${same ? "today" : d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })}, ${t}`;
+  };
   let tables = [];
   function draw(s, i) {
     const live = s.status === "live", soon = s.status === "upcoming", v = tables[i] || s;
@@ -20,7 +26,7 @@ window.ElevenStream = function (el) {
     const tabs = tables.length > 1 && tables.some((t) => t.table) ? `<span class="st-tables">${tables.map((t, j) => `<button type="button" class="st-tab${j === i ? " on" : ""}" data-i="${j}">Table ${esc(t.table || j + 1)}</button>`).join("")}</span>` : "";
     el.innerHTML = `<div class="stream${live ? " is-live" : ""}">
       <button type="button" class="st-play" data-yt="${esc(v.id)}" aria-label="Play: ${esc(v.title)}"><img src="${thumb}" alt="" loading="lazy"><span class="yt-play" aria-hidden="true"></span></button>
-      <div class="st-cap"><b>${head}</b><span>${esc(part(v.title))}${soon && v.scheduled && !src ? ` · ${esc(v.scheduled)}` : ""}</span>${tabs}
+      <div class="st-cap"><b>${head}</b><span>${esc(part(v.title))}${soon && s.start ? ` · <b class="st-start">Starts ${esc(startsAt(s.start))}</b>` : soon && v.scheduled && !src ? ` · ${esc(v.scheduled)}` : ""}</span>${tabs}
       <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">${esc(s.channel || "World Table Tennis")} on YouTube</a></div></div>`;
     el.dataset.state = JSON.stringify(s);
     el.hidden = false;

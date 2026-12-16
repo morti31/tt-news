@@ -398,6 +398,36 @@ async function embeddable(ctx, id) {
   return ok;
 }
 
+// When a scheduled stream starts, as a UTC ISO time. The video's own page gives it exactly (startTimestamp); failing that,
+// the Live tab's "Scheduled for 12/16/26, 5:00 PM" (or "16/12/2026, 17:00"), which YouTube writes in US Pacific time.
+function pacificToIso(text) {
+  const m = /Scheduled for (\d{1,2})\/(\d{1,2})\/(\d{2,4}),\s*(\d{1,2}):(\d{2})\s*([AP]M)?/i.exec(text || "");
+  if (!m) return null;
+  let [, a, b, y, h, mi, ap] = m;
+  const us = !!ap;                                  // "12/16/26, 5:00 PM" is month first; "16/12/2026, 17:00" day first
+  const mo = +(us ? a : b), d = +(us ? b : a);
+  y = +y < 100 ? 2000 + +y : +y; h = +h % 12 + (ap && ap.toUpperCase() === "PM" ? 12 : 0);
+  if (!ap) h = +m[4];
+  const guess = Date.UTC(y, mo - 1, d, h, +mi);
+  // Pacific offset on that day (PST or PDT), from the runtime's time zone data
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour12: false, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }).formatToParts(new Date(guess));
+  const g = Object.fromEntries(parts.map((x) => [x.type, x.value]));
+  const asLa = Date.UTC(+g.year, +g.month - 1, +g.day, +g.hour % 24, +g.minute);
+  return new Date(guess + (guess - asLa)).toISOString();
+}
+async function startTime(ctx, v) {
+  const key = new Request("https://eleven.internal/start/" + v.id), hit = await caches.default.match(key);
+  if (hit) return (await hit.text()) || pacificToIso(v.scheduled);
+  let iso = "";
+  try {
+    const r = await fetch(`https://www.youtube.com/watch?v=${v.id}&hl=en&gl=GB`, { headers: { ...YT_HEADERS, Cookie: "CONSENT=YES+1; SOCS=CAI" } });
+    const m = r.ok ? /"startTimestamp":"([^"]+)"/.exec(await r.text()) : null;
+    if (m) iso = new Date(m[1]).toISOString();
+  } catch (e) {}
+  ctx.waitUntil(caches.default.put(key, new Response(iso, { headers: { "Cache-Control": "max-age=900" } })));
+  return iso || pacificToIso(v.scheduled);
+}
+
 async function stream(ctx, q, src) {
   // q: words that identify the event in the stream titles, e.g. "Montpellier"; src: a key of EXTRA_CHANNELS
   const chans = src && EXTRA_CHANNELS[src] ? [EXTRA_CHANNELS[src]] : [[CHANNEL, "World Table Tennis"], [ITTF_CHANNEL, "ITTF"]];
@@ -420,7 +450,7 @@ async function stream(ctx, q, src) {
     const live = list.filter((v) => v.live).sort((a, b) => (a.table || 9) - (b.table || 9));
     if (live.length) return { status: "live", ...live[0], more: live.slice(1, 6) };
     const next = list.filter((v) => v.upcoming).sort((a, b) => (a.table || 9) - (b.table || 9));
-    if (next.length) return { status: "upcoming", ...next[0], more: next.slice(1, 6) };
+    if (next.length) return { status: "upcoming", ...next[0], start: await startTime(ctx, next[0]), more: next.slice(1, 6) };
     return { status: "none" };
   }
   const live = list.filter((v) => v.live);

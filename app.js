@@ -186,7 +186,7 @@
       return `<a class="score-card" href="${esc(onHub.url)}#results"><span class="ev">${esc(m.round)}${m.tie ? ` · ${esc(m.tie)}` : ""}</span>
         <span class="row won"><span>${esc(m.winner)}</span><b>${sc[1]}</b></span><span class="row"><span>${esc(m.loser)}</span><b>${sc[2]}</b></span></a>`;
     }).filter(Boolean).slice(0, 8);
-    if (cards.length) box.innerHTML = `<div class="lv-grp"><span class="lab">Latest results</span><div class="lv-strip one">${cards.join("")}</div></div>`;
+    if (cards.length) box.innerHTML = `<div class="lv-grp lv-res"><span class="lab">Latest results</span><div class="lv-strip">${cards.join("")}</div></div>`;
     if (!box.dataset.poll) {
       box.dataset.poll = "1";
       setInterval(async () => { if (document.hidden) return; const fr = await freshResults(); if (fr) { data.results = fr; hubResults(onHub, box); } }, 120000);
