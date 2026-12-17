@@ -48,6 +48,17 @@ def _gname(d, g):
     return "Group stage"
 
 
+def _wait(f):
+    """A fixture whose session started over three hours ago has been played: say the result is still to come, not the matches."""
+    if not f.get("when"):
+        return ""
+    try:
+        t = dt.datetime.fromisoformat(f["when"].replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    return "Played; result not published yet" if dt.datetime.now(dt.timezone.utc) - t > dt.timedelta(hours=3) else ""
+
+
 def rows(ev):
     """Rows in match_centre's format."""
     d = load(ev)
@@ -91,7 +102,7 @@ def rows(ev):
         out.append({"when": f.get("when") or f'{f["date"]}T01:00:00Z', "table": "", "code": None, "event": f["event"],
                     "round": f.get("stage") or (f'{_gname(d, g)}, round {f["round"]}' if f.get("round") else _gname(d, g)), "players": [side(n) for n in f["sides"]],
                     "key": _key(f["sides"]) + "|" + f["date"], "sets": None, "games": [], "winner": None, "team": "team" in f["event"].lower(),
-                    "rubbers": [], "tbc": not f.get("when")})
+                    "rubbers": [], "tbc": not f.get("when"), "wait_note": _wait(f)})
     return sorted(out, key=lambda r: r["when"])
 
 

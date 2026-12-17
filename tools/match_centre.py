@@ -302,7 +302,7 @@ def rubbers_html(r, wtt):
     items = "".join(_rubber(x, wtt) for x in rubs)
     n = len(rubs)
     point = "" if r.get("rub_note") is not None else ", point by point"
-    summary = f"{n} match{'es' if n != 1 else ''}{point}" if n else (r.get("rub_note") or "Matches appear here as they are played")
+    summary = f"{n} match{'es' if n != 1 else ''}{point}" if n else (r.get("rub_note") or r.get("wait_note") or "Matches appear here as they are played")
     if n and r.get("rub_total") and n < r["rub_total"]:   # hand-kept tie with only some of its matches known
         summary = f"{n} of {r['rub_total']} matches known"
     return (f'<li class="mc-rubs-wrap" data-g="{_gender(r["event"])}" data-tie-of="{e(r.get("code") or "")}"><details class="mc-rubs"{" open" if n and not r.get("winner") in (0, 1) and not r.get("block") else ""}>'
