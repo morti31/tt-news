@@ -1,11 +1,11 @@
 {
  "event": "chinese-national-championships-2026",
- "updated": "2026-12-17T08:10:00Z",
- "note": "Day one results come from AiScore's unofficial live scores, checked where possible against Chinese reports. Xinhua has confirmed the group letters for Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi); Fujian Daily group and Minnan Net reports confirm Fujian's and Henan's line-ups. Further matches have been placed in their ties where the players' teams are known from Xinhua, the entry list or other ties (for example, Sichuan's Niu Zeqian, Kang Youde, Xia Zhixin and Yu Yiyang); a tie showing only some of its matches says how many are known. Where no report gives the order of matches within a tie, the order shown may differ from the order played. Day two's Henan 3-1 Sichuan and its matches come from two Sina Sports summaries of unofficial live-score accounts, not yet confirmed by an official report. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
+ "updated": "2026-12-17T11:35:00Z",
+ "note": "Day one results come from AiScore's unofficial live scores, checked where possible against Chinese reports. Xinhua has confirmed the group letters for Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi); Fujian Daily group and Minnan Net reports confirm Fujian's and Henan's line-ups. Further matches have been placed in their ties where the players' teams are known from Xinhua, the entry list or other ties (for example, Sichuan's Niu Zeqian, Kang Youde, Xia Zhixin and Yu Yiyang); a tie showing only some of its matches says how many are known. Where no report gives the order of matches within a tie, the order shown may differ from the order played. Day two's Henan 3-1 Sichuan and its matches come from two Sina Sports summaries of unofficial live-score accounts, not yet confirmed by an official report. Nine more round 3 matches come from AiScore, whose tie scores for that round are not yet available; they are listed under the day until their ties are known (by the players' teams: Anhui v Beijing 2, Fujian v Jiangxi and Liaoning 2 v Zhejiang 2). Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
  "sources": [
   {
    "name": "AiScore: The National Table Tennis Championship, Team",
-   "url": "https://m.aiscore.com/table-tennis/tournament-undefined/m2q10see81spk6x/matches"
+   "url": "https://www.aiscore.com/table-tennis/tournament-undefined/m2q10see81spk6x/matches"
   },
   {
    "name": "Sina Sports: Henan v Anhui",
@@ -714,6 +714,16 @@
       3,
       0
      ]
+    },
+    {
+     "sides": [
+      "Chen Hengda",
+      "Chen Yizhou"
+     ],
+     "score": [
+      3,
+      1
+     ]
     }
    ]
   },
@@ -813,6 +823,16 @@
      "sides": [
       "Zhu Yi",
       "Wang Xinrui"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Li Jingxin",
+      "Li Enqi"
      ],
      "score": [
       3,
@@ -1334,6 +1354,114 @@
    "score": [
     0,
     3
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Ni Shunyu",
+    "Liu Yunbo"
+   ],
+   "score": [
+    3,
+    1
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Ren Juexi",
+    "Hu Shaochen"
+   ],
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Ma Te",
+    "Li Jingxin"
+   ],
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Chen Yizhou",
+    "Wang Zining"
+   ],
+   "score": [
+    2,
+    3
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Liu Yuxiang",
+    "Meng Jiaxiang"
+   ],
+   "score": [
+    3,
+    2
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Liu Jialiang",
+    "Zhou Xijun"
+   ],
+   "score": [
+    3,
+    1
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Sai Linwei",
+    "Xi Sheng"
+   ],
+   "score": [
+    3,
+    2
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Yu Zongping",
+    "Diao Ziyu"
+   ],
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Cai Wei",
+    "Tao Zhechong"
+   ],
+   "score": [
+    3,
+    1
    ]
   }
  ],
