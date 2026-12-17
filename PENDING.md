@@ -21,7 +21,6 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 ## Waiting on events (will confirm themselves)
 
-- [2026-12-14] EU sanctions package (ban on Russian teams and flags in the EU): approved by foreign ministers on 14 December (published as a quick update); formal adoption and publication in the Official Journal still to come. When confirmed, check the sports clauses in the legal text (neutral entry against the visa bans Kallas mentioned), update the story, the Singles World Cup guide and player notes. BBC says the measures are due later this week and also bar Russians from governing posts in Europe-based federations (added to the story). 16 Dec: sportschau still says formal adoption pending; IOC letter to the EU published as a quick update. No Official Journal publication found. Last checked: 2026-12-16 20:20. 17 Dec 08:20: formal adoption and publication expected this morning (https://www.eurointegration.com.ua/eng/news/2026/12/14/7252102/); not yet confirmed. Check on the next run. Last checked: 2026-12-17 08:20.
 
 
 - [2026-12-13] ESV Weil have a new player from Japan coming (Schwarzwälder Bote, partly paywalled; mentioned in the 13 December women's Bundesliga update). Name not found. Would confirm: the club or tischtennis.de naming her. Last checked: 2026-12-16 12:14.
