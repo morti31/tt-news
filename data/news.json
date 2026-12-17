@@ -29220,38 +29220,10 @@
       "url": "https://eleventabletennis.com/events/chinese-national-championships-2026",
       "matches": [
         {
-          "round": "Women's team, group stage",
-          "winner": "Gansu",
-          "loser": "Beijing",
-          "score": "3-1"
-        },
-        {
-          "round": "Women's team, group stage",
-          "tie": "Gansu 3-1 Beijing, match 1",
-          "winner": "Zhao Shang",
-          "loser": "Li Yake",
+          "round": "Women's team, Group A",
+          "winner": "Fujian",
+          "loser": "Jilin",
           "score": "3-0"
-        },
-        {
-          "round": "Women's team, group stage",
-          "tie": "Gansu 3-1 Beijing, match 2",
-          "winner": "Qin Yuxuan",
-          "loser": "Liu Gaoyang",
-          "score": "3-0"
-        },
-        {
-          "round": "Women's team, group stage",
-          "tie": "Gansu 3-1 Beijing, match 3",
-          "winner": "Chi Ge",
-          "loser": "Zhang Xiangyu",
-          "score": "3-1"
-        },
-        {
-          "round": "Women's team, group stage",
-          "tie": "Gansu 3-1 Beijing, match 4",
-          "winner": "Zhao Shang",
-          "loser": "Qin Yuxuan",
-          "score": "3-1"
         },
         {
           "round": "Men's team, Group F",
@@ -29260,37 +29232,27 @@
           "score": "3-1"
         },
         {
-          "round": "Men's team, Group F",
-          "tie": "Henan 3-1 Sichuan, match 1",
-          "winner": "Niu Zeqian",
-          "loser": "Niu Guankai",
-          "score": "3-2"
+          "round": "Women's team, group stage",
+          "winner": "Gansu",
+          "loser": "Beijing",
+          "score": "3-1"
         },
         {
-          "round": "Men's team, Group F",
-          "tie": "Henan 3-1 Sichuan, match 2",
-          "winner": "Wen Ruibo",
-          "loser": "Cai Shunhang",
-          "score": "3-0"
-        },
-        {
-          "round": "Men's team, Group F",
-          "tie": "Henan 3-1 Sichuan, match 3",
-          "winner": "Zhai Jiale",
-          "loser": "Kang Youde",
-          "score": "3-0"
-        },
-        {
-          "round": "Men's team, Group F",
-          "tie": "Henan 3-1 Sichuan, match 4",
-          "winner": "Wen Ruibo",
-          "loser": "Niu Zeqian",
-          "score": "3-0"
+          "round": "Men's team, Group B",
+          "winner": "Fujian",
+          "loser": "Jiangxi",
+          "score": "3-1"
         },
         {
           "round": "Women's team, group stage",
           "winner": "Hubei",
           "loser": "Zhejiang",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, Group D",
+          "winner": "Jiangsu",
+          "loser": "Shaanxi",
           "score": "3-0"
         },
         {
@@ -29300,6 +29262,12 @@
           "score": "3-0"
         },
         {
+          "round": "Men's team, group stage",
+          "winner": "Gansu",
+          "loser": "Hubei",
+          "score": "3-2"
+        },
+        {
           "round": "Women's team, group stage",
           "winner": "Shanxi",
           "loser": "Chongqing",
@@ -29307,23 +29275,44 @@
         },
         {
           "round": "Men's team, group stage",
-          "tie": "Fujian v Jiangxi, round 3",
-          "winner": "Ma Te",
-          "loser": "Li Jingxin",
-          "score": "3-0"
-        },
-        {
-          "round": "Men's team, Group H",
-          "tie": "Liaoning 2 v Zhejiang 2, round 3",
-          "winner": "Wang Zining",
-          "loser": "Chen Yizhou",
+          "winner": "Jilin",
+          "loser": "Chongqing",
           "score": "3-2"
         },
         {
           "round": "Men's team, Group H",
-          "tie": "Liaoning 2 v Zhejiang 2, round 3",
-          "winner": "Liu Yuxiang",
-          "loser": "Meng Jiaxiang",
+          "winner": "Zhejiang 2",
+          "loser": "Liaoning 2",
+          "score": "3-2"
+        },
+        {
+          "round": "Men's team, Group H",
+          "winner": "Qinghai",
+          "loser": "Shanxi",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, group stage",
+          "winner": "Shandong",
+          "loser": "Guizhou",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, Group G",
+          "winner": "Guangxi",
+          "loser": "Hunan",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, Group G",
+          "winner": "Shanghai 2",
+          "loser": "Hebei 2",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, Group F",
+          "winner": "Beijing 2",
+          "loser": "Anhui",
           "score": "3-2"
         }
       ]
