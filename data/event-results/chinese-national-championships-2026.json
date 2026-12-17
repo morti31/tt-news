@@ -1,7 +1,7 @@
 {
  "event": "chinese-national-championships-2026",
- "updated": "2026-12-16T22:45:00Z",
- "note": "Day one results come from AiScore's unofficial live scores, and Henan v Anhui also from Sina Sports. No official results service publishes scores in English, and the organisers have not published full results online. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
+ "updated": "2026-12-17T03:25:00Z",
+ "note": "Day one results come from AiScore's unofficial live scores, checked where possible against Chinese reports. Xinhua has confirmed the group letters for Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi); Fujian Daily group and Minnan Net reports confirm Fujian's and Henan's line-ups. Where no report gives the order of matches within a tie, the order shown may differ from the order played. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
  "sources": [
   {
    "name": "AiScore: The National Table Tennis Championship, Team",
@@ -26,6 +26,18 @@
   {
    "name": "Sina Sports: Group F, round two",
    "url": "https://k.sina.cn/article_7879995911_1d5af320706803a4e0.html"
+  },
+  {
+   "name": "Xinhua: opening day photo report (group letters, Groups D, F, G and H)",
+   "url": "https://www.news.cn/sports/20261217/488d5585f795459dbfceaa3bc54ccbf0/c.html"
+  },
+  {
+   "name": "Minnan Net: Fujian men and women win twice on day one",
+   "url": "http://www.mnw.cn/news/fj/3135208.html"
+  },
+  {
+   "name": "People's Daily Fujian: championships open in Fuzhou",
+   "url": "http://fj.people.com.cn/n2/2026/1217/c181466-41781600.html"
   }
  ],
  "sessions": {
@@ -81,7 +93,7 @@
   },
   {
    "event": "Men's team",
-   "name": null,
+   "name": "Group G",
    "teams": [
     "Guangxi",
     "Hebei 2",
@@ -91,7 +103,7 @@
   },
   {
    "event": "Men's team",
-   "name": null,
+   "name": "Group D",
    "teams": [
     "Hainan",
     "Jiangsu",
@@ -100,7 +112,7 @@
   },
   {
    "event": "Men's team",
-   "name": null,
+   "name": "Group H",
    "teams": [
     "Liaoning 2",
     "Qinghai",
@@ -131,7 +143,38 @@
     3,
     0
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Chen Junsong",
+      "Shang Yi"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Zheng Peifeng",
+      "Wang Xinrui"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Ma Te",
+      "Sun Yichen"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -201,7 +244,38 @@
     0,
     3
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Xu Minghao",
+      "Niu Guankai"
+     ],
+     "score": [
+      1,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Cui Zijun",
+      "Wen Ruibo"
+     ],
+     "score": [
+      1,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Hu Shaochen",
+      "Yu Heyi"
+     ],
+     "score": [
+      2,
+      3
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -582,18 +656,6 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Zheng Peifeng",
-    "Wang Xinrui"
-   ],
-   "score": [
-    3,
-    0
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "Li Zeyu",
     "Min Ming"
    ],
@@ -666,36 +728,12 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Hu Shaochen",
-    "Yu Heyi"
-   ],
-   "score": [
-    2,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "He Jinglin",
     "Yan Zhanhao"
    ],
    "score": [
     3,
     1
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Chen Junsong",
-    "Shang Yi"
-   ],
-   "score": [
-    3,
-    0
    ]
   },
   {
@@ -786,36 +824,12 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Cui Zijun",
-    "Wen Ruibo"
-   ],
-   "score": [
-    1,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "Xie Yunxi",
     "Fan Longxiang"
    ],
    "score": [
     3,
     1
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Ma Te",
-    "Sun YiChen"
-   ],
-   "score": [
-    3,
-    0
    ]
   },
   {
@@ -899,18 +913,6 @@
    ],
    "score": [
     0,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Xu Minghao",
-    "Niu Guankai"
-   ],
-   "score": [
-    1,
     3
    ]
   },
@@ -1388,6 +1390,46 @@
    "sides": [
     "Fujian",
     "Jilin"
+   ],
+   "when": "2026-12-17T01:00:00Z",
+   "round": 3
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Guangxi",
+    "Hunan"
+   ],
+   "when": "2026-12-17T01:00:00Z",
+   "round": 3
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Hebei 2",
+    "Shanghai 2"
+   ],
+   "when": "2026-12-17T01:00:00Z",
+   "round": 3
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Qinghai",
+    "Shanxi"
+   ],
+   "when": "2026-12-17T01:00:00Z",
+   "round": 3
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Men's team",
+   "sides": [
+    "Liaoning 2",
+    "Zhejiang 2"
    ],
    "when": "2026-12-17T01:00:00Z",
    "round": 3

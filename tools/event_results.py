@@ -121,10 +121,12 @@ def groups_sec(ev):
     import build_events
     gl = tables(d)
     unnamed = any(not g.get("name") for g in d["groups"])
+    some = any(g.get("name") for g in d["groups"])
     return (f'<section class="hub-sec" id="groups"><h2 class="section-title">Groups</h2>{build_events.group_tables(gl, False, 1)}'
             '<p class="small">Each tie won earns two points and each tie lost one, the usual system for team events; teams level on points are '
             'ordered here by matches won and lost, and the organisers\' rules decide the final places. The group winner, shaded, is sure of a place in '
-            'the knockout stage.' + (' The organisers have not published the group letters online, so groups are named by their teams until they do.' if unnamed else "")
+            'the knockout stage.' + ((' Group letters are shown where a published report gives them; the other groups are named by their teams until one does.' if some else
+              ' The organisers have not published the group letters online, so groups are named by their teams until they do.') if unnamed else "")
             + ' Worked out from the results above.</p></section>')
 
 
