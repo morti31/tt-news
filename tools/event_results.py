@@ -41,7 +41,7 @@ def _group_of(d, team, event):
 
 def _gname(d, g):
     if not g:
-        return ""
+        return "Group stage"
     if g.get("name"):
         return g["name"]
     named = [x for x in d.get("groups") or [] if x.get("event") == g.get("event")]

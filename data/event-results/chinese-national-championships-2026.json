@@ -1,7 +1,7 @@
 {
  "event": "chinese-national-championships-2026",
- "updated": "2026-12-17T12:20:00Z",
- "note": "Day one results come from AiScore's unofficial live scores, checked where possible against Chinese reports. Xinhua has confirmed the group letters for Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi); Fujian Daily group and Minnan Net reports confirm Fujian's and Henan's line-ups. Further matches have been placed in their ties where the players' teams are known from Xinhua, the entry list or other ties (for example, Sichuan's Niu Zeqian, Kang Youde, Xia Zhixin and Yu Yiyang); a tie showing only some of its matches says how many are known. Where no report gives the order of matches within a tie, the order shown may differ from the order played. Day two's Henan 3-1 Sichuan and its matches come from two Sina Sports summaries of unofficial live-score accounts, not yet confirmed by an official report. Nine more round 3 matches come from AiScore, whose tie scores for that round are not yet available; they are listed under the day until their ties are known (by the players' teams: Anhui v Beijing 2, Fujian v Jiangxi and Liaoning 2 v Zhejiang 2). The team knockout draw (last 16 on 18 December, from 01:00 UK) comes from a Weibo post of the draw carried by Sina on the evening of 17 December, not yet confirmed by the organisers; it pairs eight seeded first teams (Beijing, Liaoning, Zhejiang, Heilongjiang, Guangdong, Hebei, Tianjin and Shanghai in the men's event) with the group winners. In the men's event those are Guangxi, Jilin, Jiangsu, Henan, Shandong, Fujian, Qinghai and Gansu; the round 3 scores behind them are not published yet. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
+ "updated": "2026-12-17T16:20:00Z",
+ "note": "Day one results come from AiScore's unofficial live scores, checked where possible against Chinese reports. Xinhua has confirmed the group letters for Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi); Fujian Daily group and Minnan Net reports confirm Fujian's and Henan's line-ups. Further matches have been placed in their ties where the players' teams are known from Xinhua, the entry list or other ties (for example, Sichuan's Niu Zeqian, Kang Youde, Xia Zhixin and Yu Yiyang); a tie showing only some of its matches says how many are known. Where no report gives the order of matches within a tie, the order shown may differ from the order played. Day two's Henan 3-1 Sichuan and its matches come from two Sina Sports summaries of unofficial live-score accounts, not yet confirmed by an official report. Nine more round 3 matches come from AiScore, whose tie scores for that round are not yet available; they are listed under the day until their ties are known (by the players' teams: Anhui v Beijing 2, Fujian v Jiangxi and Liaoning 2 v Zhejiang 2). The team knockout draw (last 16 on 18 December, from 01:00 UK) comes from a Weibo post of the draw carried by Sina on the evening of 17 December, not yet confirmed by the organisers; it pairs eight seeded first teams (Beijing, Liaoning, Zhejiang, Heilongjiang, Guangdong, Hebei, Tianjin and Shanghai in the men's event) with the group winners. In the men's event those are Guangxi, Jilin, Jiangsu, Henan, Shandong, Fujian, Qinghai and Gansu; the round 3 scores behind them are not published yet. Four women's round 3 ties on 17 December (Gansu 3-1 Beijing, Shanxi 3-0 Chongqing, Hubei 3-0 Zhejiang and Guangdong 3-0 Jiangxi) come from a Sohu report; Gansu v Beijing and its game scores are also in a Sina Sports report. Their groups have not been published. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
  "sources": [
   {
    "name": "AiScore: The National Table Tennis Championship, Team",
@@ -46,6 +46,14 @@
   {
    "name": "Sina (Weibo sports blogger's post of the team knockout draw, 17 December)",
    "url": "https://www.sina.cn/news/detail/5377173173044964.html"
+  },
+  {
+   "name": "Sina Sports: Gansu v Beijing, women's team group stage (17 December, Chinese)",
+   "url": "https://k.sina.com.cn/article_7879995911_1d5af320702703aacb.html"
+  },
+  {
+   "name": "Sohu: day two women's team results (17 December, Chinese)",
+   "url": "https://www.sohu.com/a/1116053861_122589118"
   }
  ],
  "sessions": {
@@ -190,6 +198,264 @@
      "score": [
       3,
       0
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "round": 3,
+   "event": "Women's team",
+   "sides": [
+    "Gansu",
+    "Beijing"
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "when": "2026-12-17T01:00:00Z",
+   "rubbers": [
+    {
+     "sides": [
+      "Zhao Shang",
+      "Li Yake"
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "games": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       7
+      ]
+     ]
+    },
+    {
+     "sides": [
+      "Liu Gaoyang",
+      "Qin Yuxuan"
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "games": [
+      [
+       10,
+       12
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ]
+    },
+    {
+     "sides": [
+      "Chi Ge",
+      "Zhang Xiangyu"
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       11,
+       4
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ]
+     ]
+    },
+    {
+     "sides": [
+      "Zhao Shang",
+      "Qin Yuxuan"
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       11,
+       3
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "round": 3,
+   "event": "Women's team",
+   "sides": [
+    "Shanxi",
+    "Chongqing"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "when": "2026-12-17T01:00:00Z",
+   "rubbers": [
+    {
+     "sides": [
+      "Liang Jiayi",
+      "Su Yixin"
+     ],
+     "score": [
+      3,
+      2
+     ]
+    },
+    {
+     "sides": [
+      "Han Feier",
+      "He Xinyi"
+     ],
+     "score": [
+      3,
+      2
+     ]
+    },
+    {
+     "sides": [
+      "Wang Jiayi",
+      "Li Lingzhen"
+     ],
+     "score": [
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "round": 3,
+   "event": "Women's team",
+   "sides": [
+    "Hubei",
+    "Zhejiang"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "when": "2026-12-17T01:00:00Z",
+   "rubbers": [
+    {
+     "sides": [
+      "Li Yihui",
+      "Du Hanjing"
+     ],
+     "score": [
+      3,
+      2
+     ]
+    },
+    {
+     "sides": [
+      "Fan Shuhan",
+      "Ren Jiayi"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Wang Xiaonan",
+      "Ding Ruohan"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "round": 3,
+   "event": "Women's team",
+   "sides": [
+    "Guangdong",
+    "Jiangxi"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "when": "2026-12-17T01:00:00Z",
+   "rubbers": [
+    {
+     "sides": [
+      "Zong Geman",
+      "Zheng Wanyi"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Wei Jingming",
+      "Wei Yiwen"
+     ],
+     "score": [
+      3,
+      1
+     ]
+    },
+    {
+     "sides": [
+      "Yang Shilu",
+      "Zhao Yiduo"
+     ],
+     "score": [
+      3,
+      2
      ]
     }
    ]

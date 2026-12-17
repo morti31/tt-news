@@ -1,34 +1,371 @@
 {
-  "updated": "2026-12-17T12:07:00Z",
+  "updated": "2026-12-17T16:20:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
-      "id": "eu-adopts-russian-team-sport-ban-table-tennis-december-2026",
-      "category": "International",
-      "date": "2026-12-17",
-      "published": "2026-12-17T12:07:00Z",
-      "headline": "EU formally adopts Russian team ban, leaving table tennis players to compete as neutrals",
-      "summary": "The European Union has barred athletes and teams from representing Russia at sports events in the bloc, so Russia's table tennis players can enter only as individual neutrals.",
-      "tags": [
-        "Vladimir Sidorenko",
-        "Elizabet Abraamian"
-      ],
-      "supersedes": [
-        "eu-ministers-approve-russian-team-sport-ban-table-tennis-december-2026"
-      ]
-    },
-    {
-      "id": "chinese-national-championships-2026-day2-results",
-      "category": "International",
-      "event": "chinese-national-championships-2026",
+      "id": "chinese-national-championships-2026-day2-review",
       "day": 2,
+      "category": "International",
+      "kind": "Review",
       "lang": "Chinese",
-      "headline": "Henan beat Sichuan 3-1 to win men's team Group F at the Chinese National Championships",
-      "summary": "Wen Ruibo won both his matches without dropping a game as Henan beat Sichuan 3-1 to finish Group F unbeaten, after Niu Zeqian had beaten Niu Guankai 3-2 in the opening match.",
-      "published": "2026-12-17T08:10:00Z",
-      "modified": "2026-12-17T08:10:00Z",
+      "headline": "Chinese National Championships day two: unranked Zhao Shang beats Qin Yuxuan as Gansu down Beijing",
+      "summary": "Zhao Shang beat the world No 24 Qin Yuxuan in the deciding match as Gansu's women beat Beijing 3-1, while Wen Ruibo won twice to put Henan top of men's Group F.",
+      "published": "2026-12-17T16:20:00Z",
       "date": "2026-12-17",
+      "event": "chinese-national-championships-2026",
+      "sources": [
+        {
+          "name": "Sina Sports: Zhao Shang beats Qin Yuxuan as Gansu beat Beijing (17 December, Chinese)",
+          "url": "https://k.sina.com.cn/article_7879995911_1d5af320702703aacb.html"
+        },
+        {
+          "name": "Sohu: day two women's team results and singles schedule (17 December, Chinese)",
+          "url": "https://www.sohu.com/a/1116053861_122589118"
+        },
+        {
+          "name": "Sina Sports: Henan v Sichuan, men's team Group F (17 December, Chinese; summary of unofficial live-score accounts)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803a9rr.html"
+        },
+        {
+          "name": "Sina (Weibo post): team knockout draw (17 December, Chinese)",
+          "url": "https://www.sina.cn/news/detail/5377173173044964.html"
+        },
+        {
+          "name": "AiScore: team event scores (unofficial)",
+          "url": "https://www.aiscore.com/table-tennis/tournament-/m2q10see81spk6x"
+        }
+      ],
       "matches": [
+        {
+          "label": "Women's team, group stage",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Gansu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Beijing",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Zhao Shang"
+                },
+                {
+                  "name": "Li Yake"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Liu Gaoyang"
+                },
+                {
+                  "name": "Qin Yuxuan"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  5,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Chi Ge"
+                },
+                {
+                  "name": "Zhang Xiangyu"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhao Shang"
+                },
+                {
+                  "name": "Qin Yuxuan"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  3
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's team, group stage",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shanxi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chongqing",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Liang Jiayi"
+                },
+                {
+                  "name": "Su Yixin"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Han Feier"
+                },
+                {
+                  "name": "He Xinyi"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Jiayi"
+                },
+                {
+                  "name": "Li Lingzhen"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's team, group stage",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Hubei",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhejiang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Li Yihui"
+                },
+                {
+                  "name": "Du Hanjing"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Fan Shuhan"
+                },
+                {
+                  "name": "Ren Jiayi"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Xiaonan"
+                },
+                {
+                  "name": "Ding Ruohan"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's team, group stage",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Guangdong",
+              "nat": "CHN"
+            },
+            {
+              "name": "Jiangxi",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Zong Geman"
+                },
+                {
+                  "name": "Zheng Wanyi"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wei Jingming"
+                },
+                {
+                  "name": "Wei Yiwen"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Yang Shilu"
+                },
+                {
+                  "name": "Zhao Yiduo"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ]
+            }
+          ]
+        },
         {
           "label": "Men's team, Group F",
           "event": "Chinese National Championships, Fuzhou",
@@ -107,20 +444,26 @@
           ]
         }
       ],
-      "sources": [
-        {
-          "name": "Sina Sports: Henan v Sichuan, men's team Group F (17 December, Chinese; summary of unofficial live-score accounts)",
-          "url": "https://k.sina.cn/article_7879995911_1d5af320706803a9rr.html"
-        },
-        {
-          "name": "Sina Sports: Niu Guankai, Wen Ruibo and Zhai Jiale in the group stage (17 December, Chinese)",
-          "url": "https://k.sina.cn/article_7879995911_1d5af320706803a9ru.html"
-        }
-      ],
       "tags": [
-        "Wen Ruibo",
-        "Niu Guankai",
-        "Niu Zeqian"
+        "Zhao Shang",
+        "Qin Yuxuan",
+        "Wen Ruibo"
+      ],
+      "top": true
+    },
+    {
+      "id": "eu-adopts-russian-team-sport-ban-table-tennis-december-2026",
+      "category": "International",
+      "date": "2026-12-17",
+      "published": "2026-12-17T12:07:00Z",
+      "headline": "EU formally adopts Russian team ban, leaving table tennis players to compete as neutrals",
+      "summary": "The European Union has barred athletes and teams from representing Russia at sports events in the bloc, so Russia's table tennis players can enter only as individual neutrals.",
+      "tags": [
+        "Vladimir Sidorenko",
+        "Elizabet Abraamian"
+      ],
+      "supersedes": [
+        "eu-ministers-approve-russian-team-sport-ban-table-tennis-december-2026"
       ]
     },
     {
@@ -28877,6 +29220,40 @@
       "url": "https://eleventabletennis.com/events/chinese-national-championships-2026",
       "matches": [
         {
+          "round": "Women's team, group stage",
+          "winner": "Gansu",
+          "loser": "Beijing",
+          "score": "3-1"
+        },
+        {
+          "round": "Women's team, group stage",
+          "tie": "Gansu 3-1 Beijing, match 1",
+          "winner": "Zhao Shang",
+          "loser": "Li Yake",
+          "score": "3-0"
+        },
+        {
+          "round": "Women's team, group stage",
+          "tie": "Gansu 3-1 Beijing, match 2",
+          "winner": "Qin Yuxuan",
+          "loser": "Liu Gaoyang",
+          "score": "3-0"
+        },
+        {
+          "round": "Women's team, group stage",
+          "tie": "Gansu 3-1 Beijing, match 3",
+          "winner": "Chi Ge",
+          "loser": "Zhang Xiangyu",
+          "score": "3-1"
+        },
+        {
+          "round": "Women's team, group stage",
+          "tie": "Gansu 3-1 Beijing, match 4",
+          "winner": "Zhao Shang",
+          "loser": "Qin Yuxuan",
+          "score": "3-1"
+        },
+        {
           "round": "Men's team, Group F",
           "winner": "Henan",
           "loser": "Sichuan",
@@ -28911,18 +29288,22 @@
           "score": "3-0"
         },
         {
-          "round": "Men's team, Group F",
-          "tie": "Anhui v Beijing 2, round 3",
-          "winner": "Hu Shaochen",
-          "loser": "Ren Juexi",
-          "score": "3-1"
+          "round": "Women's team, group stage",
+          "winner": "Hubei",
+          "loser": "Zhejiang",
+          "score": "3-0"
         },
         {
-          "round": "Men's team, Group F",
-          "tie": "Anhui v Beijing 2, round 3",
-          "winner": "Ni Shunyu",
-          "loser": "Liu Yunbo",
-          "score": "3-1"
+          "round": "Women's team, group stage",
+          "winner": "Guangdong",
+          "loser": "Jiangxi",
+          "score": "3-0"
+        },
+        {
+          "round": "Women's team, group stage",
+          "winner": "Shanxi",
+          "loser": "Chongqing",
+          "score": "3-0"
         },
         {
           "round": "Men's team, group stage",
@@ -28944,45 +29325,6 @@
           "winner": "Liu Yuxiang",
           "loser": "Meng Jiaxiang",
           "score": "3-2"
-        },
-        {
-          "round": "Women's team, group stage",
-          "winner": "Fujian",
-          "loser": "Hainan",
-          "score": "3-0"
-        },
-        {
-          "round": "Men's team, Group F",
-          "winner": "Henan",
-          "loser": "Beijing 2",
-          "score": "3-0"
-        },
-        {
-          "round": "Men's team, Group F",
-          "tie": "Henan 3-0 Beijing 2, match 1",
-          "winner": "Niu Guankai",
-          "loser": "Xu Minghao",
-          "score": "3-1"
-        },
-        {
-          "round": "Men's team, Group F",
-          "tie": "Henan 3-0 Beijing 2, match 2",
-          "winner": "Wen Ruibo",
-          "loser": "Cui Zijun",
-          "score": "3-1"
-        },
-        {
-          "round": "Men's team, Group F",
-          "tie": "Henan 3-0 Beijing 2, match 3",
-          "winner": "Yu Heyi",
-          "loser": "Hu Shaochen",
-          "score": "3-2"
-        },
-        {
-          "round": "Women's team, group stage",
-          "winner": "Jilin",
-          "loser": "Hainan",
-          "score": "3-0"
         }
       ]
     },

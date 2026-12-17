@@ -13,7 +13,9 @@
   "montpellier-shin-cheng-2026": "merged into /news/wtt-champions-montpellier-2026-day-one-review-results-highlights (redirect in _redirects)",
   "kasumi-ishikawa-announces-marriage": "removed at Tom's request, 25 November 2026: a personal-life story, not sport news (see UPDATE.md, \"What is not news\")",
   "england-umpires-chiarello-nash-ingram-international-umpire-exam-2026": "removed at Tom's request, 25 November 2026: too small to be news (see UPDATE.md, \"What is not news\")",
-  "wtt-finals-hong-kong-2026-calderano-beats-wang-chuqin-sun-wang-yidi-final": "merged into /news/wtt-finals-hong-kong-2026-day-five-review-results-highlights (redirect in _redirects)"
+  "wtt-finals-hong-kong-2026-calderano-beats-wang-chuqin-sun-wang-yidi-final": "merged into /news/wtt-finals-hong-kong-2026-day-five-review-results-highlights (redirect in _redirects)",
+  "chinese-national-championships-2026-day1-results": "Running day one results story, merged into the day one review (301 redirect)",
+  "chinese-national-championships-2026-day2-results": "Running day two results story, merged into the day two review (301 redirect)"
  },
  "stories": {
   "asian-ms-final-2026": {
@@ -30408,6 +30410,1174 @@
      "url": "https://www.scmp.com/sport/other-sport/article/3368691/japan-men-stun-china-claim-asian-games-table-tennis-team-gold"
     }
    ]
+  },
+  "chinese-national-championships-2026-day2-review": {
+   "id": "chinese-national-championships-2026-day2-review",
+   "day": 2,
+   "category": "International",
+   "kind": "Review",
+   "lang": "Chinese",
+   "headline": "Chinese National Championships day two: unranked Zhao Shang beats Qin Yuxuan as Gansu down Beijing",
+   "summary": "Zhao Shang beat the world No 24 Qin Yuxuan in the deciding match as Gansu's women beat Beijing 3-1, while Wen Ruibo won twice to put Henan top of men's Group F.",
+   "published": "2026-12-17T16:20:00Z",
+   "date": "2026-12-17",
+   "event": "chinese-national-championships-2026",
+   "sources": [
+    {
+     "name": "Sina Sports: Zhao Shang beats Qin Yuxuan as Gansu beat Beijing (17 December, Chinese)",
+     "url": "https://k.sina.com.cn/article_7879995911_1d5af320702703aacb.html"
+    },
+    {
+     "name": "Sohu: day two women's team results and singles schedule (17 December, Chinese)",
+     "url": "https://www.sohu.com/a/1116053861_122589118"
+    },
+    {
+     "name": "Sina Sports: Henan v Sichuan, men's team Group F (17 December, Chinese; summary of unofficial live-score accounts)",
+     "url": "https://k.sina.cn/article_7879995911_1d5af320706803a9rr.html"
+    },
+    {
+     "name": "Sina (Weibo post): team knockout draw (17 December, Chinese)",
+     "url": "https://www.sina.cn/news/detail/5377173173044964.html"
+    },
+    {
+     "name": "AiScore: team event scores (unofficial)",
+     "url": "https://www.aiscore.com/table-tennis/tournament-/m2q10see81spk6x"
+    }
+   ],
+   "matches": [
+    {
+     "label": "Women's team, group stage",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Gansu",
+       "nat": "CHN"
+      },
+      {
+       "name": "Beijing",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Zhao Shang"
+        },
+        {
+         "name": "Li Yake"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ],
+       "games": [
+        [
+         11,
+         7
+        ],
+        [
+         11,
+         2
+        ],
+        [
+         11,
+         7
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Liu Gaoyang"
+        },
+        {
+         "name": "Qin Yuxuan"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ],
+       "games": [
+        [
+         10,
+         12
+        ],
+        [
+         5,
+         11
+        ],
+        [
+         5,
+         11
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Chi Ge"
+        },
+        {
+         "name": "Zhang Xiangyu"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ],
+       "games": [
+        [
+         11,
+         4
+        ],
+        [
+         12,
+         14
+        ],
+        [
+         11,
+         9
+        ],
+        [
+         11,
+         5
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Zhao Shang"
+        },
+        {
+         "name": "Qin Yuxuan"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ],
+       "games": [
+        [
+         11,
+         3
+        ],
+        [
+         8,
+         11
+        ],
+        [
+         11,
+         8
+        ],
+        [
+         11,
+         9
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Women's team, group stage",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Shanxi",
+       "nat": "CHN"
+      },
+      {
+       "name": "Chongqing",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Liang Jiayi"
+        },
+        {
+         "name": "Su Yixin"
+        }
+       ],
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Han Feier"
+        },
+        {
+         "name": "He Xinyi"
+        }
+       ],
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Wang Jiayi"
+        },
+        {
+         "name": "Li Lingzhen"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Women's team, group stage",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Hubei",
+       "nat": "CHN"
+      },
+      {
+       "name": "Zhejiang",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Li Yihui"
+        },
+        {
+         "name": "Du Hanjing"
+        }
+       ],
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Fan Shuhan"
+        },
+        {
+         "name": "Ren Jiayi"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Wang Xiaonan"
+        },
+        {
+         "name": "Ding Ruohan"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Women's team, group stage",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Guangdong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Jiangxi",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Zong Geman"
+        },
+        {
+         "name": "Zheng Wanyi"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Wei Jingming"
+        },
+        {
+         "name": "Wei Yiwen"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Yang Shilu"
+        },
+        {
+         "name": "Zhao Yiduo"
+        }
+       ],
+       "score": [
+        3,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, Group F",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Henan",
+       "nat": "CHN"
+      },
+      {
+       "name": "Sichuan",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Niu Guankai"
+        },
+        {
+         "name": "Niu Zeqian"
+        }
+       ],
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Wen Ruibo"
+        },
+        {
+         "name": "Cai Shunhang"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Zhai Jiale"
+        },
+        {
+         "name": "Kang Youde"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Wen Ruibo"
+        },
+        {
+         "name": "Niu Zeqian"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "Zhao Shang",
+    "Qin Yuxuan",
+    "Wen Ruibo"
+   ],
+   "top": true
+  },
+  "eu-adopts-russian-team-sport-ban-table-tennis-december-2026": {
+   "id": "eu-adopts-russian-team-sport-ban-table-tennis-december-2026",
+   "category": "International",
+   "date": "2026-12-17",
+   "published": "2026-12-17T12:07:00Z",
+   "headline": "EU formally adopts Russian team ban, leaving table tennis players to compete as neutrals",
+   "summary": "The European Union has barred athletes and teams from representing Russia at sports events in the bloc, so Russia's table tennis players can enter only as individual neutrals.",
+   "tags": [
+    "Vladimir Sidorenko",
+    "Elizabet Abraamian"
+   ],
+   "supersedes": [
+    "eu-ministers-approve-russian-team-sport-ban-table-tennis-december-2026"
+   ]
+  },
+  "ttbl-2026-27-matchday-10-bergneustadt-3-2-saarbrucken": {
+   "id": "ttbl-2026-27-matchday-10-bergneustadt-3-2-saarbrucken",
+   "category": "Clubs",
+   "league": "bundesliga",
+   "date": "2026-12-17",
+   "published": "2026-12-17T00:15:00Z",
+   "lang": "German",
+   "headline": "Ruiz and Meissner win the decider as Bergneustadt beat Saarbrücken 3-2 in the Bundesliga",
+   "summary": "Romain Ruiz and Cedric Meissner took the deciding doubles as Bergneustadt beat Saarbrücken 3-2 on Wednesday, leaving the visitors fourth in the Bundesliga.",
+   "matches": [
+    {
+     "label": "Matchday 10",
+     "event": "Tischtennis Bundesliga",
+     "sides": [
+      {
+       "name": "TTC Bergneustadt",
+       "nat": "GER"
+      },
+      {
+       "name": "1. FC Saarbrücken",
+       "nat": "GER"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Adrien Rassenfosse",
+         "nat": "BEL"
+        },
+        {
+         "name": "Patrick Franziska",
+         "nat": "GER"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ],
+       "games": [
+        [
+         3,
+         11
+        ],
+        [
+         5,
+         11
+        ],
+        [
+         14,
+         16
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Romain Ruiz",
+         "nat": "FRA"
+        },
+        {
+         "name": "Danilo Faso",
+         "nat": "ITA"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ],
+       "games": [
+        [
+         11,
+         7
+        ],
+        [
+         11,
+         7
+        ],
+        [
+         11,
+         6
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Cedric Meissner",
+         "nat": "GER"
+        },
+        {
+         "name": "Eduard Ionescu",
+         "nat": "ROU"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ],
+       "games": [
+        [
+         11,
+         6
+        ],
+        [
+         14,
+         12
+        ],
+        [
+         11,
+         8
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Adrien Rassenfosse",
+         "nat": "BEL"
+        },
+        {
+         "name": "Albert Vilardell",
+         "nat": "ESP"
+        }
+       ],
+       "score": [
+        1,
+        3
+       ],
+       "games": [
+        [
+         8,
+         11
+        ],
+        [
+         13,
+         11
+        ],
+        [
+         6,
+         11
+        ],
+        [
+         5,
+         11
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Romain Ruiz / Cedric Meissner",
+         "nat": "FRA/GER"
+        },
+        {
+         "name": "Patrick Franziska / Eduard Ionescu",
+         "nat": "GER/ROU"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ],
+       "games": [
+        [
+         12,
+         14
+        ],
+        [
+         11,
+         5
+        ],
+        [
+         11,
+         7
+        ],
+        [
+         11,
+         9
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "TTBL (German): Saarbrücken spring a surprise with their line-up",
+     "url": "http://ttbl.de/news/post/saarbruecken-ueberrascht-mit-der-aufstellung"
+    }
+   ]
+  },
+  "ettu-champions-league-women-2026-27-etival-10-5-linz": {
+   "id": "ettu-champions-league-women-2026-27-etival-10-5-linz",
+   "kind": "Update",
+   "category": "Clubs",
+   "league": "champions-league",
+   "date": "2026-12-17",
+   "published": "2026-12-17T00:10:00Z",
+   "headline": "Etival win 10-5 at Linz to stay unbeaten in the ETTU Champions League Women",
+   "summary": "Etival beat Linz AG Froschberg 10-5 on Wednesday for their third win in three Stage 2 matches, and next face fellow unbeaten side Metz on Sunday.",
+   "body": [
+    "The French club [won four of the five matches](https://www.ettu.org/etival-asrtt-maintain-perfect-record-to-close-in-on-leaders/) in Austria after dropping the first, when Yurika Namba beat Christina Kallberg 2-1. Yangzi Liu and Jieni Shao then won in straight games.",
+    "Namba struck again for Linz by edging Liu, but Kallberg settled it with a 2-1 win over Emiko Taguchi. Etival have also beaten Hodonín and Tarnobrzeg, the defending champions, in this stage.",
+    "They are third with 29 games won, two behind Metz and Tarnobrzeg, and Linz are fifth with 21. The top four reach the Final Four. Etival host Metz on Sunday at 3pm UK time, while Linz visit Cartagena on Saturday."
+   ],
+   "matches": [
+    {
+     "label": "Stage 2, round 3",
+     "event": "ETTU Champions League Women",
+     "sides": [
+      {
+       "name": "Linz AG Froschberg",
+       "nat": "AUT"
+      },
+      {
+       "name": "Etival ASRTT",
+       "nat": "FRA"
+      }
+     ],
+     "score": [
+      5,
+      10
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Yurika Namba",
+         "nat": "JPN"
+        },
+        {
+         "name": "Christina Kallberg",
+         "nat": "SWE"
+        }
+       ],
+       "score": [
+        2,
+        1
+       ],
+       "games": [
+        [
+         11,
+         6
+        ],
+        [
+         8,
+         11
+        ],
+        [
+         11,
+         9
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Emiko Taguchi",
+         "nat": "JPN"
+        },
+        {
+         "name": "Yangzi Liu",
+         "nat": "AUS"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ],
+       "games": [
+        [
+         9,
+         11
+        ],
+        [
+         7,
+         11
+        ],
+        [
+         4,
+         11
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Tatiana Kukulkova",
+         "nat": "SVK"
+        },
+        {
+         "name": "Jieni Shao",
+         "nat": "POR"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ],
+       "games": [
+        [
+         5,
+         11
+        ],
+        [
+         7,
+         11
+        ],
+        [
+         9,
+         11
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Yurika Namba",
+         "nat": "JPN"
+        },
+        {
+         "name": "Yangzi Liu",
+         "nat": "AUS"
+        }
+       ],
+       "score": [
+        2,
+        1
+       ],
+       "games": [
+        [
+         11,
+         8
+        ],
+        [
+         12,
+         10
+        ],
+        [
+         6,
+         11
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Emiko Taguchi",
+         "nat": "JPN"
+        },
+        {
+         "name": "Christina Kallberg",
+         "nat": "SWE"
+        }
+       ],
+       "score": [
+        1,
+        2
+       ],
+       "games": [
+        [
+         11,
+         13
+        ],
+        [
+         8,
+         11
+        ],
+        [
+         11,
+         6
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "ETTU: Etival maintain perfect record to close in on leaders",
+     "url": "https://www.ettu.org/etival-asrtt-maintain-perfect-record-to-close-in-on-leaders/"
+    }
+   ],
+   "league_table": {
+    "comp": "cl-women",
+    "label": "Champions League women's table",
+    "as_of": "After Wednesday's match, 16 December",
+    "page": "/clubs/champions-league.html",
+    "table": {
+     "columns": [
+      "p",
+      "w",
+      "l",
+      "games"
+     ],
+     "groups": [
+      {
+       "name": "Stage 2 (single group)",
+       "rows": [
+        {
+         "team": "Metz TT",
+         "p": 3,
+         "w": 3,
+         "l": 0,
+         "for": 31,
+         "against": 14,
+         "pos": 1,
+         "diff": 17
+        },
+        {
+         "team": "KTS Enea Siarkopol Tarnobrzeg",
+         "p": 3,
+         "w": 2,
+         "l": 1,
+         "for": 31,
+         "against": 14,
+         "pos": 1,
+         "diff": 17
+        },
+        {
+         "team": "Etival ASRTT",
+         "p": 3,
+         "w": 3,
+         "l": 0,
+         "for": 29,
+         "against": 16,
+         "pos": 3,
+         "diff": 13
+        },
+        {
+         "team": "TTC Berlin eastside",
+         "p": 3,
+         "w": 1,
+         "l": 2,
+         "for": 22,
+         "against": 23,
+         "pos": 4,
+         "diff": -1
+        },
+        {
+         "team": "Linz AG Froschberg",
+         "p": 3,
+         "w": 1,
+         "l": 2,
+         "for": 21,
+         "against": 24,
+         "pos": 5,
+         "diff": -3
+        },
+        {
+         "team": "Saint-Quentin TT",
+         "p": 3,
+         "w": 1,
+         "l": 2,
+         "for": 20,
+         "against": 25,
+         "pos": 6,
+         "diff": -5
+        },
+        {
+         "team": "UCAM Cartagena T.M",
+         "p": 3,
+         "w": 1,
+         "l": 2,
+         "for": 16,
+         "against": 29,
+         "pos": 7,
+         "diff": -13
+        },
+        {
+         "team": "SKST Plus Hodonín",
+         "p": 3,
+         "w": 0,
+         "l": 3,
+         "for": 10,
+         "against": 35,
+         "pos": 8,
+         "diff": -25
+        }
+       ]
+      },
+      {
+       "name": "Stage 1, Group A (Budaörs)",
+       "rows": [
+        {
+         "team": "Linz AG Froschberg",
+         "p": 3,
+         "w": 3,
+         "l": 0,
+         "for": 24,
+         "against": 10,
+         "pos": 1,
+         "diff": 14,
+         "q": true
+        },
+        {
+         "team": "STK Dr. Časl Zagreb",
+         "p": 3,
+         "w": 2,
+         "l": 1,
+         "for": 23,
+         "against": 11,
+         "pos": 2,
+         "diff": 12,
+         "q": false
+        },
+        {
+         "team": "MIRÓ Ganxets",
+         "p": 3,
+         "w": 1,
+         "l": 2,
+         "for": 12,
+         "against": 23,
+         "pos": 3,
+         "diff": -11,
+         "q": false
+        },
+        {
+         "team": "KU AZS Politechnika Rzeszów",
+         "p": 3,
+         "w": 0,
+         "l": 3,
+         "for": 9,
+         "against": 24,
+         "pos": 4,
+         "diff": -15,
+         "q": false
+        }
+       ]
+      },
+      {
+       "name": "Stage 1, Group B (Budaörs)",
+       "rows": [
+        {
+         "team": "SKST Plus Hodonín",
+         "p": 3,
+         "w": 3,
+         "l": 0,
+         "for": 24,
+         "against": 8,
+         "pos": 1,
+         "diff": 16,
+         "q": true
+        },
+        {
+         "team": "ASD Quattro Mori Cagliari",
+         "p": 3,
+         "w": 2,
+         "l": 1,
+         "for": 20,
+         "against": 20,
+         "pos": 2,
+         "diff": 0,
+         "q": false
+        },
+        {
+         "team": "SH-ITB Budaörsi SC",
+         "p": 3,
+         "w": 1,
+         "l": 2,
+         "for": 15,
+         "against": 20,
+         "pos": 3,
+         "diff": -5,
+         "q": false
+        },
+        {
+         "team": "Son Cladera TTC Mallorca",
+         "p": 3,
+         "w": 0,
+         "l": 3,
+         "for": 13,
+         "against": 24,
+         "pos": 4,
+         "diff": -11,
+         "q": false
+        }
+       ]
+      }
+     ],
+     "note": "Group winners join six seeded clubs in Stage 2, where each club plays every other club once."
+    },
+    "round": {
+     "name": "Stage 2, round 3",
+     "matches": [
+      {
+       "when": "2026-12-15T12:00:00Z",
+       "home": "Metz TT",
+       "away": "UCAM Cartagena T.M",
+       "score": [
+        12,
+        3
+       ],
+       "status": "finished",
+       "round": "Stage 2, round 3",
+       "date_only": true
+      },
+      {
+       "when": "2026-12-15T17:00:00Z",
+       "home": "TTC Berlin eastside",
+       "away": "SKST Plus Hodonín",
+       "score": [
+        13,
+        2
+       ],
+       "status": "finished",
+       "round": "Stage 2, round 3"
+      },
+      {
+       "when": "2026-12-15T18:30:00Z",
+       "home": "Saint-Quentin TT",
+       "away": "KTS Enea Siarkopol Tarnobrzeg",
+       "score": [
+        4,
+        11
+       ],
+       "status": "finished",
+       "round": "Stage 2, round 3"
+      },
+      {
+       "when": "2026-12-16T17:30:00Z",
+       "home": "Linz AG Froschberg",
+       "away": "Etival ASRTT",
+       "score": [
+        5,
+        10
+       ],
+       "status": "finished",
+       "round": "Stage 2, round 3",
+       "date_only": true
+      }
+     ]
+    }
+   }
+  },
+  "fan-zhendong-plays-pontoise-champions-league-last-16-second-leg-december-2026": {
+   "id": "fan-zhendong-plays-pontoise-champions-league-last-16-second-leg-december-2026",
+   "kind": "Update",
+   "category": "Clubs",
+   "league": "champions-league",
+   "lang": "German",
+   "date": "2026-12-16",
+   "published": "2026-12-16T20:17:00Z",
+   "headline": "Fan Zhendong to play for Borussia Düsseldorf against Pontoise in the Champions League on Friday",
+   "summary": "Coach Danny Heister says Fan Zhendong will play in Friday's last-16 second leg, where Borussia Düsseldorf need two singles wins to reach the Champions League quarter-finals.",
+   "body": [
+    "Fan Zhendong will play for Borussia Düsseldorf in the second leg of their ETTU Champions League Men last-16 tie with AS Pontoise-Cergy on Friday (6pm UK). \"Plus, this time we'll be playing with Fan,\" Danny Heister, the coach, [told the club's website](https://www.borussia-duesseldorf.com/profis/news/champions-league-borussia-vor-einzug-ins-viertelfinale) (translated from German).",
+    "Düsseldorf [won the first leg 3-1 in France](/news/ettu-champions-league-men-2026-27-last-16-pontoise-dusseldorf.html) without the Olympic champion, so two singles wins will take them through. If Pontoise win 3-1 or 3-0, a golden match will decide the quarter-final place.",
+    "Heister said he did not know which players Pontoise would bring. The French club's listed squad includes China's Zhou Kai, [a former team-mate of Fan's](https://sports.sina.cn/others/2026-12-17/detail-inkekaec1820141.d.html?vt=4&cid=69557&node_id=69557) at the Bayi and Shanghai teams according to Sina Sports, and Mihai Bobocica, who beat Anton Källberg in the first leg.",
+    "The tie at the ARAG CenterCourt is sold out and is streamed on ETTU.tv. Fan, who won the competition with Saarbrücken last season, is then due to face Ochsenhausen [in the Bundesliga at Alsfeld](/news/fan-zhendong-dusseldorf-ochsenhausen-alsfeld-bundesliga-20-december-2026.html) on Sunday."
+   ],
+   "sources": [
+    {
+     "name": "Borussia Düsseldorf (German): Borussia close to the quarter-finals",
+     "url": "https://www.borussia-duesseldorf.com/profis/news/champions-league-borussia-vor-einzug-ins-viertelfinale"
+    },
+    {
+     "name": "ETTU: Borussia Düsseldorf take command with away victory in Pontoise",
+     "url": "https://www.ettu.org/borussia-dusseldorf-take-command-with-away-victory-in-pontoise/"
+    },
+    {
+     "name": "Sina Sports (Chinese): Fan Zhendong's Champions League preview",
+     "url": "https://sports.sina.cn/others/2026-12-17/detail-inkekaec1820141.d.html?vt=4&cid=69557&node_id=69557"
+    }
+   ],
+   "tags": [
+    "Fan Zhendong",
+    "Anton Källberg"
+   ]
+  },
+  "olympic-summit-athletes-geopolitics-eu-russian-team-ban-table-tennis-december-2026": {
+   "id": "olympic-summit-athletes-geopolitics-eu-russian-team-ban-table-tennis-december-2026",
+   "kind": "Update",
+   "category": "International",
+   "date": "2026-12-16",
+   "published": "2026-12-16T20:13:00Z",
+   "headline": "Olympic Summit rejects political interference as EU ban on Russian teams looms over table tennis",
+   "summary": "Olympic leaders meeting in Lausanne on Wednesday said sport's principles must apply whatever the geopolitical context, two days after EU ministers approved a ban on Russian teams that reaches table tennis.",
+   "body": [
+    "The Olympic Summit, a meeting of the International Olympic Committee (IOC) and other leaders of the Olympic movement, said in Lausanne on Wednesday that the principles governing international sport must be applied worldwide \"irrespective of the geopolitical context\", [the Independent reports](https://uk.news.yahoo.com/olympic-movement-backs-russia-return-172748855.html).",
+    "Its statement said political interference in who can take part \"undermines the universality of sport and its ability to contribute to mutual understanding and peace\", and that athletes and teams under outside pressure must be protected so they can compete. Entry to competitions should depend on sporting merit and eligibility rules, [the summit added](https://www.vol.at/ioc-in-russland-debatte-gegen-politische-sanktionen/11676722).",
+    "EU foreign ministers [approved a sanctions package on Monday](/news/eu-ministers-approve-russian-team-sport-ban-table-tennis-december-2026.html) that would bar Russian teams and national symbols from events in the bloc, leaving individuals to compete as neutrals. The IOC has [already written to the EU](/news/ioc-coventry-eu-russian-flag-ban-letter-table-tennis-december-2026.html) to object.",
+    "In table tennis, the first events in reach include WTT Contender Lille from 2 February and the [Singles World Cup in Montpellier](/events/singles-world-cup-2027.html) from 29 March. Vladimir Sidorenko, the men's world No 19, and Elizabet Abraamian, the women's No 25, are Russia's highest-ranked players."
+   ],
+   "sources": [
+    {
+     "name": "The Independent via Yahoo News: Olympic movement backs Russia return to sport",
+     "url": "https://uk.news.yahoo.com/olympic-movement-backs-russia-return-172748855.html"
+    },
+    {
+     "name": "VOL.AT (German): IOC speaks out against political sanctions",
+     "url": "https://www.vol.at/ioc-in-russland-debatte-gegen-politische-sanktionen/11676722"
+    }
+   ],
+   "tags": [
+    "Vladimir Sidorenko",
+    "Elizabet Abraamian"
+   ]
   }
  },
  "storylines": {
@@ -30429,11 +31599,11 @@
    "Truls Moregardh's return from a shoulder strain against Félix Lebrun"
   ],
   "chinese-national-championships-2026": [
-   "Jiangsu's women, with Kuai Man and Shi Xunyao, chase a third team title in a row",
+   "Jiangsu's women, with Kuai Man and Shi Xunyao, chase a third team title in a row; drawn against Tianjin (Liu Weishan) in the last 16",
    "Shanghai's men try to add to three straight team titles (2022 to 2024); their second team lost twice on day one",
-   "Who takes the titles without China's leading national-team players",
+   "Who takes the titles without China's leading national-team players; day two: unranked Zhao Shang (Gansu) beat Qin Yuxuan",
    "Liu Weishan defends the women's singles title with Tianjin",
-   "Wen Ruibo, top seed, leads Henan; unbeaten after day one, Sichuan next",
+   "Wen Ruibo, top seed, leads Henan; won Group F unbeaten, Heilongjiang in the last 16",
    "Fujian at home: men's and women's teams both won on day one and play group deciders on day two"
   ]
  }
