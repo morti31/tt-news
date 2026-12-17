@@ -1,7 +1,647 @@
 {
-  "updated": "2026-12-16T20:17:00Z",
+  "updated": "2026-12-17T00:20:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "ttbl-2026-27-matchday-10-bergneustadt-3-2-saarbrucken",
+      "category": "Clubs",
+      "league": "bundesliga",
+      "date": "2026-12-17",
+      "published": "2026-12-17T00:15:00Z",
+      "lang": "German",
+      "headline": "Ruiz and Meissner win the decider as Bergneustadt beat Saarbrücken 3-2 in the Bundesliga",
+      "summary": "Romain Ruiz and Cedric Meissner took the deciding doubles as Bergneustadt beat Saarbrücken 3-2 on Wednesday, leaving the visitors fourth in the Bundesliga.",
+      "matches": [
+        {
+          "label": "Matchday 10",
+          "event": "Tischtennis Bundesliga",
+          "sides": [
+            {
+              "name": "TTC Bergneustadt",
+              "nat": "GER"
+            },
+            {
+              "name": "1. FC Saarbrücken",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Adrien Rassenfosse",
+                  "nat": "BEL"
+                },
+                {
+                  "name": "Patrick Franziska",
+                  "nat": "GER"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  3,
+                  11
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  14,
+                  16
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Romain Ruiz",
+                  "nat": "FRA"
+                },
+                {
+                  "name": "Danilo Faso",
+                  "nat": "ITA"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Cedric Meissner",
+                  "nat": "GER"
+                },
+                {
+                  "name": "Eduard Ionescu",
+                  "nat": "ROU"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Adrien Rassenfosse",
+                  "nat": "BEL"
+                },
+                {
+                  "name": "Albert Vilardell",
+                  "nat": "ESP"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  6,
+                  11
+                ],
+                [
+                  5,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Romain Ruiz / Cedric Meissner",
+                  "nat": "FRA/GER"
+                },
+                {
+                  "name": "Patrick Franziska / Eduard Ionescu",
+                  "nat": "GER/ROU"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  12,
+                  14
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "TTBL (German): Saarbrücken spring a surprise with their line-up",
+          "url": "http://ttbl.de/news/post/saarbruecken-ueberrascht-mit-der-aufstellung"
+        }
+      ]
+    },
+    {
+      "id": "ettu-champions-league-women-2026-27-etival-10-5-linz",
+      "kind": "Update",
+      "category": "Clubs",
+      "league": "champions-league",
+      "date": "2026-12-17",
+      "published": "2026-12-17T00:10:00Z",
+      "headline": "Etival win 10-5 at Linz to stay unbeaten in the ETTU Champions League Women",
+      "summary": "Etival beat Linz AG Froschberg 10-5 on Wednesday for their third win in three Stage 2 matches, and next face fellow unbeaten side Metz on Sunday.",
+      "body": [
+        "The French club [won four of the five matches](https://www.ettu.org/etival-asrtt-maintain-perfect-record-to-close-in-on-leaders/) in Austria after dropping the first, when Yurika Namba beat Christina Kallberg 2-1. Yangzi Liu and Jieni Shao then won in straight games.",
+        "Namba struck again for Linz by edging Liu, but Kallberg settled it with a 2-1 win over Emiko Taguchi. Etival have also beaten Hodonín and Tarnobrzeg, the defending champions, in this stage.",
+        "They are third with 29 games won, two behind Metz and Tarnobrzeg, and Linz are fifth with 21. The top four reach the Final Four. Etival host Metz on Sunday at 3pm UK time, while Linz visit Cartagena on Saturday."
+      ],
+      "matches": [
+        {
+          "label": "Stage 2, round 3",
+          "event": "ETTU Champions League Women",
+          "sides": [
+            {
+              "name": "Linz AG Froschberg",
+              "nat": "AUT"
+            },
+            {
+              "name": "Etival ASRTT",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            5,
+            10
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Yurika Namba",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Christina Kallberg",
+                  "nat": "SWE"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Emiko Taguchi",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Yangzi Liu",
+                  "nat": "AUS"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  4,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Tatiana Kukulkova",
+                  "nat": "SVK"
+                },
+                {
+                  "name": "Jieni Shao",
+                  "nat": "POR"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Yurika Namba",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Yangzi Liu",
+                  "nat": "AUS"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  6,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Emiko Taguchi",
+                  "nat": "JPN"
+                },
+                {
+                  "name": "Christina Kallberg",
+                  "nat": "SWE"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  11,
+                  13
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETTU: Etival maintain perfect record to close in on leaders",
+          "url": "https://www.ettu.org/etival-asrtt-maintain-perfect-record-to-close-in-on-leaders/"
+        }
+      ],
+      "league_table": {
+        "comp": "cl-women",
+        "label": "Champions League women's table",
+        "as_of": "After Wednesday's match, 16 December",
+        "page": "/clubs/champions-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "games"
+          ],
+          "groups": [
+            {
+              "name": "Stage 2 (single group)",
+              "rows": [
+                {
+                  "team": "Metz TT",
+                  "p": 3,
+                  "w": 3,
+                  "l": 0,
+                  "for": 31,
+                  "against": 14,
+                  "pos": 1,
+                  "diff": 17
+                },
+                {
+                  "team": "KTS Enea Siarkopol Tarnobrzeg",
+                  "p": 3,
+                  "w": 2,
+                  "l": 1,
+                  "for": 31,
+                  "against": 14,
+                  "pos": 1,
+                  "diff": 17
+                },
+                {
+                  "team": "Etival ASRTT",
+                  "p": 3,
+                  "w": 3,
+                  "l": 0,
+                  "for": 29,
+                  "against": 16,
+                  "pos": 3,
+                  "diff": 13
+                },
+                {
+                  "team": "TTC Berlin eastside",
+                  "p": 3,
+                  "w": 1,
+                  "l": 2,
+                  "for": 22,
+                  "against": 23,
+                  "pos": 4,
+                  "diff": -1
+                },
+                {
+                  "team": "Linz AG Froschberg",
+                  "p": 3,
+                  "w": 1,
+                  "l": 2,
+                  "for": 21,
+                  "against": 24,
+                  "pos": 5,
+                  "diff": -3
+                },
+                {
+                  "team": "Saint-Quentin TT",
+                  "p": 3,
+                  "w": 1,
+                  "l": 2,
+                  "for": 20,
+                  "against": 25,
+                  "pos": 6,
+                  "diff": -5
+                },
+                {
+                  "team": "UCAM Cartagena T.M",
+                  "p": 3,
+                  "w": 1,
+                  "l": 2,
+                  "for": 16,
+                  "against": 29,
+                  "pos": 7,
+                  "diff": -13
+                },
+                {
+                  "team": "SKST Plus Hodonín",
+                  "p": 3,
+                  "w": 0,
+                  "l": 3,
+                  "for": 10,
+                  "against": 35,
+                  "pos": 8,
+                  "diff": -25
+                }
+              ]
+            },
+            {
+              "name": "Stage 1, Group A (Budaörs)",
+              "rows": [
+                {
+                  "team": "Linz AG Froschberg",
+                  "p": 3,
+                  "w": 3,
+                  "l": 0,
+                  "for": 24,
+                  "against": 10,
+                  "pos": 1,
+                  "diff": 14,
+                  "q": true
+                },
+                {
+                  "team": "STK Dr. Časl Zagreb",
+                  "p": 3,
+                  "w": 2,
+                  "l": 1,
+                  "for": 23,
+                  "against": 11,
+                  "pos": 2,
+                  "diff": 12,
+                  "q": false
+                },
+                {
+                  "team": "MIRÓ Ganxets",
+                  "p": 3,
+                  "w": 1,
+                  "l": 2,
+                  "for": 12,
+                  "against": 23,
+                  "pos": 3,
+                  "diff": -11,
+                  "q": false
+                },
+                {
+                  "team": "KU AZS Politechnika Rzeszów",
+                  "p": 3,
+                  "w": 0,
+                  "l": 3,
+                  "for": 9,
+                  "against": 24,
+                  "pos": 4,
+                  "diff": -15,
+                  "q": false
+                }
+              ]
+            },
+            {
+              "name": "Stage 1, Group B (Budaörs)",
+              "rows": [
+                {
+                  "team": "SKST Plus Hodonín",
+                  "p": 3,
+                  "w": 3,
+                  "l": 0,
+                  "for": 24,
+                  "against": 8,
+                  "pos": 1,
+                  "diff": 16,
+                  "q": true
+                },
+                {
+                  "team": "ASD Quattro Mori Cagliari",
+                  "p": 3,
+                  "w": 2,
+                  "l": 1,
+                  "for": 20,
+                  "against": 20,
+                  "pos": 2,
+                  "diff": 0,
+                  "q": false
+                },
+                {
+                  "team": "SH-ITB Budaörsi SC",
+                  "p": 3,
+                  "w": 1,
+                  "l": 2,
+                  "for": 15,
+                  "against": 20,
+                  "pos": 3,
+                  "diff": -5,
+                  "q": false
+                },
+                {
+                  "team": "Son Cladera TTC Mallorca",
+                  "p": 3,
+                  "w": 0,
+                  "l": 3,
+                  "for": 13,
+                  "against": 24,
+                  "pos": 4,
+                  "diff": -11,
+                  "q": false
+                }
+              ]
+            }
+          ],
+          "note": "Group winners join six seeded clubs in Stage 2, where each club plays every other club once."
+        },
+        "round": {
+          "name": "Stage 2, round 3",
+          "matches": [
+            {
+              "when": "2026-12-15T12:00:00Z",
+              "home": "Metz TT",
+              "away": "UCAM Cartagena T.M",
+              "score": [
+                12,
+                3
+              ],
+              "status": "finished",
+              "round": "Stage 2, round 3",
+              "date_only": true
+            },
+            {
+              "when": "2026-12-15T17:00:00Z",
+              "home": "TTC Berlin eastside",
+              "away": "SKST Plus Hodonín",
+              "score": [
+                13,
+                2
+              ],
+              "status": "finished",
+              "round": "Stage 2, round 3"
+            },
+            {
+              "when": "2026-12-15T18:30:00Z",
+              "home": "Saint-Quentin TT",
+              "away": "KTS Enea Siarkopol Tarnobrzeg",
+              "score": [
+                4,
+                11
+              ],
+              "status": "finished",
+              "round": "Stage 2, round 3"
+            },
+            {
+              "when": "2026-12-16T17:30:00Z",
+              "home": "Linz AG Froschberg",
+              "away": "Etival ASRTT",
+              "score": [
+                5,
+                10
+              ],
+              "status": "finished",
+              "round": "Stage 2, round 3",
+              "date_only": true
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "fan-zhendong-plays-pontoise-champions-league-last-16-second-leg-december-2026",
       "kind": "Update",

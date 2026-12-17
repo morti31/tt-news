@@ -1,9 +1,9 @@
 {
  "id": "cl-women",
  "auto": false,
- "updated": "2026-12-16T00:20:00Z",
+ "updated": "2026-12-17T00:10:00Z",
  "season": "2026-27",
- "status": "Stage 2 (single group of eight): round 3 finishes on 16 December, round 4 on 19-20 December",
+ "status": "Stage 2 (single group of eight): three rounds played, round 4 on 19-20 December",
  "source": {
   "name": "ETTU",
   "url": "https://www.ettu.org/european-champions-league-women/"
@@ -40,14 +40,34 @@
       "diff": 17
      },
      {
+      "team": "Etival ASRTT",
+      "p": 3,
+      "w": 3,
+      "l": 0,
+      "for": 29,
+      "against": 16,
+      "pos": 3,
+      "diff": 13
+     },
+     {
       "team": "TTC Berlin eastside",
       "p": 3,
       "w": 1,
       "l": 2,
       "for": 22,
       "against": 23,
-      "pos": 3,
+      "pos": 4,
       "diff": -1
+     },
+     {
+      "team": "Linz AG Froschberg",
+      "p": 3,
+      "w": 1,
+      "l": 2,
+      "for": 21,
+      "against": 24,
+      "pos": 5,
+      "diff": -3
      },
      {
       "team": "Saint-Quentin TT",
@@ -56,28 +76,8 @@
       "l": 2,
       "for": 20,
       "against": 25,
-      "pos": 4,
-      "diff": -5
-     },
-     {
-      "team": "Etival ASRTT",
-      "p": 2,
-      "w": 2,
-      "l": 0,
-      "for": 19,
-      "against": 11,
-      "pos": 5,
-      "diff": 8
-     },
-     {
-      "team": "Linz AG Froschberg",
-      "p": 2,
-      "w": 1,
-      "l": 1,
-      "for": 16,
-      "against": 14,
       "pos": 6,
-      "diff": 2
+      "diff": -5
      },
      {
       "team": "UCAM Cartagena T.M",
@@ -494,8 +494,11 @@
    "date_only": true,
    "home": "Linz AG Froschberg",
    "away": "Etival ASRTT",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    5,
+    10
+   ],
+   "status": "finished",
    "round": "Stage 2, round 3",
    "venue": "Linz"
   },
@@ -508,8 +511,23 @@
    "round": "Stage 2, round 4"
   },
   {
-   "when": "2026-12-20T12:00:00Z",
-   "date_only": true,
+   "when": "2026-12-20T15:00:00Z",
+   "home": "SKST Plus Hodonín",
+   "away": "Saint-Quentin TT",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, round 4"
+  },
+  {
+   "when": "2026-12-19T18:00:00Z",
+   "home": "UCAM Cartagena T.M",
+   "away": "Linz AG Froschberg",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, round 4"
+  },
+  {
+   "when": "2026-12-20T15:00:00Z",
    "home": "Etival ASRTT",
    "away": "Metz TT",
    "score": null,
