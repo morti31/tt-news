@@ -344,6 +344,26 @@
    ]
   },
   {
+   "label": "Women's team, Group A",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Fujian",
+     "nat": "CHN"
+    },
+    {
+     "name": "Jilin",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "rubbers": []
+  },
+  {
    "label": "Men's team, Group F",
    "event": "Chinese National Championships, Fuzhou",
    "domestic": true,
@@ -419,6 +439,706 @@
      ]
     }
    ]
+  },
+  {
+   "label": "Men's team, group stage",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Guizhou",
+     "nat": "CHN"
+    },
+    {
+     "name": "Shandong",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    0,
+    3
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "Deng Haipeng"
+      },
+      {
+       "name": "Yu Haiyang"
+      }
+     ],
+     "score": [
+      2,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Liu Qianning"
+      },
+      {
+       "name": "Quan Kaiyuan"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Men's team, Group B",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Fujian",
+     "nat": "CHN"
+    },
+    {
+     "name": "Jiangxi",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "Ma Te"
+      },
+      {
+       "name": "Li Jingxin"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Zheng Peifeng"
+      },
+      {
+       "name": "Li Zhiyi"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Chen Junsong"
+      },
+      {
+       "name": "Li Jingxin"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Ma Te"
+      },
+      {
+       "name": "Zhu Yi"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Men's team, group stage",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Jilin",
+     "nat": "CHN"
+    },
+    {
+     "name": "Chongqing",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "Liu Jialiang"
+      },
+      {
+       "name": "Diao Ziyu"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Yu Zongping"
+      },
+      {
+       "name": "Zhou Xijun"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Liang Wenjie"
+      },
+      {
+       "name": "Yin Mengze"
+      }
+     ],
+     "score": [
+      2,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Yu Zongping"
+      },
+      {
+       "name": "Diao Ziyu"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Liu Jialiang"
+      },
+      {
+       "name": "Zhou Xijun"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Men's team, Group D",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Shaanxi",
+     "nat": "CHN"
+    },
+    {
+     "name": "Jiangsu",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    0,
+    3
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "Ding Mengbo"
+      },
+      {
+       "name": "Chen Yuanyu"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Huang Dongyu"
+      },
+      {
+       "name": "Cao Yantao"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Han Xinyuan"
+      },
+      {
+       "name": "Fei Junhang"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Men's team, group stage",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Gansu",
+     "nat": "CHN"
+    },
+    {
+     "name": "Hubei",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "Cai Wei"
+      },
+      {
+       "name": "Xi Sheng"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Sai Linwei"
+      },
+      {
+       "name": "Tao Zhechong"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Cai Wei"
+      },
+      {
+       "name": "Tao Zhechong"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Sai Linwei"
+      },
+      {
+       "name": "Xi Sheng"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Men's team, Group F",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Anhui",
+     "nat": "CHN"
+    },
+    {
+     "name": "Beijing 2",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    2,
+    3
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "Ren Juexi"
+      },
+      {
+       "name": "Hu Shaochen"
+      }
+     ],
+     "score": [
+      1,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Ni Shunyu"
+      },
+      {
+       "name": "Liu Yunbo"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Wu Yuze"
+      },
+      {
+       "name": "Xu Minghao"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Ren Juexi"
+      },
+      {
+       "name": "Liu Yunbo"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Ni Shunyu"
+      },
+      {
+       "name": "Hu Shaochen"
+      }
+     ],
+     "score": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Men's team, Group G",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Guangxi",
+     "nat": "CHN"
+    },
+    {
+     "name": "Hunan",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "He Jinglin"
+      },
+      {
+       "name": "Xie Congfan"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Xie Yunxi"
+      },
+      {
+       "name": "Zhang Ziyi"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Zhao Congyue"
+      },
+      {
+       "name": "Zhao Zhenhao"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Men's team, Group G",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Hebei 2",
+     "nat": "CHN"
+    },
+    {
+     "name": "Shanghai 2",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    0,
+    3
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "Yan Zhanhao"
+      },
+      {
+       "name": "Wu Yifei"
+      }
+     ],
+     "score": [
+      2,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Fan Longxiang"
+      },
+      {
+       "name": "Min Ming"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Men's team, Group H",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Shanxi",
+     "nat": "CHN"
+    },
+    {
+     "name": "Qinghai",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    0,
+    3
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "Liu Guancheng"
+      },
+      {
+       "name": "Luo Zheng"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Han Qiyao"
+      },
+      {
+       "name": "Chen Hengda"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Wang Tingyu"
+      },
+      {
+       "name": "Chen Leixin"
+      }
+     ],
+     "score": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Men's team, Group H",
+   "event": "Chinese National Championships, Fuzhou",
+   "domestic": true,
+   "sides": [
+    {
+     "name": "Zhejiang 2",
+     "nat": "CHN"
+    },
+    {
+     "name": "Liaoning 2",
+     "nat": "CHN"
+    }
+   ],
+   "score": [
+    3,
+    2
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      {
+       "name": "Liu Yuxiang"
+      },
+      {
+       "name": "Meng Jiaxiang"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Chen Yizhou"
+      },
+      {
+       "name": "Wang Zining"
+      }
+     ],
+     "score": [
+      2,
+      3
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Liu Yuxiang"
+      },
+      {
+       "name": "Wang Zining"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ]
+    },
+    {
+     "sides": [
+      {
+       "name": "Chen Yizhou"
+      },
+      {
+       "name": "Meng Jiaxiang"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ]
+    }
+   ]
   }
  ],
  "body": [
@@ -432,13 +1152,12 @@
   "The men's tie everyone was waiting for began badly for Henan. Sichuan's Niu Zeqian [beat Niu Guankai 3-2](https://k.sina.cn/article_7879995911_1d5af320706803a9rr.html) in the opening match, the first match Henan had lost in three ties. Wen Ruibo, 19 and the men's singles top seed, then beat Cai Shunhang without losing a game, Zhai Jiale beat Kang Youde in three, and Wen came back to beat Niu Zeqian 3-0 for a 3-1 win and first place in Group F.",
   "Wen has won all four of his matches this week and dropped one game, to Beijing's Cui Zijun on Wednesday evening. Henan's reward is a last-16 tie on Friday morning against Heilongjiang, one of the eight seeded teams in the men's draw.",
   "## Fujian through, and Jiangsu meet Tianjin",
-  "The knockout draw [was published on Weibo](https://www.sina.cn/news/detail/5377173173044964.html) on Thursday evening, and Eleven will confirm it against the organisers' version. It puts Fujian's men, group winners at home, against Hebei, and Fujian's women against Gansu. Ma Te played his part for the men in their decider against Jiangxi, [beating Li Jingxin 3-0](https://www.aiscore.com/table-tennis/tournament-/m2q10see81spk6x) on the unofficial scores.",
+  "The knockout draw [was published on Weibo](https://www.sina.cn/news/detail/5377173173044964.html) on Thursday evening, and Eleven will confirm it against the organisers' version. It puts Fujian's men, group winners at home, against Hebei, and Fujian's women against Gansu. Ma Te played his part for the men in their decider against Jiangxi, [beating Li Jingxin 3-0](https://m.aiscore.com/table-tennis/tournament-undefined/m2q10see81spk6x/matches) on the unofficial scores.",
   "The pick of the women's last 16 is Tianjin against Jiangsu. Jiangsu are chasing a third team title in a row with Kuai Man and Shi Xunyao; Tianjin have Liu Weishan, the defending women's singles champion. One of the favourites will be gone before the quarter-finals. In the men's draw, Shanghai, champions from 2022 to 2024, start against Gansu, and Beijing play Guangxi, who won both their group ties 3-0 on Wednesday.",
-  "Elsewhere, Liaoning's and Zhejiang's second teams traded five-game wins, Wang Zining beating Chen Yizhou and Liu Yuxiang beating Meng Jiaxiang, while Beijing's Hu Shaochen and Anhui's Ni Shunyu each won in four in the last Group F tie. Those [unofficial scores](https://www.aiscore.com/table-tennis/tournament-/m2q10see81spk6x) do not yet come with the tie results. The singles qualifying rounds also began on Thursday afternoon, with Sichuan's Fan Siqi and Gansu's Zhou Yu [among those playing](https://www.sohu.com/a/1116053861_122589118); their results have not been published yet.",
+  "Elsewhere, the [unofficial scores](https://m.aiscore.com/table-tennis/tournament-undefined/m2q10see81spk6x/matches) settled the other groups. Guangxi beat Hunan 3-0 to finish top of Group G with nine wins from nine matches, Jilin edged Chongqing 3-2 and Gansu's men won by the same score against Hubei, Sai Linwei winning both his matches. Zhejiang's second team beat Liaoning's 3-2, Liu Yuxiang taking two five-game wins, and Beijing 2 beat Anhui 3-2 in the last Group F tie, Hu Shaochen deciding it against Ni Shunyu in five. Fujian's women finished top of Group A by [beating Jilin 3-0](http://fjnews.fjsen.com/2026-12/17/content_32301069.htm). The singles qualifying rounds also began on Thursday afternoon, with Sichuan's Fan Siqi and Gansu's Zhou Yu [among those playing](https://www.sohu.com/a/1116053861_122589118); their results have not been published yet.",
   "## Results in full",
-  "Women's scores are from a Sohu report and, for Gansu v Beijing, Sina Sports; Henan v Sichuan is from Sina Sports. None has yet been confirmed by the organisers.",
-  "- Women: Gansu bt Beijing 3-1 (Zhao Shang bt Li Yake 11-7, 11-2, 11-7; Qin Yuxuan bt Liu Gaoyang 12-10, 11-5, 11-5; Chi Ge bt Zhang Xiangyu 11-4, 12-14, 11-9, 11-5; Zhao Shang bt Qin Yuxuan 11-3, 8-11, 11-8, 11-9)\n- Women: Hubei bt Zhejiang 3-0 (Li Yihui bt Du Hanjing 3-2; Fan Shuhan bt Ren Jiayi 3-0; Wang Xiaonan bt Ding Ruohan 3-0)\n- Women: Guangdong bt Jiangxi 3-0 (Zong Geman bt Zheng Wanyi 3-0; Wei Jingming bt Wei Yiwen 3-1; Yang Shilu bt Zhao Yiduo 3-2)\n- Women: Shanxi bt Chongqing 3-0 (Liang Jiayi bt Su Yixin 3-2; Han Feier bt He Xinyi 3-2; Wang Jiayi bt Li Lingzhen 3-1)\n- Men: Henan bt Sichuan 3-1 (Niu Zeqian bt Niu Guankai 3-2; Wen Ruibo bt Cai Shunhang 3-0; Zhai Jiale bt Kang Youde 3-0; Wen Ruibo bt Niu Zeqian 3-0)",
-  "Other men's matches on the unofficial scores, ties not yet known: Ma Te (Fujian) bt Li Jingxin (Jiangxi) 3-0; Wang Zining (Liaoning 2) bt Chen Yizhou (Zhejiang 2) 3-2; Liu Yuxiang (Zhejiang 2) bt Meng Jiaxiang (Liaoning 2) 3-2; Hu Shaochen (Beijing 2) bt Ren Juexi (Anhui) 3-1; Ni Shunyu (Anhui) bt Liu Yunbo (Beijing 2) 3-1.",
+  "Women's scores are from a Sohu report and, for Gansu v Beijing, Sina Sports; Fujian v Jilin is from Southeast Net. Henan v Sichuan is from Sina Sports and AiScore, and the other men's ties from AiScore's unofficial scores, with matches placed in their ties by the players' teams. None has yet been confirmed by the organisers.",
+  "- Women: Gansu bt Beijing 3-1 (Zhao Shang bt Li Yake 11-7, 11-2, 11-7; Qin Yuxuan bt Liu Gaoyang 12-10, 11-5, 11-5; Chi Ge bt Zhang Xiangyu 11-4, 12-14, 11-9, 11-5; Zhao Shang bt Qin Yuxuan 11-3, 8-11, 11-8, 11-9)\n- Women: Hubei bt Zhejiang 3-0 (Li Yihui bt Du Hanjing 3-2; Fan Shuhan bt Ren Jiayi 3-0; Wang Xiaonan bt Ding Ruohan 3-0)\n- Women: Guangdong bt Jiangxi 3-0 (Zong Geman bt Zheng Wanyi 3-0; Wei Jingming bt Wei Yiwen 3-1; Yang Shilu bt Zhao Yiduo 3-2)\n- Women: Shanxi bt Chongqing 3-0 (Liang Jiayi bt Su Yixin 3-2; Han Feier bt He Xinyi 3-2; Wang Jiayi bt Li Lingzhen 3-1)\n- Women: Fujian bt Jilin 3-0 (match scores not published)\n- Men: Henan bt Sichuan 3-1 (Niu Zeqian bt Niu Guankai 3-2; Wen Ruibo bt Cai Shunhang 3-0; Zhai Jiale bt Kang Youde 3-0; Wen Ruibo bt Niu Zeqian 3-0)\n- Men: Fujian bt Jiangxi 3-1 (Ma Te bt Li Jingxin 3-0; Li Zhiyi bt Zheng Peifeng 3-0; Chen Junsong bt Li Jingxin 3-0; Ma Te bt Zhu Yi 3-1)\n- Men: Beijing 2 bt Anhui 3-2 (Hu Shaochen bt Ren Juexi 3-1; Ni Shunyu bt Liu Yunbo 3-1; Xu Minghao bt Wu Yuze 3-0; Ren Juexi bt Liu Yunbo 3-0; Hu Shaochen bt Ni Shunyu 3-2)\n- Men: Jilin bt Chongqing 3-2 (Diao Ziyu bt Liu Jialiang 3-0; Yu Zongping bt Zhou Xijun 3-0; Yin Mengze bt Liang Wenjie 3-2; Yu Zongping bt Diao Ziyu 3-0; Liu Jialiang bt Zhou Xijun 3-1)\n- Men: Gansu bt Hubei 3-2 (Xi Sheng bt Cai Wei 3-0; Sai Linwei bt Tao Zhechong 3-0; Cai Wei bt Tao Zhechong 3-1; Sai Linwei bt Xi Sheng 3-2; fifth match not known)\n- Men: Zhejiang 2 bt Liaoning 2 3-2 (Liu Yuxiang bt Meng Jiaxiang 3-2; Wang Zining bt Chen Yizhou 3-2; Liu Yuxiang bt Wang Zining 3-2; Chen Yizhou bt Meng Jiaxiang 3-1; fifth match not known)\n- Men: Guangxi bt Hunan 3-0 (He Jinglin bt Xie Congfan 3-0; Xie Yunxi bt Zhang Ziyi 3-0; Zhao Congyue bt Zhao Zhenhao 3-1)\n- Men: Shanghai 2 bt Hebei 2 3-0 (Wu Yifei bt Yan Zhanhao 3-2; Min Ming bt Fan Longxiang 3-0; third match not known)\n- Men: Jiangsu bt Shaanxi 3-0 (Chen Yuanyu bt Ding Mengbo 3-0; Cao Yantao bt Huang Dongyu 3-0; Fei Junhang bt Han Xinyuan 3-0)\n- Men: Qinghai bt Shanxi 3-0 (Luo Zheng bt Liu Guancheng 3-0; Chen Hengda bt Han Qiyao 3-0; Chen Leixin bt Wang Tingyu 3-2)\n- Men: Shandong bt Guizhou 3-0 (Yu Haiyang bt Deng Haipeng 3-2; Quan Kaiyuan bt Liu Qianning 3-0; third match not known)",
   "## Friday: the knockouts begin",
   "The team last 16 starts at 9am in Fuzhou (1am UK) and the quarter-finals follow at 5pm (9am UK), so the eight teams left in each event will be known by Friday evening in China. Tianjin v Jiangsu and Henan v Heilongjiang are the ties to watch. Every match will be on [Eleven's event page](/events/chinese-national-championships-2026) as it comes in."
  ],
@@ -486,11 +1205,20 @@
   {
    "name": "ITTF world ranking",
    "url": "https://www.worldtabletennis.com/rankings"
+  },
+  {
+   "name": "AiScore: team event scores, 17 December (unofficial)",
+   "url": "https://m.aiscore.com/table-tennis/tournament-undefined/m2q10see81spk6x/matches"
+  },
+  {
+   "name": "Southeast Net: group stage ends, Fujian women top Group A (17 December, Chinese)",
+   "url": "http://fjnews.fjsen.com/2026-12/17/content_32301069.htm"
   }
  ],
  "tags": [
   "Zhao Shang",
   "Qin Yuxuan",
   "Wen Ruibo"
- ]
+ ],
+ "modified": "2026-12-17T18:30:00Z"
 }
