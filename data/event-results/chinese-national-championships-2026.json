@@ -1,7 +1,7 @@
 {
  "event": "chinese-national-championships-2026",
- "updated": "2026-12-17T06:40:00Z",
- "note": "Day one results come from AiScore's unofficial live scores, checked where possible against Chinese reports. Xinhua has confirmed the group letters for Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi); Fujian Daily group and Minnan Net reports confirm Fujian's and Henan's line-ups. Further matches have been placed in their ties where the players' teams are known from Xinhua, the entry list or other ties (for example, Sichuan's Niu Zeqian, Kang Youde, Xia Zhixin and Yu Yiyang); a tie showing only some of its matches says how many are known. Where no report gives the order of matches within a tie, the order shown may differ from the order played. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
+ "updated": "2026-12-17T08:10:00Z",
+ "note": "Day one results come from AiScore's unofficial live scores, checked where possible against Chinese reports. Xinhua has confirmed the group letters for Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi); Fujian Daily group and Minnan Net reports confirm Fujian's and Henan's line-ups. Further matches have been placed in their ties where the players' teams are known from Xinhua, the entry list or other ties (for example, Sichuan's Niu Zeqian, Kang Youde, Xia Zhixin and Yu Yiyang); a tie showing only some of its matches says how many are known. Where no report gives the order of matches within a tie, the order shown may differ from the order played. Day two's Henan 3-1 Sichuan and its matches come from two Sina Sports summaries of unofficial live-score accounts, not yet confirmed by an official report. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
  "sources": [
   {
    "name": "AiScore: The National Table Tennis Championship, Team",
@@ -38,6 +38,10 @@
   {
    "name": "People's Daily Fujian: championships open in Fuzhou",
    "url": "http://fj.people.com.cn/n2/2026/1217/c181466-41781600.html"
+  },
+  {
+   "name": "Sina Sports: Henan v Sichuan, men's team Group F round 3 (17 December)",
+   "url": "https://k.sina.cn/article_7879995911_1d5af320706803a9rr.html"
   }
  ],
  "sessions": {
@@ -131,6 +135,61 @@
   }
  ],
  "ties": [
+  {
+   "date": "2026-12-17",
+   "round": 3,
+   "event": "Men's team",
+   "sides": [
+    "Henan",
+    "Sichuan"
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      "Niu Guankai",
+      "Niu Zeqian"
+     ],
+     "score": [
+      2,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Wen Ruibo",
+      "Cai Shunhang"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Zhai Jiale",
+      "Kang Youde"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Wen Ruibo",
+      "Niu Zeqian"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "round": 2,
@@ -1325,16 +1384,6 @@
    "sides": [
     "Hubei",
     "Gansu"
-   ],
-   "when": "2026-12-17T01:00:00Z",
-   "round": 3
-  },
-  {
-   "date": "2026-12-17",
-   "event": "Men's team",
-   "sides": [
-    "Henan",
-    "Sichuan"
    ],
    "when": "2026-12-17T01:00:00Z",
    "round": 3

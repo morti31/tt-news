@@ -1,7 +1,113 @@
 {
-  "updated": "2026-12-17T00:20:00Z",
+  "updated": "2026-12-17T08:10:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "chinese-national-championships-2026-day2-results",
+      "category": "International",
+      "event": "chinese-national-championships-2026",
+      "day": 2,
+      "lang": "Chinese",
+      "headline": "Henan beat Sichuan 3-1 to win men's team Group F at the Chinese National Championships",
+      "summary": "Wen Ruibo won both his matches without dropping a game as Henan beat Sichuan 3-1 to finish Group F unbeaten, after Niu Zeqian had beaten Niu Guankai 3-2 in the opening match.",
+      "published": "2026-12-17T08:10:00Z",
+      "modified": "2026-12-17T08:10:00Z",
+      "date": "2026-12-17",
+      "matches": [
+        {
+          "label": "Men's team, Group F",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Henan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Sichuan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Niu Guankai"
+                },
+                {
+                  "name": "Niu Zeqian"
+                }
+              ],
+              "score": [
+                2,
+                3
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wen Ruibo"
+                },
+                {
+                  "name": "Cai Shunhang"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhai Jiale"
+                },
+                {
+                  "name": "Kang Youde"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wen Ruibo"
+                },
+                {
+                  "name": "Niu Zeqian"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sina Sports: Henan v Sichuan, men's team Group F (17 December, Chinese; summary of unofficial live-score accounts)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803a9rr.html"
+        },
+        {
+          "name": "Sina Sports: Niu Guankai, Wen Ruibo and Zhai Jiale in the group stage (17 December, Chinese)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803a9ru.html"
+        }
+      ],
+      "tags": [
+        "Wen Ruibo",
+        "Niu Guankai",
+        "Niu Zeqian"
+      ]
+    },
     {
       "id": "ttbl-2026-27-matchday-10-bergneustadt-3-2-saarbrucken",
       "category": "Clubs",
@@ -28756,6 +28862,40 @@
       "url": "https://eleventabletennis.com/events/chinese-national-championships-2026",
       "matches": [
         {
+          "round": "Men's team, Group F",
+          "winner": "Henan",
+          "loser": "Sichuan",
+          "score": "3-1"
+        },
+        {
+          "round": "Men's team, Group F",
+          "tie": "Henan 3-1 Sichuan, match 1",
+          "winner": "Niu Zeqian",
+          "loser": "Niu Guankai",
+          "score": "3-2"
+        },
+        {
+          "round": "Men's team, Group F",
+          "tie": "Henan 3-1 Sichuan, match 2",
+          "winner": "Wen Ruibo",
+          "loser": "Cai Shunhang",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, Group F",
+          "tie": "Henan 3-1 Sichuan, match 3",
+          "winner": "Zhai Jiale",
+          "loser": "Kang Youde",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, Group F",
+          "tie": "Henan 3-1 Sichuan, match 4",
+          "winner": "Wen Ruibo",
+          "loser": "Niu Zeqian",
+          "score": "3-0"
+        },
+        {
           "round": "Women's team, group stage",
           "winner": "Fujian",
           "loser": "Hainan",
@@ -28801,21 +28941,9 @@
           "score": "3-1"
         },
         {
-          "round": "Men's team, group stage",
-          "winner": "Jilin",
-          "loser": "Tianjin 2",
-          "score": "3-0"
-        },
-        {
           "round": "Men's team, Group D",
           "winner": "Jiangsu",
           "loser": "Hainan",
-          "score": "3-0"
-        },
-        {
-          "round": "Men's team, group stage",
-          "winner": "Hubei",
-          "loser": "Yunnan",
           "score": "3-0"
         },
         {
@@ -28826,27 +28954,9 @@
         },
         {
           "round": "Men's team, Group G",
-          "winner": "Guangxi",
-          "loser": "Hebei 2",
-          "score": "3-0"
-        },
-        {
-          "round": "Men's team, Group G",
           "winner": "Hunan",
           "loser": "Shanghai 2",
           "score": "3-2"
-        },
-        {
-          "round": "Men's team, Group H",
-          "winner": "Qinghai",
-          "loser": "Liaoning 2",
-          "score": "3-0"
-        },
-        {
-          "round": "Men's team, Group H",
-          "winner": "Shanxi",
-          "loser": "Zhejiang 2",
-          "score": "3-0"
         },
         {
           "round": "Women's team, group stage",
