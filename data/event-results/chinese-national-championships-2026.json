@@ -1,7 +1,7 @@
 {
  "event": "chinese-national-championships-2026",
- "updated": "2026-12-17T03:25:00Z",
- "note": "Day one results come from AiScore's unofficial live scores, checked where possible against Chinese reports. Xinhua has confirmed the group letters for Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi); Fujian Daily group and Minnan Net reports confirm Fujian's and Henan's line-ups. Where no report gives the order of matches within a tie, the order shown may differ from the order played. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
+ "updated": "2026-12-17T06:40:00Z",
+ "note": "Day one results come from AiScore's unofficial live scores, checked where possible against Chinese reports. Xinhua has confirmed the group letters for Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi); Fujian Daily group and Minnan Net reports confirm Fujian's and Henan's line-ups. Further matches have been placed in their ties where the players' teams are known from Xinhua, the entry list or other ties (for example, Sichuan's Niu Zeqian, Kang Youde, Xia Zhixin and Yu Yiyang); a tie showing only some of its matches says how many are known. Where no report gives the order of matches within a tie, the order shown may differ from the order played. Eleven checks every score against official Chinese reports as they appear and corrects any that differ. Corrected 16 December: the men's opening ties had been shown under the wrong round, and the team listed as 'Shaanxi or Shanxi' is Shaanxi.",
  "sources": [
   {
    "name": "AiScore: The National Table Tennis Championship, Team",
@@ -216,7 +216,18 @@
     3,
     0
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Chen Yuanyu",
+      "Xiao Erxiang"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -289,7 +300,38 @@
     0,
     3
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Ni Shunyu",
+      "Yu Yiyang"
+     ],
+     "score": [
+      1,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Yan Qifeng",
+      "Kang Youde"
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Ren Juexi",
+      "Xia Zhixin"
+     ],
+     "score": [
+      0,
+      3
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -317,7 +359,18 @@
     3,
     2
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Xie Congfan",
+      "Wu Yifei"
+     ],
+     "score": [
+      1,
+      3
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -331,7 +384,28 @@
     3,
     0
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Chen Leixin",
+      "Wang Haocheng"
+     ],
+     "score": [
+      3,
+      2
+     ]
+    },
+    {
+     "sides": [
+      "Chen Hengda",
+      "Wang Zining"
+     ],
+     "score": [
+      3,
+      2
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -345,7 +419,28 @@
     0,
     3
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Ma Guoxiang",
+      "Han Qiyao"
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Chen Yizhou",
+      "Wang Tingyu"
+     ],
+     "score": [
+      1,
+      3
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -359,7 +454,38 @@
     3,
     1
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Niu Zeqian",
+      "Cui Zijun"
+     ],
+     "score": [
+      3,
+      1
+     ]
+    },
+    {
+     "sides": [
+      "Kang Youde",
+      "Cui Zijun"
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Niu Zeqian",
+      "Xu Minghao"
+     ],
+     "score": [
+      3,
+      1
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -460,7 +586,18 @@
     3,
     0
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Xie Congfan",
+      "Yuan Jianbo"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -488,7 +625,38 @@
     3,
     1
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Chen Hengda",
+      "Liu Yuxiang"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Wang Qikai",
+      "Ma Guoxiang"
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Chen Leixin",
+      "Liu Yuxiang"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -502,7 +670,48 @@
     1,
     3
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Liu Guancheng",
+      "Liang Guodong"
+     ],
+     "score": [
+      2,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Han Qiyao",
+      "Wang Haocheng"
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Wang Tingyu",
+      "Wang Haocheng"
+     ],
+     "score": [
+      3,
+      2
+     ]
+    },
+    {
+     "sides": [
+      "Han Qiyao",
+      "Wang Zining"
+     ],
+     "score": [
+      2,
+      3
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -530,7 +739,28 @@
     3,
     0
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Li Zhiyi",
+      "Shang Yi"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Zhu Yi",
+      "Wang Xinrui"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -558,7 +788,18 @@
     3,
     0
    ],
-   "rubbers": []
+   "rubbers": [
+    {
+     "sides": [
+      "Ding Mengbo",
+      "Ma Qiancheng"
+     ],
+     "score": [
+      3,
+      1
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -614,18 +855,6 @@
    "score": [
     3,
     0
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Xie Congfan",
-    "Wu Yifei"
-   ],
-   "score": [
-    1,
-    3
    ]
   },
   {
@@ -716,18 +945,6 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Ni Shunyu",
-    "Yu Yiyang"
-   ],
-   "score": [
-    1,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "He Jinglin",
     "Yan Zhanhao"
    ],
@@ -764,48 +981,12 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Chen Leixin",
-    "Wang Haocheng"
-   ],
-   "score": [
-    3,
-    2
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "Liang Wenjie",
     "Yu Zihang"
    ],
    "score": [
     3,
     1
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Ma Guoxiang",
-    "Han Qiyao"
-   ],
-   "score": [
-    0,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Yan Qifeng",
-    "Kang Youde"
-   ],
-   "score": [
-    0,
-    3
    ]
   },
   {
@@ -860,84 +1041,12 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Chen Hengda",
-    "Wang Zining"
-   ],
-   "score": [
-    3,
-    2
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "Liu Jialiang",
     "Li Zongxi"
    ],
    "score": [
     3,
     1
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Chen Yizhou",
-    "Wang Tingyu"
-   ],
-   "score": [
-    1,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Chen Yuanyu",
-    "Xiao Erxiang"
-   ],
-   "score": [
-    3,
-    0
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Ren Juexi",
-    "Xia Zhixin"
-   ],
-   "score": [
-    0,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Han Qiyao",
-    "Wang Haocheng"
-   ],
-   "score": [
-    0,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Liu Guancheng",
-    "Liang Guodong"
-   ],
-   "score": [
-    2,
-    3
    ]
   },
   {
@@ -958,30 +1067,6 @@
    "sides": [
     "Zhou Xijun",
     "Li Zongxi"
-   ],
-   "score": [
-    3,
-    0
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Niu Zeqian",
-    "Cui Zijun"
-   ],
-   "score": [
-    3,
-    1
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Chen Hengda",
-    "Liu Yuxiang"
    ],
    "score": [
     3,
@@ -1018,18 +1103,6 @@
    "sides": [
     "Wang Zhongping",
     "Cai Wei"
-   ],
-   "score": [
-    0,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Wang Qikai",
-    "Ma Guoxiang"
    ],
    "score": [
     0,
@@ -1088,36 +1161,12 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Wang Tingyu",
-    "Wang Haocheng"
-   ],
-   "score": [
-    3,
-    2
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "Huang Dongyu",
     "Gao Zitong"
    ],
    "score": [
     3,
     2
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Li Zhiyi",
-    "Shang Yi"
-   ],
-   "score": [
-    3,
-    0
    ]
   },
   {
@@ -1172,47 +1221,11 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Kang Youde",
-    "Cui Zijun"
-   ],
-   "score": [
-    0,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Chen Leixin",
-    "Liu Yuxiang"
-   ],
-   "score": [
-    3,
-    0
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "Zhou Yiyang",
     "Liu Yebo"
    ],
    "score": [
     0,
-    3
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Han Qiyao",
-    "Wang Zining"
-   ],
-   "score": [
-    2,
     3
    ]
   },
@@ -1232,18 +1245,6 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Zhu Yi",
-    "Wang Xinrui"
-   ],
-   "score": [
-    3,
-    0
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "Deng Haipeng",
     "Long Yu"
    ],
@@ -1256,44 +1257,8 @@
    "date": "2026-12-16",
    "event": "Men's team",
    "sides": [
-    "Ding Mengbo",
-    "Ma Qiancheng"
-   ],
-   "score": [
-    3,
-    1
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
     "Zhou Xijun",
     "Yu Zihang"
-   ],
-   "score": [
-    3,
-    0
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Niu Zeqian",
-    "Xu Minghao"
-   ],
-   "score": [
-    3,
-    1
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "event": "Men's team",
-   "sides": [
-    "Xie Congfan",
-    "Yuan Jianbo"
    ],
    "score": [
     3,

@@ -113,7 +113,8 @@ def _with_team_nats(r, m):
 def _detail(m):
     if m.get("rubbers"):
         tie = f'{m["sides"][0]["name"]} v {m["sides"][1]["name"]}'
-        return ('<div class="sb-rubbers">' + "".join(_compact(_with_team_nats(r, m), label=f"{tie}, match {i + 1}")
+        full = not m.get("score") or len(m["rubbers"]) >= sum(m["score"])   # only some matches known: their order isn't either
+        return ('<div class="sb-rubbers">' + "".join(_compact(_with_team_nats(r, m), label=f"{tie}, match {i + 1}" if full else tie)
                                                     for i, r in enumerate(m["rubbers"])) + "</div>")
     return _games_table(m)
 

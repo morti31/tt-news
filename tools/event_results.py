@@ -63,12 +63,14 @@ def rows(ev):
         rnd = t.get("stage") or (f'{gn}, round {t["round"]}' if t.get("round") else gn)
         s = t.get("score")
         played = bool(s) and s[0] != s[1]
+        full = not s or len(t.get("rubbers") or []) >= sum(s)   # only some matches known: no match numbers, the order is not known
         rubs = [{"sides": [{"name": r["sides"][0]}, {"name": r["sides"][1]}], "score": r["score"], "winner": 0 if r["score"][0] > r["score"][1] else 1,
-                 "games": r.get("games") or [], "code": None, "kind": f"Match {j + 1}"} for j, r in enumerate(t.get("rubbers") or [])]
+                 "games": r.get("games") or [], "code": None, "kind": f"Match {j + 1}" if full else ""} for j, r in enumerate(t.get("rubbers") or [])]
         out.append({"when": when, "table": "", "code": None, "event": t["event"], "round": rnd,
                     "players": [side(n) for n in t["sides"]], "key": _key(t["sides"]) + f"|{i}",
                     "sets": s if played else None, "games": [], "winner": (0 if s[0] > s[1] else 1) if played else None,
-                    "rubbers": rubs, "team": True, "rub_note": "" if rubs else "Match-by-match scores not published yet"})
+                    "rubbers": rubs, "team": True, "rub_note": "" if rubs else "Match-by-match scores not published yet",
+                    "rub_total": sum(s) if played else None})
     by_date = {}
     for m in d.get("loose") or []:   # one collapsed block a day: matches from the ties above, not yet matched to their tie
         by_date.setdefault((m["date"], m["event"]), []).append(m)
