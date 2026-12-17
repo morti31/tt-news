@@ -1,7 +1,7 @@
 {
  "id": "cl-men",
  "auto": false,
- "updated": "2026-12-16T20:17:00Z",
+ "updated": "2026-12-17T08:16:00Z",
  "season": "2026-27",
  "status": "Stage 2 first legs played 12 to 14 November; return legs in December",
  "source": {
@@ -643,14 +643,32 @@
    "venue": "Grodzisk Mazowiecki"
   },
   {
-   "when": "2026-12-20T12:00:00Z",
+   "when": "2026-12-20T11:00:00Z",
    "home": "KS Orlicz Suchedniów",
    "away": "KS Dojlidy Białystok",
    "score": null,
    "status": "scheduled",
    "round": "Stage 2, second leg",
-   "date_only": true,
    "venue": "Suchedniów"
+  },
+  {
+   "when": "2026-12-18T18:00:00Z",
+   "home": "GV Hennebont",
+   "away": "HB Ostrov",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, second leg",
+   "venue": "Hennebont"
+  },
+  {
+   "when": "2026-12-20T12:00:00Z",
+   "home": "KS Dekorglass Działdowo",
+   "away": "SF SKK El Niño Praha",
+   "score": null,
+   "status": "scheduled",
+   "round": "Stage 2, second leg",
+   "date_only": true,
+   "venue": "Działdowo"
   }
  ],
  "sources": [
@@ -689,6 +707,22 @@
   {
    "name": "proSkarżysko: Orlicz Suchedniów beat Dojlidy, return leg 20 December",
    "url": "https://proskarzysko.pl/orlicz-1924-suchedniow-liga-mistrzow-2026-27-dojlidy-bialystok-1-mecz/"
+  },
+  {
+   "name": "LOTTO Superliga: return legs for Działdowo and Suchedniów on 20 December",
+   "url": "https://superliga.com.pl/2026/12/liga-mistrzow-rywale-bogorii-i-dekorglassu-ze-zmiennym-szczesciem-we-wloszech-i-czechach/"
+  },
+  {
+   "name": "LOTTO Superliga: Suchedniów return leg at midday on 20 December",
+   "url": "https://superliga.com.pl/2026/12/darko-jorgic-zadebiutuje-w-hali-w-suchedniowie/"
+  },
+  {
+   "name": "Ouest-France: Hennebont return leg on 18 December",
+   "url": "https://www.ouest-france.fr/sport/tennis-de-table/hennebont-gv/tennis-de-table-les-hennebontais-ont-fait-le-boulot-en-ligue-des-champions-58f0b1dc-dfa0-11f1-8a68-1e9f9f2c4ff6"
+  },
+  {
+   "name": "Oazis: Hennebont v Ostrov, 18 December, 7pm",
+   "url": "https://oazis.app/en/event/hennebont-hb-ostrov-26-27"
   }
  ]
 }
