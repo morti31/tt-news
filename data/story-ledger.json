@@ -30442,6 +30442,14 @@
     {
      "name": "AiScore: team event scores (unofficial)",
      "url": "https://www.aiscore.com/table-tennis/tournament-/m2q10see81spk6x"
+    },
+    {
+     "name": "AiScore: team event scores, 17 December (unofficial)",
+     "url": "https://m.aiscore.com/table-tennis/tournament-undefined/m2q10see81spk6x/matches"
+    },
+    {
+     "name": "Southeast Net: group stage ends, Fujian women top Group A (17 December, Chinese)",
+     "url": "http://fjnews.fjsen.com/2026-12/17/content_32301069.htm"
     }
    ],
    "matches": [
@@ -30776,6 +30784,26 @@
      ]
     },
     {
+     "label": "Women's team, Group A",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Fujian",
+       "nat": "CHN"
+      },
+      {
+       "name": "Jilin",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "rubbers": []
+    },
+    {
      "label": "Men's team, Group F",
      "event": "Chinese National Championships, Fuzhou",
      "domestic": true,
@@ -30851,6 +30879,706 @@
        ]
       }
      ]
+    },
+    {
+     "label": "Men's team, group stage",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Guizhou",
+       "nat": "CHN"
+      },
+      {
+       "name": "Shandong",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Deng Haipeng"
+        },
+        {
+         "name": "Yu Haiyang"
+        }
+       ],
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Liu Qianning"
+        },
+        {
+         "name": "Quan Kaiyuan"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, Group B",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Fujian",
+       "nat": "CHN"
+      },
+      {
+       "name": "Jiangxi",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Ma Te"
+        },
+        {
+         "name": "Li Jingxin"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Zheng Peifeng"
+        },
+        {
+         "name": "Li Zhiyi"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Chen Junsong"
+        },
+        {
+         "name": "Li Jingxin"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Ma Te"
+        },
+        {
+         "name": "Zhu Yi"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, group stage",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Jilin",
+       "nat": "CHN"
+      },
+      {
+       "name": "Chongqing",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Liu Jialiang"
+        },
+        {
+         "name": "Diao Ziyu"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Yu Zongping"
+        },
+        {
+         "name": "Zhou Xijun"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Liang Wenjie"
+        },
+        {
+         "name": "Yin Mengze"
+        }
+       ],
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Yu Zongping"
+        },
+        {
+         "name": "Diao Ziyu"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Liu Jialiang"
+        },
+        {
+         "name": "Zhou Xijun"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, Group D",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Shaanxi",
+       "nat": "CHN"
+      },
+      {
+       "name": "Jiangsu",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Ding Mengbo"
+        },
+        {
+         "name": "Chen Yuanyu"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Huang Dongyu"
+        },
+        {
+         "name": "Cao Yantao"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Han Xinyuan"
+        },
+        {
+         "name": "Fei Junhang"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, group stage",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Gansu",
+       "nat": "CHN"
+      },
+      {
+       "name": "Hubei",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Cai Wei"
+        },
+        {
+         "name": "Xi Sheng"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Sai Linwei"
+        },
+        {
+         "name": "Tao Zhechong"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Cai Wei"
+        },
+        {
+         "name": "Tao Zhechong"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Sai Linwei"
+        },
+        {
+         "name": "Xi Sheng"
+        }
+       ],
+       "score": [
+        3,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, Group F",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Anhui",
+       "nat": "CHN"
+      },
+      {
+       "name": "Beijing 2",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      2,
+      3
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Ren Juexi"
+        },
+        {
+         "name": "Hu Shaochen"
+        }
+       ],
+       "score": [
+        1,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Ni Shunyu"
+        },
+        {
+         "name": "Liu Yunbo"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Wu Yuze"
+        },
+        {
+         "name": "Xu Minghao"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Ren Juexi"
+        },
+        {
+         "name": "Liu Yunbo"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Ni Shunyu"
+        },
+        {
+         "name": "Hu Shaochen"
+        }
+       ],
+       "score": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, Group G",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Guangxi",
+       "nat": "CHN"
+      },
+      {
+       "name": "Hunan",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "He Jinglin"
+        },
+        {
+         "name": "Xie Congfan"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Xie Yunxi"
+        },
+        {
+         "name": "Zhang Ziyi"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Zhao Congyue"
+        },
+        {
+         "name": "Zhao Zhenhao"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, Group G",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Hebei 2",
+       "nat": "CHN"
+      },
+      {
+       "name": "Shanghai 2",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Yan Zhanhao"
+        },
+        {
+         "name": "Wu Yifei"
+        }
+       ],
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Fan Longxiang"
+        },
+        {
+         "name": "Min Ming"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, Group H",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Shanxi",
+       "nat": "CHN"
+      },
+      {
+       "name": "Qinghai",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      0,
+      3
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Liu Guancheng"
+        },
+        {
+         "name": "Luo Zheng"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Han Qiyao"
+        },
+        {
+         "name": "Chen Hengda"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Wang Tingyu"
+        },
+        {
+         "name": "Chen Leixin"
+        }
+       ],
+       "score": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, Group H",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Zhejiang 2",
+       "nat": "CHN"
+      },
+      {
+       "name": "Liaoning 2",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Liu Yuxiang"
+        },
+        {
+         "name": "Meng Jiaxiang"
+        }
+       ],
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Chen Yizhou"
+        },
+        {
+         "name": "Wang Zining"
+        }
+       ],
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Liu Yuxiang"
+        },
+        {
+         "name": "Wang Zining"
+        }
+       ],
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Chen Yizhou"
+        },
+        {
+         "name": "Meng Jiaxiang"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ]
+      }
+     ]
     }
    ],
    "tags": [
@@ -30858,7 +31586,8 @@
     "Qin Yuxuan",
     "Wen Ruibo"
    ],
-   "top": true
+   "top": true,
+   "modified": "2026-12-17T18:30:00Z"
   },
   "eu-adopts-russian-team-sport-ban-table-tennis-december-2026": {
    "id": "eu-adopts-russian-team-sport-ban-table-tennis-december-2026",
@@ -31577,6 +32306,275 @@
    "tags": [
     "Vladimir Sidorenko",
     "Elizabet Abraamian"
+   ]
+  },
+  "korean-national-championships-2026-preview-oh-jang-shin-lim": {
+   "id": "korean-national-championships-2026-preview-oh-jang-shin-lim",
+   "category": "International",
+   "lang": "Korean",
+   "headline": "Korean National Championships preview: Oh, Jang and Shin and Lim aim for titles with 2027 team places up for grabs",
+   "summary": "The Korean National Championships open in Jecheon on 23 December, with the men's and women's singles winners earning automatic 2027 national team places.",
+   "published": "2026-12-18T08:12:00Z",
+   "date": "2026-12-18",
+   "event": "korean-national-championships-2026",
+   "sources": [
+    {
+     "name": "Yonhap (Korean)",
+     "url": "https://www.yna.co.kr/view/AKR20261218127400007"
+    },
+    {
+     "name": "Money Today (Korean)",
+     "url": "https://www.mt.co.kr/sports/2026/12/18/2026121815043513985"
+    },
+    {
+     "name": "Star News Korea",
+     "url": "https://www.starnewskorea.com/en/sports/2026/12/18/2026121815043513985"
+    }
+   ]
+  },
+  "chinese-national-championships-2026-day3-results": {
+   "id": "chinese-national-championships-2026-day3-results",
+   "category": "International",
+   "event": "chinese-national-championships-2026",
+   "day": 3,
+   "lang": "Chinese",
+   "headline": "Kuai Man and Lin Gaoyuan win as Jiangsu and Guangdong reach the team quarter-finals at the Chinese National Championships",
+   "summary": "Jiangsu's women beat Tianjin 3-0 in the last 16, Shi Xunyao coming from two games to one down to beat the defending singles champion Liu Weishan 3-2, and Guangdong's men beat Shandong 3-1 with two wins for Zhou Qihao and a 3-0 for Lin Gaoyuan.",
+   "published": "2026-12-18T06:20:00Z",
+   "modified": "2026-12-18T06:20:00Z",
+   "date": "2026-12-18",
+   "matches": [
+    {
+     "label": "Women's team, last 16",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Jiangsu",
+       "nat": "CHN"
+      },
+      {
+       "name": "Tianjin",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Kuai Man"
+        },
+        {
+         "name": "Qi Fei"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Shi Xunyao"
+        },
+        {
+         "name": "Liu Weishan"
+        }
+       ],
+       "score": [
+        3,
+        2
+       ],
+       "games": [
+        [
+         4,
+         11
+        ],
+        [
+         11,
+         9
+        ],
+        [
+         11,
+         13
+        ],
+        [
+         11,
+         7
+        ],
+        [
+         11,
+         9
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Zhao Wangqi"
+        },
+        {
+         "name": "Zhou Qianting"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Men's team, last 16",
+     "event": "Chinese National Championships, Fuzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Guangdong",
+       "nat": "CHN"
+      },
+      {
+       "name": "Shandong",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Zhou Qihao"
+        },
+        {
+         "name": "Yu Haiyang"
+        }
+       ],
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Lin Gaoyuan"
+        },
+        {
+         "name": "Quan Kaiyuan"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ],
+       "games": [
+        [
+         11,
+         5
+        ],
+        [
+         12,
+         10
+        ],
+        [
+         11,
+         6
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Yuan Xuansong"
+        },
+        {
+         "name": "Wang Jixuan"
+        }
+       ],
+       "score": [
+        1,
+        3
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Zhou Qihao"
+        },
+        {
+         "name": "Quan Kaiyuan"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sina Sports: Jiangsu beat Tianjin 3-0, women's team last 16 (18 December, Chinese; summary of unofficial live scores)",
+     "url": "https://k.sina.com.cn/article_7879995911_1d5af320706803af6k.html"
+    },
+    {
+     "name": "Sina Sports: Shi Xunyao's comeback against Liu Weishan (18 December, Chinese)",
+     "url": "https://k.sina.cn/article_7879995911_1d5af320706803af1f.html"
+    },
+    {
+     "name": "Sina Sports: Guangdong beat Shandong 3-1, men's team last 16 (18 December, Chinese; summary of unofficial live scores)",
+     "url": "https://k.sina.cn/article_7879995911_1d5af320706803afqq.html"
+    },
+    {
+     "name": "Sina Sports: Lin Gaoyuan's first singles of the championships (18 December, Chinese)",
+     "url": "https://k.sina.com.cn/article_7879995911_1d5af320706803aflb.html"
+    }
+   ],
+   "tags": [
+    "Kuai Man",
+    "Shi Xunyao",
+    "Liu Weishan",
+    "Lin Gaoyuan",
+    "Zhou Qihao"
+   ]
+  },
+  "chinese-national-championships-2026-day3-preview": {
+   "id": "chinese-national-championships-2026-day3-preview",
+   "day": 3,
+   "category": "International",
+   "kind": "Preview",
+   "lang": "Chinese",
+   "headline": "Chinese National Championships day three preview: Jiangsu's women face Tianjin in the last 16",
+   "summary": "Jiangsu's women, chasing a third team title in a row, meet Liu Weishan's Tianjin in the last 16 on Friday, when Wen Ruibo's Henan play Heilongjiang.",
+   "published": "2026-12-17T18:40:00Z",
+   "date": "2026-12-18",
+   "event": "chinese-national-championships-2026",
+   "sources": [
+    {
+     "name": "Sina (Weibo post): team knockout draw (17 December, Chinese)",
+     "url": "https://www.sina.cn/news/detail/5377173173044964.html"
+    },
+    {
+     "name": "Sohu: schedule and broadcasters (16 December, Chinese)",
+     "url": "https://www.sohu.com/a/1115467970_121146018"
+    },
+    {
+     "name": "Southeast Net: group stage ends, Fujian women top Group A (17 December, Chinese)",
+     "url": "http://fjnews.fjsen.com/2026-12/17/content_32301069.htm"
+    },
+    {
+     "name": "Sohu: day two women's team results (17 December, Chinese)",
+     "url": "https://www.sohu.com/a/1116053861_122589118"
+    }
    ]
   }
  },
