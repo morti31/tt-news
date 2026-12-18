@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:30:00Z",
+  "updated": "2026-12-18T13:20:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
@@ -57,12 +57,176 @@
       "event": "chinese-national-championships-2026",
       "day": 3,
       "lang": "Chinese",
-      "headline": "Kuai Man and Lin Gaoyuan win as Jiangsu, Sichuan, Guangdong and Henan reach the team quarter-finals at the Chinese National Championships",
-      "summary": "Jiangsu's women beat Tianjin 3-0 in the last 16, Shi Xunyao coming from two games to one down to beat the defending singles champion Liu Weishan 3-2, Sichuan's women beat Liaoning 3-0, Guangdong's men beat Shandong 3-1 with two wins for Zhou Qihao and a 3-0 for Lin Gaoyuan, and Wen Ruibo's Henan edged Heilongjiang 3-2.",
+      "headline": "Beijing's men and Gansu's women reach the team semi-finals at the Chinese National Championships",
+      "summary": "Huang Youzheng won twice as Beijing beat Liaoning 3-1 and Gansu's women beat Shandong 3-0 in the quarter-finals, after Jiangsu, Sichuan and Henan's women and Guangdong and Henan's men came through the last 16.",
       "published": "2026-12-18T06:20:00Z",
-      "modified": "2026-12-18T12:20:00Z",
+      "modified": "2026-12-18T13:20:00Z",
       "date": "2026-12-18",
       "matches": [
+        {
+          "label": "Men's team, quarter-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Beijing",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liaoning",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Sun Yang"
+                },
+                {
+                  "name": "Yuan Licen"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Huang Youzheng"
+                },
+                {
+                  "name": "Li Hechen"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  12,
+                  10
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Tang Yiren"
+                },
+                {
+                  "name": "Xu Haidong"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  13
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Huang Youzheng"
+                },
+                {
+                  "name": "Yuan Licen"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  2
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's team, quarter-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Gansu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Shandong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
         {
           "label": "Women's team, last 16",
           "event": "Chinese National Championships, Fuzhou",
@@ -388,6 +552,25 @@
               ]
             }
           ]
+        },
+        {
+          "label": "Women's team, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Henan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Hebei",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
         }
       ],
       "sources": [
@@ -418,6 +601,18 @@
         {
           "name": "Sina Sports: Guangdong v Shandong game scores and men's quarter-final pairings (18 December, Chinese; AI-written summary)",
           "url": "https://k.sina.cn/article_7879995911_1d5af320706803ahcr.html"
+        },
+        {
+          "name": "Sina (Weibo post): men's quarter-final Beijing 3-1 Liaoning, match scores (18 December, Chinese)",
+          "url": "https://www.sina.cn/news/detail/5377553722245495.html"
+        },
+        {
+          "name": "Sina: women's quarter-final Gansu 3-0 Shandong (18 December, Chinese)",
+          "url": "https://www.sina.cn/news/detail/5377557874869799.html"
+        },
+        {
+          "name": "Sina Sports: women's team last 16 and quarter-final draw, Henan 3-1 Hebei (18 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803ahu1.html"
         }
       ],
       "tags": [
@@ -30407,6 +30602,52 @@
       "url": "https://eleventabletennis.com/events/chinese-national-championships-2026",
       "matches": [
         {
+          "round": "Women's team, quarter-final",
+          "winner": "Gansu",
+          "loser": "Shandong",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Beijing",
+          "loser": "Liaoning",
+          "score": "3-1"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Sun Yang",
+          "loser": "Yuan Licen",
+          "score": "3-0",
+          "tie": "Beijing 3-1 Liaoning, match 1"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Huang Youzheng",
+          "loser": "Li Hechen",
+          "score": "3-1",
+          "tie": "Beijing 3-1 Liaoning, match 2"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Xu Haidong",
+          "loser": "Tang Yiren",
+          "score": "3-1",
+          "tie": "Beijing 3-1 Liaoning, match 3"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Huang Youzheng",
+          "loser": "Yuan Licen",
+          "score": "3-1",
+          "tie": "Beijing 3-1 Liaoning, match 4"
+        },
+        {
+          "round": "Women's team, last 16",
+          "winner": "Henan",
+          "loser": "Hebei",
+          "score": "3-1"
+        },
+        {
           "round": "Women's team, last 16",
           "winner": "Sichuan",
           "loser": "Liaoning",
@@ -30420,58 +30661,9 @@
         },
         {
           "round": "Men's team, last 16",
-          "winner": "Wen Ruibo",
-          "loser": "Wang Bo",
-          "score": "3-0",
-          "tie": "Henan 3-2 Heilongjiang"
-        },
-        {
-          "round": "Men's team, last 16",
-          "winner": "Xu Yingbin",
-          "loser": "Zhai Jiale",
-          "score": "3-1",
-          "tie": "Henan 3-2 Heilongjiang"
-        },
-        {
-          "round": "Men's team, last 16",
-          "winner": "Xiao Baixin",
-          "loser": "Niu Guankai",
-          "score": "3-2",
-          "tie": "Henan 3-2 Heilongjiang"
-        },
-        {
-          "round": "Men's team, last 16",
           "winner": "Guangdong",
           "loser": "Shandong",
           "score": "3-1"
-        },
-        {
-          "round": "Men's team, last 16",
-          "winner": "Zhou Qihao",
-          "loser": "Yu Haiyang",
-          "score": "3-2",
-          "tie": "Guangdong 3-1 Shandong, match 1"
-        },
-        {
-          "round": "Men's team, last 16",
-          "winner": "Lin Gaoyuan",
-          "loser": "Quan Kaiyuan",
-          "score": "3-0",
-          "tie": "Guangdong 3-1 Shandong, match 2"
-        },
-        {
-          "round": "Men's team, last 16",
-          "winner": "Wang Jixuan",
-          "loser": "Yuan Xuansong",
-          "score": "3-1",
-          "tie": "Guangdong 3-1 Shandong, match 3"
-        },
-        {
-          "round": "Men's team, last 16",
-          "winner": "Zhou Qihao",
-          "loser": "Quan Kaiyuan",
-          "score": "3-0",
-          "tie": "Guangdong 3-1 Shandong, match 4"
         },
         {
           "round": "Women's team, last 16",
@@ -30499,18 +30691,6 @@
           "loser": "Zhou Qianting",
           "score": "3-0",
           "tie": "Jiangsu 3-0 Tianjin, match 3"
-        },
-        {
-          "round": "Women's team, Group A",
-          "winner": "Fujian",
-          "loser": "Jilin",
-          "score": "3-0"
-        },
-        {
-          "round": "Women's team, group stage",
-          "winner": "Gansu",
-          "loser": "Beijing",
-          "score": "3-1"
         }
       ]
     },
