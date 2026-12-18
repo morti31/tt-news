@@ -1,7 +1,7 @@
 {
  "id": "tleague-women",
  "auto": true,
- "updated": "2026-12-13T09:56:00Z",
+ "updated": "2026-12-18T12:32:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -21,6 +21,17 @@
     "rows": [
      {
       "pos": 1,
+      "team": "Nippon Paint Mallets",
+      "pts": 38,
+      "p": 16,
+      "w": 11,
+      "l": 5,
+      "for": 43,
+      "against": 25,
+      "diff": 18
+     },
+     {
+      "pos": 2,
       "team": "Top Otome Pingpongs Nagoya",
       "pts": 35,
       "p": 15,
@@ -31,26 +42,15 @@
       "diff": 12
      },
      {
-      "pos": 2,
-      "team": "Nippon Paint Mallets",
-      "pts": 35,
-      "p": 15,
-      "w": 10,
-      "l": 5,
-      "for": 40,
-      "against": 24,
-      "diff": 16
-     },
-     {
       "pos": 3,
       "team": "Nippon Life Red Elf",
       "pts": 31,
-      "p": 12,
+      "p": 13,
       "w": 9,
-      "l": 3,
-      "for": 34,
-      "against": 16,
-      "diff": 18
+      "l": 4,
+      "for": 35,
+      "against": 19,
+      "diff": 16
      },
      {
       "pos": 4,
@@ -525,8 +525,11 @@
    "when": "2026-12-18T09:30:00Z",
    "home": "Nippon Life Red Elf",
    "away": "Nippon Paint Mallets",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    1,
+    3
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-19T04:00:00Z",
