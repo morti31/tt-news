@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-18T11:31:00Z",
+ "updated": "2026-12-18T20:04:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -55,23 +55,23 @@
      {
       "pos": 4,
       "team": "1. FC Saarbrücken",
-      "p": 10,
-      "w": 6,
+      "p": 11,
+      "w": 7,
       "l": 4,
-      "for": 22,
-      "against": 17,
-      "diff": 5,
-      "pts": 12
+      "for": 25,
+      "against": 18,
+      "diff": 7,
+      "pts": 14
      },
      {
       "pos": 5,
       "team": "TTC Bad Homburg",
-      "p": 10,
+      "p": 11,
       "w": 6,
-      "l": 4,
-      "for": 22,
-      "against": 20,
-      "diff": 2,
+      "l": 5,
+      "for": 23,
+      "against": 23,
+      "diff": 0,
       "pts": 12
      },
      {
@@ -109,24 +109,24 @@
      },
      {
       "pos": 9,
-      "team": "TTC Fulda-Maberzell",
-      "p": 10,
-      "w": 3,
+      "team": "TTC Grenzau",
+      "p": 11,
+      "w": 4,
       "l": 7,
-      "for": 20,
-      "against": 23,
-      "diff": -3,
-      "pts": 6
+      "for": 21,
+      "against": 28,
+      "diff": -7,
+      "pts": 8
      },
      {
       "pos": 10,
-      "team": "TTC Grenzau",
-      "p": 10,
+      "team": "TTC Fulda-Maberzell",
+      "p": 11,
       "w": 3,
-      "l": 7,
-      "for": 18,
-      "against": 27,
-      "diff": -9,
+      "l": 8,
+      "for": 21,
+      "against": 26,
+      "diff": -5,
       "pts": 6
      },
      {
@@ -881,8 +881,11 @@
    "when": "2026-12-18T17:30:00Z",
    "home": "TTC Grenzau",
    "away": "TTC Bad Homburg",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    1
+   ],
+   "status": "finished",
    "round": "Matchday 11",
    "venue": "Höhr-Grenzhausen"
   },
@@ -890,8 +893,11 @@
    "when": "2026-12-18T18:00:00Z",
    "home": "1. FC Saarbrücken",
    "away": "TTC Fulda-Maberzell",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    1
+   ],
+   "status": "finished",
    "round": "Matchday 11",
    "venue": "Saarbrücken"
   },

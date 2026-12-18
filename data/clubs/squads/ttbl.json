@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-18T18:04:05Z",
+ "updated": "2026-12-18T20:04:42Z",
  "source": {
   "name": "TTBL",
   "url": "https://www.ttbl.de/bundesliga/teams"
@@ -256,36 +256,6 @@
    "coach": "Frederik Duda"
   },
   {
-   "team": "TTC Fulda-Maberzell",
-   "players": [
-    {
-     "name": "Dimitrij Ovtcharov",
-     "nat": "GER"
-    },
-    {
-     "name": "Jonathan Groth",
-     "nat": "DEN"
-    },
-    {
-     "name": "Ruwen Filus",
-     "nat": "GER"
-    },
-    {
-     "name": "Fanbo Meng",
-     "nat": "GER"
-    },
-    {
-     "name": "Andrei Istrate",
-     "nat": "ROU"
-    },
-    {
-     "name": "Thorsten Mähner",
-     "nat": "GER"
-    }
-   ],
-   "coach": "Qing Yu Meng"
-  },
-  {
    "team": "TTC Grenzau",
    "players": [
     {
@@ -314,6 +284,36 @@
     }
    ],
    "coach": "Zhibin Chen"
+  },
+  {
+   "team": "TTC Fulda-Maberzell",
+   "players": [
+    {
+     "name": "Dimitrij Ovtcharov",
+     "nat": "GER"
+    },
+    {
+     "name": "Jonathan Groth",
+     "nat": "DEN"
+    },
+    {
+     "name": "Ruwen Filus",
+     "nat": "GER"
+    },
+    {
+     "name": "Fanbo Meng",
+     "nat": "GER"
+    },
+    {
+     "name": "Andrei Istrate",
+     "nat": "ROU"
+    },
+    {
+     "name": "Thorsten Mähner",
+     "nat": "GER"
+    }
+   ],
+   "coach": "Qing Yu Meng"
   },
   {
    "team": "TSV Bad Königshofen",
