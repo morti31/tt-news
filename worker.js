@@ -359,6 +359,7 @@ const ITTF_CHANNEL = "https://www.youtube.com/@ITTFWorld";  // streams the ITTF-
 const EXTRA_CHANNELS = {
   malong: ["https://www.youtube.com/@malongfanmadechannel", "MALONG Fanmade Channel"],
   ettu: ["https://www.youtube.com/@ettutvofficial", "ETTU"],   // ETTU's own channel: every Champions League tie, live
+  korea: ["https://www.youtube.com/@KTTATV", "KTTA TV"],   // Korea Table Tennis Association: every table of the Korean National Championships
 };
 // Club names as words to look for in a stream title: accents and punctuation gone, short and generic words dropped
 const NAME_STOP = new Set(["club", "table", "tennis", "sport", "sports", "team", "real", "plus", "metropole", "bordtennis", "tischtennis"]);
@@ -455,7 +456,7 @@ async function stream(ctx, q, src, teams) {
   }
   if (src) {
     // a channel outside WTT and the ITTF: only streams that can be played on Eleven; one per table, tables in order
-    const table = (v) => +((/\bLIVE\s*(\d+)\b/i.exec(v.title) || [])[1] || 0);
+    const table = (v) => +((/\bLIVE\s*(\d+)\b/i.exec(v.title) || /\s(\d+)T\b/.exec(v.title) || [])[1] || 0);   // "LIVE 3" or KTTA's "5일차 4T"
     // "Etival ASRTT VS Metz TT | ETTU Champions League Women | Round 4": the tie names the stream
     const label = (v) => { const head = v.title.split("|")[0].trim(); return /\bvs?\.?\b/i.test(head) ? head.replace(/\s+vs?\.?\s+/i, " v ").replace(/\s{2,}/g, " ")
       : /champions league|europe cup|national|LIVE/i.test(head) ? null : head.replace(/\s{2,}/g, " v "); };

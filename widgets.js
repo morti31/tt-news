@@ -6,6 +6,8 @@ window.ElevenStream = function (el) {
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // "LIVE! | Infinity Arena I WTT Champions Montpellier 2026 | Session 1" -> "Session 1"
   const part = (t) => {
+    const kd = /(\d+)일차/.exec(t);   // KTTA TV titles: "[LIVE] 2일차 3T ..." is day 2
+    if (kd) return "Day " + kd[1];
     const bits = String(t).split("|").map((x) => x.trim()).filter((x) => /session|day|final/i.test(x)).map((x) => x.replace(/^DAY (\d+)$/, "Day $1"));
     const ss = /\bSS(\d)\b/.exec(t);   // fan streams end "... SS1" for the morning session
     if (ss) bits.push("session " + ss[1]);
