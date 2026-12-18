@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:20:00Z",
+  "updated": "2026-12-18T09:35:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
@@ -32,10 +32,10 @@
       "event": "chinese-national-championships-2026",
       "day": 3,
       "lang": "Chinese",
-      "headline": "Kuai Man and Lin Gaoyuan win as Jiangsu and Guangdong reach the team quarter-finals at the Chinese National Championships",
-      "summary": "Jiangsu's women beat Tianjin 3-0 in the last 16, Shi Xunyao coming from two games to one down to beat the defending singles champion Liu Weishan 3-2, and Guangdong's men beat Shandong 3-1 with two wins for Zhou Qihao and a 3-0 for Lin Gaoyuan.",
+      "headline": "Kuai Man and Lin Gaoyuan win as Jiangsu, Guangdong and Henan reach the team quarter-finals at the Chinese National Championships",
+      "summary": "Jiangsu's women beat Tianjin 3-0 in the last 16, Shi Xunyao coming from two games to one down to beat the defending singles champion Liu Weishan 3-2, Guangdong's men beat Shandong 3-1 with two wins for Zhou Qihao and a 3-0 for Lin Gaoyuan, and Wen Ruibo's Henan edged Heilongjiang 3-2.",
       "published": "2026-12-18T06:20:00Z",
-      "modified": "2026-12-18T06:20:00Z",
+      "modified": "2026-12-18T09:35:00Z",
       "date": "2026-12-18",
       "matches": [
         {
@@ -213,6 +213,83 @@
               ]
             }
           ]
+        },
+        {
+          "label": "Men's team, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Henan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Heilongjiang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Wen Ruibo"
+                },
+                {
+                  "name": "Wang Bo"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhai Jiale"
+                },
+                {
+                  "name": "Xu Yingbin"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Niu Guankai"
+                },
+                {
+                  "name": "Xiao Baixin"
+                }
+              ],
+              "score": [
+                2,
+                3
+              ]
+            }
+          ]
         }
       ],
       "sources": [
@@ -231,6 +308,10 @@
         {
           "name": "Sina Sports: Lin Gaoyuan's first singles of the championships (18 December, Chinese)",
           "url": "https://k.sina.com.cn/article_7879995911_1d5af320706803aflb.html"
+        },
+        {
+          "name": "Sina Sports hourly round-up: Henan beat Heilongjiang 3-2, men's team last 16 (18 December, Chinese; summary of unofficial live scores)",
+          "url": "https://k.sina.cn/article_7857201856_1d45362c001908xge5.html"
         }
       ],
       "tags": [
@@ -238,7 +319,9 @@
         "Shi Xunyao",
         "Liu Weishan",
         "Lin Gaoyuan",
-        "Zhou Qihao"
+        "Zhou Qihao",
+        "Wen Ruibo",
+        "Xu Yingbin"
       ]
     },
     {
@@ -30219,6 +30302,33 @@
       "matches": [
         {
           "round": "Men's team, last 16",
+          "winner": "Henan",
+          "loser": "Heilongjiang",
+          "score": "3-2"
+        },
+        {
+          "round": "Men's team, last 16",
+          "winner": "Wen Ruibo",
+          "loser": "Wang Bo",
+          "score": "3-0",
+          "tie": "Henan 3-2 Heilongjiang"
+        },
+        {
+          "round": "Men's team, last 16",
+          "winner": "Xu Yingbin",
+          "loser": "Zhai Jiale",
+          "score": "3-1",
+          "tie": "Henan 3-2 Heilongjiang"
+        },
+        {
+          "round": "Men's team, last 16",
+          "winner": "Xiao Baixin",
+          "loser": "Niu Guankai",
+          "score": "3-2",
+          "tie": "Henan 3-2 Heilongjiang"
+        },
+        {
+          "round": "Men's team, last 16",
           "winner": "Guangdong",
           "loser": "Shandong",
           "score": "3-1"
@@ -30295,30 +30405,6 @@
           "winner": "Gansu",
           "loser": "Beijing",
           "score": "3-1"
-        },
-        {
-          "round": "Men's team, Group B",
-          "winner": "Fujian",
-          "loser": "Jiangxi",
-          "score": "3-1"
-        },
-        {
-          "round": "Women's team, group stage",
-          "winner": "Hubei",
-          "loser": "Zhejiang",
-          "score": "3-0"
-        },
-        {
-          "round": "Men's team, Group D",
-          "winner": "Jiangsu",
-          "loser": "Shaanxi",
-          "score": "3-0"
-        },
-        {
-          "round": "Women's team, group stage",
-          "winner": "Guangdong",
-          "loser": "Jiangxi",
-          "score": "3-0"
         }
       ]
     },
