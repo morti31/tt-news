@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:35:00Z",
+  "updated": "2026-12-18T12:20:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
@@ -35,7 +35,7 @@
       "headline": "Kuai Man and Lin Gaoyuan win as Jiangsu, Sichuan, Guangdong and Henan reach the team quarter-finals at the Chinese National Championships",
       "summary": "Jiangsu's women beat Tianjin 3-0 in the last 16, Shi Xunyao coming from two games to one down to beat the defending singles champion Liu Weishan 3-2, Sichuan's women beat Liaoning 3-0, Guangdong's men beat Shandong 3-1 with two wins for Zhou Qihao and a 3-0 for Lin Gaoyuan, and Wen Ruibo's Henan edged Heilongjiang 3-2.",
       "published": "2026-12-18T06:20:00Z",
-      "modified": "2026-12-18T10:05:00Z",
+      "modified": "2026-12-18T12:20:00Z",
       "date": "2026-12-18",
       "matches": [
         {
@@ -173,6 +173,28 @@
               "score": [
                 3,
                 2
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  6
+                ]
               ]
             },
             {
@@ -215,6 +237,24 @@
               "score": [
                 1,
                 3
+              ],
+              "games": [
+                [
+                  1,
+                  11
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ]
               ]
             },
             {
@@ -229,6 +269,20 @@
               "score": [
                 3,
                 0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  4
+                ]
               ]
             }
           ]
@@ -335,6 +389,10 @@
         {
           "name": "Sina Sports (Weibo): Sichuan beat Liaoning 3-0, women's team last 16 (18 December, Chinese; AI-written summary)",
           "url": "https://weibo.com/2/detail/comos:nkepxnk5986112"
+        },
+        {
+          "name": "Sina Sports: Guangdong v Shandong game scores and men's quarter-final pairings (18 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803ahcr.html"
         }
       ],
       "tags": [

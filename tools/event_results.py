@@ -10,7 +10,8 @@ search), group tables, a format explainer and the fixtures still to come. Format
                "when" optional UTC time, "stage" optional ("quarter-final" etc. for knockouts)}]
   "loose":    individual matches from a team event whose tie is not known yet: {"date", "event", "sides", "score"}
   "singles":  [{"date", "event": "Women's singles", "round": "last 32", "sides", "score", "games"}]
-  "fixtures": [{"date", "event", "sides", "when" optional, "stage" optional}]
+  "fixtures": [{"date", "event", "sides", "when" optional, "stage" optional, "note" optional: shown under a played tie
+               whose score is not out yet, e.g. "Fujian won; score not published yet"}]
   "format":   optional list of paragraphs replacing the default explanation
   "note", "sources", "updated"
 """
@@ -102,7 +103,7 @@ def rows(ev):
         out.append({"when": f.get("when") or f'{f["date"]}T01:00:00Z', "table": "", "code": None, "event": f["event"],
                     "round": f.get("stage") or (f'{_gname(d, g)}, round {f["round"]}' if f.get("round") else _gname(d, g)), "players": [side(n) for n in f["sides"]],
                     "key": _key(f["sides"]) + "|" + f["date"], "sets": None, "games": [], "winner": None, "team": "team" in f["event"].lower(),
-                    "rubbers": [], "tbc": not f.get("when"), "wait_note": _wait(f)})
+                    "rubbers": [], "tbc": not f.get("when"), "wait_note": f.get("note") or _wait(f)})
     return sorted(out, key=lambda r: r["when"])
 
 
