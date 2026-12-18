@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:20:00Z",
+  "updated": "2026-12-18T14:25:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
@@ -57,12 +57,215 @@
       "event": "chinese-national-championships-2026",
       "day": 3,
       "lang": "Chinese",
-      "headline": "Beijing's men and Gansu's women reach the team semi-finals at the Chinese National Championships",
-      "summary": "Huang Youzheng won twice as Beijing beat Liaoning 3-1 and Gansu's women beat Shandong 3-0 in the quarter-finals, after Jiangsu, Sichuan and Henan's women and Guangdong and Henan's men came through the last 16.",
+      "headline": "Zhejiang come from 2-0 down to beat Henan as the Chinese Nationals team semi-finals take shape",
+      "summary": "Xiang Peng beat Wen Ruibo in five games as Zhejiang's men came back to beat Henan 3-2, Guangdong beat Fujian 3-1 and Beijing beat Liaoning 3-1 in the quarter-finals, while Kuai Man won twice in Jiangsu's 3-2 win over Shanghai and Gansu's women beat Shandong 3-0.",
       "published": "2026-12-18T06:20:00Z",
-      "modified": "2026-12-18T13:20:00Z",
+      "modified": "2026-12-18T14:25:00Z",
       "date": "2026-12-18",
       "matches": [
+        {
+          "label": "Men's team, quarter-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhejiang",
+              "nat": "CHN"
+            },
+            {
+              "name": "Henan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Yu Jining"
+                },
+                {
+                  "name": "Wen Ruibo"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  8,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Xiang Peng"
+                },
+                {
+                  "name": "Niu Guankai"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  11,
+                  9
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  7,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Xiang Peng"
+                },
+                {
+                  "name": "Wen Ruibo"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Men's team, quarter-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Guangdong",
+              "nat": "CHN"
+            },
+            {
+              "name": "Fujian",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Zhou Qihao"
+                },
+                {
+                  "name": "Chen Junsong"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lin Gaoyuan"
+                },
+                {
+                  "name": "Ma Te"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  3,
+                  11
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's team, quarter-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Jiangsu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Shanghai",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
         {
           "label": "Men's team, quarter-final",
           "event": "Chinese National Championships, Fuzhou",
@@ -550,6 +753,38 @@
                 2,
                 3
               ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wen Ruibo"
+                },
+                {
+                  "name": "Xu Yingbin"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  6,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
             }
           ]
         },
@@ -613,6 +848,26 @@
         {
           "name": "Sina Sports: women's team last 16 and quarter-final draw, Henan 3-1 Hebei (18 December, Chinese; AI-written summary)",
           "url": "https://k.sina.cn/article_7879995911_1d5af320706803ahu1.html"
+        },
+        {
+          "name": "Zhibo8: women's quarter-final Jiangsu 3-2 Shanghai, Kuai Man two wins (18 December, Chinese)",
+          "url": "https://news.zhibo8.com/other/2026-12-18/6b252866efd3cnative.htm"
+        },
+        {
+          "name": "Sohu (self-media): how the four men's quarter-finals went (18 December, Chinese)",
+          "url": "https://m.sohu.com/a/1116759807_801690"
+        },
+        {
+          "name": "Sina Sports: Guangdong 3-1 Fujian, Lin Gaoyuan 1-3 Ma Te (18 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803aibf.html"
+        },
+        {
+          "name": "Sina: Zhejiang beat Henan and meet Beijing in the semi-finals (18 December, Chinese)",
+          "url": "https://www.sina.cn/news/detail/5377577002730624.html"
+        },
+        {
+          "name": "Sina (self-media): Henan 3-2 Heilongjiang, all five matches (18 December, Chinese)",
+          "url": "https://k.sina.com.cn/article_1047416990_3e6e509e0010bk24o.html"
         }
       ],
       "tags": [
@@ -622,7 +877,10 @@
         "Lin Gaoyuan",
         "Zhou Qihao",
         "Wen Ruibo",
-        "Xu Yingbin"
+        "Xu Yingbin",
+        "Xiang Peng",
+        "Ma Te",
+        "Huang Youzheng"
       ]
     },
     {
@@ -30603,6 +30861,59 @@
       "matches": [
         {
           "round": "Women's team, quarter-final",
+          "winner": "Jiangsu",
+          "loser": "Shanghai",
+          "score": "3-2"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Zhejiang",
+          "loser": "Henan",
+          "score": "3-2"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Wen Ruibo",
+          "loser": "Yu Jining",
+          "score": "3-1",
+          "tie": "Zhejiang 3-2 Henan, match 1"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Niu Guankai",
+          "loser": "Xiang Peng",
+          "score": "3-1",
+          "tie": "Zhejiang 3-2 Henan, match 2"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Xiang Peng",
+          "loser": "Wen Ruibo",
+          "score": "3-2",
+          "tie": "Zhejiang 3-2 Henan, match 4"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Guangdong",
+          "loser": "Fujian",
+          "score": "3-1"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Zhou Qihao",
+          "loser": "Chen Junsong",
+          "score": "3-1",
+          "tie": "Guangdong 3-1 Fujian, match 1"
+        },
+        {
+          "round": "Men's team, quarter-final",
+          "winner": "Ma Te",
+          "loser": "Lin Gaoyuan",
+          "score": "3-1",
+          "tie": "Guangdong 3-1 Fujian, match 2"
+        },
+        {
+          "round": "Women's team, quarter-final",
           "winner": "Gansu",
           "loser": "Shandong",
           "score": "3-0"
@@ -30652,45 +30963,6 @@
           "winner": "Sichuan",
           "loser": "Liaoning",
           "score": "3-0"
-        },
-        {
-          "round": "Men's team, last 16",
-          "winner": "Henan",
-          "loser": "Heilongjiang",
-          "score": "3-2"
-        },
-        {
-          "round": "Men's team, last 16",
-          "winner": "Guangdong",
-          "loser": "Shandong",
-          "score": "3-1"
-        },
-        {
-          "round": "Women's team, last 16",
-          "winner": "Jiangsu",
-          "loser": "Tianjin",
-          "score": "3-0"
-        },
-        {
-          "round": "Women's team, last 16",
-          "winner": "Kuai Man",
-          "loser": "Qi Fei",
-          "score": "3-1",
-          "tie": "Jiangsu 3-0 Tianjin, match 1"
-        },
-        {
-          "round": "Women's team, last 16",
-          "winner": "Shi Xunyao",
-          "loser": "Liu Weishan",
-          "score": "3-2",
-          "tie": "Jiangsu 3-0 Tianjin, match 2"
-        },
-        {
-          "round": "Women's team, last 16",
-          "winner": "Zhao Wangqi",
-          "loser": "Zhou Qianting",
-          "score": "3-0",
-          "tie": "Jiangsu 3-0 Tianjin, match 3"
         }
       ]
     },
