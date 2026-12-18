@@ -32,10 +32,10 @@
       "event": "chinese-national-championships-2026",
       "day": 3,
       "lang": "Chinese",
-      "headline": "Kuai Man and Lin Gaoyuan win as Jiangsu, Guangdong and Henan reach the team quarter-finals at the Chinese National Championships",
-      "summary": "Jiangsu's women beat Tianjin 3-0 in the last 16, Shi Xunyao coming from two games to one down to beat the defending singles champion Liu Weishan 3-2, Guangdong's men beat Shandong 3-1 with two wins for Zhou Qihao and a 3-0 for Lin Gaoyuan, and Wen Ruibo's Henan edged Heilongjiang 3-2.",
+      "headline": "Kuai Man and Lin Gaoyuan win as Jiangsu, Sichuan, Guangdong and Henan reach the team quarter-finals at the Chinese National Championships",
+      "summary": "Jiangsu's women beat Tianjin 3-0 in the last 16, Shi Xunyao coming from two games to one down to beat the defending singles champion Liu Weishan 3-2, Sichuan's women beat Liaoning 3-0, Guangdong's men beat Shandong 3-1 with two wins for Zhou Qihao and a 3-0 for Lin Gaoyuan, and Wen Ruibo's Henan edged Heilongjiang 3-2.",
       "published": "2026-12-18T06:20:00Z",
-      "modified": "2026-12-18T09:35:00Z",
+      "modified": "2026-12-18T10:05:00Z",
       "date": "2026-12-18",
       "matches": [
         {
@@ -121,6 +121,25 @@
                 0
               ]
             }
+          ]
+        },
+        {
+          "label": "Women's team, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Sichuan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liaoning",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
           ]
         },
         {
@@ -312,6 +331,10 @@
         {
           "name": "Sina Sports hourly round-up: Henan beat Heilongjiang 3-2, men's team last 16 (18 December, Chinese; summary of unofficial live scores)",
           "url": "https://k.sina.cn/article_7857201856_1d45362c001908xge5.html"
+        },
+        {
+          "name": "Sina Sports (Weibo): Sichuan beat Liaoning 3-0, women's team last 16 (18 December, Chinese; AI-written summary)",
+          "url": "https://weibo.com/2/detail/comos:nkepxnk5986112"
         }
       ],
       "tags": [
@@ -30301,6 +30324,12 @@
       "url": "https://eleventabletennis.com/events/chinese-national-championships-2026",
       "matches": [
         {
+          "round": "Women's team, last 16",
+          "winner": "Sichuan",
+          "loser": "Liaoning",
+          "score": "3-0"
+        },
+        {
           "round": "Men's team, last 16",
           "winner": "Henan",
           "loser": "Heilongjiang",
@@ -30393,12 +30422,6 @@
           "winner": "Fujian",
           "loser": "Jilin",
           "score": "3-0"
-        },
-        {
-          "round": "Men's team, Group F",
-          "winner": "Henan",
-          "loser": "Sichuan",
-          "score": "3-1"
         },
         {
           "round": "Women's team, group stage",
