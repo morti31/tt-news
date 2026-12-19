@@ -1,7 +1,7 @@
 {
  "id": "tleague-women",
  "auto": true,
- "updated": "2026-12-18T12:32:00Z",
+ "updated": "2026-12-19T07:07:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -535,8 +535,11 @@
    "when": "2026-12-19T04:00:00Z",
    "home": "Nippon Life Red Elf",
    "away": "Top Otome Pingpongs Nagoya",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    3,
+    1
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-19T09:00:00Z",
