@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-19T17:10:00Z",
+ "updated": "2026-12-19T18:10:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -65,6 +65,17 @@
      },
      {
       "pos": 5,
+      "team": "Borussia Dortmund",
+      "p": 11,
+      "w": 6,
+      "l": 5,
+      "for": 23,
+      "against": 22,
+      "diff": 1,
+      "pts": 12
+     },
+     {
+      "pos": 6,
       "team": "TTC Bad Homburg",
       "p": 11,
       "w": 6,
@@ -73,17 +84,6 @@
       "against": 23,
       "diff": 0,
       "pts": 12
-     },
-     {
-      "pos": 6,
-      "team": "Borussia Dortmund",
-      "p": 10,
-      "w": 5,
-      "l": 5,
-      "for": 20,
-      "against": 20,
-      "diff": 0,
-      "pts": 10
      },
      {
       "pos": 7,
@@ -131,17 +131,6 @@
      },
      {
       "pos": 11,
-      "team": "TSV Bad Königshofen",
-      "p": 10,
-      "w": 2,
-      "l": 8,
-      "for": 16,
-      "against": 27,
-      "diff": -11,
-      "pts": 4
-     },
-     {
-      "pos": 12,
       "team": "ASC Grünwettersbach",
       "p": 10,
       "w": 2,
@@ -149,6 +138,17 @@
       "for": 12,
       "against": 28,
       "diff": -16,
+      "pts": 4
+     },
+     {
+      "pos": 12,
+      "team": "TSV Bad Königshofen",
+      "p": 11,
+      "w": 2,
+      "l": 9,
+      "for": 18,
+      "against": 30,
+      "diff": -12,
       "pts": 4
      }
     ]
@@ -905,8 +905,11 @@
    "when": "2026-12-19T13:30:00Z",
    "home": "TSV Bad Königshofen",
    "away": "Borussia Dortmund",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    2,
+    3
+   ],
+   "status": "finished",
    "round": "Matchday 11",
    "venue": "Bad Königshofen"
   },
