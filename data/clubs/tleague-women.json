@@ -1,7 +1,7 @@
 {
  "id": "tleague-women",
  "auto": true,
- "updated": "2026-12-19T11:38:00Z",
+ "updated": "2026-12-19T12:38:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -34,23 +34,23 @@
       "pos": 2,
       "team": "Top Otome Pingpongs Nagoya",
       "pts": 35,
-      "p": 15,
+      "p": 16,
       "w": 11,
-      "l": 4,
-      "for": 39,
-      "against": 27,
-      "diff": 12
+      "l": 5,
+      "for": 40,
+      "against": 30,
+      "diff": 10
      },
      {
       "pos": 3,
       "team": "Nippon Life Red Elf",
-      "pts": 31,
-      "p": 13,
-      "w": 9,
+      "pts": 34,
+      "p": 14,
+      "w": 10,
       "l": 4,
-      "for": 35,
-      "against": 19,
-      "diff": 16
+      "for": 38,
+      "against": 20,
+      "diff": 18
      },
      {
       "pos": 4,
@@ -66,24 +66,24 @@
      {
       "pos": 5,
       "team": "Kyushu Karina",
-      "pts": 13,
-      "p": 14,
-      "w": 3,
+      "pts": 16,
+      "p": 15,
+      "w": 4,
       "l": 11,
-      "for": 23,
-      "against": 38,
-      "diff": -15
+      "for": 26,
+      "against": 39,
+      "diff": -13
      },
      {
       "pos": 6,
       "team": "Kyoto Kaguya Rise",
       "pts": 12,
-      "p": 15,
+      "p": 16,
       "w": 3,
-      "l": 12,
-      "for": 19,
-      "against": 43,
-      "diff": -24
+      "l": 13,
+      "for": 20,
+      "against": 46,
+      "diff": -26
      }
     ]
    }
