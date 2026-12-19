@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-18T20:04:00Z",
+ "updated": "2026-12-19T17:10:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -33,13 +33,13 @@
      {
       "pos": 2,
       "team": "Werder Bremen",
-      "p": 10,
-      "w": 7,
+      "p": 11,
+      "w": 8,
       "l": 3,
-      "for": 24,
+      "for": 27,
       "against": 17,
-      "diff": 7,
-      "pts": 14
+      "diff": 10,
+      "pts": 16
      },
      {
       "pos": 3,
@@ -88,12 +88,12 @@
      {
       "pos": 7,
       "team": "Post SV Mühlhausen",
-      "p": 10,
+      "p": 11,
       "w": 5,
-      "l": 5,
+      "l": 6,
       "for": 20,
-      "against": 22,
-      "diff": -2,
+      "against": 25,
+      "diff": -5,
       "pts": 10
      },
      {
@@ -914,8 +914,11 @@
    "when": "2026-12-19T14:00:00Z",
    "home": "Post SV Mühlhausen",
    "away": "Werder Bremen",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    0,
+    3
+   ],
+   "status": "finished",
    "round": "Matchday 11",
    "venue": "Mühlhausen"
   },
