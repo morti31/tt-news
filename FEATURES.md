@@ -160,7 +160,6 @@ General list:
 1. [Both] Equal billing? (opinion with data: share of coverage given to men's and women's events at the last three majors)
 2. [Both] Why has table tennis been a niche sport forever? (feature: how the sport was built in the 1920s and 1930s, the Asian centre of gravity, Olympic inclusion in 1988 and why that did not make it mainstream in the West; history from the ITTF's own records and books on the sport's past)
 3. [New] Penhold or shakehand? (feature: how the two grips developed in China, Japan and Europe, who still uses penhold, with a count of grips in the world top 100)
-4. [Expert] How China picks its team: the National Championships, internal trials and the Super League, from the 1960s to today (publish around the National Championships in Fuzhou, 16 to 23 December 2026)
 5. [New] How the world ranking works: points, how long they count, the events that matter and why an Olympic champion can have no ranking at all (before WTT Champions Shanghai, January 2027)
 6. [Expert] Japan's rise: the JOC Elite Academy, the T.League and the generation of Harimoto and Matsushima, with Eleven's count of Japanese players in the world top 50 year by year (before WTT Champions Shanghai, January 2027)
 7. [New] Doubles explained: why partners alternate shots, why left-right pairs are prized and how the Olympic doubles changed (before the Singapore Smash, February 2027)
@@ -191,6 +190,7 @@ General list:
 - 2026-12-11: Five WTT Finals matches worth rewatching, from Xinxiang to Hong Kong (`wtt-finals-classic-matches-worth-rewatching`) [Both] (date-pinned lookback; opens on Hayata's win over Wang Manyu in Hong Kong that morning)
 - 2026-12-13: How a gas company built Europe's best table tennis club in Orenburg (`fakel-gazprom-orenburg-russian-table-tennis-club`) [Expert] (backlog item, opens on Liang Jingkun's Fakel debut in Verkhnyaya Pyshma on 12 December, the day before EU ministers meet on the ban on Russian teams)
 - 2026-12-15: WTT Finals Hong Kong 2026: what we learned from the tightest season finale yet (`wtt-finals-hong-kong-2026-talking-points`) [Both] (date-pinned talking points)
+- 2026-12-20: How China picks its table tennis team, from the 1952 nationals to today's formulas (`how-china-picks-table-tennis-team-selection`) [Expert] (backlog item, opens on Zhejiang's first men's team title at the National Championships in Fuzhou; taken instead of the date-pinned "rise of 2026" piece, which was skipped because the start-of-2026 world ranking list could not be retrieved to verify who broke into the top 50)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
