@@ -6,6 +6,9 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 ## Open
 
+- [2026-12-20] Pro A women matchday 6 (18 Dec) scores not entered in data/clubs/proa-women.json: reported winners are Metz at Grand-Quevilly (3-0, Républicain Lorrain), Etival at Poitiers, Le Mans v Joué-lès-Tours, Saint-Denis v Lys Lille, Alliance Nîmes/Montpellier v Saint-Quentin and Quimper at Saint-Pierraise (Vosges Matin, Ouest-France, La Voix du Nord, L'Aisne nouvelle, Le Télégramme headlines only). Checked: web search, no page text. Would confirm: FFTT results page or club reports with scores. Last checked: 2026-12-20 20:55.
+- [2026-12-20] Chinese Nationals day six preview (Monday 21 December, singles second round from 10am Fuzhou) not written: the day five review already carries the Monday order. Left to the Chinese Nationals task. Last checked: 2026-12-20 20:55.
+
 - [2026-12-12] PUT TO TOM: Zhang Jike has accused former China teammate Liu Dingshuo, on a livestream, of selling counterfeit goods, and raised a claim about a match at the 2019 Chinese National Championships; Chinese state outlets are asking for the facts (Sina: https://k.sina.com.cn/article_7879995911_1d5af3207068038ubn.html, https://k.sina.com.cn/article_7879995911_1d5af3207068038wgy.html). Unproven allegations about individuals in a personal feud, so not published. Would confirm: a Chinese Table Tennis Association statement or investigation. No statement seen in the scan or web search. Last checked: 2026-12-14 00:15.
 
 

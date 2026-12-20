@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:30:00Z",
+  "updated": "2026-12-20T20:55:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
@@ -264,6 +264,607 @@
         }
       ],
       "top": true
+    },
+    {
+      "id": "ttbl-2026-27-matchday-11-dusseldorf-3-0-ochsenhausen-fan-zhendong",
+      "category": "Clubs",
+      "league": "bundesliga",
+      "date": "2026-12-20",
+      "published": "2026-12-20T18:10:00Z",
+      "lang": "German",
+      "headline": "Fan Zhendong wins in straight games as Düsseldorf finish the Bundesliga half-season unbeaten",
+      "summary": "Fan Zhendong, Dang Qiu and Anton Källberg beat Ochsenhausen 3-0 in Alsfeld, leaving Düsseldorf six points clear of Werder Bremen at the halfway point.",
+      "matches": [
+        {
+          "label": "Matchday 11",
+          "event": "Tischtennis Bundesliga",
+          "sides": [
+            {
+              "name": "Borussia Düsseldorf",
+              "nat": "GER"
+            },
+            {
+              "name": "TTF Ochsenhausen",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Fan Zhendong",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Daniel Berzosa",
+                  "nat": "ESP"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Dang Qiu",
+                  "nat": "GER"
+                },
+                {
+                  "name": "Iulian Chirita",
+                  "nat": "ROU"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Anton Källberg",
+                  "nat": "SWE"
+                },
+                {
+                  "name": "Darius Movileanu",
+                  "nat": "ROU"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Gießener Allgemeine (German): Olympic champion draws all eyes and plays unfussed (20 December)",
+          "url": "https://www.giessener-allgemeine.de/sport/lokalsport/tt-bundesliga-in-alsfeld-olympiasieger-zieht-alle-blicke-auf-sich-94648098.html"
+        },
+        {
+          "name": "Ddorf-Aktuell (German): Düsseldorf stay unbeaten against Ochsenhausen (20 December)",
+          "url": "https://www.ddorf-aktuell.de/2026/12/20/auch-gegen-ochsenhausen-30-borussia-duesseldorf-bleibt-ungeschlagen/"
+        },
+        {
+          "name": "TTBL: results and table",
+          "url": "https://www.ttbl.de/"
+        }
+      ]
+    },
+    {
+      "id": "ettu-champions-league-women-2026-27-etival-10-5-metz-stage-2-round-4",
+      "kind": "Update",
+      "category": "Clubs",
+      "league": "champions-league",
+      "date": "2026-12-20",
+      "published": "2026-12-20T17:25:00Z",
+      "headline": "Etival beat Metz 10-5 to stay unbeaten in the ETTU Champions League Women as Tarnobrzeg lead on games",
+      "summary": "Etival won the all-French meeting with Metz 10-5 on Sunday for a fourth win in four Stage 2 matches, but defending champions Tarnobrzeg stay top on 41 games won to Etival's 39.",
+      "body": [
+        "Yangzi Liu won twice for Etival, beating Charlotte Lutz 3-0 and Hana Goda 2-1, and [Jieni Shao and Christina Källberg added three points and two](https://www.ettu.org/etival-asrtt-remain-unbeaten/) between them. Goda was the only Metz player to win a match, taking three points, and Metz drop to third on 36.",
+        "Tarnobrzeg moved ahead on Saturday with a 10-5 home win over ttc berlin eastside. Berlin's Natalia Bajor was injured and her three games went to Fu Yu by default, so Shan Xiaona's two wins were not enough. Saint-Quentin climbed to fourth on 33 after a 13-2 win in Hodonín, where Mo Zhang won all six of her games, and UCAM Cartagena edged Linz AG Froschberg 8-7 in the last game of the night.",
+        "The top four reach the Final Four. Round five is on 9 January, when Tarnobrzeg host Hodonín."
+      ],
+      "matches": [
+        {
+          "label": "Stage 2, round 4",
+          "event": "ETTU Champions League Women",
+          "sides": [
+            {
+              "name": "Etival ASRTT",
+              "nat": "FRA"
+            },
+            {
+              "name": "Metz TT",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            10,
+            5
+          ]
+        },
+        {
+          "label": "Stage 2, round 4",
+          "event": "ETTU Champions League Women",
+          "sides": [
+            {
+              "name": "KTS Enea Siarkopol Tarnobrzeg",
+              "nat": "POL"
+            },
+            {
+              "name": "TTC Berlin eastside",
+              "nat": "GER"
+            }
+          ],
+          "score": [
+            10,
+            5
+          ]
+        },
+        {
+          "label": "Stage 2, round 4",
+          "event": "ETTU Champions League Women",
+          "sides": [
+            {
+              "name": "SKST Plus Hodonín",
+              "nat": "CZE"
+            },
+            {
+              "name": "Saint-Quentin TT",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            2,
+            13
+          ]
+        },
+        {
+          "label": "Stage 2, round 4",
+          "event": "ETTU Champions League Women",
+          "sides": [
+            {
+              "name": "UCAM Cartagena TM",
+              "nat": "ESP"
+            },
+            {
+              "name": "Linz AG Froschberg",
+              "nat": "AUT"
+            }
+          ],
+          "score": [
+            8,
+            7
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETTU: Etival ASRTT remain unbeaten as Saint-Quentin TT climb to fourth place (20 December)",
+          "url": "https://www.ettu.org/etival-asrtt-remain-unbeaten/"
+        },
+        {
+          "name": "ETTU: Tarnobrzeg take the lead as Cartagena edge Linz (19 December)",
+          "url": "https://www.ettu.org/kts-enea-siarkopol-tarnobrzeg-take-the-lead-as-ucam-cartagena-tm-edge-linz-ag-froschberg/"
+        }
+      ],
+      "league_table": {
+        "comp": "cl-women",
+        "label": "Champions League women's table",
+        "as_of": "After round four, 20 December",
+        "page": "/clubs/champions-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "games"
+          ],
+          "groups": [
+            {
+              "name": "Stage 2 (single group)",
+              "rows": [
+                {
+                  "team": "KTS Enea Siarkopol Tarnobrzeg",
+                  "p": 4,
+                  "w": 3,
+                  "l": 1,
+                  "for": 41,
+                  "against": 19,
+                  "pos": 1,
+                  "diff": 22
+                },
+                {
+                  "team": "Etival ASRTT",
+                  "p": 4,
+                  "w": 4,
+                  "l": 0,
+                  "for": 39,
+                  "against": 21,
+                  "pos": 2,
+                  "diff": 18
+                },
+                {
+                  "team": "Metz TT",
+                  "p": 4,
+                  "w": 3,
+                  "l": 1,
+                  "for": 36,
+                  "against": 24,
+                  "pos": 3,
+                  "diff": 12
+                },
+                {
+                  "team": "Saint-Quentin TT",
+                  "p": 4,
+                  "w": 2,
+                  "l": 2,
+                  "for": 33,
+                  "against": 27,
+                  "pos": 4,
+                  "diff": 6
+                },
+                {
+                  "team": "Linz AG Froschberg",
+                  "p": 4,
+                  "w": 1,
+                  "l": 3,
+                  "for": 28,
+                  "against": 32,
+                  "pos": 5,
+                  "diff": -4
+                },
+                {
+                  "team": "TTC Berlin eastside",
+                  "p": 4,
+                  "w": 1,
+                  "l": 3,
+                  "for": 27,
+                  "against": 33,
+                  "pos": 6,
+                  "diff": -6
+                },
+                {
+                  "team": "UCAM Cartagena T.M",
+                  "p": 4,
+                  "w": 2,
+                  "l": 2,
+                  "for": 24,
+                  "against": 36,
+                  "pos": 7,
+                  "diff": -12
+                },
+                {
+                  "team": "SKST Plus Hodonín",
+                  "p": 4,
+                  "w": 0,
+                  "l": 4,
+                  "for": 12,
+                  "against": 48,
+                  "pos": 8,
+                  "diff": -36
+                }
+              ]
+            },
+            {
+              "name": "Stage 1, Group A (Budaörs)",
+              "rows": [
+                {
+                  "team": "Linz AG Froschberg",
+                  "p": 3,
+                  "w": 3,
+                  "l": 0,
+                  "for": 24,
+                  "against": 10,
+                  "pos": 1,
+                  "diff": 14,
+                  "q": true
+                },
+                {
+                  "team": "STK Dr. Časl Zagreb",
+                  "p": 3,
+                  "w": 2,
+                  "l": 1,
+                  "for": 23,
+                  "against": 11,
+                  "pos": 2,
+                  "diff": 12,
+                  "q": false
+                },
+                {
+                  "team": "MIRÓ Ganxets",
+                  "p": 3,
+                  "w": 1,
+                  "l": 2,
+                  "for": 12,
+                  "against": 23,
+                  "pos": 3,
+                  "diff": -11,
+                  "q": false
+                },
+                {
+                  "team": "KU AZS Politechnika Rzeszów",
+                  "p": 3,
+                  "w": 0,
+                  "l": 3,
+                  "for": 9,
+                  "against": 24,
+                  "pos": 4,
+                  "diff": -15,
+                  "q": false
+                }
+              ]
+            },
+            {
+              "name": "Stage 1, Group B (Budaörs)",
+              "rows": [
+                {
+                  "team": "SKST Plus Hodonín",
+                  "p": 3,
+                  "w": 3,
+                  "l": 0,
+                  "for": 24,
+                  "against": 8,
+                  "pos": 1,
+                  "diff": 16,
+                  "q": true
+                },
+                {
+                  "team": "ASD Quattro Mori Cagliari",
+                  "p": 3,
+                  "w": 2,
+                  "l": 1,
+                  "for": 20,
+                  "against": 20,
+                  "pos": 2,
+                  "diff": 0,
+                  "q": false
+                },
+                {
+                  "team": "SH-ITB Budaörsi SC",
+                  "p": 3,
+                  "w": 1,
+                  "l": 2,
+                  "for": 15,
+                  "against": 20,
+                  "pos": 3,
+                  "diff": -5,
+                  "q": false
+                },
+                {
+                  "team": "Son Cladera TTC Mallorca",
+                  "p": 3,
+                  "w": 0,
+                  "l": 3,
+                  "for": 13,
+                  "against": 24,
+                  "pos": 4,
+                  "diff": -11,
+                  "q": false
+                }
+              ]
+            }
+          ],
+          "note": "Group winners join six seeded clubs in Stage 2, where each club plays every other club once."
+        },
+        "round": {
+          "name": "Stage 2, round 4",
+          "matches": [
+            {
+              "when": "2026-12-19T17:00:00Z",
+              "home": "KTS Enea Siarkopol Tarnobrzeg",
+              "away": "TTC Berlin eastside",
+              "score": [
+                10,
+                5
+              ],
+              "status": "finished",
+              "round": "Stage 2, round 4"
+            },
+            {
+              "when": "2026-12-19T18:00:00Z",
+              "home": "UCAM Cartagena T.M",
+              "away": "Linz AG Froschberg",
+              "score": [
+                8,
+                7
+              ],
+              "status": "finished",
+              "round": "Stage 2, round 4"
+            },
+            {
+              "when": "2026-12-20T15:00:00Z",
+              "home": "SKST Plus Hodonín",
+              "away": "Saint-Quentin TT",
+              "score": [
+                2,
+                13
+              ],
+              "status": "finished",
+              "round": "Stage 2, round 4"
+            },
+            {
+              "when": "2026-12-20T15:00:00Z",
+              "home": "Etival ASRTT",
+              "away": "Metz TT",
+              "score": [
+                10,
+                5
+              ],
+              "status": "finished",
+              "round": "Stage 2, round 4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ettu-champions-league-men-2026-27-last-16-second-legs-fan-zhendong-priego-nimes-montpellier",
+      "category": "Clubs",
+      "league": "champions-league",
+      "date": "2026-12-20",
+      "published": "2026-12-20T15:10:00Z",
+      "headline": "Fan Zhendong sweeps Laroche as Priego and Nîmes/Montpellier come back to reach Champions League last eight",
+      "summary": "Düsseldorf, Hennebont and Bogoria went through untroubled, while Priego and Nîmes/Montpellier needed golden matches and Saarbrücken, Orlicz and El Nino Praha filled the last places.",
+      "matches": [
+        {
+          "label": "Round of 16, second leg",
+          "event": "ETTU Champions League Men",
+          "sides": [
+            {
+              "name": "Borussia Düsseldorf",
+              "nat": "GER"
+            },
+            {
+              "name": "AS Pontoise Cergy TT",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            2,
+            0
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Fan Zhendong",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Thomas Laroche",
+                  "nat": "FRA"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Dang Qiu",
+                  "nat": "GER"
+                },
+                {
+                  "name": "Stephan Wyss",
+                  "nat": "FRA"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  7
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Round of 16, second leg (golden match 2-1)",
+          "event": "ETTU Champions League Men",
+          "sides": [
+            {
+              "name": "Alliance Nîmes/Montpellier",
+              "nat": "FRA"
+            },
+            {
+              "name": "Roskilde BTK 61",
+              "nat": "DEN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Round of 16, second leg (golden match 2-0)",
+          "event": "ETTU Champions League Men",
+          "sides": [
+            {
+              "name": "Real Club Priego Kutxabank",
+              "nat": "ESP"
+            },
+            {
+              "name": "TTC Sokah Hoboken",
+              "nat": "BEL"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "Round of 16, second leg",
+          "event": "ETTU Champions League Men",
+          "sides": [
+            {
+              "name": "1. FC Saarbrücken",
+              "nat": "GER"
+            },
+            {
+              "name": "Lille Métropole TT",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETTU: Alliance Nîmes/Montpellier survive golden match drama as four clubs reach quarter-finals (18 December)",
+          "url": "https://www.ettu.org/alliance-nimes-montpellier-survive-golden-match-drama-as-four-clubs-reach-quarterfinals/"
+        },
+        {
+          "name": "ETTU: Real Club Priego Kutxabank make history with spectacular comeback (19 December)",
+          "url": "https://www.ettu.org/real-club-priego-kutxabank-complete-stunning-comeback-to-reach-quarterfinals/"
+        },
+        {
+          "name": "ETTU: Saarbrücken, Orlicz and El Nino Praha complete quarter-final line-up (20 December)",
+          "url": "https://www.ettu.org/defending-champions-1-fc-saarbrucken-tt-and-ks-orlicz-1924-suchedniow-reach-quarterfinals/"
+        }
+      ]
     },
     {
       "id": "chinese-national-championships-2026-day5-preview",
@@ -738,6 +1339,31 @@
         }
       ],
       "top": true
+    },
+    {
+      "id": "mykhailo-popov-paralympic-table-tennis-champion-killed-zaporizhzhia-december-2026",
+      "kind": "Update",
+      "category": "International",
+      "date": "2026-12-19",
+      "published": "2026-12-19T10:30:00Z",
+      "lang": "Russian",
+      "headline": "Paralympic table tennis champion Mykhailo Popov killed in Russian shelling of Zaporizhzhia, Ukrainian federation says",
+      "summary": "The Table Tennis Federation of Ukraine said Mykhailo Popov, the 2016 Paralympic team champion, died in a Russian attack on Zaporizhzhia on 19 December.",
+      "body": [
+        "Popov, who was 41, won gold in the team event at the 2016 Paralympic Games in Rio de Janeiro and bronze in the individual event (class 7) at London 2012, [the federation said in a statement](https://sport.unian.net/othersports/mihail-popov-v-rezultate-rossiyskogo-obstrela-pogib-paralimpiyskiy-chempion-13597518.html). He was world team champion in 2017 and a six-time European champion, and headed the world ranking in his class in 2013.",
+        "After his playing career he coached children at a sports school in Zaporizhzhia and helped war veterans take up table tennis, [the federation said](https://ge.globo.com/paralimpiadas/noticia/2026/12/20/campeao-paralimpico-da-rio-2016-e-morto-em-guerra-da-ucrania-diz-site.ghtml). Its statement called him a colleague and mentor who made a significant contribution to the sport in the city.",
+        "Israel Stroh, the Brazilian Paralympic silver medallist who played Popov in Rio, paid tribute on social media, [Globo reported](https://ge.globo.com/paralimpiadas/noticia/2026/12/20/campeao-paralimpico-da-rio-2016-e-morto-em-guerra-da-ucrania-diz-site.ghtml). The Russian attacks on Zaporizhzhia have killed four people and injured 65 in recent days, according to Ukrainian reports cited by Globo."
+      ],
+      "sources": [
+        {
+          "name": "UNIAN (Russian): Paralympic champion Mykhailo Popov killed in shelling (20 December)",
+          "url": "https://sport.unian.net/othersports/mihail-popov-v-rezultate-rossiyskogo-obstrela-pogib-paralimpiyskiy-chempion-13597518.html"
+        },
+        {
+          "name": "Globo (Portuguese): Rio 2016 Paralympic champion killed in the war in Ukraine (20 December)",
+          "url": "https://ge.globo.com/paralimpiadas/noticia/2026/12/20/campeao-paralimpico-da-rio-2016-e-morto-em-guerra-da-ucrania-diz-site.ghtml"
+        }
+      ]
     },
     {
       "id": "chinese-national-championships-2026-day4-preview",
@@ -32242,6 +32868,385 @@
           "name": "South China Morning Post: Japan men stun China to claim Asian Games team gold",
           "url": "https://www.scmp.com/sport/other-sport/article/3368691/japan-men-stun-china-claim-asian-games-table-tennis-team-gold"
         }
+      ]
+    },
+    {
+      "id": "chinese-national-championships-2026-day3-results",
+      "category": "International",
+      "event": "chinese-national-championships-2026",
+      "day": 3,
+      "lang": "Chinese",
+      "headline": "Kuai Man and Lin Gaoyuan win as Jiangsu, Sichuan, Guangdong and Henan reach the team quarter-finals at the Chinese National Championships",
+      "summary": "Jiangsu's women beat Tianjin 3-0 in the last 16, Shi Xunyao coming from two games to one down to beat the defending singles champion Liu Weishan 3-2, Sichuan's women beat Liaoning 3-0, Guangdong's men beat Shandong 3-1 with two wins for Zhou Qihao and a 3-0 for Lin Gaoyuan, and Wen Ruibo's Henan edged Heilongjiang 3-2.",
+      "published": "2026-12-18T06:20:00Z",
+      "modified": "2026-12-18T12:20:00Z",
+      "date": "2026-12-18",
+      "matches": [
+        {
+          "label": "Women's team, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Jiangsu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Tianjin",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Kuai Man"
+                },
+                {
+                  "name": "Qi Fei"
+                }
+              ],
+              "score": [
+                3,
+                1
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shi Xunyao"
+                },
+                {
+                  "name": "Liu Weishan"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ],
+              "games": [
+                [
+                  4,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  9
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhao Wangqi"
+                },
+                {
+                  "name": "Zhou Qianting"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's team, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Sichuan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liaoning",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Men's team, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Guangdong",
+              "nat": "CHN"
+            },
+            {
+              "name": "Shandong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Zhou Qihao"
+                },
+                {
+                  "name": "Yu Haiyang"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Lin Gaoyuan"
+                },
+                {
+                  "name": "Quan Kaiyuan"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Yuan Xuansong"
+                },
+                {
+                  "name": "Wang Jixuan"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  1,
+                  11
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhou Qihao"
+                },
+                {
+                  "name": "Quan Kaiyuan"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Men's team, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Henan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Heilongjiang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Wen Ruibo"
+                },
+                {
+                  "name": "Wang Bo"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhai Jiale"
+                },
+                {
+                  "name": "Xu Yingbin"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Niu Guankai"
+                },
+                {
+                  "name": "Xiao Baixin"
+                }
+              ],
+              "score": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sina Sports: Jiangsu beat Tianjin 3-0, women's team last 16 (18 December, Chinese; summary of unofficial live scores)",
+          "url": "https://k.sina.com.cn/article_7879995911_1d5af320706803af6k.html"
+        },
+        {
+          "name": "Sina Sports: Shi Xunyao's comeback against Liu Weishan (18 December, Chinese)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803af1f.html"
+        },
+        {
+          "name": "Sina Sports: Guangdong beat Shandong 3-1, men's team last 16 (18 December, Chinese; summary of unofficial live scores)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803afqq.html"
+        },
+        {
+          "name": "Sina Sports: Lin Gaoyuan's first singles of the championships (18 December, Chinese)",
+          "url": "https://k.sina.com.cn/article_7879995911_1d5af320706803aflb.html"
+        },
+        {
+          "name": "Sina Sports hourly round-up: Henan beat Heilongjiang 3-2, men's team last 16 (18 December, Chinese; summary of unofficial live scores)",
+          "url": "https://k.sina.cn/article_7857201856_1d45362c001908xge5.html"
+        },
+        {
+          "name": "Sina Sports (Weibo): Sichuan beat Liaoning 3-0, women's team last 16 (18 December, Chinese; AI-written summary)",
+          "url": "https://weibo.com/2/detail/comos:nkepxnk5986112"
+        },
+        {
+          "name": "Sina Sports: Guangdong v Shandong game scores and men's quarter-final pairings (18 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803ahcr.html"
+        }
+      ],
+      "tags": [
+        "Kuai Man",
+        "Shi Xunyao",
+        "Liu Weishan",
+        "Lin Gaoyuan",
+        "Zhou Qihao",
+        "Wen Ruibo",
+        "Xu Yingbin"
       ]
     }
   ],

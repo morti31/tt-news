@@ -1,9 +1,9 @@
 {
  "id": "cl-women",
  "auto": false,
- "updated": "2026-12-17T00:10:00Z",
+ "updated": "2026-12-20T20:30:00Z",
  "season": "2026-27",
- "status": "Stage 2 (single group of eight): three rounds played, round 4 on 19-20 December",
+ "status": "Stage 2 (single group of eight): four rounds played, round 5 on 9 January",
  "source": {
   "name": "ETTU",
   "url": "https://www.ettu.org/european-champions-league-women/"
@@ -20,84 +20,84 @@
     "name": "Stage 2 (single group)",
     "rows": [
      {
-      "team": "Metz TT",
-      "p": 3,
-      "w": 3,
-      "l": 0,
-      "for": 31,
-      "against": 14,
-      "pos": 1,
-      "diff": 17
-     },
-     {
       "team": "KTS Enea Siarkopol Tarnobrzeg",
-      "p": 3,
-      "w": 2,
+      "p": 4,
+      "w": 3,
       "l": 1,
-      "for": 31,
-      "against": 14,
+      "for": 41,
+      "against": 19,
       "pos": 1,
-      "diff": 17
+      "diff": 22
      },
      {
       "team": "Etival ASRTT",
-      "p": 3,
-      "w": 3,
+      "p": 4,
+      "w": 4,
       "l": 0,
-      "for": 29,
-      "against": 16,
-      "pos": 3,
-      "diff": 13
+      "for": 39,
+      "against": 21,
+      "pos": 2,
+      "diff": 18
      },
      {
-      "team": "TTC Berlin eastside",
-      "p": 3,
-      "w": 1,
-      "l": 2,
-      "for": 22,
-      "against": 23,
-      "pos": 4,
-      "diff": -1
-     },
-     {
-      "team": "Linz AG Froschberg",
-      "p": 3,
-      "w": 1,
-      "l": 2,
-      "for": 21,
+      "team": "Metz TT",
+      "p": 4,
+      "w": 3,
+      "l": 1,
+      "for": 36,
       "against": 24,
-      "pos": 5,
-      "diff": -3
+      "pos": 3,
+      "diff": 12
      },
      {
       "team": "Saint-Quentin TT",
-      "p": 3,
-      "w": 1,
+      "p": 4,
+      "w": 2,
       "l": 2,
-      "for": 20,
-      "against": 25,
+      "for": 33,
+      "against": 27,
+      "pos": 4,
+      "diff": 6
+     },
+     {
+      "team": "Linz AG Froschberg",
+      "p": 4,
+      "w": 1,
+      "l": 3,
+      "for": 28,
+      "against": 32,
+      "pos": 5,
+      "diff": -4
+     },
+     {
+      "team": "TTC Berlin eastside",
+      "p": 4,
+      "w": 1,
+      "l": 3,
+      "for": 27,
+      "against": 33,
       "pos": 6,
-      "diff": -5
+      "diff": -6
      },
      {
       "team": "UCAM Cartagena T.M",
-      "p": 3,
-      "w": 1,
+      "p": 4,
+      "w": 2,
       "l": 2,
-      "for": 16,
-      "against": 29,
+      "for": 24,
+      "against": 36,
       "pos": 7,
-      "diff": -13
+      "diff": -12
      },
      {
       "team": "SKST Plus Hodonín",
-      "p": 3,
+      "p": 4,
       "w": 0,
-      "l": 3,
-      "for": 10,
-      "against": 35,
+      "l": 4,
+      "for": 12,
+      "against": 48,
       "pos": 8,
-      "diff": -25
+      "diff": -36
      }
     ]
    },
@@ -506,32 +506,44 @@
    "when": "2026-12-19T17:00:00Z",
    "home": "KTS Enea Siarkopol Tarnobrzeg",
    "away": "TTC Berlin eastside",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    10,
+    5
+   ],
+   "status": "finished",
    "round": "Stage 2, round 4"
   },
   {
    "when": "2026-12-20T15:00:00Z",
    "home": "SKST Plus Hodonín",
    "away": "Saint-Quentin TT",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    2,
+    13
+   ],
+   "status": "finished",
    "round": "Stage 2, round 4"
   },
   {
    "when": "2026-12-19T18:00:00Z",
    "home": "UCAM Cartagena T.M",
    "away": "Linz AG Froschberg",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    8,
+    7
+   ],
+   "status": "finished",
    "round": "Stage 2, round 4"
   },
   {
    "when": "2026-12-20T15:00:00Z",
    "home": "Etival ASRTT",
    "away": "Metz TT",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    10,
+    5
+   ],
+   "status": "finished",
    "round": "Stage 2, round 4"
   },
   {
