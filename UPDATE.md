@@ -92,6 +92,8 @@ Moved to UPDATE-REFERENCE.md (same heading). Read it there only when this run to
 
 ## Catching up after missed runs
 
+Only the general news run ("Eleven update (every 4 hours)" and its catch-ups) may change `"updated"` in data/news.json, because that time is where the next news run starts looking. Event-only scheduled tasks (such as the Chinese Nationals task) and other one-off runs leave it as it is, even when they add stories. (Added 20 December 2026: the Chinese Nationals run set it to 18:20 on 20 December after a usage outage, which would have hidden the missed Friday to Sunday news from the next news run.)
+
 Runs sometimes don't happen (usage limits, outages). Every run starts by checking for gaps, so the site never looks as if it stopped:
 
 - Compare the "updated" time in `data/news.json` with now. If it is more than one scheduled interval old, this is a catch-up run: search the whole gap, not just the last few hours.
