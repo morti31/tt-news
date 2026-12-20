@@ -1,7 +1,7 @@
 {
  "id": "dttbl-women",
  "auto": true,
- "updated": "2026-12-13T20:25:00Z",
+ "updated": "2026-12-20T20:00:00Z",
  "season": "2026-27",
  "source": {
   "name": "DTTB click-TT",
@@ -35,14 +35,14 @@
      {
       "pos": 2,
       "team": "TSV Dachau",
-      "p": 6,
-      "w": 4,
+      "p": 7,
+      "w": 5,
       "d": 1,
       "l": 1,
-      "for": 30,
-      "against": 19,
-      "diff": 11,
-      "pts": 9
+      "for": 36,
+      "against": 23,
+      "diff": 13,
+      "pts": 11
      },
      {
       "pos": 3,
@@ -59,14 +59,14 @@
      {
       "pos": 4,
       "team": "SV DJK Kolbermoor",
-      "p": 5,
+      "p": 7,
       "w": 3,
-      "d": 1,
-      "l": 1,
-      "for": 26,
-      "against": 19,
-      "diff": 7,
-      "pts": 7
+      "d": 2,
+      "l": 2,
+      "for": 35,
+      "against": 30,
+      "diff": 5,
+      "pts": 8
      },
      {
       "pos": 5,
@@ -107,14 +107,14 @@
      {
       "pos": 8,
       "team": "TTG Bingen/Münster-Sarmsheim",
-      "p": 6,
+      "p": 7,
       "w": 0,
-      "d": 0,
+      "d": 1,
       "l": 6,
-      "for": 8,
-      "against": 36,
+      "for": 13,
+      "against": 41,
       "diff": -28,
-      "pts": 0
+      "pts": 1
      }
     ]
    }
@@ -386,15 +386,21 @@
    "when": "2026-12-19T13:00:00Z",
    "home": "TSV Dachau",
    "away": "SV DJK Kolbermoor",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    6,
+    4
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-20T13:00:00Z",
    "home": "SV DJK Kolbermoor",
    "away": "TTG Bingen/Münster-Sarmsheim",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    5,
+    5
+   ],
+   "status": "finished"
   },
   {
    "when": "2027-01-08T19:00:00Z",
