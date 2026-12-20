@@ -1,7 +1,7 @@
 {
  "id": "tleague-men",
  "auto": true,
- "updated": "2026-12-19T11:38:00Z",
+ "updated": "2026-12-20T06:13:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -565,15 +565,21 @@
    "when": "2026-12-20T03:30:00Z",
    "home": "Okayama Rivets",
    "away": "T.T Saitama",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    3,
+    2
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-20T03:30:00Z",
    "home": "Kanazawa Port",
    "away": "Shizuoka Jade",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    4,
+    0
+   ],
+   "status": "finished"
   },
   {
    "when": "2027-01-09T03:00:00Z",
