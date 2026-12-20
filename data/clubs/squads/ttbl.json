@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-19T18:10:15Z",
+ "updated": "2026-12-20T15:15:30Z",
  "source": {
   "name": "TTBL",
   "url": "https://www.ttbl.de/bundesliga/teams"
@@ -56,32 +56,6 @@
    "coach": "Cristian Tamas"
   },
   {
-   "team": "TTF Ochsenhausen",
-   "players": [
-    {
-     "name": "Shunsuke Togami",
-     "nat": "JPN"
-    },
-    {
-     "name": "Iulian Chirita",
-     "nat": "ROU"
-    },
-    {
-     "name": "Darius Movileanu",
-     "nat": "ROU"
-    },
-    {
-     "name": "Tiago Abiodun",
-     "nat": "POR"
-    },
-    {
-     "name": "Daniel Berzosa",
-     "nat": "ESP"
-    }
-   ],
-   "coach": "Bogdan Pugna"
-  },
-  {
    "team": "1. FC Saarbrücken",
    "players": [
     {
@@ -122,6 +96,32 @@
     }
    ],
    "coach": "Zhi Wang"
+  },
+  {
+   "team": "TTF Ochsenhausen",
+   "players": [
+    {
+     "name": "Shunsuke Togami",
+     "nat": "JPN"
+    },
+    {
+     "name": "Iulian Chirita",
+     "nat": "ROU"
+    },
+    {
+     "name": "Darius Movileanu",
+     "nat": "ROU"
+    },
+    {
+     "name": "Tiago Abiodun",
+     "nat": "POR"
+    },
+    {
+     "name": "Daniel Berzosa",
+     "nat": "ESP"
+    }
+   ],
+   "coach": "Bogdan Pugna"
   },
   {
    "team": "Borussia Dortmund",

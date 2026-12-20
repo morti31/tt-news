@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-19T18:10:00Z",
+ "updated": "2026-12-20T15:15:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -22,13 +22,13 @@
      {
       "pos": 1,
       "team": "Borussia Düsseldorf",
-      "p": 10,
-      "w": 10,
+      "p": 11,
+      "w": 11,
       "l": 0,
-      "for": 30,
+      "for": 33,
       "against": 7,
-      "diff": 23,
-      "pts": 20
+      "diff": 26,
+      "pts": 22
      },
      {
       "pos": 2,
@@ -43,17 +43,6 @@
      },
      {
       "pos": 3,
-      "team": "TTF Ochsenhausen",
-      "p": 10,
-      "w": 7,
-      "l": 3,
-      "for": 22,
-      "against": 16,
-      "diff": 6,
-      "pts": 14
-     },
-     {
-      "pos": 4,
       "team": "1. FC Saarbrücken",
       "p": 11,
       "w": 7,
@@ -61,6 +50,17 @@
       "for": 25,
       "against": 18,
       "diff": 7,
+      "pts": 14
+     },
+     {
+      "pos": 4,
+      "team": "TTF Ochsenhausen",
+      "p": 11,
+      "w": 7,
+      "l": 4,
+      "for": 22,
+      "against": 19,
+      "diff": 3,
       "pts": 14
      },
      {
@@ -929,8 +929,11 @@
    "when": "2026-12-20T13:00:00Z",
    "home": "Borussia Düsseldorf",
    "away": "TTF Ochsenhausen",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    0
+   ],
+   "status": "finished",
    "round": "Matchday 11",
    "venue": "Alsfeld"
   },
