@@ -13,7 +13,8 @@ search), group tables, a format explainer and the fixtures still to come. Format
   "fixtures": [{"date", "event", "sides", "when" optional, "stage" optional, "note" optional: shown under a played tie
                whose score is not out yet, e.g. "Fujian won; score not published yet"}]
   "format":   optional list of paragraphs replacing the default explanation
-  "note", "sources", "updated"
+  "note", "sources", "updated"   (the note and sources are kept for the record only: Tom asked on 20 December 2026
+                                  for no explanatory text under the matches, so the page does not show them)
 """
 import json, os, html, datetime as dt
 import components

@@ -322,9 +322,7 @@ def _rubber(x, wtt):
 
 def _foot(ev):
     if ev.get("results_file"):
-        import event_results
-        return ('Team ties are listed in order of play, each with its matches beneath it where they are known. TBC: the time is not published yet. '
-                + event_results.note(ev))
+        return ""   # Tom, 20 December 2026: no explanatory note under the matches of events WTT doesn't run
     return ('<span data-tz-note>Times are UK time.</span> Times are approximate: matches can start late or run over, so a match may not have started '
             'when its time passes. Tap a played match for point by point. Order of play and results from World Table Tennis.')
 
@@ -390,5 +388,5 @@ def section(ev, schedule, today_iso=None):
 <div class="mc-head"><h2 class="section-title" id="matches-h">Matches</h2>{filt}</div>
 <div class="mc-tabs" role="tablist" aria-label="Day">{"".join(tabs)}</div>
 {"".join(panels)}
-<p class="small mc-note">{_foot(ev)}</p>
+{f'<p class="small mc-note">{_foot(ev)}</p>' if _foot(ev) else ""}
 </section>'''
