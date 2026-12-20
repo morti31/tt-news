@@ -1,7 +1,7 @@
 {
  "league": "ttbl",
  "season": "2026-27",
- "updated": "2026-12-20T12:15:59Z",
+ "updated": "2026-12-20T17:16:38Z",
  "ties": [
   {
    "id": "0c9590e2-c913-4572-b526-0ef82d28443d",
@@ -5696,15 +5696,69 @@
    "d": "2026-12-20T13:00:00Z",
    "g": "M",
    "rd": "Matchday 11",
-   "home": "51a2bbfe-4158-447c-8515-53c830df44a8",
-   "away": "966eb2c4-9970-41a8-93e9-b235eb5b2a14",
+   "home": "Borussia Düsseldorf",
+   "away": "TTF Liebherr Ochsenhausen",
    "s": [
-    0,
+    3,
     0
    ],
-   "st": "due",
+   "st": "done",
    "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/11/b9a88b9e-1e08-4c10-b66b-a28751af35e5",
-   "r": []
+   "r": [
+    {
+     "k": "S",
+     "p": [
+      [
+       "bc154694-5ffc-4d35-9619-ff68a8a66825"
+      ],
+      [
+       "ef04b08c-27e9-4b5c-a2cc-d19a81b6388b"
+      ]
+     ],
+     "s": [
+      3,
+      0
+     ],
+     "g": "13-11,11-4,11-5",
+     "w": 0
+    },
+    {
+     "k": "S",
+     "p": [
+      [
+       "f60beb21-ba70-4f64-858c-54bac50c8df9"
+      ],
+      [
+       "54373d1a-263c-4a06-941d-fff23f86d5e7"
+      ]
+     ],
+     "s": [
+      3,
+      2
+     ],
+     "g": "16-14,11-7,7-11,8-11,11-2",
+     "w": 0
+    },
+    {
+     "k": "S",
+     "p": [
+      [
+       "2f994d56-f609-49f8-a20b-1bb85c6c36b0"
+      ],
+      [
+       "4915c031-4775-41ec-97af-fbf1d8ac8a1a"
+      ]
+     ],
+     "s": [
+      3,
+      1
+     ],
+     "g": "11-13,11-6,11-3,12-10",
+     "w": 0
+    }
+   ],
+   "venue": "Alsfeld",
+   "crowd": 2100
   },
   {
    "id": "8bcaac71-81ec-4b8a-aa44-7c7ab4f0a6b2",
@@ -5715,7 +5769,7 @@
    "away": "53d1dd63-865b-4d7e-aa62-49ea1c2d361b",
    "s": [
     0,
-    0
+    1
    ],
    "st": "due",
    "url": "https://www.ttbl.de/bundesliga/gameday/2026-2027/11/8bcaac71-81ec-4b8a-aa44-7c7ab4f0a6b2",
