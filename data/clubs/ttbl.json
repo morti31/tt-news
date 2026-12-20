@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-20T19:12:00Z",
+ "updated": "2026-12-20T21:47:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -87,17 +87,6 @@
      },
      {
       "pos": 7,
-      "team": "TTC Bergneustadt",
-      "p": 11,
-      "w": 5,
-      "l": 6,
-      "for": 25,
-      "against": 26,
-      "diff": -1,
-      "pts": 10
-     },
-     {
-      "pos": 8,
       "team": "Post SV Mühlhausen",
       "p": 11,
       "w": 5,
@@ -106,6 +95,17 @@
       "against": 25,
       "diff": -5,
       "pts": 10
+     },
+     {
+      "pos": 8,
+      "team": "TTC Bergneustadt",
+      "p": 11,
+      "w": 4,
+      "l": 7,
+      "for": 24,
+      "against": 27,
+      "diff": -3,
+      "pts": 8
      },
      {
       "pos": 9,
@@ -131,6 +131,17 @@
      },
      {
       "pos": 11,
+      "team": "ASC Grünwettersbach",
+      "p": 11,
+      "w": 3,
+      "l": 8,
+      "for": 15,
+      "against": 30,
+      "diff": -15,
+      "pts": 6
+     },
+     {
+      "pos": 12,
       "team": "TSV Bad Königshofen",
       "p": 11,
       "w": 2,
@@ -138,17 +149,6 @@
       "for": 18,
       "against": 30,
       "diff": -12,
-      "pts": 4
-     },
-     {
-      "pos": 12,
-      "team": "ASC Grünwettersbach",
-      "p": 11,
-      "w": 2,
-      "l": 9,
-      "for": 14,
-      "against": 31,
-      "diff": -17,
       "pts": 4
      }
     ]
@@ -942,8 +942,8 @@
    "home": "ASC Grünwettersbach",
    "away": "TTC Bergneustadt",
    "score": [
-    2,
-    3
+    3,
+    2
    ],
    "status": "finished",
    "round": "Matchday 11",
