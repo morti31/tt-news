@@ -6,7 +6,6 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 ## Open
 
-- [2026-12-20] Pro A women matchday 6 (18 Dec): Metz's win at Grand-Quevilly (reported 3-0, Républicain Lorrain headline) is in the table, but the match has no score in data/clubs/proa-women.json. Checked: search; Metz's club page has no result, FFTT's pro site needs JavaScript. Would confirm: FFTT or club reports with the score. Last checked: 2026-12-21 16:20.
 
 
 
