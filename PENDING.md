@@ -6,7 +6,9 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 ## Open
 
-- [2026-12-20] Pro A women matchday 6 (18 Dec) scores not entered in data/clubs/proa-women.json: reported winners are Metz at Grand-Quevilly (3-0, Républicain Lorrain), Etival at Poitiers, Le Mans v Joué-lès-Tours, Saint-Denis v Lys Lille, Alliance Nîmes/Montpellier v Saint-Quentin and Quimper at Saint-Pierraise (Vosges Matin, Ouest-France, La Voix du Nord, L'Aisne nouvelle, Le Télégramme headlines only). Checked: web search, no page text. Would confirm: FFTT results page or club reports with scores. Last checked: 2026-12-20 20:55.
+- [2026-12-20] Pro A women matchday 6 (18 Dec): Metz's win at Grand-Quevilly (reported 3-0, Républicain Lorrain headline) and Le Mans's win over Joué-lès-Tours (Ouest-France headline) are in the table, but both matches have no score in data/clubs/proa-women.json. Checked: search; Ouest-France refused the Le Mans report, Metz's club page has no result, FFTT's pro site needs JavaScript. Would confirm: FFTT or club reports with scores. Last checked: 2026-12-21 08:08.
+
+- [2026-12-21] PUT TO TOM: US Open, Las Vegas: China's Jianhao Zhang, 20, beat top seed An Jaehyun (world No 40) 4-1 and Alexandre Robinot 4-0 in the final; Japan's Kotomi Omoda won the women's singles (https://butterflyonline.com/jianhao-zhang-and-kotomi-omoda-claim-open-titles/). Not published: a national open, which may sit outside the levels Eleven covers, and only one source so far. Publish if Tom says yes.
 
 - [2026-12-12] PUT TO TOM: Zhang Jike has accused former China teammate Liu Dingshuo, on a livestream, of selling counterfeit goods, and raised a claim about a match at the 2019 Chinese National Championships; Chinese state outlets are asking for the facts (Sina: https://k.sina.com.cn/article_7879995911_1d5af3207068038ubn.html, https://k.sina.com.cn/article_7879995911_1d5af3207068038wgy.html). Unproven allegations about individuals in a personal feud, so not published. Would confirm: a Chinese Table Tennis Association statement or investigation. No statement seen in the scan or web search. Last checked: 2026-12-14 00:15.
 

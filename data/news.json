@@ -1,7 +1,373 @@
 {
-  "updated": "2026-12-20T20:55:00Z",
+  "updated": "2026-12-21T08:08:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "proa-women-2026-27-ghosh-beats-zeng-jian-quimper-saint-pierraise",
+      "category": "Clubs",
+      "kind": "Update",
+      "league": "pro-a",
+      "date": "2026-12-18",
+      "published": "2026-12-21T08:08:00Z",
+      "lang": "French",
+      "headline": "Swastika Ghosh beats Zeng Jian as Quimper win 3-1 at Saint-Pierraise in French Pro A",
+      "summary": "India's Swastika Ghosh, ranked 144th in the world, beat Singapore's Zeng Jian, the world No 61, in the opening match of Quimper's 3-1 away win on 18 December.",
+      "body": [
+        "Swastika Ghosh, the world No 144 from India, beat Singapore's Zeng Jian, ranked 61st, 11-4, 8-11, 12-10, 12-10 to set Quimper on the way to a [3-1 win at Entente Saint-Pierraise](https://www.ouest-france.fr/sport/tennis-de-table/quimper-cornouaille-tt/tennis-de-table-pro-a-dames-le-travail-de-toute-lequipe-est-recompense-quimper-finit-bien-lannee-chez-lentente-saint-pierraise-79da25a0-fb24-11f1-a606-fb5dc38b9a4b) on Friday 18 December.",
+        "Océane Guisnel levelled the tie by beating Isa Cok from two games to one down, taking the fifth 11-5. Audrey Zarif restored Quimper's lead with a 3-0 win over Nina Guo Zheng, and Cok came back to the table to beat Zeng 11-9, 11-2, 11-7 and finish the match.",
+        "It was Quimper's second win in a row and leaves them with three from six matches, while Saint-Pierraise have lost all six. Elsewhere on matchday six, [Étival won 3-2 at Poitiers](https://www.le7.info/article/28209-le-ttacc-trop-court-face-a-etival-clairefontaine-2-3) and Saint-Denis beat Lys Lille Métropole 3-0 to go five from six."
+      ],
+      "matches": [
+        {
+          "label": "Women's Pro A",
+          "event": "Pro A",
+          "sides": [
+            {
+              "name": "Entente Saint-Pierraise"
+            },
+            {
+              "name": "Quimper"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Zeng Jian",
+                  "nat": "SGP"
+                },
+                {
+                  "name": "Swastika Ghosh",
+                  "nat": "IND"
+                }
+              ],
+              "score": [
+                1,
+                3
+              ],
+              "games": [
+                [
+                  4,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  10,
+                  12
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Océane Guisnel",
+                  "nat": "FRA"
+                },
+                {
+                  "name": "Isa Cok",
+                  "nat": "FRA"
+                }
+              ],
+              "score": [
+                3,
+                2
+              ],
+              "games": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  1,
+                  11
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Nina Guo Zheng",
+                  "nat": "FRA"
+                },
+                {
+                  "name": "Audrey Zarif",
+                  "nat": "FRA"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  8,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zeng Jian",
+                  "nat": "SGP"
+                },
+                {
+                  "name": "Isa Cok",
+                  "nat": "FRA"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  2,
+                  11
+                ],
+                [
+                  7,
+                  11
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's Pro A",
+          "event": "Pro A",
+          "sides": [
+            {
+              "name": "Poitiers"
+            },
+            {
+              "name": "Étival"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Ouest-France (French)",
+          "url": "https://www.ouest-france.fr/sport/tennis-de-table/quimper-cornouaille-tt/tennis-de-table-pro-a-dames-le-travail-de-toute-lequipe-est-recompense-quimper-finit-bien-lannee-chez-lentente-saint-pierraise-79da25a0-fb24-11f1-a606-fb5dc38b9a4b"
+        },
+        {
+          "name": "Le7 (French)",
+          "url": "https://www.le7.info/article/28209-le-ttacc-trop-court-face-a-etival-clairefontaine-2-3"
+        },
+        {
+          "name": "Beloud (French)",
+          "url": "https://www.beloud.com/news/153182089"
+        }
+      ],
+      "league_table": {
+        "comp": "proa-women",
+        "label": "Pro A women's table",
+        "as_of": "After matchday six, 18 December",
+        "page": "/clubs/pro-a.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Saint-Denis",
+                  "p": 6,
+                  "w": 5,
+                  "l": 1
+                },
+                {
+                  "pos": 1,
+                  "team": "Metz TT",
+                  "p": 6,
+                  "w": 5,
+                  "l": 1
+                },
+                {
+                  "pos": 3,
+                  "team": "Grand-Quevilly",
+                  "p": 6,
+                  "w": 4,
+                  "l": 2
+                },
+                {
+                  "pos": 3,
+                  "team": "Le Mans",
+                  "p": 6,
+                  "w": 4,
+                  "l": 2
+                },
+                {
+                  "pos": 3,
+                  "team": "Étival",
+                  "p": 6,
+                  "w": 4,
+                  "l": 2
+                },
+                {
+                  "pos": 6,
+                  "team": "Joué-lès-Tours",
+                  "p": 6,
+                  "w": 3,
+                  "l": 3
+                },
+                {
+                  "pos": 6,
+                  "team": "Poitiers",
+                  "p": 6,
+                  "w": 3,
+                  "l": 3
+                },
+                {
+                  "pos": 6,
+                  "team": "Quimper",
+                  "p": 6,
+                  "w": 3,
+                  "l": 3
+                },
+                {
+                  "pos": 9,
+                  "team": "Saint-Quentin",
+                  "p": 6,
+                  "w": 2,
+                  "l": 4
+                },
+                {
+                  "pos": 9,
+                  "team": "Alliance Nîmes/Montpellier",
+                  "p": 6,
+                  "w": 2,
+                  "l": 4
+                },
+                {
+                  "pos": 11,
+                  "team": "Lys Lille Métropole",
+                  "p": 6,
+                  "w": 1,
+                  "l": 5
+                },
+                {
+                  "pos": 12,
+                  "team": "Entente Saint-Pierraise",
+                  "p": 6,
+                  "w": 0,
+                  "l": 6
+                }
+              ]
+            }
+          ],
+          "note": "Won and lost after matchday 6. Teams on the same record share a place."
+        },
+        "round": {
+          "name": "Matchday 6",
+          "matches": [
+            {
+              "when": "2026-12-18T18:00:00Z",
+              "home": "Saint-Denis",
+              "away": "Lys Lille Métropole",
+              "score": [
+                3,
+                0
+              ],
+              "status": "finished",
+              "round": "Matchday 6"
+            },
+            {
+              "when": "2026-12-18T18:00:00Z",
+              "home": "Entente Saint-Pierraise",
+              "away": "Quimper",
+              "score": [
+                1,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 6"
+            },
+            {
+              "when": "2026-12-18T18:30:00Z",
+              "home": "Grand-Quevilly",
+              "away": "Metz TT",
+              "status": "finished",
+              "round": "Matchday 6"
+            },
+            {
+              "when": "2026-12-18T18:30:00Z",
+              "home": "Poitiers",
+              "away": "Étival",
+              "score": [
+                2,
+                3
+              ],
+              "status": "finished",
+              "round": "Matchday 6"
+            },
+            {
+              "when": "2026-12-18T18:30:00Z",
+              "home": "Alliance Nîmes/Montpellier",
+              "away": "Saint-Quentin",
+              "score": [
+                3,
+                0
+              ],
+              "status": "finished",
+              "round": "Matchday 6"
+            },
+            {
+              "when": "2026-12-18T18:30:00Z",
+              "home": "Le Mans",
+              "away": "Joué-lès-Tours",
+              "status": "finished",
+              "round": "Matchday 6"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "chinese-national-championships-2026-day6-preview",
       "day": 6,
