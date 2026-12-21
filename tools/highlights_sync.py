@@ -148,6 +148,24 @@ def read_channel(name, channel, channel_id):
     return vids
 
 
+def event_end(tag, events, today):
+    """The last day of the tournament a clip is tagged with, from data/events.json ("" if none matches).
+    For tournaments none of whose clips has a date left: WTT's feed holds only its 15 newest uploads."""
+    year = re.search(r"20\d\d", tag)
+    if not year:
+        return ""
+    flat = lambda x: re.sub(r"[^a-z]", "", (x or "").lower())
+    t, ends = flat(tag), []
+    for e in events:
+        if str(e.get("year")) != year.group(0) or not e.get("end") or e.get("start", "") > today:
+            continue
+        keys = ["wtt" + flat(e.get("city"))] if e.get("series") else []
+        keys.append(flat(e.get("name")))
+        if any(k and k != "wtt" and k in t for k in keys):
+            ends.append(min(e["end"], today))
+    return max(ends, default="")
+
+
 def main():
     old = {}
     try:
@@ -171,6 +189,15 @@ def main():
     for v in vids:
         if v.get("date"):
             newest[v["tag"]] = max(newest.get(v["tag"], ""), v["date"])
+    try:
+        with open(os.path.join(os.path.dirname(OUT), "events.json")) as f:
+            events = json.load(f).get("events", [])
+    except Exception as e:
+        print("events.json not read:", e)
+        events = []
+    today = dt.date.today().isoformat()
+    for tag in {v["tag"] for v in vids} - set(newest):
+        newest[tag] = event_end(tag, events, today)
     vids.sort(key=lambda v: (newest.get(v["tag"], ""), v["sort"]), reverse=True)   # stable: ties keep WTT ahead of the ITTF
     for v in vids:
         del v["sort"]
