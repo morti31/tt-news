@@ -8,8 +8,6 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 - [2026-12-20] Pro A women matchday 6 (18 Dec): Metz's win at Grand-Quevilly (reported 3-0, Républicain Lorrain headline) is in the table, but the match has no score in data/clubs/proa-women.json. Checked: search; Metz's club page has no result, FFTT's pro site needs JavaScript. Would confirm: FFTT or club reports with the score. Last checked: 2026-12-21 10:20.
 
-- [2026-12-21] PUT TO TOM: US Open, Las Vegas: China's Jianhao Zhang, 20, beat top seed An Jaehyun (world No 40) 4-1 and Alexandre Robinot 4-0 in the final; Japan's Kotomi Omoda won the women's singles (https://butterflyonline.com/jianhao-zhang-and-kotomi-omoda-claim-open-titles/). Not published: a national open, which may sit outside the levels Eleven covers, and only one source so far. Publish if Tom says yes.
-
 - [2026-12-12] PUT TO TOM: Zhang Jike has accused former China teammate Liu Dingshuo, on a livestream, of selling counterfeit goods, and raised a claim about a match at the 2019 Chinese National Championships; Chinese state outlets are asking for the facts (Sina: https://k.sina.com.cn/article_7879995911_1d5af3207068038ubn.html, https://k.sina.com.cn/article_7879995911_1d5af3207068038wgy.html). Unproven allegations about individuals in a personal feud, so not published. Would confirm: a Chinese Table Tennis Association statement or investigation. No statement seen in the scan or web search. Last checked: 2026-12-14 00:15.
 
 

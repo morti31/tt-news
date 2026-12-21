@@ -3,6 +3,77 @@
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
+      "id": "us-open-2026-zhang-jianhao-omoda-titles-an-jaehyun-beaten",
+      "category": "International",
+      "kind": "Update",
+      "date": "2026-12-20",
+      "published": "2026-12-21T10:41:00Z",
+      "headline": "US Open table tennis 2026: Zhang Jianhao and Kotomi Omoda win titles as top seed An Jaehyun goes out",
+      "summary": "China's Zhang Jianhao, 20, beat top seed An Jaehyun 4-1 on his way to the men's title in Las Vegas, and Japan's Kotomi Omoda won the women's singles.",
+      "body": [
+        "Zhang Jianhao, a 20-year-old from China, [won the men's singles at the 2026 US Open](https://butterflyonline.com/jianhao-zhang-and-kotomi-omoda-claim-open-titles/) in Las Vegas after beating South Korea's An Jaehyun, the top seed and world No 40, 4-1 in the quarter-finals.",
+        "Zhang had already beaten Kou Lei, a two-time former champion, 3-1. After knocking out An he did not drop another game, beating Australia's Aditya Sareen 4-0 in the semi-finals and France's Alexandre Robinot 4-0 in the final.",
+        "Omoda, ranked 108th in the world, beat Honoka Kawakita in the women's final."
+      ],
+      "matches": [
+        {
+          "label": "Men's singles final",
+          "event": "US Open, Las Vegas",
+          "sides": [
+            {
+              "name": "Zhang Jianhao",
+              "nat": "CHN"
+            },
+            {
+              "name": "Alexandre Robinot",
+              "nat": "FRA"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles final",
+          "event": "US Open, Las Vegas",
+          "sides": [
+            {
+              "name": "Kotomi Omoda",
+              "nat": "JPN"
+            },
+            {
+              "name": "Honoka Kawakita"
+            }
+          ]
+        },
+        {
+          "label": "Men's singles quarter-final",
+          "event": "US Open, Las Vegas",
+          "sides": [
+            {
+              "name": "Zhang Jianhao",
+              "nat": "CHN"
+            },
+            {
+              "name": "An Jaehyun",
+              "nat": "KOR"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Butterfly",
+          "url": "https://butterflyonline.com/jianhao-zhang-and-kotomi-omoda-claim-open-titles/"
+        }
+      ]
+    },
+    {
       "id": "proa-women-2026-27-ghosh-beats-zeng-jian-quimper-saint-pierraise",
       "category": "Clubs",
       "kind": "Update",
