@@ -113,7 +113,7 @@ def main():
                 done = True
                 print("table added to story", ident)
         if done:
-            json.dump(n, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            json.dump(n, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
             open(path, "a").write("\n")
     if not done:
         raise SystemExit(f"no article or story called {ident}")
