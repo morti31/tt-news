@@ -1,7 +1,1231 @@
 {
-  "updated": "2026-12-21T08:08:00Z",
+  "updated": "2026-12-21T13:00:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "chinese-national-championships-2026-day6-results",
+      "category": "International",
+      "kind": "Update",
+      "lang": "Chinese",
+      "headline": "Chen Yuanyu and Qin Yuxuan out in Chinese Nationals last 32",
+      "summary": "Xie Yunxi beat Chen Yuanyu 3-0 and Du Hanjing beat Qin Yuxuan 3-1 in Fuzhou, while Kuai Man and Wen Ruibo won their opening singles 3-0; Zhou Qihao, the men's second seed, withdrew injured.",
+      "published": "2026-12-21T13:00:00Z",
+      "date": "2026-12-21",
+      "event": "chinese-national-championships-2026",
+      "sources": [
+        {
+          "name": "AiScore: today's table tennis matches, 21 December singles (unofficial)",
+          "url": "https://m.aiscore.com/today-matches/table-tennis"
+        },
+        {
+          "name": "Sina Sports: Zhou Qihao withdraws from the men's singles (21 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b1b2.html"
+        },
+        {
+          "name": "Sohu (self-media): second round and Zhou Qihao's withdrawal (21 December, Chinese)",
+          "url": "https://www.sohu.com/a/1117797836_122595677"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Kuai Man",
+              "nat": "CHN"
+            },
+            {
+              "name": "Wang Xinya",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Fan Siqi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Yang Yiyun",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Li Yihui",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liu Zitong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Sun Mingyang",
+              "nat": "CHN"
+            },
+            {
+              "name": "Wang Xiaotong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zong Geman",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liu Gaoyang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhu Peiyu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liu Ziling",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Yao Ruixuan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Guo Ruichen",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Du Hanjing",
+              "nat": "CHN"
+            },
+            {
+              "name": "Qin Yuxuan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Wang Yuhan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chen Yi",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shi Xunyao",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zang Xiaotong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Bai Siwen",
+              "nat": "CHN"
+            },
+            {
+              "name": "Qin Xiaoce",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Ding Yijie",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhu Ziyu",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Fan Shuhan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Hu Limei",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Chen Xianchang",
+              "nat": "CHN"
+            },
+            {
+              "name": "Han Feier",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Jiang Yiyi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhao Shang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Women's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Qi Fei",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhu Sibing",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Wen Ruibo",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chen Zihao",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Luo Zheng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liang Yanning",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Sun Zheng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chen Hengda",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Fei Junhang",
+              "nat": "CHN"
+            },
+            {
+              "name": "Huang Youzheng",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Chen Junsong",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liu Yebo",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhou Yu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Xue Fei",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xu Haidong",
+              "nat": "CHN"
+            },
+            {
+              "name": "Cao Yantao",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xi Sheng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Li Tianyang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xiang Peng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhao Zhaoyan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhou Jinquan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhai Jiale",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Chen Xuanyi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Yuan Licen",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhou Kai",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhang Rundong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Min Ming",
+              "nat": "CHN"
+            },
+            {
+              "name": "Lin Gaoyuan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Li Hechen",
+              "nat": "CHN"
+            },
+            {
+              "name": "Quan Kaiyuan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xie Yunxi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chen Yuanyu",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Feng Shuo",
+              "nat": "CHN"
+            },
+            {
+              "name": "Du Hanjing",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Ding Yijie",
+              "nat": "CHN"
+            },
+            {
+              "name": "Yuan Xuejiao",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Guo Ruichen",
+              "nat": "CHN"
+            },
+            {
+              "name": "Yan Yutong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Ma Xiaohui",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liu Gaoyang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Fan Siqi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Yin Shangze",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Qin Xiaoce",
+              "nat": "CHN"
+            },
+            {
+              "name": "Ding Yiyang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Hu Limei",
+              "nat": "CHN"
+            },
+            {
+              "name": "Wang Yiduo",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhao Shang",
+              "nat": "CHN"
+            },
+            {
+              "name": "Xu Yi",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhu Peiyu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhu Qihui",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Sun Mingyang",
+              "nat": "CHN"
+            },
+            {
+              "name": "Yi Aichuan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Li Rensijia",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zang Xiaotong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Liu Zitong",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhao Wangqi",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Wang Yuan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Wang Xinya",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xu Jiarui",
+              "nat": "CHN"
+            },
+            {
+              "name": "Qi Fei",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Yang Huize",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chen Xianchang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Women's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhang Yulu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Wang Yuhan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhou Jinquan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Long Yu",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Kang Youde",
+              "nat": "CHN"
+            },
+            {
+              "name": "Liang Yanning",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xu Minghao",
+              "nat": "CHN"
+            },
+            {
+              "name": "Cao Yantao",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Yu Haiyang",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhang Rundong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Ao Hualei",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhao Zhaoyan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xia Yizheng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Quan Kaiyuan",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Diao Ziyu",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhou Yu",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            0,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Luo Zheng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Gao Yang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Gu Hao",
+              "nat": "CHN"
+            },
+            {
+              "name": "Fei Junhang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Ma Te",
+              "nat": "CHN"
+            },
+            {
+              "name": "Li Enci",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Liu Yebo",
+              "nat": "CHN"
+            },
+            {
+              "name": "Yu Yiyang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Wang Zining",
+              "nat": "CHN"
+            },
+            {
+              "name": "Min Ming",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            1,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Cui Zijun",
+              "nat": "CHN"
+            },
+            {
+              "name": "Xie Yunxi",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            2,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Chen Hengda",
+              "nat": "CHN"
+            },
+            {
+              "name": "Tang Yiren",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Chen Xuanyi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chen Zihao",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Men's singles, main draw, round 2",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xi Sheng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Wu Yifei",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
     {
       "id": "us-open-2026-zhang-jianhao-omoda-titles-an-jaehyun-beaten",
       "category": "International",
@@ -33361,94 +34585,100 @@
       "url": "https://eleventabletennis.com/events/chinese-national-championships-2026",
       "matches": [
         {
-          "round": "Men's team, final",
-          "winner": "Zhejiang",
-          "loser": "Guangdong",
+          "round": "Men's singles, last 32",
+          "winner": "Xie Yunxi",
+          "loser": "Chen Yuanyu",
           "score": "3-0"
         },
         {
-          "round": "Men's team, final",
-          "winner": "Yu Jining",
-          "loser": "Zhou Qihao",
-          "score": "3-0",
-          "tie": "Zhejiang 3-0 Guangdong, match 1"
+          "round": "Women's singles, last 32",
+          "winner": "Du Hanjing",
+          "loser": "Qin Yuxuan",
+          "score": "3-1"
         },
         {
-          "round": "Men's team, final",
+          "round": "Men's singles, last 32",
+          "winner": "Lin Gaoyuan",
+          "loser": "Min Ming",
+          "score": "3-2"
+        },
+        {
+          "round": "Women's singles, last 32",
+          "winner": "Wang Xiaotong",
+          "loser": "Sun Mingyang",
+          "score": "3-2"
+        },
+        {
+          "round": "Men's singles, last 32",
           "winner": "Xiang Peng",
-          "loser": "Lin Gaoyuan",
-          "score": "3-1",
-          "tie": "Zhejiang 3-0 Guangdong, match 2"
-        },
-        {
-          "round": "Men's team, final",
-          "winner": "Xia Yizheng",
-          "loser": "Huang Xunan",
-          "score": "3-1",
-          "tie": "Zhejiang 3-0 Guangdong, match 3"
-        },
-        {
-          "round": "Women's team, final",
-          "winner": "Jiangsu",
-          "loser": "Gansu",
+          "loser": "Zhao Zhaoyan",
           "score": "3-0"
         },
         {
-          "round": "Women's team, final",
-          "winner": "Shi Xunyao",
-          "loser": "Liu Gaoyang",
-          "score": "3-0",
-          "tie": "Jiangsu 3-0 Gansu, match 1"
-        },
-        {
-          "round": "Women's team, final",
+          "round": "Women's singles, last 32",
           "winner": "Kuai Man",
-          "loser": "Che Xiaoxi",
-          "score": "3-0",
-          "tie": "Jiangsu 3-0 Gansu, match 2"
-        },
-        {
-          "round": "Women's team, final",
-          "winner": "Zhao Wangqi",
-          "loser": "Chi Ge",
-          "score": "3-0",
-          "tie": "Jiangsu 3-0 Gansu, match 3"
-        },
-        {
-          "round": "Men's team, semi-final",
-          "winner": "Zhejiang",
-          "loser": "Beijing",
-          "score": "3-1"
-        },
-        {
-          "round": "Men's team, semi-final",
-          "winner": "Guangdong",
-          "loser": "Qinghai",
-          "score": "3-2"
-        },
-        {
-          "round": "Women's singles, first round",
-          "winner": "Wang Yiduo",
-          "loser": "Liu Weishan",
-          "score": "3-2"
-        },
-        {
-          "round": "Women's team, semi-final",
-          "winner": "Jiangsu",
-          "loser": "Henan",
+          "loser": "Wang Xinya",
           "score": "3-0"
         },
         {
-          "round": "Women's team, semi-final",
-          "winner": "Gansu",
-          "loser": "Hubei",
+          "round": "Men's singles, last 32",
+          "winner": "Wen Ruibo",
+          "loser": "Chen Zihao",
           "score": "3-0"
         },
         {
-          "round": "Men's singles, first round",
-          "winner": "Zhou Yu",
-          "loser": "Li Lutong",
+          "round": "Women's singles, last 32",
+          "winner": "Chen Yi",
+          "loser": "Wang Yuhan",
           "score": "3-1"
+        },
+        {
+          "round": "Men's singles, last 32",
+          "winner": "Liang Yanning",
+          "loser": "Luo Zheng",
+          "score": "3-0"
+        },
+        {
+          "round": "Women's singles, last 32",
+          "winner": "Shi Xunyao",
+          "loser": "Zang Xiaotong",
+          "score": "3-1"
+        },
+        {
+          "round": "Men's singles, last 32",
+          "winner": "Huang Youzheng",
+          "loser": "Fei Junhang",
+          "score": "3-0"
+        },
+        {
+          "round": "Women's singles, last 32",
+          "winner": "Zong Geman",
+          "loser": "Liu Gaoyang",
+          "score": "3-0"
+        },
+        {
+          "round": "Men's singles, last 32",
+          "winner": "Cao Yantao",
+          "loser": "Xu Haidong",
+          "score": "3-2"
+        },
+        {
+          "round": "Women's singles, last 32",
+          "winner": "Jiang Yiyi",
+          "loser": "Zhao Shang",
+          "score": "3-1"
+        },
+        {
+          "round": "Men's singles, last 32",
+          "winner": "Xue Fei",
+          "loser": "Zhou Yu",
+          "score": "3-2"
+        },
+        {
+          "round": "Women's singles, last 32",
+          "winner": "Bai Siwen",
+          "loser": "Qin Xiaoce",
+          "score": "3-2"
         }
       ]
     },
