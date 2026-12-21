@@ -1,7 +1,7 @@
 {
  "id": "proa-women",
  "auto": false,
- "updated": "2026-12-21T08:08:00Z",
+ "updated": "2026-12-21T10:14:00Z",
  "season": "2026-27",
  "status": "Regular season, matchday 6 played on 18 December",
  "source": {
@@ -489,7 +489,7 @@
    "when": "2026-12-18T18:30:00Z",
    "home": "Le Mans",
    "away": "Joué-lès-Tours",
-   "score": null,
+   "score": [3, 2],
    "status": "finished",
    "round": "Matchday 6"
   },
@@ -602,6 +602,7 @@
   }
  ],
  "sources": [
+  {"name": "Ouest-France: Le Mans 3-2 Joué-lès-Tours, matchday 6", "url": "https://www.ouest-france.fr/sport/tennis-de-table/tennis-de-table-en-pro-a-feminine-le-mans-termine-lannee-par-une-victoire-80e2a970-fbde-11f1-a8aa-ce2e5cc18635"},
   {
    "name": "FFTT: Pro A women, matchday 1",
    "url": "https://www.fftt.com/actualites/pro-a-pro-b/pro-a-dames-une-j1-pleine-de-surprises/"
