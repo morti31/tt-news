@@ -1,31 +1,18 @@
 {
-  "updated": "2026-12-21T13:00:00Z",
+  "updated": "2026-12-21T14:00:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
-      "id": "chinese-national-championships-2026-day6-results",
+      "id": "chinese-national-championships-2026-day6-review",
+      "day": 6,
       "category": "International",
-      "kind": "Update",
+      "kind": "Review",
       "lang": "Chinese",
-      "headline": "Chen Yuanyu and Qin Yuxuan out in Chinese Nationals last 32",
-      "summary": "Xie Yunxi beat Chen Yuanyu 3-0 and Du Hanjing beat Qin Yuxuan 3-1 in Fuzhou, while Kuai Man and Wen Ruibo won their opening singles 3-0; Zhou Qihao, the men's second seed, withdrew injured.",
-      "published": "2026-12-21T13:00:00Z",
+      "headline": "Chinese National Championships day six: Chen Yuanyu and Qin Yuxuan fall as Lin Gaoyuan survives a 14-year-old",
+      "summary": "Xie Yunxi and Du Hanjing knocked out seeds in the last 32, while Lin Gaoyuan came through five games against 14-year-old Min Ming.",
+      "published": "2026-12-21T14:00:00Z",
       "date": "2026-12-21",
       "event": "chinese-national-championships-2026",
-      "sources": [
-        {
-          "name": "AiScore: today's table tennis matches, 21 December singles (unofficial)",
-          "url": "https://m.aiscore.com/today-matches/table-tennis"
-        },
-        {
-          "name": "Sina Sports: Zhou Qihao withdraws from the men's singles (21 December, Chinese; AI-written summary)",
-          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b1b2.html"
-        },
-        {
-          "name": "Sohu (self-media): second round and Zhou Qihao's withdrawal (21 December, Chinese)",
-          "url": "https://www.sohu.com/a/1117797836_122595677"
-        }
-      ],
       "matches": [
         {
           "label": "Women's singles, last 32",
@@ -44,6 +31,20 @@
           "score": [
             3,
             0
+          ],
+          "games": [
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              4
+            ]
           ]
         },
         {
@@ -557,6 +558,24 @@
           "score": [
             1,
             3
+          ],
+          "games": [
+            [
+              11,
+              8
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              2,
+              11
+            ]
           ]
         },
         {
@@ -576,6 +595,28 @@
           "score": [
             2,
             3
+          ],
+          "games": [
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              1,
+              11
+            ]
           ]
         },
         {
@@ -1223,8 +1264,66 @@
             3,
             1
           ]
+        },
+        {
+          "label": "Men's singles, last 32",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Ma Te",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhao Zihao",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ]
         }
-      ]
+      ],
+      "sources": [
+        {
+          "name": "AiScore: today's table tennis matches, 21 December singles (unofficial)",
+          "url": "https://m.aiscore.com/today-matches/table-tennis"
+        },
+        {
+          "name": "Sina Sports: men's singles last 32 results and Lin Gaoyuan v Zhang Rundong (21 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b2tl.html"
+        },
+        {
+          "name": "Sohu (self-media): the men's last 16 (21 December, Chinese)",
+          "url": "https://m.sohu.com/a/1117916722_801690"
+        },
+        {
+          "name": "Sina Sports: Lin Gaoyuan edges 14-year-old Min Ming (21 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b2tj.html"
+        },
+        {
+          "name": "Sina Sports: Kuai Man on her first singles match (21 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b2rr.html"
+        },
+        {
+          "name": "Sina Sports: Zhou Qihao withdraws from the men's singles (21 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b1b2.html"
+        },
+        {
+          "name": "Sohu (self-media): second round and Zhou Qihao's withdrawal (21 December, Chinese)",
+          "url": "https://sohu.com/a/1117797836_122595677"
+        },
+        {
+          "name": "Sina: Lin Gaoyuan on his hip injury (19 December, Chinese)",
+          "url": "https://k.sina.com.cn/article_7811049324_m1d193276c03301gf14.html"
+        },
+        {
+          "name": "ITTF world ranking",
+          "url": "https://www.worldtabletennis.com/rankings"
+        }
+      ],
+      "top": true
     },
     {
       "id": "us-open-2026-zhang-jianhao-omoda-titles-an-jaehyun-beaten",
@@ -1707,7 +1806,8 @@
           "name": "Youku Sports: live streams",
           "url": "https://www.youku.com/ku/tiyu"
         }
-      ]
+      ],
+      "modified": "2026-12-21T14:00:00Z"
     },
     {
       "id": "chinese-national-championships-2026-day5-review",
@@ -1969,8 +2069,7 @@
             }
           ]
         }
-      ],
-      "top": true
+      ]
     },
     {
       "id": "ttbl-2026-27-matchday-11-dusseldorf-3-0-ochsenhausen-fan-zhendong",
@@ -3069,8 +3168,7 @@
             ]
           ]
         }
-      ],
-      "top": true
+      ]
     },
     {
       "id": "chinese-national-championships-2026-day4-preview",
@@ -4556,8 +4654,7 @@
             }
           ]
         }
-      ],
-      "top": true
+      ]
     },
     {
       "id": "ioc-executive-board-recommends-table-tennis-brisbane-2032-december-2026",
@@ -5813,7 +5910,6 @@
         "Qin Yuxuan",
         "Wen Ruibo"
       ],
-      "top": true,
       "modified": "2026-12-17T18:30:00Z"
     },
     {
@@ -6559,8 +6655,7 @@
           "name": "Sina Sports: Wen Ruibo's first match (16 December, Chinese)",
           "url": "https://k.sina.com.cn/article_7879995911_1d5af320706803a5in.html"
         }
-      ],
-      "top": true
+      ]
     },
     {
       "id": "chinese-national-championships-2026-day2-preview",
@@ -34586,6 +34681,12 @@
       "matches": [
         {
           "round": "Men's singles, last 32",
+          "winner": "Ma Te",
+          "loser": "Zhao Zihao",
+          "score": "3-2"
+        },
+        {
+          "round": "Men's singles, last 32",
           "winner": "Xie Yunxi",
           "loser": "Chen Yuanyu",
           "score": "3-0"
@@ -34667,12 +34768,6 @@
           "winner": "Jiang Yiyi",
           "loser": "Zhao Shang",
           "score": "3-1"
-        },
-        {
-          "round": "Men's singles, last 32",
-          "winner": "Xue Fei",
-          "loser": "Zhou Yu",
-          "score": "3-2"
         },
         {
           "round": "Women's singles, last 32",

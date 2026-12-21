@@ -1,7 +1,7 @@
 {
  "event": "chinese-national-championships-2026",
- "updated": "2026-12-21T13:00:00Z",
- "note": "The team event ended on 20 December. Jiangsu won the women's title, beating Gansu 3-0 in the final, and Zhejiang won the men's title for the first time, beating Guangdong 3-0; both finals and Gansu's 3-0 semi-final win over Hubei are confirmed by Xinhua and Southeast Net (Fujian Daily group), and the men's final by The Paper. The other semi-final scores come from a Sina Sports summary, and the last-16 and quarter-final scores from Sina, Sohu and NetEase reports and Zhibo8; none of these has yet been checked against an official report. Where only some of a tie's matches are shown, the others have not been published, and where no report gives the order of matches the order shown may differ from the order played. Group-stage results come mainly from AiScore's unofficial live scores; Xinhua confirmed the group letters for men's Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi). Matches were placed in their ties using the players' teams from Xinhua, the entry list and other ties; four group matches whose tie cannot yet be told apart are listed under their day. Henan 3-2 Heilongjiang (men's last 16) ended when Heilongjiang's Wang Bo retired injured in the second game of the fifth match against Zhai Jiale, having won the first 11-8. The team knockout draw came from a Weibo post carried by Sina on 17 December; every result since fits it. Singles: the main draw began on 19 December, with the top 16 seeds starting in the last 32 on 21 December. Only a few first-round results have been published so far: Wang Yiduo of Shaanxi beat the defending champion Liu Weishan 3-2, Guo Ruichen of Henan beat Li Yake from two games down and Gansu's Zhou Yu beat Li Lutong; Henan's Niu Guankai withdrew from the men's singles, giving Liaoning's Wang Zining a walkover. Singles qualifying results have not been published. Second-round and last-32 results of 21 December come from AiScore's unofficial live scores and have not yet been checked against an official report; Zhao Zihao v Ma Te was unfinished at 13:00 UK time. Zhou Qihao withdrew injured before the last 32: Liang Yanning took the No. 16 seeding and the second-round loser Chen Zihao filled the vacant place. Eleven checks every score against official Chinese reports as they appear and corrects any that differ.",
+ "updated": "2026-12-21T14:00:00Z",
+ "note": "The team event ended on 20 December. Jiangsu won the women's title, beating Gansu 3-0 in the final, and Zhejiang won the men's title for the first time, beating Guangdong 3-0; both finals and Gansu's 3-0 semi-final win over Hubei are confirmed by Xinhua and Southeast Net (Fujian Daily group), and the men's final by The Paper. The other semi-final scores come from a Sina Sports summary, and the last-16 and quarter-final scores from Sina, Sohu and NetEase reports and Zhibo8; none of these has yet been checked against an official report. Where only some of a tie's matches are shown, the others have not been published, and where no report gives the order of matches the order shown may differ from the order played. Group-stage results come mainly from AiScore's unofficial live scores; Xinhua confirmed the group letters for men's Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi). Matches were placed in their ties using the players' teams from Xinhua, the entry list and other ties; four group matches whose tie cannot yet be told apart are listed under their day. Henan 3-2 Heilongjiang (men's last 16) ended when Heilongjiang's Wang Bo retired injured in the second game of the fifth match against Zhai Jiale, having won the first 11-8. The team knockout draw came from a Weibo post carried by Sina on 17 December; every result since fits it. Singles: the main draw began on 19 December, with the top 16 seeds starting in the last 32 on 21 December. Only a few first-round results have been published so far: Wang Yiduo of Shaanxi beat the defending champion Liu Weishan 3-2, Guo Ruichen of Henan beat Li Yake from two games down and Gansu's Zhou Yu beat Li Lutong; Henan's Niu Guankai withdrew from the men's singles, giving Liaoning's Wang Zining a walkover. Singles qualifying results have not been published. Second-round and last-32 results of 21 December come from AiScore's unofficial live scores and have not yet been checked against an official report; Sina Sports and Sohu reports agree with AiScore on the men's last-32 results they give, including Ma Te's 3-2 win over Zhao Zihao. Zhou Qihao withdrew injured before the last 32: Liang Yanning took the No. 16 seeding and the second-round loser Chen Zihao filled the vacant place. Eleven checks every score against official Chinese reports as they appear and corrects any that differ.",
  "sources": [
   {
    "name": "AiScore: The National Table Tennis Championship, Team",
@@ -218,6 +218,22 @@
   {
    "name": "Sohu (self-media): second round and Zhou Qihao's withdrawal (21 December, Chinese)",
    "url": "https://www.sohu.com/a/1117797836_122595677"
+  },
+  {
+   "name": "Sina Sports: men's singles last 32 results and Lin Gaoyuan v Zhang Rundong (21 December, Chinese; AI-written summary)",
+   "url": "https://k.sina.cn/article_7879995911_1d5af320706803b2tl.html"
+  },
+  {
+   "name": "Sohu (self-media): the men's last 16 (21 December, Chinese)",
+   "url": "https://m.sohu.com/a/1117916722_801690"
+  },
+  {
+   "name": "Sina Sports: Lin Gaoyuan edges 14-year-old Min Ming (21 December, Chinese; AI-written summary)",
+   "url": "https://k.sina.cn/article_7879995911_1d5af320706803b2tj.html"
+  },
+  {
+   "name": "Sina Sports: Kuai Man on her first singles match (21 December, Chinese; AI-written summary)",
+   "url": "https://k.sina.cn/article_7879995911_1d5af320706803b2rr.html"
   }
  ],
  "sessions": {
@@ -3795,14 +3811,13 @@
  ],
  "fixtures": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "event": "Men's singles",
    "sides": [
-    "Zhao Zihao",
-    "Ma Te"
+    "Lin Gaoyuan",
+    "Zhang Rundong"
    ],
-   "when": "2026-12-21T11:45:00Z",
-   "stage": "last 32"
+   "stage": "last 16"
   }
  ],
  "corrections": [
@@ -4352,6 +4367,20 @@
    "score": [
     3,
     0
+   ],
+   "games": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     4
+    ]
    ]
   },
   {
@@ -4730,6 +4759,24 @@
    "score": [
     1,
     3
+   ],
+   "games": [
+    [
+     11,
+     8
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     2,
+     11
+    ]
    ]
   },
   {
@@ -4744,6 +4791,28 @@
    "score": [
     2,
     3
+   ],
+   "games": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     1,
+     11
+    ]
    ]
   },
   {
@@ -4772,6 +4841,20 @@
    "score": [
     3,
     0
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "when": "2026-12-21T11:45:00Z",
+   "event": "Men's singles",
+   "round": "last 32",
+   "sides": [
+    "Zhao Zihao",
+    "Ma Te"
+   ],
+   "score": [
+    2,
+    3
    ]
   }
  ]
