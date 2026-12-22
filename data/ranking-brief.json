@@ -1,54 +1,174 @@
 {
- "week": "ITTF world ranking, week 51, 14 December 2026",
- "movers": [
+ "week": "ITTF world ranking, week 52, 21 December 2026",
+ "movers": [],
+ "defending": [
   {
-   "gender": "men",
-   "name": "Xiang Peng",
+   "gender": "women",
+   "name": "Wang Manyu",
    "nat": "CHN",
-   "rank": 42,
-   "prev": 36,
-   "points": 1100,
-   "why": [
-    "-265 WTT Finals Hong Kong 2025",
-    "+30 WTT Contender Muscat 2026"
+   "rank": 2,
+   "points": 7807,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 300,
+     "event": "WTT Champions Doha 2026"
+    }
    ]
   },
   {
-   "gender": "men",
-   "name": "Liang Jingkun",
+   "gender": "women",
+   "name": "Kuai Man",
    "nat": "CHN",
-   "rank": 34,
-   "prev": 30,
-   "points": 1351,
-   "why": [
-    "-100 WTT Finals Hong Kong 2025",
-    "+5 WTT Star Contender Doha 2026"
+   "rank": 5,
+   "points": 5660,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 450,
+     "event": "WTT Champions Doha 2026"
+    }
    ]
   },
   {
-   "gender": "men",
-   "name": "Shunsuke Togami",
+   "gender": "women",
+   "name": "Chen Xingtong",
+   "nat": "CHN",
+   "rank": 7,
+   "points": 4660,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 700,
+     "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "women",
+   "name": "Sabine Winter",
+   "nat": "GER",
+   "rank": 12,
+   "points": 3528,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 140,
+     "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "women",
+   "name": "Zhu Yuling",
+   "nat": "MAC",
+   "rank": 13,
+   "points": 3500,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 1000,
+     "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "women",
+   "name": "Han Ying",
+   "nat": "GER",
+   "rank": 16,
+   "points": 2350,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 450,
+     "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "women",
+   "name": "Miyu Nagasaki",
    "nat": "JPN",
-   "rank": 9,
-   "prev": 12,
-   "points": 4148,
-   "why": [
-    "+1,050 WTT Finals Hong Kong 2026",
-    "-175 WTT Star Contender São José dos Campos 2026"
+   "rank": 17,
+   "points": 1980,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 300,
+     "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "women",
+   "name": "Joo Cheonhui",
+   "nat": "KOR",
+   "rank": 19,
+   "points": 1895,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 140,
+     "event": "WTT Champions Doha 2026"
+    }
    ]
   },
   {
    "gender": "men",
-   "name": "An Jaehyun",
+   "name": "Lin Yun-Ju",
+   "nat": "TPE",
+   "rank": 6,
+   "points": 5780,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 1000,
+     "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "men",
+   "name": "Truls Moregardh",
+   "nat": "SWE",
+   "rank": 7,
+   "points": 5260,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 300,
+     "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "men",
+   "name": "Jang Woojin",
    "nat": "KOR",
-   "rank": 40,
-   "prev": 37,
-   "points": 1183,
-   "why": [
-    "-100 WTT Finals Hong Kong 2025",
-    "+20 Europe Smash - Sweden 2026"
+   "rank": 8,
+   "points": 4258,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 700,
+     "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "men",
+   "name": "Lin Shidong",
+   "nat": "CHN",
+   "rank": 11,
+   "points": 3281,
+   "drops": [
+    {
+     "date": "2027-01-18",
+     "points": 450,
+     "event": "WTT Champions Doha 2026"
+    }
    ]
   }
- ],
- "defending": []
+ ]
 }
