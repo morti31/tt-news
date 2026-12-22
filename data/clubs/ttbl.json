@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-20T21:47:00Z",
+ "updated": "2026-12-22T13:29:00Z",
  "season": "2026-27",
  "source": {
   "name": "TTBL",
@@ -1202,15 +1202,6 @@
    "venue": "Höhr-Grenzhausen"
   },
   {
-   "when": "2027-02-11T17:30:00Z",
-   "home": "1. FC Saarbrücken",
-   "away": "Borussia Dortmund",
-   "score": null,
-   "status": "scheduled",
-   "round": "Matchday 16",
-   "venue": "Saarbrücken"
-  },
-  {
    "when": "2027-02-13T13:00:00Z",
    "home": "Borussia Dortmund",
    "away": "Post SV Mühlhausen",
@@ -1434,6 +1425,15 @@
    "status": "scheduled",
    "round": "Matchday 20",
    "venue": "Höhr-Grenzhausen"
+  },
+  {
+   "when": "2027-04-06T16:30:00Z",
+   "home": "1. FC Saarbrücken",
+   "away": "Borussia Dortmund",
+   "score": null,
+   "status": "scheduled",
+   "round": "Matchday 16",
+   "venue": "Saarbrücken"
   },
   {
    "when": "2027-04-06T16:30:00Z",
