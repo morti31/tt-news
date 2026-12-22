@@ -22,6 +22,8 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 - [2026-12-22] TTBL interview with Bastian Steger (21 December, https://www.ttbl.de/news/post/interview-mit-bastian-steger-tsv-bad-koenigshofen-die-entwicklung-bedeutet-nicht-bad-koenigshofens-ende) says Bad Königshofen have newly signed Chinese players for the second half of the season. Names not in the excerpt; squad file (auto) lists none. Checked: German search found no club or TTBL report naming them; the full page could not be fetched. Would confirm: club or TTBL announcement or the full interview. Last checked: 2026-12-22 00:20.
 
+- [2026-12-22] Sohu aggregator (22 Dec, "WTT上海冠军赛参赛名单确定！国乒派出11人参赛，梁靖崑意外落选") says China has 11 players entered for WTT Champions Shanghai (19 to 24 January 2027) and Liang Jingkun is left out. Checked: English and Chinese searches found no WTT, CTTA, Xinhua or named-outlet report; the scan holds no page text. Would confirm: WTT player list or a CTTA/Xinhua announcement; then add data/entries/wtt-champions-shanghai-2027.json. Last checked: 2026-12-22 08:30.
+
 ## Waiting on events (will confirm themselves)
 
 
