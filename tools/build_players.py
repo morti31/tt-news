@@ -361,6 +361,41 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                         "r": {"k": "S", "s": sc, "g": ",".join(m.get("games") or []), "w": 0 if sc[0] > sc[1] else 1},
                         "side": sd, "opp": [names_[1 - sd]], "opp_ids": [ids_[1 - sd]], "partner": []})
 
+    # National championships and other events WTT doesn't run (data/event-results, tools/event_results.py): every match
+    # with a named player, for the Results tab (Tom, 22 December 2026)
+    nat_by_pid = {}
+    for f_ in sorted(glob.glob(os.path.join(ROOT, "data", "event-results", "*.json"))):
+        hid_ = os.path.basename(f_)[:-5]
+        h_ = hubs.get(hid_) or {}
+        d_ = load(f_, {})
+        hname_ = h_.get("name") or hid_.replace("-", " ").title()
+        items_ = []
+        for m in d_.get("singles") or []:
+            items_.append((m, f'{m.get("event", "")}, {m.get("round") or m.get("stage") or ""}'.strip(", "), None))
+        for t in d_.get("ties") or []:
+            stage_ = t.get("stage") or (f'group round {t["round"]}' if t.get("round") else "group stage")
+            tie_ = f'{t["sides"][0]} {t["score"][0]}-{t["score"][1]} {t["sides"][1]}' if t.get("score") else None
+            for r in t.get("rubbers") or []:
+                items_.append((dict(r, date=t.get("date"), when=t.get("when")), f'{t.get("event", "")}, {stage_}', tie_))
+        for m in d_.get("loose") or []:
+            items_.append((m, m.get("event", ""), None))
+        for m, what_, tie_ in items_:
+            sc_ = m.get("score")
+            if not sc_ or len(m.get("sides") or []) != 2 or sc_[0] == sc_[1]:
+                continue
+            for sd in (0, 1):
+                for nm in str(m["sides"][sd]).split(" / "):
+                    hit = pid_by_key.get(people.key(nm.strip())) or []
+                    if len(hit) != 1:
+                        continue
+                    partner = [x.strip() for x in str(m["sides"][sd]).split(" / ") if x.strip() != nm.strip()]
+                    nat_by_pid.setdefault(hit[0], []).append({
+                        "d": m.get("when") or m.get("date") or "", "hub": hid_, "hname": hname_, "what": what_, "tie": tie_,
+                        "opp": [x.strip() for x in str(m["sides"][1 - sd]).split(" / ")], "partner": partner,
+                        "won": sc_[sd] > sc_[1 - sd], "s": (sc_[sd], sc_[1 - sd]),
+                        "games": ", ".join(f"{g[sd]}-{g[1 - sd]}" for g in m.get("games") or [] if len(g) == 2),
+                        "singles": "/" not in str(m["sides"][0])})
+
     # Individual club statistics, worked out from each competition's singles results
     cstats = {}
     for lg in build_clubs.LEAGUES:
@@ -468,7 +503,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                             for key_, pr in sorted(dbl, key=lambda t: t[1]["rank"])) or None
         facts = [("World ranking", f'No. {rk["rank"]}, {rk["points"]:,} points' if rk else ("Unranked in singles" if dbl else "Not in the world rankings")),
                  ("Doubles ranking", dbl_txt),
-                 ("Career high", career_high), ("Age", f'{age(born)} (born {long_date(born)})' if born else None),
+                 ("Career high", career_high), ("Age", f'{age(born)} (born {long_date(born)})' if born else (f'Born {p["born_year"]}' if p.get("born_year") else None)),
                  ("Birthplace", p.get("birthplace")), ("Height", f'{p["height_cm"]} cm' if p.get("height_cm") else None),
                  ("Plays", ", ".join(x for x in (f"{hand}-handed" if hand else None, grip) if x) or None),
                  ("Style", p.get("style")), ("Coach", p.get("coach")),
@@ -1080,7 +1115,23 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             sents.append(f"{his_} last match on record was at {at_(ms[0]['e'])} in {last_:%B %Y}.")
         summary_sec = f'<section class="hub-sec pl-summary"><p>{" ".join(sents)}</p>{background}</section>'
         overview = glance_sec + summary_sec + latest_box + hl_sec + latest_sec + vid_over + news_over + hon_over
-        results_tab = recent_sec + youth_sec + season + rank_sec
+        nat_sec = ""
+        nat_ = sorted(nat_by_pid.get(pid, []), key=lambda x: x["d"], reverse=True)
+        if nat_:
+            pid_of = lambda n: (pid_by_key.get(people.key(n)) or [None, None])
+            def nrow(x):
+                opp = " / ".join(who(pid_of(n)[0]) if len(pid_of(n)) == 1 and pid_of(n)[0] in urls else e(n) for n in x["opp"])
+                with_ = f' <span class="pl-with">with {" / ".join(e(n) for n in x["partner"])}</span>' if x["partner"] else ""
+                sub_ = e(x["what"]) + (f" · {e(x['tie'])}" if x["tie"] else "")
+                return (f'<tr class="{"pl-w" if x["won"] else "pl-l"}"><td class="pl-date">{e(short_date(x["d"])) if x["d"] else ""}</td>'
+                        f'<td><a href="/events/{e(x["hub"])}.html">{e(x["hname"])}</a><span class="pl-sub">{sub_}</span></td>'
+                        f'<td>{opp}{with_}</td><td class="pl-res"><b>{"W" if x["won"] else "L"}</b> {x["s"][0]}-{x["s"][1]}<span class="pl-sub">{e(x["games"])}</span></td></tr>')
+            sw = sum(1 for x in nat_ if x["singles"] and x["won"]); sl = sum(1 for x in nat_ if x["singles"] and not x["won"])
+            nat_sec = (f'<section class="hub-sec" id="national-matches"><h2 class="section-title">National championships</h2>'
+                       f'<p class="small">Won {sw}, lost {sl} in singles, team matches included.</p>'
+                       f'<div class="table-scroll"><table class="pl-table pl-matches"><thead><tr><th scope="col">Date</th><th scope="col">Event</th>'
+                       f'<th scope="col">Opponent</th><th scope="col">Result</th></tr></thead><tbody>{"".join(nrow(x) for x in nat_[:30])}</tbody></table></div></section>')
+        results_tab = recent_sec + nat_sec + youth_sec + season + rank_sec
         rank_tab = rank_sec if (rank_sec or rk) else ""
         if rk and not rank_sec:
             rank_tab = f'<p>World No. {rk["rank"]} with {rk["points"]:,} points.</p>'
@@ -1122,7 +1173,7 @@ def build(page, site, tag_items, hubs, R, roster, tg):
                 desc += f'{from_} {country.replace("Chinese Taipei", "Taiwan")}. '
             desc += "Results, titles and news on Eleven."
         person = {"@context": "https://schema.org", "@type": "ProfilePage", "url": f"{site}/players/{p['slug']}.html",
-                  "mainEntity": {k: v for k, v in {"@type": "Person", "name": p["name"], "birthDate": born or None,
+                  "mainEntity": {k: v for k, v in {"@type": "Person", "name": p["name"], "birthDate": born or (str(p["born_year"]) if p.get("born_year") else None),
                                                    "nationality": p.get("nat") or None, "jobTitle": "Table tennis player",
                                                    "url": f"{site}/players/{p['slug']}.html"}.items() if v}}
         ld_head = f'<script type="application/ld+json">{json.dumps(person, ensure_ascii=False)}</script>'
@@ -1134,12 +1185,12 @@ def build(page, site, tag_items, hubs, R, roster, tg):
 
     # ---- index
     def group(g):
-        ps = sorted((p for p in profiles.values() if p.get("gender") == g), key=lambda p: ((ranks.get(p["ittf_id"]) or {}).get("rank", 999), p["name"]))
-        top = [p for p in ps if (ranks.get(p["ittf_id"]) or {}).get("rank", 999) <= 10]
+        ps = sorted((p for p in profiles.values() if p.get("gender") == g), key=lambda p: ((ranks.get(p.get("ittf_id")) or {}).get("rank", 999), p["name"]))
+        top = [p for p in ps if (ranks.get(p.get("ittf_id")) or {}).get("rank", 999) <= 10]
         rest = [p for p in ps if p not in top]
-        cards = "".join(f'<li class="pl-tile" data-q="{e((p["name"] + " " + (p.get("nat") or "") + " " + COUNTRIES.get(p.get("nat") or "", "")).lower())}"><a href="/players/{p["slug"]}.html">{player_card(p, (ranks.get(p["ittf_id"]) or {}).get("rank"), "small")}'
+        cards = "".join(f'<li class="pl-tile" data-q="{e((p["name"] + " " + (p.get("nat") or "") + " " + COUNTRIES.get(p.get("nat") or "", "")).lower())}"><a href="/players/{p["slug"]}.html">{player_card(p, (ranks.get(p.get("ittf_id")) or {}).get("rank"), "small")}'
                         f'<span class="sr-only">{e(p["name"])}</span></a></li>' for p in top)
-        lis = "".join(f'<li data-q="{e((p["name"] + " " + (p.get("nat") or "") + " " + COUNTRIES.get(p.get("nat") or "", "")).lower())}"><span class="rk-pos">{(ranks.get(p["ittf_id"]) or {}).get("rank", "")}</span>{components.flag(p.get("nat"))}'
+        lis = "".join(f'<li data-q="{e((p["name"] + " " + (p.get("nat") or "") + " " + COUNTRIES.get(p.get("nat") or "", "")).lower())}"><span class="rk-pos">{(ranks.get(p.get("ittf_id")) or {}).get("rank", "")}</span>{components.flag(p.get("nat"))}'
                       f'<a href="/players/{p["slug"]}.html">{e(p["name"])}</a><span class="rk-nat">{e(p.get("nat") or "")}</span></li>' for p in rest)
         return f'<ul class="pl-tiles">{cards}</ul>' + (f'<ul class="pl-all" data-page="50" data-skip="{len(top)}">{lis}</ul>' if lis else "")
     idx = f'''<main class="wrap pl-page">{components.subnav("players", "/players/")}<section class="sched-head"><div><h1>Players</h1>

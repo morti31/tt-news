@@ -75,7 +75,7 @@ class Roster:
                 continue
             p = json.load(open(f, encoding="utf-8"))
             p["slug"] = os.path.splitext(os.path.basename(f))[0]
-            bios[p["ittf_id"]] = p
+            bios[p.get("ittf_id") or "slug:" + p["slug"]] = p   # a player with no ITTF id (domestic events only) is keyed by slug
         wtt = json.load(open(os.path.join(ROOT, "data", "players", "wtt.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "data", "players", "wtt.json")) else {}
         hist = json.load(open(os.path.join(ROOT, "data", "ranking-history.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "data", "ranking-history.json")) else {"weeks": {}}
         ever100 = {row[0] for gs in hist.get("weeks", {}).values() for g in gs.values() for row in g if row[1] <= 100}
@@ -145,6 +145,8 @@ class Roster:
             bio = c["bio"]
             born = (bio or {}).get("born") or (wtt_born((wtt.get(pid) or {}).get("dob")) if pid else None)
             a = age_on(born)
+            if a is None and (bio or {}).get("born_year"):   # only the year is published: the youngest she or he can be
+                a = dt.date.today().year - int(bio["born_year"]) - 1
             best = next((x.get("best_rank") for x in (wtt.get(pid) or {}).get("stats", []) if x.get("SubeventCode") in ("MS", "WS")), None) if pid else None
             senior = bool(pid) and (pid in ranked or pid in ever100 or (best is not None and str(best).isdigit() and int(best) <= 100) or senior_draw(pid))
             youth = slug in youth_story or (bool(pid) and youth_matches(pid))
