@@ -449,6 +449,14 @@ def lead_story(stories):
     while lid in SUPERSEDED and lid not in seen:
         seen.add(lid)
         lid = SUPERSEDED[lid]
+    # A day review marked as the lead gives way to a later day's review of the same event (Tom, 22 December 2026:
+    # the day six review stayed the lead after the day seven review went up).
+    cur = next((i for i in stories if i["id"] == lid), lead)
+    if cur.get("kind") == "Review" and cur.get("event") and cur.get("day"):
+        later = [i for i in stories if i.get("kind") == "Review" and i.get("event") == cur["event"]
+                 and isinstance(i.get("day"), int) and i["day"] > cur["day"]]
+        if later:
+            lid = max(later, key=lambda i: i["day"])["id"]
     return lid
 
 
