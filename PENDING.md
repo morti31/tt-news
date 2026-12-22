@@ -20,6 +20,8 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 - [2026-12-21] ATTU has announced its 2027 event calendar (Howl.link via the scan, linking https://asia.ittf.com/description?artId=6905). Checked: search shows no text of it; the page needs JavaScript. Would confirm: the calendar with dates from ATTU or a federation, to compare with data/schedule.json. Last checked: 2026-12-21 16:20.
 
+- [2026-12-22] TTBL interview with Bastian Steger (21 December, https://www.ttbl.de/news/post/interview-mit-bastian-steger-tsv-bad-koenigshofen-die-entwicklung-bedeutet-nicht-bad-koenigshofens-ende) says Bad Königshofen have newly signed Chinese players for the second half of the season. Names not in the excerpt; squad file (auto) lists none. Checked: German search found no club or TTBL report naming them; the full page could not be fetched. Would confirm: club or TTBL announcement or the full interview. Last checked: 2026-12-22 00:20.
+
 ## Waiting on events (will confirm themselves)
 
 
