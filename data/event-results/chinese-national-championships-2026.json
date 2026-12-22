@@ -1,6 +1,6 @@
 {
  "event": "chinese-national-championships-2026",
- "updated": "2026-12-22T04:58:00Z",
+ "updated": "2026-12-22T07:58:00Z",
  "note": "The team event ended on 20 December. Jiangsu won the women's title, beating Gansu 3-0 in the final, and Zhejiang won the men's title for the first time, beating Guangdong 3-0; both finals and Gansu's 3-0 semi-final win over Hubei are confirmed by Xinhua and Southeast Net (Fujian Daily group), and the men's final by The Paper. The other semi-final scores come from a Sina Sports summary, and the last-16 and quarter-final scores from Sina, Sohu and NetEase reports and Zhibo8; none of these has yet been checked against an official report. Where only some of a tie's matches are shown, the others have not been published, and where no report gives the order of matches the order shown may differ from the order played. Group-stage results come mainly from AiScore's unofficial live scores; Xinhua confirmed the group letters for men's Groups D, F, G and H and four round 1 results (Shaanxi 3-0 Hainan, Henan 3-0 Anhui, Hunan 3-0 Hebei 2, Liaoning 2 3-1 Shanxi). Matches were placed in their ties using the players' teams from Xinhua, the entry list and other ties; four group matches whose tie cannot yet be told apart are listed under their day. Henan 3-2 Heilongjiang (men's last 16) ended when Heilongjiang's Wang Bo retired injured in the second game of the fifth match against Zhai Jiale, having won the first 11-8. The team knockout draw came from a Weibo post carried by Sina on 17 December; every result since fits it. Singles: the main draw began on 19 December, with the top 16 seeds starting in the last 32 on 21 December. Only a few first-round results have been published so far: Wang Yiduo of Shaanxi beat the defending champion Liu Weishan 3-2, Guo Ruichen of Henan beat Li Yake from two games down and Gansu's Zhou Yu beat Li Lutong; Henan's Niu Guankai withdrew from the men's singles, giving Liaoning's Wang Zining a walkover. Singles qualifying results have not been published. Second-round and last-32 results of 21 December come from AiScore's unofficial live scores; Sina Sports reports agree with every men's last-32 result they give and with 14 of the women's 16, but no official report has been checked. Zhou Qihao withdrew injured before the last 32: Liang Yanning took the No. 16 seeding and the second-round loser Chen Zihao filled the vacant place. Eleven checks every score against official Chinese reports as they appear and corrects any that differ.",
  "sources": [
   {
@@ -262,6 +262,18 @@
   {
    "name": "NetEase (163.com): 22 December order of play, men's and women's last 16 (Chinese)",
    "url": "https://www.163.com/dy/article/LEO8UJQH0549HTER.html"
+  },
+  {
+   "name": "Sina Sports: men's singles last 16 and quarter-finals (22 December, Chinese; AI-written summary)",
+   "url": "https://k.sina.cn/article_5770329176_157f03c5800101cqks.html"
+  },
+  {
+   "name": "Sina Sports: Kuai Man beats Fan Siqi, women's quarter-final line-up (22 December, Chinese; AI-written summary)",
+   "url": "https://k.sina.cn/article_7879995911_1d5af320706803b7dg.html"
+  },
+  {
+   "name": "Sina Sports: women's last 16, Zong Geman 4-3 Liu Ziling (22 December, Chinese; AI-written summary)",
+   "url": "https://k.sina.cn/article_7879995911_1d5af320706803b7d8.html"
   }
  ],
  "sessions": {
@@ -3840,44 +3852,14 @@
  "fixtures": [
   {
    "date": "2026-12-22",
-   "when": "2026-12-22T02:45:00Z",
-   "event": "Men's singles",
-   "sides": [
-    "Ma Te",
-    "Yuan Licen"
-   ],
-   "stage": "last 16",
-   "note": "Ma Te won; score not published yet"
-  },
-  {
-   "date": "2026-12-22",
    "when": "2026-12-22T03:30:00Z",
    "event": "Women's singles",
    "sides": [
     "Li Yihui",
     "Wang Xiaotong"
    ],
-   "stage": "last 16"
-  },
-  {
-   "date": "2026-12-22",
-   "when": "2026-12-22T03:30:00Z",
-   "event": "Women's singles",
-   "sides": [
-    "Kuai Man",
-    "Fan Siqi"
-   ],
-   "stage": "last 16"
-  },
-  {
-   "date": "2026-12-22",
-   "when": "2026-12-22T03:30:00Z",
-   "event": "Women's singles",
-   "sides": [
-    "Zong Geman",
-    "Liu Ziling"
-   ],
-   "stage": "last 16"
+   "stage": "last 16",
+   "note": "Wang Xiaotong won (from the quarter-final line-up in a Sina Sports AI-written summary); score not published yet"
   },
   {
    "date": "2026-12-22",
@@ -3887,7 +3869,8 @@
     "Guo Ruichen",
     "Du Hanjing"
    ],
-   "stage": "last 16"
+   "stage": "last 16",
+   "note": "Guo Ruichen won (from the quarter-final line-up in a Sina Sports AI-written summary); score not published yet"
   },
   {
    "date": "2026-12-22",
@@ -3897,7 +3880,8 @@
     "Shi Xunyao",
     "Zhu Ziyu"
    ],
-   "stage": "last 16"
+   "stage": "last 16",
+   "note": "Shi Xunyao won (from the quarter-final line-up in a Sina Sports AI-written summary); score not published yet"
   },
   {
    "date": "2026-12-22",
@@ -3907,7 +3891,8 @@
     "Bai Siwen",
     "Zhu Sibing"
    ],
-   "stage": "last 16"
+   "stage": "last 16",
+   "note": "Zhu Sibing won (from the quarter-final line-up in a Sina Sports AI-written summary); score not published yet"
   },
   {
    "date": "2026-12-22",
@@ -3917,7 +3902,8 @@
     "Fan Shuhan",
     "Chen Xianchang"
    ],
-   "stage": "last 16"
+   "stage": "last 16",
+   "note": "Fan Shuhan won (from the quarter-final line-up in a Sina Sports AI-written summary); score not published yet"
   },
   {
    "date": "2026-12-22",
@@ -3927,7 +3913,8 @@
     "Jiang Yiyi",
     "Chen Yi"
    ],
-   "stage": "last 16"
+   "stage": "last 16",
+   "note": "Chen Yi won (from the quarter-final line-up in a Sina Sports AI-written summary); score not published yet"
   },
   {
    "date": "2026-12-22",
@@ -3962,6 +3949,42 @@
    "sides": [
     "Lin Gaoyuan",
     "Li Hechen"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "Women's singles",
+   "sides": [
+    "Kuai Man",
+    "Wang Xiaotong"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "Women's singles",
+   "sides": [
+    "Zong Geman",
+    "Guo Ruichen"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "Women's singles",
+   "sides": [
+    "Chen Yi",
+    "Fan Shuhan"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "Women's singles",
+   "sides": [
+    "Shi Xunyao",
+    "Zhu Sibing"
    ],
    "stage": "quarter-final"
   }
@@ -5125,6 +5148,92 @@
      11,
      9
     ]
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "2026-12-22T02:45:00Z",
+   "event": "Men's singles",
+   "round": "last 16",
+   "sides": [
+    "Ma Te",
+    "Yuan Licen"
+   ],
+   "score": [
+    4,
+    1
+   ],
+   "games": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "2026-12-22T03:30:00Z",
+   "event": "Women's singles",
+   "round": "last 16",
+   "sides": [
+    "Kuai Man",
+    "Fan Siqi"
+   ],
+   "score": [
+    4,
+    1
+   ],
+   "games": [
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     6
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "when": "2026-12-22T03:30:00Z",
+   "event": "Women's singles",
+   "round": "last 16",
+   "sides": [
+    "Zong Geman",
+    "Liu Ziling"
+   ],
+   "score": [
+    4,
+    3
    ]
   }
  ]
