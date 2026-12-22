@@ -97,8 +97,8 @@
       "category": "International",
       "kind": "Update",
       "lang": "Chinese",
-      "headline": "Kuai Man, Zong Geman and Lin Gaoyuan reach Chinese Nationals singles quarter-finals",
-      "summary": "Kuai Man beat Fan Siqi 4-1 and Zong Geman edged Liu Ziling 4-3 in the women's last 16 in Fuzhou, where Chen Yi, Shi Xunyao, Zhu Sibing and Fan Shuhan all won 4-0; Lin Gaoyuan and Ma Te were among the men's winners.",
+      "headline": "Wen Ruibo, Lin Gaoyuan, Xiang Peng and Xue Fei reach Chinese Nationals men's singles semi-finals",
+      "summary": "Kuai Man beat Fan Siqi 4-1 and Zong Geman edged Liu Ziling 4-3 in the women's last 16 in Fuzhou, where Chen Yi, Shi Xunyao, Zhu Sibing and Fan Shuhan all won 4-0; Lin Gaoyuan and Ma Te were among the men's winners. In the men's quarter-finals Wen Ruibo beat Huang Youzheng 4-0, Lin Gaoyuan beat Li Hechen 4-0, Xiang Peng beat Ma Te 4-1 and Xue Fei beat Li Tianyang 4-3.",
       "published": "2026-12-22T05:00:00Z",
       "date": "2026-12-22",
       "event": "chinese-national-championships-2026",
@@ -130,9 +130,89 @@
         {
           "name": "Sina Sports: Kuai Man's women's singles last 16 and quarter-final opponent, Wang Xiaotong 4-2 Li Yihui (22 December, Chinese; AI-written summary)",
           "url": "https://k.sina.cn/article_7879995911_1d5af320706803b7lh.html"
+        },
+        {
+          "name": "Sina Sports: men's singles quarter-final results (22 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b9mf.html"
         }
       ],
       "matches": [
+        {
+          "label": "Men's singles, quarter-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Lin Gaoyuan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Li Hechen",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "Men's singles, quarter-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xiang Peng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Ma Te",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ]
+        },
+        {
+          "label": "Men's singles, quarter-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Xue Fei",
+              "nat": "CHN"
+            },
+            {
+              "name": "Li Tianyang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            3
+          ]
+        },
+        {
+          "label": "Men's singles, quarter-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Wen Ruibo",
+              "nat": "CHN"
+            },
+            {
+              "name": "Huang Youzheng",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ]
+        },
         {
           "label": "Women's singles, last 16",
           "event": "Chinese National Championships, Fuzhou",
@@ -419,7 +499,7 @@
           ]
         }
       ],
-      "modified": "2026-12-22T09:55:00Z"
+      "modified": "2026-12-22T12:55:00Z"
     },
     {
       "id": "rankings-roundup-2026-12-21",
@@ -35260,6 +35340,30 @@
       "url": "https://eleventabletennis.com/events/chinese-national-championships-2026",
       "matches": [
         {
+          "round": "Men's singles, quarter-final",
+          "winner": "Wen Ruibo",
+          "loser": "Huang Youzheng",
+          "score": "4-0"
+        },
+        {
+          "round": "Men's singles, quarter-final",
+          "winner": "Xue Fei",
+          "loser": "Li Tianyang",
+          "score": "4-3"
+        },
+        {
+          "round": "Men's singles, quarter-final",
+          "winner": "Xiang Peng",
+          "loser": "Ma Te",
+          "score": "4-1"
+        },
+        {
+          "round": "Men's singles, quarter-final",
+          "winner": "Lin Gaoyuan",
+          "loser": "Li Hechen",
+          "score": "4-0"
+        },
+        {
           "round": "Women's singles, last 16",
           "winner": "Wang Xiaotong",
           "loser": "Li Yihui",
@@ -35330,30 +35434,6 @@
           "winner": "Li Tianyang",
           "loser": "Cao Yantao",
           "score": "4-0"
-        },
-        {
-          "round": "Men's singles, last 16",
-          "winner": "Xue Fei",
-          "loser": "Liu Yebo",
-          "score": "4-1"
-        },
-        {
-          "round": "Men's singles, last 16",
-          "winner": "Huang Youzheng",
-          "loser": "Sun Zheng",
-          "score": "4-0"
-        },
-        {
-          "round": "Men's singles, last 16",
-          "winner": "Wen Ruibo",
-          "loser": "Liang Yanning",
-          "score": "4-0"
-        },
-        {
-          "round": "Men's singles, last 32",
-          "winner": "Ma Te",
-          "loser": "Zhao Zihao",
-          "score": "3-2"
         }
       ]
     },
