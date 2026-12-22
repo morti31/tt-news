@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:09:00Z",
+  "updated": "2026-12-22T12:20:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027, and the 2027 Feeders, checked 7 December 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1145,22 +1145,52 @@
   ],
   "fixtures": [
     {
-      "id": "wtt-3255-ttemsinglesfnl000100",
-      "event_id": "wtt-finals-hong-kong-2026",
-      "name": "WTT Finals Hong Kong: Hugo Calderano v Shunsuke Togami, men's singles, final",
-      "start": "2026-12-13T13:00:00Z",
-      "end": "2026-12-13T13:50:00Z",
-      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
-      "code": "TTEMSINGLES-----------FNL-000100----------",
-      "detail": "Table 1"
-    },
-    {
       "id": "cl-men-2026-12-18-dusseldorf-pontoise",
       "event_id": "ettu-cl-men-r16-2-2026",
       "name": "ETTU Champions League Men: Borussia Düsseldorf v Pontoise-Cergy, last 16, second leg",
       "start": "2026-12-18T18:00:00Z",
       "end": "2026-12-18T21:00:00Z",
       "source": "https://www.borussia-duesseldorf.com/profis/news/champions-league-borussia-vor-einzug-ins-viertelfinale"
+    },
+    {
+      "id": "cttsl-finals-2026-w-sf1",
+      "event_id": "cttsl-finals-2026",
+      "name": "China Super League Finals: Shandong Luneng v Huangshi Dongchu, women's semi-final",
+      "start": "2026-12-25T03:00:00Z",
+      "end": "2026-12-25T06:00:00Z",
+      "source": "https://k.sina.com.cn/article_7879995911_1d5af320706803agwn.html"
+    },
+    {
+      "id": "cttsl-finals-2026-w-sf2",
+      "event_id": "cttsl-finals-2026",
+      "name": "China Super League Finals: Shandong Weiqiao v Shanghai Centre, women's semi-final",
+      "start": "2026-12-25T11:00:00Z",
+      "end": "2026-12-25T14:00:00Z",
+      "source": "https://k.sina.com.cn/article_7879995911_1d5af320706803agwn.html"
+    },
+    {
+      "id": "cttsl-finals-2026-m-sf1",
+      "event_id": "cttsl-finals-2026",
+      "name": "China Super League Finals: Beijing Yidian Xindong v Shanghai Real Estate Group, men's semi-final",
+      "start": "2026-12-26T03:00:00Z",
+      "end": "2026-12-26T06:00:00Z",
+      "source": "https://k.sina.com.cn/article_7879995911_1d5af320706803agwn.html"
+    },
+    {
+      "id": "cttsl-finals-2026-m-sf2",
+      "event_id": "cttsl-finals-2026",
+      "name": "China Super League Finals: Shandong Weiqiao v Huangshi Dongchu, men's semi-final",
+      "start": "2026-12-26T11:00:00Z",
+      "end": "2026-12-26T14:00:00Z",
+      "source": "https://k.sina.com.cn/article_7879995911_1d5af320706803agwn.html"
+    },
+    {
+      "id": "cttsl-finals-2026-finals",
+      "event_id": "cttsl-finals-2026",
+      "name": "China Super League Finals: women's and men's finals",
+      "start": "2026-12-27T08:00:00Z",
+      "end": "2026-12-27T13:00:00Z",
+      "source": "https://k.sina.com.cn/article_7879995911_1d5af320706803agwn.html"
     }
   ]
 }
