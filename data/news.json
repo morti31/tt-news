@@ -8,7 +8,7 @@
       "kind": "Update",
       "lang": "Chinese",
       "headline": "Kuai Man, Zong Geman and Lin Gaoyuan reach Chinese Nationals singles quarter-finals",
-      "summary": "Kuai Man beat Fan Siqi 4-1 and Zong Geman edged Liu Ziling 4-3 in the women's last 16 in Fuzhou, while Lin Gaoyuan and Ma Te were among the men's winners.",
+      "summary": "Kuai Man beat Fan Siqi 4-1 and Zong Geman edged Liu Ziling 4-3 in the women's last 16 in Fuzhou, where Chen Yi, Shi Xunyao, Zhu Sibing and Fan Shuhan all won 4-0; Lin Gaoyuan and Ma Te were among the men's winners.",
       "published": "2026-12-22T05:00:00Z",
       "date": "2026-12-22",
       "event": "chinese-national-championships-2026",
@@ -28,6 +28,14 @@
         {
           "name": "Sina Sports: men's singles last 16 and quarter-finals (22 December, Chinese; AI-written summary)",
           "url": "https://k.sina.cn/article_5770329176_157f03c5800101cqks.html"
+        },
+        {
+          "name": "Sina Sports: women's last-16 results, Shi Xunyao 4-0 Zhu Ziyu (22 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b7gd.html"
+        },
+        {
+          "name": "Sina Sports: women's quarter-final line-up, Chen Yi 4-0 Jiang Yiyi (22 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b7di.html"
         }
       ],
       "matches": [
@@ -67,6 +75,82 @@
           "score": [
             4,
             3
+          ]
+        },
+        {
+          "label": "Women's singles, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Chen Yi",
+              "nat": "CHN"
+            },
+            {
+              "name": "Jiang Yiyi",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Fan Shuhan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chen Xianchang",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Zhu Sibing",
+              "nat": "CHN"
+            },
+            {
+              "name": "Bai Siwen",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "Women's singles, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shi Xunyao",
+              "nat": "CHN"
+            },
+            {
+              "name": "Zhu Ziyu",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            0
           ]
         },
         {
@@ -222,7 +306,7 @@
           ]
         }
       ],
-      "modified": "2026-12-22T07:58:00Z"
+      "modified": "2026-12-22T08:58:00Z"
     },
     {
       "id": "rankings-roundup-2026-12-21",
@@ -35075,6 +35159,30 @@
           "score": "4-3"
         },
         {
+          "round": "Women's singles, last 16",
+          "winner": "Chen Yi",
+          "loser": "Jiang Yiyi",
+          "score": "4-0"
+        },
+        {
+          "round": "Women's singles, last 16",
+          "winner": "Fan Shuhan",
+          "loser": "Chen Xianchang",
+          "score": "4-0"
+        },
+        {
+          "round": "Women's singles, last 16",
+          "winner": "Zhu Sibing",
+          "loser": "Bai Siwen",
+          "score": "4-0"
+        },
+        {
+          "round": "Women's singles, last 16",
+          "winner": "Shi Xunyao",
+          "loser": "Zhu Ziyu",
+          "score": "4-0"
+        },
+        {
           "round": "Men's singles, last 16",
           "winner": "Ma Te",
           "loser": "Yuan Licen",
@@ -35132,30 +35240,6 @@
           "round": "Men's singles, last 32",
           "winner": "Xie Yunxi",
           "loser": "Chen Yuanyu",
-          "score": "3-0"
-        },
-        {
-          "round": "Women's singles, last 32",
-          "winner": "Du Hanjing",
-          "loser": "Qin Yuxuan",
-          "score": "3-1"
-        },
-        {
-          "round": "Men's singles, last 32",
-          "winner": "Lin Gaoyuan",
-          "loser": "Min Ming",
-          "score": "3-2"
-        },
-        {
-          "round": "Women's singles, last 32",
-          "winner": "Wang Xiaotong",
-          "loser": "Sun Mingyang",
-          "score": "3-2"
-        },
-        {
-          "round": "Men's singles, last 32",
-          "winner": "Xiang Peng",
-          "loser": "Zhao Zhaoyan",
           "score": "3-0"
         }
       ]
