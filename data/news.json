@@ -36,6 +36,10 @@
         {
           "name": "Sina Sports: women's quarter-final line-up, Chen Yi 4-0 Jiang Yiyi (22 December, Chinese; AI-written summary)",
           "url": "https://k.sina.cn/article_7879995911_1d5af320706803b7di.html"
+        },
+        {
+          "name": "Sina Sports: Kuai Man's women's singles last 16 and quarter-final opponent, Wang Xiaotong 4-2 Li Yihui (22 December, Chinese; AI-written summary)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803b7lh.html"
         }
       ],
       "matches": [
@@ -304,9 +308,28 @@
             4,
             1
           ]
+        },
+        {
+          "label": "Women's singles, last 16",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Wang Xiaotong",
+              "nat": "CHN"
+            },
+            {
+              "name": "Li Yihui",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            2
+          ]
         }
       ],
-      "modified": "2026-12-22T08:58:00Z"
+      "modified": "2026-12-22T09:55:00Z"
     },
     {
       "id": "rankings-roundup-2026-12-21",
@@ -35148,6 +35171,12 @@
       "matches": [
         {
           "round": "Women's singles, last 16",
+          "winner": "Wang Xiaotong",
+          "loser": "Li Yihui",
+          "score": "4-2"
+        },
+        {
+          "round": "Women's singles, last 16",
           "winner": "Kuai Man",
           "loser": "Fan Siqi",
           "score": "4-1"
@@ -35235,12 +35264,6 @@
           "winner": "Ma Te",
           "loser": "Zhao Zihao",
           "score": "3-2"
-        },
-        {
-          "round": "Men's singles, last 32",
-          "winner": "Xie Yunxi",
-          "loser": "Chen Yuanyu",
-          "score": "3-0"
         }
       ]
     },
