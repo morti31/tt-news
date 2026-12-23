@@ -1,7 +1,7 @@
 {
  "id": "tleague-women",
  "auto": true,
- "updated": "2026-12-20T07:43:00Z",
+ "updated": "2026-12-23T13:07:00Z",
  "season": "2026-27",
  "source": {
   "name": "T.League",
@@ -21,6 +21,17 @@
     "rows": [
      {
       "pos": 1,
+      "team": "Nippon Life Red Elf",
+      "pts": 38,
+      "p": 15,
+      "w": 11,
+      "l": 4,
+      "for": 42,
+      "against": 20,
+      "diff": 22
+     },
+     {
+      "pos": 2,
       "team": "Nippon Paint Mallets",
       "pts": 38,
       "p": 16,
@@ -31,7 +42,7 @@
       "diff": 18
      },
      {
-      "pos": 2,
+      "pos": 3,
       "team": "Top Otome Pingpongs Nagoya",
       "pts": 35,
       "p": 16,
@@ -40,17 +51,6 @@
       "for": 40,
       "against": 30,
       "diff": 10
-     },
-     {
-      "pos": 3,
-      "team": "Nippon Life Red Elf",
-      "pts": 34,
-      "p": 14,
-      "w": 10,
-      "l": 4,
-      "for": 38,
-      "against": 20,
-      "diff": 18
      },
      {
       "pos": 4,
@@ -67,12 +67,12 @@
       "pos": 5,
       "team": "Kyushu Karina",
       "pts": 17,
-      "p": 16,
+      "p": 17,
       "w": 4,
-      "l": 12,
+      "l": 13,
       "for": 28,
-      "against": 42,
-      "diff": -14
+      "against": 46,
+      "diff": -18
      },
      {
       "pos": 6,
@@ -565,8 +565,11 @@
    "when": "2026-12-23T09:30:00Z",
    "home": "Nippon Life Red Elf",
    "away": "Kyushu Karina",
-   "score": null,
-   "status": "scheduled"
+   "score": [
+    4,
+    0
+   ],
+   "status": "finished"
   },
   {
    "when": "2026-12-24T09:30:00Z",
