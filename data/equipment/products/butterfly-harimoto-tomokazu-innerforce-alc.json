@@ -4,7 +4,47 @@
  "maker": "Butterfly",
  "kind": "blade",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "Zarshi rubber reviews (Japanese)",
+   "url": "https://rubber.blog.jp/archives/51958953.html",
+   "kind": "written",
+   "date": "2019-05",
+   "independent": true,
+   "verdict": "positive"
+  },
+  {
+   "source": "Shimary's equipment blog (Japanese)",
+   "url": "https://shimary.hatenablog.jp/entry/2022/01/17/152453",
+   "kind": "written",
+   "date": "2022-01",
+   "independent": true,
+   "verdict": "positive",
+   "ratings": {
+    "speed": 4,
+    "spin": 5
+   }
+  },
+  {
+   "source": "Fujitaku blog (Japanese)",
+   "url": "https://www.fujitaku-blog.com/harimoto-innerforce-alc",
+   "kind": "written",
+   "date": "2025-09",
+   "independent": true,
+   "verdict": "positive"
+  },
+  {
+   "source": "Teru's diary (Japanese)",
+   "url": "https://ameblo.jp/terus-diary/entry-12568236522.html",
+   "kind": "written",
+   "date": "2019-12",
+   "independent": true,
+   "verdict": "positive",
+   "ratings": {
+    "control": 5
+   }
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/36991.html",
  "type": "Offensive shakehand",
  "specs": [
