@@ -1,7 +1,196 @@
 {
-  "updated": "2026-12-23T14:10:00Z",
+  "updated": "2026-12-23T20:50:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "tleague-2026-27-nippon-life-red-elf-4-0-kyushu-karina-top-women",
+      "category": "Clubs",
+      "league": "t-league",
+      "kind": "Update",
+      "date": "2026-12-23",
+      "published": "2026-12-23T20:30:00Z",
+      "headline": "Nippon Life Red Elf beat Kyushu Karina 4-0 to go top of the women's T.League as Hina Hayata beats Miu Hirano",
+      "summary": "Nippon Life Red Elf won every rubber against Kyushu Karina at Yoyogi on Wednesday and lead the women's table on 38 points, ahead of Nippon Paint Mallets on difference.",
+      "body": [
+        "Nippon Life Red Elf won all four rubbers against Kyushu Karina at Tokyo's Yoyogi No 2 Gymnasium on Wednesday, taking a four-point 4-0 win that lifts them to the top of the women's T.League table on 38 points, level with Nippon Paint Mallets and ahead on game difference ([T.League](https://tleague.jp/schedule/detail.php?id=1374)).",
+        "Anne Uesawa and Asuka Sasao won the opening doubles 2-1 against Chiko Fujita and Narumi Shudo, 11-5, 8-11, 11-7. Hina Hayata then beat Miu Hirano 3-1, 8-11, 11-7, 11-6, 11-7, and Kaho Akae beat Saya Yamamuro 3-1. Sasao completed the sweep with a 3-0 win over Huang Yu-Jie. The tie drew a crowd of 890.",
+        "Kyushu Karina stay fifth on 17 points. Red Elf play Kinoshita Abyell Kanagawa at the same venue on Thursday, 24 December, at 9.30am UK time. The top two in the women's table reach the play-off final."
+      ],
+      "sources": [
+        {
+          "name": "T.League official site: Nippon Life Red Elf v Kyushu Karina, 23 December",
+          "url": "https://tleague.jp/schedule/detail.php?id=1374"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Women's T.League",
+          "event": "Japan T.League",
+          "sides": [
+            {
+              "name": "Nippon Life Red Elf",
+              "nat": "JPN"
+            },
+            {
+              "name": "Kyushu Karina",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ],
+          "domestic": true
+        }
+      ],
+      "league_table": {
+        "comp": "tleague-women",
+        "label": "T.League women's table",
+        "as_of": "After Red Elf v Kyushu Karina, 23 December",
+        "page": "/clubs/t-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Nippon Life Red Elf",
+                  "pts": 38,
+                  "p": 15,
+                  "w": 11,
+                  "l": 4,
+                  "for": 42,
+                  "against": 20,
+                  "diff": 22
+                },
+                {
+                  "pos": 2,
+                  "team": "Nippon Paint Mallets",
+                  "pts": 38,
+                  "p": 16,
+                  "w": 11,
+                  "l": 5,
+                  "for": 43,
+                  "against": 25,
+                  "diff": 18
+                },
+                {
+                  "pos": 3,
+                  "team": "Top Otome Pingpongs Nagoya",
+                  "pts": 35,
+                  "p": 16,
+                  "w": 11,
+                  "l": 5,
+                  "for": 40,
+                  "against": 30,
+                  "diff": 10
+                },
+                {
+                  "pos": 4,
+                  "team": "Kinoshita Abyell Kanagawa",
+                  "pts": 26,
+                  "p": 16,
+                  "w": 8,
+                  "l": 8,
+                  "for": 32,
+                  "against": 38,
+                  "diff": -6
+                },
+                {
+                  "pos": 5,
+                  "team": "Kyushu Karina",
+                  "pts": 17,
+                  "p": 17,
+                  "w": 4,
+                  "l": 13,
+                  "for": 28,
+                  "against": 46,
+                  "diff": -18
+                },
+                {
+                  "pos": 6,
+                  "team": "Kyoto Kaguya Rise",
+                  "pts": 12,
+                  "p": 16,
+                  "w": 3,
+                  "l": 13,
+                  "for": 20,
+                  "against": 46,
+                  "diff": -26
+                }
+              ]
+            }
+          ],
+          "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-20T03:00:00Z",
+              "home": "Kyushu Karina",
+              "away": "Kinoshita Abyell Kanagawa",
+              "score": [
+                2,
+                3
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-23T09:30:00Z",
+              "home": "Nippon Life Red Elf",
+              "away": "Kyushu Karina",
+              "score": [
+                4,
+                0
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-24T09:30:00Z",
+              "home": "Nippon Life Red Elf",
+              "away": "Kinoshita Abyell Kanagawa",
+              "status": "scheduled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "african-championships-2027-algiers-16-24-october",
+      "category": "International",
+      "kind": "Update",
+      "date": "2026-12-23",
+      "published": "2026-12-23T20:20:00Z",
+      "headline": "Algiers to host the 2027 African Table Tennis Championships from 16 to 24 October",
+      "summary": "ITTF Africa's 2027 calendar puts the continental championships in Algiers over nine days in October, with Algeria taking over from Tangier.",
+      "body": [
+        "The 2027 African Table Tennis Championships will be held in Algiers from 16 to 24 October, according to the 2027 calendar ITTF Africa published on Tuesday, [as reported by Sport News Africa](https://sportnewsafrica.com/en/news/table-tennis-algeria-wins-right-to-host-2027-african-championships/). Algeria's selection was agreed at the continental congress in Tangier in October 2026, [Sport News Africa adds](https://sportnewsafrica.com/en/alerts/algiers-to-host-2027-african-table-tennis-championships/). Algeria's award for 2027 had been [reported in October](https://karlobag.eu/en/sports/ittf-africa-names-2027-and-2028-hosts-nigeria-lands-african-championships-as-eve-dimez/), when Nigeria was named host of the 2028 championships in Lagos; the dates and Algiers as the host city are new.",
+        "Algiers takes over from Tangier, where Egypt beat Algeria 3-2 in the men's team final in October 2026 and Hana Goda and Dina Meshref beat Algeria's Jade and Tania Morice 3-0 in the women's doubles final. The calendar also lists regional championships in Ghana, Zambia, Gabon and Kenya between March and August 2027, and a WTT Contender in Lagos."
+      ],
+      "sources": [
+        {
+          "name": "Sport News Africa: Algeria wins right to host 2027 African Championships",
+          "url": "https://sportnewsafrica.com/en/news/table-tennis-algeria-wins-right-to-host-2027-african-championships/"
+        },
+        {
+          "name": "Sport News Africa: Algiers to host 2027 African Table Tennis Championships",
+          "url": "https://sportnewsafrica.com/en/alerts/algiers-to-host-2027-african-table-tennis-championships/"
+        },
+        {
+          "name": "Karlobag: ITTF Africa names 2027 and 2028 hosts",
+          "url": "https://karlobag.eu/en/sports/ittf-africa-names-2027-and-2028-hosts-nigeria-lands-african-championships-as-eve-dimez/"
+        }
+      ]
+    },
     {
       "id": "chinese-national-championships-2026-day8-review",
       "day": 8,

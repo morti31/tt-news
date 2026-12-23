@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:20:00Z",
+  "updated": "2026-12-23T20:50:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027, and the 2027 Feeders, checked 7 December 2026. Organisers may amend dates.",
   "events": [
     {
@@ -1094,6 +1094,17 @@
       "series": "National",
       "type": "National championships",
       "prestige": 3
+    },
+    {
+      "id": "african-championships-2027",
+      "name": "African Championships",
+      "start": "2027-10-16",
+      "end": "2027-10-24",
+      "city": "Algiers",
+      "country": "Algeria",
+      "series": "Continental",
+      "type": "Continental championships",
+      "prestige": 3
     }
   ],
   "tbc": [
@@ -1129,11 +1140,6 @@
     },
     {
       "name": "Pacific Games (Tahiti, 24 July to 7 August; table tennis dates to be confirmed)",
-      "year": 2027,
-      "series": "Continental"
-    },
-    {
-      "name": "African Championships (Algeria)",
       "year": 2027,
       "series": "Continental"
     },
