@@ -7,7 +7,7 @@ written by `tools/build_equipment.py` on every build: `/equipment/` (the hub, wi
 ## What makes it different (and what search should find)
 
 Only Eleven puts three things together: a critics' score worked out from published reviews, a speed, spin and control
-profile from what those reviews say, and the confirmed setups of the world top 50 women and men. Titles, descriptions
+profile from what those reviews say, and the confirmed setups of the world top 100 women and men. Titles, descriptions
 and links lead with those: "<maker> <product>: which pros use it, speed, spin and reviews" (with the score once there
 is one), "<player>'s bat" on profiles (linked to /equipment/pros.html#<player slug>), and "What the pros use".
 
@@ -25,7 +25,7 @@ is one), "<player>'s bat" on profiles (linked to /equipment/pros.html#<player sl
   are last resorts. Never guess a side or a product. `tools/equipment_names.py` tidies names written in capitals.
 - A setup string links to a product page when it matches the product's name or an alias (maker names and brackets are
   ignored). Unmatched products are listed as text until a product file exists: add one when a product is used by
-  two or more top-50 players, after confirming the maker.
+  two or more top-100 players, after confirming the maker.
 
 ## Reviews and the scores
 
@@ -42,13 +42,13 @@ is one), "<player>'s bat" on profiles (linked to /equipment/pros.html#<player sl
   durability; blades: speed, control, stiffness, feel, weight). A review's own number converts by halving a /10 score
   (round half up); words convert as very low 1, low 2, medium 3, high 4, very high 5. Leave out what it doesn't say.
 - The critics' score shows from 3 counted reviews and an attribute from 2 (Tom, 23 December 2026); each figure states how many reviews it rests on. A product page is indexed by
-  search once it has a score or 3 top-50 users; until then it carries noindex.
+  search once it has a score or 3 top-100 users; until then it carries noindex.
 
 ## Keeping it up to date
 
-- **Daily until phase 1 is complete, then weekly**: the "Eleven equipment hub" scheduled task (Claude usage) adds
-  reviews (most-used products first), confirms missing top-50 setups, fills product specs and maker pages, and adds
-  products that reach two top-50 users.
-- **Monthly**: re-confirm about a quarter of the top-50 setups, oldest first; re-run `python3 tools/equipment_butterfly.py`.
+- **Weekly (Mondays)**: the "Eleven equipment hub" scheduled task (Claude usage) adds
+  reviews (most-used products first), confirms missing top-100 setups, fills product specs and maker pages, and adds
+  products that reach two top-100 users.
+- **Monthly**: re-confirm about a quarter of the top-100 setups, oldest first; re-run `python3 tools/equipment_butterfly.py`.
 - **News runs**: a reported kit switch or sponsor change updates the player's `equipment` (UPDATE.md knock-on changes).
 - **Phase 2** (not built yet): reader ratings, a compare tool, a bat builder, equipment news, club-level products.
