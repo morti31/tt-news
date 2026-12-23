@@ -167,10 +167,12 @@
  "grip": "Shakehand",
  "style": "Two-winged drive attacker, inverted rubber on both sides",
  "equipment": {
-  "blade": "Butterfly Fan Zhendong ALC",
   "sponsor": "Butterfly",
-  "confirmed": "2026-12-03",
-  "source": "https://www.butterfly-global.com/en/sponsoring/detail/togami-shunsuke.html"
+  "confirmed": "2026-05-21",
+  "source": "https://www.butterfly-global.com/en/sponsoring/detail/togami-shunsuke.html",
+  "blade": "Fan Zhendong ALC",
+  "forehand": "Dignics 09C",
+  "backhand": "Zyre 03"
  },
  "notes": [
   {
@@ -181,5 +183,6 @@
    "date": "2026-12-21",
    "text": "Togami is missing from the super seeds for the 2027 All Japan Championships, which clash with WTT Champions Shanghai from 19 January."
   }
- ]
+ ],
+ "butterfly": "togami-shunsuke"
 }

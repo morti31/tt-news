@@ -442,6 +442,9 @@ def build(page, site, tag_items, hubs, R, roster, tg):
     for v_ in vids_by_name.values():
         v_.sort(key=lambda v: v["date"], reverse=True)
 
+    import build_equipment   # blades and rubbers on profiles link to the equipment hub
+    EQ_MATCH = build_equipment.matcher(build_equipment.load_products())
+
     for pid, p in profiles.items():
         ms = sorted(db.by_player.get(pid, []) + [m for m in continental_matches().get(pid, []) if not m.get("wo")],
                     key=lambda m: m.get("d") or "", reverse=True)
@@ -972,12 +975,18 @@ def build(page, site, tag_items, hubs, R, roster, tg):
             lis = "".join(f'<li><b>{club_pages.link(c["club"])}</b>{" · " + e(c["league"]) if c.get("league") else ""}<span class="pl-sub">{e(" to ".join(x for x in (str(c.get("from") or ""), str(c.get("to") or "")) if x) or ("Current" if c.get("current") else ""))}</span></li>' for c in reversed(clubs))
             club_list = f'<section class="hub-sec" id="club-history"><h2 class="section-title">Clubs</h2><ul class="pl-list">{lis}</ul></section>'
         eq = p.get("equipment") or {}
-        eq_rows = [(k, eq.get(x)) for k, x in (("Blade", "blade"), ("Forehand", "forehand"), ("Backhand", "backhand"), ("Sponsor", "sponsor")) if eq.get(x)]
+        eq_rows = [(k, eq.get(x)) for k, x in (("Blade", "blade"), ("Forehand", "forehand"), ("Backhand", "backhand")) if eq.get(x)]
+        eq_rows += [("Rubber", x) for x in eq.get("other") or []]
+        eq_rows += [("Sponsor", eq["sponsor"])] if eq.get("sponsor") else []
         eq_sec = ""
         if eq_rows:
             src = f' <a href="{e(eq["source"])}" rel="noopener">Source</a>' if eq.get("source") else ""
-            eq_sec = (f'<section class="panel"><h2 class="panel-title">Equipment</h2><dl class="pl-facts pl-eq">{"".join(f"<dt>{k}</dt><dd>{e(v)}</dd>" for k, v in eq_rows)}</dl>'
-                      f'<p class="small">Last confirmed {long_date(eq["confirmed"])}.{src} Players change equipment, so this can go out of date.</p></section>')
+            def kit(k, v):   # each blade and rubber links to its page in the equipment hub (tools/build_equipment.py)
+                pid = EQ_MATCH(v) if k != "Sponsor" else None
+                return f'<a href="/equipment/{pid}.html">{e(v)}</a>' if pid else e(v)
+            eq_sec = (f'<section class="panel" id="equipment"><h2 class="panel-title">{e(p["name"])}&#8217;s bat</h2><dl class="pl-facts pl-eq">{"".join(f"<dt>{k}</dt><dd>{kit(k, v)}</dd>" for k, v in eq_rows)}</dl>'
+                      f'<p class="small">{e(eq["note"]) + ". " if eq.get("note") else ""}Last confirmed {long_date(eq["confirmed"])}.{src} Players change equipment, so this can go out of date. '
+                      f'<a href="/equipment/pros.html#{e(p["slug"])}">What the pros use</a></p></section>')
 
         # ---- news: every story tagged with this player (any spelling the roster maps here)
         mine = slugs_for.get(f"/players/{p['slug']}.html", set()) | {slugify(p["name"])}

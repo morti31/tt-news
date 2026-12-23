@@ -252,7 +252,7 @@ To add a player (when someone enters the top 10, or later the top 20 and beyond)
 
 A story is never only a story. Before committing, apply what it changes everywhere else on the site, in the same commit:
 
-- **Player profiles**: an injury, withdrawal or comeback → add a dated item to that player's `notes` (e.g. {"date": "2026-11-03", "text": "Moregardh withdrew from WTT Champions Frankfurt with a shoulder strain."}), and remove notes that no longer apply; a club move → `clubs`; a new sponsor or blade → `equipment` with `confirmed` and `source`; a medal at a major championship → `honours`. Match results need nothing: the match sync adds them.
+- **Player profiles**: an injury, withdrawal or comeback → add a dated item to that player's `notes` (e.g. {"date": "2026-11-03", "text": "Moregardh withdrew from WTT Champions Frankfurt with a shoulder strain."}), and remove notes that no longer apply; a club move → `clubs`; a new sponsor, blade or rubber → `equipment` with `confirmed` and `source` (EQUIPMENT.md: the equipment hub reads it, and a product used by two or more top-50 players needs a product file); a medal at a major championship → `honours`. Match results need nothing: the match sync adds them.
 - **Event pages**: a named field or a withdrawal goes into `data/entries/<event id>.json` (see Entry lists); venue or date changes and champions go into `data/events.json` and the schedule; a finished event Eleven did not cover day by day gets its `story`.
 - **Club pages**: league results and table changes for the manual leagues (see Club leagues).
 - **Tags**: a player or competition the build does not know goes into `data/tag-registry.json`.

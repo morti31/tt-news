@@ -1,0 +1,54 @@
+# The equipment hub
+
+Built 22 and 23 December 2026 at Tom's request: a Rotten Tomatoes-style section for blades and rubbers. Pages are
+written by `tools/build_equipment.py` on every build: `/equipment/` (the hub, with filters), `/equipment/<slug>.html`
+(one product) and `/equipment/pros.html` (What the pros use). Player profiles link each blade and rubber to its page.
+
+## What makes it different (and what search should find)
+
+Only Eleven puts three things together: a critics' score worked out from published reviews, a speed, spin and control
+profile from what those reviews say, and the confirmed setups of the world top 50 women and men. Titles, descriptions
+and links lead with those: "<maker> <product>: which pros use it, speed, spin and reviews" (with the score once there
+is one), "<player>'s bat" on profiles (linked to /equipment/pros.html#<player slug>), and "What the pros use".
+
+## Data
+
+- **Products**: `data/equipment/products/<slug>.json`, format in the docstring of `tools/build_equipment.py`. The slug
+  is maker plus name (`butterfly-dignics-09c`). Specs and maker figures come only from the maker's own page; never
+  copy a maker's descriptions or photos. `aliases` are other spellings used in setups.
+- **Setups**: each player's `equipment` in `data/players/<slug>.json`: `blade`, `forehand`, `backhand` (or `other`
+  when the side isn't known), `sponsor`, `confirmed` (the source's own date, or the day Eleven checked an undated
+  source), `source`, and `<slot>_source` for a slot taken from a different source. Source order: the maker's
+  sponsorship page (Butterfly: `tools/equipment_butterfly.py`, using the bio's `"butterfly"` page slug; lists blade,
+  forehand, backhand in that order), the player's club or the player, then Table Tennis Reference
+  (tabletennis-reference.com/player/detail/<id>, labelled sides, undated) or a named news report. Wikipedia and shops
+  are last resorts. Never guess a side or a product. `tools/equipment_names.py` tidies names written in capitals.
+- A setup string links to a product page when it matches the product's name or an alias (maker names and brackets are
+  ignored). Unmatched products are listed as text until a product file exists: add one when a product is used by
+  two or more top-50 players, after confirming the maker.
+
+## Reviews and the scores
+
+- **Critics** are published reviews by independent reviewers: review sites, blogs, coaches and YouTube channels.
+  Not counted (`"independent": false`, listed but left out of the score): shops and distributors (Megaspin,
+  Tabletennis11, Butterfly's own sites such as butterflyonline.com), sponsored players and anyone paid by the maker.
+  Not collected at all: user-review databases and forum votes (Revspin, the TableTennisDaily product ratings, Table
+  Tennis Reference reviews); those are other sites' audience scores, and copying them breaches their terms. A
+  substantial forum review written by a known reviewer may count; a forum thread doesn't.
+- **Verdict**: positive or negative, from the review's own bottom line. A review that says most people should avoid
+  the product is negative even if it praises it for top players.
+- **Quote**: one exact line under 15 words, always with the link. Never more.
+- **Ratings**: 1 to 5 for each attribute the review addresses (rubbers: speed, spin, control, hardness, throw, weight,
+  durability; blades: speed, control, stiffness, feel, weight). A review's own number converts by halving a /10 score
+  (round half up); words convert as very low 1, low 2, medium 3, high 4, very high 5. Leave out what it doesn't say.
+- The critics' score shows from 5 counted reviews; an attribute shows from 3 reviews. A product page is indexed by
+  search once it has a score or 3 top-50 users; until then it carries noindex.
+
+## Keeping it up to date
+
+- **Daily until phase 1 is complete, then weekly**: the "Eleven equipment hub" scheduled task (Claude usage) adds
+  reviews (most-used products first), confirms missing top-50 setups, fills product specs and maker pages, and adds
+  products that reach two top-50 users.
+- **Monthly**: re-confirm about a quarter of the top-50 setups, oldest first; re-run `python3 tools/equipment_butterfly.py`.
+- **News runs**: a reported kit switch or sponsor change updates the player's `equipment` (UPDATE.md knock-on changes).
+- **Phase 2** (not built yet): reader ratings, a compare tool, a bat builder, equipment news, club-level products.

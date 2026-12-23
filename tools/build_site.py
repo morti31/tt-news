@@ -48,7 +48,7 @@ NAV = """<header class="masthead"><div class="wrap masthead-inner">
 <a class="wordmark" href="/" aria-label="Eleven home">Eleven<span class="ball" aria-hidden="true"></span></a>
 <nav aria-label="Sections"><ul class="sections">
 <li><a href="/">Home</a></li><li><a href="/events/">Tournaments</a></li><li><a href="/rankings.html">Players</a></li><li><a href="/clubs/">Club game</a></li>
-<li><a href="/features/">Analysis</a></li><li><a href="/guide/">Guide</a></li>
+<li><a href="/features/">Analysis</a></li><li><a href="/equipment/">Equipment</a></li><li><a href="/guide/">Guide</a></li>
 </ul></nav>
 <a class="kofi-btn" href="https://ko-fi.com/11tabletennis" target="_blank" rel="noopener" aria-label="Support Eleven on Ko-fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span>Support</span></a>
 <a class="sx-btn" href="/search.html" data-search-open aria-label="Search Eleven"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></a>
@@ -217,7 +217,7 @@ def hero(a):
 
 
 SECTIONS = [("/events/", ("/events", "/schedule")), ("/rankings.html", ("/players", "/rankings")), ("/clubs/", ("/clubs",)),
-            ("/features/", ("/features",)), ("/guide/", ("/guide",))]
+            ("/features/", ("/features",)), ("/equipment/", ("/equipment",)), ("/guide/", ("/guide",))]
 
 
 def nav_for(canonical, section=None):
@@ -1274,6 +1274,8 @@ def main():
         print("The Chop: skipped,", ex)
     purls, _ = build_players.build(page, SITE, TAG_ITEMS, HUBS, build_rankings.load(), ROSTER, TG)
     urls += purls
+    import build_equipment   # the equipment hub: blades, rubbers, reviews and what the pros use (EQUIPMENT.md)
+    urls += build_equipment.build(page, SITE, build_rankings.load(), {p["slug"]: f"/players/{p['slug']}.html" for p in ROSTER.pages.values()})
     import build_search   # site search: search-index.json and search.html (the full-text index is built by Pagefind after this)
     build_search.build(page, SITE, arts, EVENTS["events"], build_clubs.LEAGUES)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

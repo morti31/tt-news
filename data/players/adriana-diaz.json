@@ -10,10 +10,13 @@
  "grip": "Shakehand",
  "style": "Topspin and counter-attacker",
  "equipment": {
-  "blade": "Viscaria Super ALC",
   "sponsor": "Butterfly",
-  "confirmed": "2026-12-03",
-  "source": "https://revspin.net/shop/home/1374-adriana-diaz-pro-line-racket.html"
+  "confirmed": "2025-09-17",
+  "source": "https://www.butterfly-global.com/en/sponsoring/detail/diaz-adriana.html",
+  "blade": "Viscaria Super ALC",
+  "blade_source": "https://revspin.net/shop/home/1374-adriana-diaz-pro-line-racket.html",
+  "forehand": "Dignics 05",
+  "backhand": "Dignics 05"
  },
  "clubs": [
   {
@@ -262,5 +265,6 @@
   "https://en.wikipedia.org/wiki/Table_tennis_at_the_2023_Central_American_and_Caribbean_Games",
   "https://en.wikipedia.org/wiki/Table_tennis_at_the_2026_Central_American_and_Caribbean_Games"
  ],
- "checked": "2026-12-03"
+ "checked": "2026-12-03",
+ "butterfly": "diaz-adriana"
 }
