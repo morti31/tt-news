@@ -12,7 +12,7 @@
         const t = v.title.split("|").slice(0, 2).map((x) => x.trim()).join(", ");
         return `<figure class="video"><button type="button" class="yt" data-yt="${es(v.id)}" aria-label="Play video: ${es(t)}"><img src="https://i.ytimg.com/vi/${es(v.id)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span></button><figcaption>${es(t)}<span>Video: ${es(v.channel)}</span></figcaption></figure>`;
       }).join("");
-      d.innerHTML = `<section class="videos"><h2>${have.length ? "More from " : "Highlights from "}${es(vs[0].channel)}</h2><div class="video-grid">${items}</div></section>`;
+      d.innerHTML = `<section class="videos">${have.length ? `<h2>More from ${es(vs[0].channel)}</h2>` : ""}<div class="video-grid">${items}</div></section>`;
       const sec = d.closest("#watch");
       if (sec) sec.hidden = false;
     } catch (e) { /* nothing to add */ }
