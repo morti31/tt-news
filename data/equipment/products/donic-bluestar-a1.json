@@ -3,12 +3,40 @@
  "name": "Bluestar A1",
  "maker": "Donic",
  "kind": "rubber",
- "type": "Tensor rubber",
+ "type": "Tension rubber (grippy topsheet)",
  "aliases": [
   "Blue Star A1"
  ],
  "reviews": [],
- "specs": [],
- "checked": "2026-12-22",
- "needs": "maker's specifications and page"
+ "specs": [
+  [
+   "Technology",
+   "OPTE sponge"
+  ],
+  [
+   "Sponge hardness",
+   "52.5°"
+  ],
+  [
+   "Sponge thickness",
+   "2.0 mm, max"
+  ],
+  [
+   "Playing style",
+   "OFF, OFF+"
+  ],
+  [
+   "Sheet colour",
+   "Red, black, blue"
+  ]
+ ],
+ "checked": "2026-12-23",
+ "maker_url": "https://www.donic.com/en/DONIC-BLUESTAR-A1/000265120",
+ "maker_figures": {
+  "Speed": "Fast",
+  "Spin": "Extreme",
+  "Control": "Challenging",
+  "Hardness": "Hard"
+ },
+ "maker_scale": "Donic's own words"
 }

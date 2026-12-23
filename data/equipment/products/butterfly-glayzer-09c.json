@@ -4,7 +4,22 @@
  "maker": "Butterfly",
  "kind": "rubber",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "Racket Insight",
+   "url": "https://racketinsight.com/table-tennis/butterfly-glayzer-09c-review/",
+   "kind": "written",
+   "date": "2023-09",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "Its main advantages are a safe high arc, tons of control",
+   "ratings": {
+    "speed": 3,
+    "spin": 4,
+    "control": 4
+   }
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/06110.html",
  "type": "High friction high tension rubber",
  "specs": [

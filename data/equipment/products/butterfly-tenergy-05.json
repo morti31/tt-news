@@ -4,7 +4,36 @@
  "maker": "Butterfly",
  "kind": "rubber",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "Racket Insight",
+   "url": "https://racketinsight.com/table-tennis/butterfly-tenergy-05-review/",
+   "kind": "written",
+   "date": "2022-10",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "The Tenergy 05 is unique for its consistency and safety when looping",
+   "ratings": {
+    "speed": 4,
+    "spin": 5,
+    "control": 3
+   }
+  },
+  {
+   "source": "PingPongRuler",
+   "url": "https://pingpongruler.com/butterfly-tenergy-05-review/",
+   "kind": "written",
+   "date": "2021-10",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "one of the fastest and easiest to spin that we’ve tried",
+   "ratings": {
+    "speed": 5,
+    "spin": 5,
+    "control": 4
+   }
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/05800.html",
  "type": "High tension rubber",
  "specs": [

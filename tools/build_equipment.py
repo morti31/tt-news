@@ -27,7 +27,7 @@ import glob, html, json, os, re, unicodedata, datetime as dt
 
 e = html.escape
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-MIN_SCORE, MIN_ATTR = 5, 3
+MIN_SCORE, MIN_ATTR = 3, 2   # Tom, 23 Dec 2026: show a score from three counted reviews; every figure says how many it rests on
 ATTRS = {"rubber": [("speed", "Speed"), ("spin", "Spin"), ("control", "Control"), ("hardness", "Hardness"), ("throw", "Throw"),
                     ("weight", "Weight"), ("durability", "Durability")],
          "blade": [("speed", "Speed"), ("control", "Control"), ("stiffness", "Stiffness"), ("feel", "Feel"), ("weight", "Weight")]}
@@ -152,6 +152,19 @@ def short_date(iso):
         return iso[:4]
 
 
+def lc1(t):
+    """Lower-case the first word only, so names inside a type ("Chinese tacky rubber") keep their capitals."""
+    w = t.split(" ", 1)
+    return (w[0].lower() if w[0][1:2].islower() and w[0] not in ("Chinese", "Japanese", "German", "European") else w[0]) + (" " + w[1] if len(w) > 1 else "")
+
+
+def merged_pre(u):
+    m = {}
+    for pl, side in u:
+        m.setdefault(pl["slug"], [pl, []])[1].append(side)
+    return [tuple(v) for v in m.values()]
+
+
 def bar(level, small=False):
     return ('<span class="eq-bar' + (' sm' if small else '') + '" aria-hidden="true">' +
             "".join(f'<i class="{"on" if i <= level else ""}"></i>' for i in range(1, 6)) + "</span>")
@@ -162,13 +175,17 @@ def card(p, sc, used50, at, names):
     have = [a for a in at if a["mean"] is not None]
     ring = (f'<div class="eq-score"><span class="eq-ring"><b>{s}%</b></span><span>{n} reviews</span></div>' if s is not None else "")
     lines = "".join(f'<li><span>{e(a["label"])}</span>{bar(a["level"], True)}<em>{e(a["word"])}</em></li>' for a in have[:3])
+    figs = list((p.get("maker_figures") or {}).items())[:3]
+    mfig = ("" if lines or not figs else
+            f'<div class="eq-mfig"><span>{e(p["maker"])}&#8217;s figures</span><dl>' +
+            "".join(f"<div><dt>{e(k)}</dt><dd>{e(str(v))}</dd></div>" for k, v in figs) + "</dl></div>")
     who = (f'<p class="eq-who">{e(", ".join(names[:2]))}{f" and {len(names) - 2} more" if len(names) > 2 else ""}</p>' if names else "")
     status = "" if s is not None else f'<p class="eq-wait">{f"{n} review" + ("s" if n != 1 else "") + " so far" if n else "Reviews being gathered"}</p>'
     data = " ".join(f'data-{a["k"]}="{a["level"]}"' for a in at)
     return (f'<li class="eq-card" data-kind="{p["kind"]}" data-score="{s if s is not None else -1}" data-pros="{used50}" data-name="{e(p["name"].lower())}" {data}>'
             f'<a href="/equipment/{p["slug"]}.html"><div class="eq-card-head"><div><span class="eq-maker">{e(p["maker"])}</span>'
             f'<h3>{e(p["name"])}</h3><span class="eq-type">{e(p.get("type", ""))}</span></div>{ring}</div>'
-            f'{f"<ul class={chr(34)}eq-mini{chr(34)}>{lines}</ul>" if lines else ""}{status}'
+            f'{f"<ul class={chr(34)}eq-mini{chr(34)}>{lines}</ul>" if lines else ""}{mfig}{status}'
             + (f'<div class="eq-pros"><p><b>{used50}</b> of the world top 50 women and men use it</p>{who}</div>' if used50 else '<div class="eq-pros"><p>No top-50 player confirmed yet</p></div>')
             + '</a></li>')
 
@@ -239,13 +256,29 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
                      f'<div class="eq-crit none"><span class="eq-lab">Critics</span><b>–</b><span>{"Not enough independent reviews yet" if n else "Reviews being gathered"}{f" ({n} so far)" if n else ""}</span></div>')
         pros_box = (f'<a class="eq-usebox" href="#users"><b>{used50}</b><span>of the world top 50 women and men use it</span></a>' if used50 else "")
         summary = f'<p class="lede">{e(p["summary"])}</p>' if p.get("summary") else ""
+        # "At a glance": a plain account built only from the data on this page (no claims of Eleven's own)
+        hard = next((v for k, v in (p.get("specs") or []) if k.lower().startswith("sponge hardness")), None)
+        sides = {}
+        for pl, side in u:
+            if pl["rank"] and pl["rank"] <= 50:
+                for x in side if isinstance(side, list) else [side]:
+                    sides[x] = sides.get(x, 0) + 1
+        ranked = [pl for pl, _ in sorted(merged_pre(u), key=lambda x: x[0]["rank"] or 999) if pl["rank"] and pl["rank"] <= 50] if u else []
+        g1 = f'{e(p["maker"])}&#8217;s {e(p["name"])} is {"an" if (p.get("type") or "x")[0].lower() in "aeiou" else "a"} {e(lc1(p.get("type") or ("rubber" if p["kind"] == "rubber" else "blade")))}' + (f' with a {e(hard)} sponge' if hard else "") + "."
+        if used50:
+            nm = ", ".join(e(pl["name"]) for pl in ranked[:3])
+            sd = " and ".join(f'{c} on the {SIDE_WORD[k].lower()}' for k, c in sides.items() if k in ("forehand", "backhand"))
+            g1 += f' {used50} of the world top 50 women and men use it{f" ({sd})" if sd and p["kind"] == "rubber" else ""}, including {nm}.'
+        if n:
+            g1 += f' Eleven has counted {n} independent review{"s" if n != 1 else ""} so far: {pos} positive, {n - pos} negative.'
+        glance = f'<p class="eq-glance">{g1}</p>' if not p.get("summary") else ""
         kind_word = "Rubbers" if p["kind"] == "rubber" else "Blades"
         body = f"""<main class="wrap eq-page">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/equipment/">Equipment</a> / <a href="/equipment/#{p["kind"]}s">{kind_word}</a></nav>
 <div class="eq-top"><div>
 <p class="eq-kicker">{e(p["maker"])} · {e(p.get("type", ""))}</p>
 <h1>{e(p["name"])}</h1>
-{summary}
+{summary}{glance}
 <div class="eq-badges">{"".join(badges)}</div>
 </div>
 <aside class="eq-scores">{score_box}{pros_box}</aside></div>

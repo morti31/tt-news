@@ -5,7 +5,22 @@
  "kind": "rubber",
  "type": "Tensor rubber",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "Racket Insight",
+   "url": "https://racketinsight.com/table-tennis/yasaka-rakza-xx-review/",
+   "kind": "written",
+   "date": "2024-07",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "I think the Rakza XX is a great offering for most offensive players",
+   "ratings": {
+    "speed": 4,
+    "spin": 4,
+    "control": 4
+   }
+  }
+ ],
  "specs": [],
  "checked": "2026-12-22",
  "needs": "maker's specifications and page"

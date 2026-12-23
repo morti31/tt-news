@@ -4,7 +4,36 @@
  "maker": "Butterfly",
  "kind": "rubber",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "Racket Insight",
+   "url": "https://racketinsight.com/table-tennis/butterfly-tenergy-64-review/",
+   "kind": "written",
+   "date": "2022-11",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "What’s really unique about the Tenergy 64 is its acceleration",
+   "ratings": {
+    "speed": 5,
+    "spin": 4,
+    "control": 2
+   }
+  },
+  {
+   "source": "PingPongRuler",
+   "url": "https://pingpongruler.com/butterfly-tenergy-64-review/",
+   "kind": "written",
+   "date": "2022-09",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "it’s a good rubber to choose for your racket",
+   "ratings": {
+    "speed": 5,
+    "spin": 4,
+    "control": 4
+   }
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/05820.html",
  "type": "High tension rubber",
  "specs": [

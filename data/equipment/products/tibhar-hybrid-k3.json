@@ -3,10 +3,48 @@
  "name": "Hybrid K3",
  "maker": "Tibhar",
  "kind": "rubber",
- "type": "Hybrid rubber",
+ "type": "Hybrid rubber (tacky topsheet, tension sponge)",
  "aliases": [],
- "reviews": [],
- "specs": [],
- "checked": "2026-12-22",
- "needs": "maker's specifications and page"
+ "reviews": [
+  {
+   "source": "Racket Insight",
+   "url": "https://racketinsight.com/table-tennis/tibhar-hybrid-k3-review/",
+   "kind": "written",
+   "date": "2024-10",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "This rubber is a great offensive offering",
+   "ratings": {
+    "speed": 4,
+    "spin": 5,
+    "control": 3
+   }
+  }
+ ],
+ "specs": [
+  [
+   "Sponge hardness",
+   "53°"
+  ],
+  [
+   "Sponge thickness",
+   "2.0 mm, max"
+  ],
+  [
+   "Playing style",
+   "OFF+"
+  ],
+  [
+   "Sheet colour",
+   "Black, red"
+  ]
+ ],
+ "checked": "2026-12-23",
+ "maker_url": "https://tibhar.info/en/shop/hybrid-k3/",
+ "maker_figures": {
+  "Speed": "118",
+  "Spin": "130",
+  "Control": "100"
+ },
+ "maker_scale": "Tibhar's own scale"
 }

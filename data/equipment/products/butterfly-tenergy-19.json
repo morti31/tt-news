@@ -4,7 +4,22 @@
  "maker": "Butterfly",
  "kind": "rubber",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "Racket Insight",
+   "url": "https://racketinsight.com/table-tennis/butterfly-tenergy-19-review/",
+   "kind": "written",
+   "date": "2022-12",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "The Tenergy 19 is known as the controllable Tenergy",
+   "ratings": {
+    "speed": 4,
+    "spin": 4,
+    "control": 3
+   }
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/06090.html",
  "type": "High tension rubber",
  "specs": [

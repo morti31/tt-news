@@ -3,12 +3,29 @@
  "name": "Nuzn 55",
  "maker": "Andro",
  "kind": "rubber",
- "type": "Tensor rubber",
+ "type": "Tension rubber (grippy topsheet)",
  "aliases": [
   "NUZN 55"
  ],
  "reviews": [],
- "specs": [],
- "checked": "2026-12-22",
- "needs": "maker's specifications and page"
+ "specs": [
+  [
+   "Sponge hardness",
+   "55°"
+  ],
+  [
+   "Sponge thickness",
+   "2.0 mm, max"
+  ],
+  [
+   "Article number",
+   "110.021.102"
+  ],
+  [
+   "Sheet colour",
+   "Red, black"
+  ]
+ ],
+ "checked": "2026-12-23",
+ "maker_url": "https://www.andro.de/en/nuzn-55"
 }

@@ -41,7 +41,7 @@ is one), "<player>'s bat" on profiles (linked to /equipment/pros.html#<player sl
 - **Ratings**: 1 to 5 for each attribute the review addresses (rubbers: speed, spin, control, hardness, throw, weight,
   durability; blades: speed, control, stiffness, feel, weight). A review's own number converts by halving a /10 score
   (round half up); words convert as very low 1, low 2, medium 3, high 4, very high 5. Leave out what it doesn't say.
-- The critics' score shows from 5 counted reviews; an attribute shows from 3 reviews. A product page is indexed by
+- The critics' score shows from 3 counted reviews and an attribute from 2 (Tom, 23 December 2026); each figure states how many reviews it rests on. A product page is indexed by
   search once it has a score or 3 top-50 users; until then it carries noindex.
 
 ## Keeping it up to date

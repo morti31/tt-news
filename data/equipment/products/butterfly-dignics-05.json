@@ -4,7 +4,37 @@
  "maker": "Butterfly",
  "kind": "rubber",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "Racket Insight",
+   "url": "https://racketinsight.com/table-tennis/butterfly-dignics-05-review/",
+   "kind": "written",
+   "date": "2023-07",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "The strongest attributes of the Dignics 05 I found are its spin and power",
+   "ratings": {
+    "speed": 4,
+    "spin": 5,
+    "control": 4,
+    "hardness": 4
+   }
+  },
+  {
+   "source": "PingPongRuler",
+   "url": "https://pingpongruler.com/dignics-05-review/",
+   "kind": "written",
+   "date": "2022-09",
+   "independent": true,
+   "verdict": "negative",
+   "quote": "It doesn’t make sense to purchase Dignics 05 unless",
+   "ratings": {
+    "speed": 4,
+    "spin": 5,
+    "control": 4
+   }
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/06040.html",
  "type": "High tension rubber",
  "specs": [
