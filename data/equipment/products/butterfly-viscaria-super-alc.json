@@ -4,7 +4,25 @@
  "maker": "Butterfly",
  "kind": "blade",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "PingSunday",
+   "url": "https://pingsunday.com/butterfly-viscaria-super-alc-review/",
+   "kind": "written",
+   "independent": true,
+   "verdict": "positive",
+   "quote": "To sum up, Super Viscaria adds some ball holding time"
+  },
+  {
+   "source": "Megaspin (shop)",
+   "url": "https://www.megaspin.net/articles/1598/butterfly-viscaria-super-alc-review",
+   "kind": "written",
+   "independent": false,
+   "verdict": "positive",
+   "quote": "an excellent 5+2 composite blade",
+   "date": "2023-08"
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/37191.html",
  "type": "Offensive shakehand",
  "specs": [
