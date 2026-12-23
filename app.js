@@ -294,7 +294,7 @@
     // 1. The event on now, live from WTT's YouTube channel through the worker (fresher than the saved file)
     if (onHub) {
       try {
-        const d = await fetch(`/api/highlights?q=${encodeURIComponent(onHub.stream_q || `${onHub.city} ${onHub.year}`)}`).then((r) => r.json());
+        const d = await fetch(`/api/highlights?q=${encodeURIComponent(onHub.stream_q || `${onHub.city} ${onHub.year}`)}${onHub.stream_src ? `&src=${encodeURIComponent(onHub.stream_src)}` : ""}`).then((r) => r.json());
         const vids = (d.videos || []).filter((v) => v.id);
         if (vids.length >= 2) return drawWatch(pickFour(vids), onHub);
       } catch (e) { /* use the saved file */ }

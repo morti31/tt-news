@@ -489,8 +489,19 @@ const ROUNDS = { F: "final", Final: "final", SF: "semi-final", QF: "quarter-fina
 // Countries as Eleven names them, from the ITTF's federation names in its video titles
 const ittfTeam = (t) => ({ "Korea Republic": "South Korea", "Chinese Taipei": "Taiwan", "Hong Kong, China": "Hong Kong", "Hong Kong China": "Hong Kong", "USA": "United States" })[t.trim()] || t.trim();
 
-async function highlights(ctx, q) {
+async function highlights(ctx, q, src) {
   const words = String(q || "").toLowerCase().split(/[\s,]+/).filter(Boolean);
+  // An event whose stream comes from another channel ("stream_src", e.g. the Chinese and Korean National Championships):
+  // that channel's uploads (not its live streams), matched on the event's words when they appear in the titles
+  if (src && EXTRA_CHANNELS[src]) {
+    const [c, name] = EXTRA_CHANNELS[src];
+    let list = [];
+    try { list = streamList(await page(`${c}/videos`, ctx, 1800)); } catch (e) {}
+    const clips = list.filter((v) => !v.live && !v.upcoming && !/^\s*LIVE\b/i.test(v.title));
+    const hit = clips.filter((v) => words.length && words.every((w) => v.title.toLowerCase().includes(w)));
+    return { videos: (hit.length ? hit : words.length ? [] : clips).slice(0, 24).map((v) => ({ id: v.id, title: v.title, gender: "X", channel: name })),
+             all: clips.slice(0, 30).map((v) => v.title), ...(list.length ? {} : { detail: "YouTube listed no videos" }) };
+  }
   const out = [];
   const lists = await Promise.all([[CHANNEL, "World Table Tennis"], [ITTF_CHANNEL, "ITTF"]].map(async ([c, name]) => {
     try { return streamList(await page(`${c}/videos`, ctx, 1800)).map((v) => ({ ...v, channel: name })); } catch (e) { return []; }
@@ -721,7 +732,7 @@ export default {
     }
     if (url.pathname === "/api/highlights") {
       try {
-        return json(await highlights(ctx, url.searchParams.get("q")), 200, 600);
+        return json(await highlights(ctx, url.searchParams.get("q"), url.searchParams.get("src")), 200, 600);
       } catch (err) {
         return json({ videos: [], detail: String(err.message || err) }, 200, 60);
       }
