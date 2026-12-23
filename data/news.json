@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-23T05:55:00Z",
+  "updated": "2026-12-23T08:55:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "chinese-national-championships-2026-day8-results",
+      "category": "International",
+      "kind": "Update",
+      "lang": "Chinese",
+      "headline": "Kuai Man and Shi Xunyao meet in the Chinese Nationals women's singles final; Lin Gaoyuan plays Wen Ruibo for the men's title",
+      "summary": "Lin Gaoyuan beat Xiang Peng 4-0 and Wen Ruibo beat Xue Fei 4-2 in the men's semi-finals in Fuzhou, and Kuai Man beat Guo Ruichen 4-1 and Shi Xunyao beat Chen Yi 4-2 in the women's.",
+      "published": "2026-12-23T08:55:00Z",
+      "date": "2026-12-23",
+      "event": "chinese-national-championships-2026",
+      "sources": [
+        {
+          "name": "Sina Sports: Kuai Man into the women's singles final (23 December, Chinese)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803bdpk.html"
+        },
+        {
+          "name": "Sina Sports: women's singles semi-finals, final line-up (23 December, Chinese)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803bep1.html"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Men's singles, semi-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Lin Gaoyuan",
+              "nat": "CHN"
+            },
+            {
+              "name": "Xiang Peng",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "Men's singles, semi-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Wen Ruibo",
+              "nat": "CHN"
+            },
+            {
+              "name": "Xue Fei",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            2
+          ]
+        },
+        {
+          "label": "Women's singles, semi-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Kuai Man",
+              "nat": "CHN"
+            },
+            {
+              "name": "Guo Ruichen",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            1
+          ]
+        },
+        {
+          "label": "Women's singles, semi-final",
+          "event": "Chinese National Championships, Fuzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shi Xunyao",
+              "nat": "CHN"
+            },
+            {
+              "name": "Chen Yi",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            4,
+            2
+          ]
+        }
+      ]
+    },
     {
       "id": "tleague-2026-27-hayata-returns-matsushima-okayama-weekend",
       "category": "Clubs",
@@ -35801,6 +35900,12 @@
       "matches": [
         {
           "round": "Women's singles, semi-final",
+          "winner": "Shi Xunyao",
+          "loser": "Chen Yi",
+          "score": "4-2"
+        },
+        {
+          "round": "Women's singles, semi-final",
           "winner": "Kuai Man",
           "loser": "Guo Ruichen",
           "score": "4-1"
@@ -35887,12 +35992,6 @@
           "round": "Men's singles, last 16",
           "winner": "Huang Youzheng",
           "loser": "Sun Zheng",
-          "score": "4-0"
-        },
-        {
-          "round": "Women's singles, last 16",
-          "winner": "Shi Xunyao",
-          "loser": "Zhu Ziyu",
           "score": "4-0"
         }
       ]
