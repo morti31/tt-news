@@ -8,14 +8,34 @@
  "clubs": [],
  "honours": [
   {
+   "year": 2026,
+   "event": "Asian Games, team",
+   "result": "Silver"
+  },
+  {
    "year": 2025,
    "event": "US Smash, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "World Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "World Cup, singles",
    "result": "Bronze"
   },
   {
    "year": 2024,
    "event": "World Team Championships",
    "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Asian Championships, team",
+   "result": "Gold"
   },
   {
    "year": 2023,
@@ -31,15 +51,65 @@
    "year": 2022,
    "event": "Singapore Smash, women's doubles",
    "result": "Silver"
+  },
+  {
+   "year": 2021,
+   "event": "World Championships, women's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2020,
+   "event": "Olympic Games, mixed doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2020,
+   "event": "Olympic Games, team",
+   "result": "Silver"
+  },
+  {
+   "year": 2020,
+   "event": "Olympic Games, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2020,
+   "event": "World Cup, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "World Championships, women's doubles",
+   "result": "Silver"
+  },
+  {
+   "year": 2018,
+   "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2017,
+   "event": "World Championships, women's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2016,
+   "event": "Olympic Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2016,
+   "event": "World Team Championships",
+   "result": "Silver"
   }
  ],
  "sources": [
+  "https://en.wikipedia.org/wiki/Mima_Ito",
   "https://www.worldtabletennis.com/playerDescription?playerId=117821",
   "https://www.allabouttabletennis.com/world-championships-2022-womens-team-event.html",
   "https://en.wikipedia.org/wiki/2024_World_Team_Table_Tennis_Championships"
  ],
- "checked": "2026-11-06",
- "stub": true,
+ "checked": "2026-12-23",
  "notes": [
   {
    "date": "2026-12-21",
@@ -52,5 +122,13 @@
   "backhand": "Moristo SP",
   "confirmed": "2026-12-23",
   "source": "https://tabletennis-reference.com/player/detail/49"
- }
+ },
+ "birthplace": "Iwata, Shizuoka, Japan",
+ "height_cm": 152,
+ "grip": "Shakehand",
+ "style": "Right-handed counter-hitter with short pimples on the backhand",
+ "background": [
+  "Ito won the Olympic mixed doubles title with Jun Mizutani in Tokyo in 2021, Japan's first Olympic table tennis gold, and added team silver and singles bronze at the same Games. Five years earlier, aged 15, she had won team bronze in Rio.",
+  "She first made headlines at 13, when she and Miu Hirano won the 2014 German Open doubles, the youngest pair to win a World Tour doubles title. Known for her flat, fast hitting and short-pimpled backhand, she climbed to world No 2 in April 2020, was left out of Japan's Paris 2024 squad, and came back to win singles bronze at the 2025 World Championships in Doha."
+ ]
 }

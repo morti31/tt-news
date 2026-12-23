@@ -29,6 +29,21 @@
    "result": "Silver"
   },
   {
+   "year": 2025,
+   "event": "World Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "World Cup, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2025,
+   "event": "Mixed Team World Cup",
+   "result": "Gold"
+  },
+  {
    "year": 2024,
    "event": "World Team Championships",
    "result": "Gold"
@@ -49,6 +64,21 @@
    "result": "Silver"
   },
   {
+   "year": 2024,
+   "event": "WTT Champions Incheon, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2024,
+   "event": "Mixed Team World Cup",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "World Championships, singles",
+   "result": "Bronze"
+  },
+  {
    "year": 2022,
    "event": "World Team Championships",
    "result": "Gold"
@@ -57,9 +87,45 @@
    "year": 2022,
    "event": "Singapore Smash, singles",
    "result": "Bronze"
+  },
+  {
+   "year": 2022,
+   "event": "Asian Games, team",
+   "result": "Gold"
+  },
+  {
+   "year": 2021,
+   "event": "World Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2021,
+   "event": "World Championships, men's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "World Championships, singles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "World Championships, men's doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2019,
+   "event": "Asian Championships, men's doubles",
+   "result": "Gold"
+  },
+  {
+   "year": 2018,
+   "event": "Asian Games, team",
+   "result": "Gold"
   }
  ],
  "sources": [
+  "https://en.wikipedia.org/wiki/Liang_Jingkun",
   "https://www.worldtabletennis.com/playerDescription?playerId=119588",
   "https://www.allabouttabletennis.com/world-championships-2022-mens-team-event.html",
   "https://en.wikipedia.org/wiki/2024_World_Team_Table_Tennis_Championships",
@@ -68,8 +134,7 @@
   "https://news.qq.com/rain/a/20261128A0BVNO00",
   "https://k.sina.cn/article_7879995911_1d5af3207068039jmh.html"
  ],
- "checked": "2026-11-10",
- "stub": true,
+ "checked": "2026-12-23",
  "notes": [
   {
    "date": "2026-11-20",
@@ -86,5 +151,12 @@
   "backhand": "Neo Hurricane 3",
   "confirmed": "2026-12-23",
   "source": "https://tabletennis-reference.com/player/detail/2093"
- }
+ },
+ "birthplace": "Tangshan, Hebei, China",
+ "height_cm": 174,
+ "grip": "Shakehand",
+ "background": [
+  "Liang comes from Tangshan in Hebei and was first picked for the World Championships at 19, in 2015. He has won the men's singles bronze at four World Championships in a row (2019, 2021, 2023 and 2025), beating Fan Zhendong on the way to the semi-finals in 2019, and was part of China's world title-winning teams in 2022, 2024 and 2026.",
+  "His biggest WTT singles title came at WTT Champions Incheon in 2024, where he beat Hugo Calderano 4-1 in the final, and he reached a career-high world No 2 in July 2024. He plays his club table tennis in Russia for Fakel Gazprom Orenburg."
+ ]
 }

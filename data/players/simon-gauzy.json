@@ -18,23 +18,65 @@
    "result": "Bronze"
   },
   {
+   "year": 2025,
+   "event": "European Championships, team",
+   "result": "Gold"
+  },
+  {
    "year": 2024,
    "event": "World Team Championships",
+   "result": "Silver"
+  },
+  {
+   "year": 2024,
+   "event": "Olympic Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2024,
+   "event": "European Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2023,
+   "event": "European Games, team",
+   "result": "Bronze"
+  },
+  {
+   "year": 2020,
+   "event": "European Championships, mixed doubles",
+   "result": "Bronze"
+  },
+  {
+   "year": 2016,
+   "event": "European Championships, singles",
+   "result": "Silver"
+  },
+  {
+   "year": 2015,
+   "event": "European Games, team",
    "result": "Silver"
   }
  ],
  "sources": [
+  "https://en.wikipedia.org/wiki/Simon_Gauzy",
   "https://www.worldtabletennis.com/playerDescription?playerId=112062",
   "https://en.wikipedia.org/wiki/2024_World_Team_Table_Tennis_Championships",
   "https://en.wikipedia.org/wiki/2026_World_Team_Table_Tennis_Championships"
  ],
- "checked": "2026-11-06",
- "stub": true,
+ "checked": "2026-12-23",
  "equipment": {
   "blade": "Synteliac VCI OFF",
   "forehand": "Nuzn 55",
   "backhand": "Nuzn 55",
   "confirmed": "2026-12-22",
   "source": "https://tabletennis-reference.com/player/detail/109"
- }
+ },
+ "birthplace": "Toulouse, France",
+ "height_cm": 182,
+ "grip": "Shakehand",
+ "background": [
+  "Gauzy, from Toulouse, reached world No 8 in November 2017, a year after winning European singles silver in Budapest.",
+  "He has since been a mainstay of the French team that won Olympic team bronze in Paris in 2024, World team silver in Busan the same year and the European team title in Zadar in 2025. He has played his club table tennis in Germany for TTF Liebherr Ochsenhausen."
+ ]
 }
