@@ -6,12 +6,43 @@
  "born": "1991-07-22",
  "hand": "Right",
  "clubs": [],
- "honours": [],
+ "honours": [
+  {
+   "year": 2024,
+   "event": "African Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2023,
+   "event": "African Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2015,
+   "event": "African Championships, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2015,
+   "event": "African Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2013,
+   "event": "Mediterranean Games, singles",
+   "result": "Gold"
+  },
+  {
+   "year": 2011,
+   "event": "African Games, singles",
+   "result": "Gold"
+  }
+ ],
  "sources": [
+  "https://en.wikipedia.org/wiki/Omar_Assar",
   "https://www.worldtabletennis.com/playerDescription?playerId=100696"
  ],
- "checked": "2026-11-06",
- "stub": true,
+ "checked": "2026-12-23",
  "butterfly": "assar-omar",
  "equipment": {
   "sponsor": "Butterfly",
@@ -21,5 +52,12 @@
   "backhand": "Dignics 05",
   "blade": "Timo Boll ALC",
   "blade_source": "https://tabletennis-reference.com/player/detail/116"
- }
+ },
+ "birthplace": "Desouk, Egypt",
+ "height_cm": 194,
+ "grip": "Shakehand",
+ "background": [
+  "Assar, from Desouk in the Nile Delta, has won the African Games singles title three times (2011, 2015 and 2023) and the African Championships singles in 2015 and 2024, as well as the 2013 Mediterranean Games.",
+  "He reached the Olympic quarter-finals in Tokyo, losing to Ma Long, after earlier appearances in London and Rio, and climbed to a career-high world No 13 in May 2024."
+ ]
 }
