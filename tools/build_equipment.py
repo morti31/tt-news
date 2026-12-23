@@ -3,7 +3,7 @@
 Inputs (EQUIPMENT.md has the rules):
   data/equipment/products/<slug>.json   one blade or rubber: maker, kind, type, specs, maker figures, reviews
   data/players/*.json "equipment"       each player's setup with a source and the date it was confirmed
-  data/rankings.json                    the world top 50 women and men, for "used by" and What the pros use
+  data/rankings.json                    the world top 100 women and men, for "used by" and What the pros use
 
 Everything shown is worked out here on every build: the critics' score (share of independent reviews that are
 positive, shown from five counted reviews), each attribute's level (the mean of the reviews that rate it, shown from
@@ -27,6 +27,7 @@ import glob, html, json, os, re, unicodedata, datetime as dt
 
 e = html.escape
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+TOP = 100   # Tom, 23 Dec 2026: "What the pros use" covers the world top 100 women and men
 MIN_SCORE, MIN_ATTR = 3, 2   # Tom, 23 Dec 2026: show a score from three counted reviews; every figure says how many it rests on
 ATTRS = {"rubber": [("speed", "Speed"), ("spin", "Spin"), ("control", "Control"), ("hardness", "Hardness"), ("throw", "Throw"),
                     ("weight", "Weight"), ("durability", "Durability")],
@@ -186,7 +187,7 @@ def card(p, sc, used50, at, names):
             f'<a href="/equipment/{p["slug"]}.html"><div class="eq-card-head"><div><span class="eq-maker">{e(p["maker"])}</span>'
             f'<h3>{e(p["name"])}</h3><span class="eq-type">{e(p.get("type", ""))}</span></div>{ring}</div>'
             f'{f"<ul class={chr(34)}eq-mini{chr(34)}>{lines}</ul>" if lines else ""}{mfig}{status}'
-            + (f'<div class="eq-pros"><p><b>{used50}</b> of the world top 50 women and men use it</p>{who}</div>' if used50 else '<div class="eq-pros"><p>No top-50 player confirmed yet</p></div>')
+            + (f'<div class="eq-pros"><p><b>{used50}</b> of the world top {TOP} women and men use it</p>{who}</div>' if used50 else f'<div class="eq-pros"><p>No top-{TOP} player confirmed yet</p></div>')
             + '</a></li>')
 
 
@@ -198,7 +199,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
     for old in glob.glob(os.path.join(ROOT, "equipment", "*.html")):
         os.remove(old)
     players, users = setups(products, rankings, roster_urls)
-    top = [pl for pl in players if pl["rank"] and pl["rank"] <= 50]
+    top = [pl for pl in players if pl["rank"] and pl["rank"] <= TOP]
     urls = []
     today = dt.date.today().isoformat()
 
@@ -210,7 +211,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
     for slug, p in products.items():
         sc, at = score(p), attrs(p)
         u = users.get(slug, [])
-        used50 = len({pl["slug"] for pl, _ in u if pl["rank"] and pl["rank"] <= 50})
+        used50 = len({pl["slug"] for pl, _ in u if pl["rank"] and pl["rank"] <= TOP})
         info[slug] = (sc, at, u, used50)
 
     # ---- product pages
@@ -255,21 +256,21 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
             badges.append(f'<span class="eq-badge">Released {e(str(p["released"]))}</span>')
         score_box = (f'<div class="eq-crit"><span class="eq-lab">Critics</span><b>{s}%</b><span>positive, from {n} independent reviews</span></div>' if s is not None else
                      f'<div class="eq-crit none"><span class="eq-lab">Critics</span><b>–</b><span>{"Not enough independent reviews yet" if n else "Reviews being gathered"}{f" ({n} so far)" if n else ""}</span></div>')
-        pros_box = (f'<a class="eq-usebox" href="#users"><b>{used50}</b><span>of the world top 50 women and men use it</span></a>' if used50 else "")
+        pros_box = (f'<a class="eq-usebox" href="#users"><b>{used50}</b><span>of the world top {TOP} women and men use it</span></a>' if used50 else "")
         summary = f'<p class="lede">{e(p["summary"])}</p>' if p.get("summary") else ""
         # "At a glance": a plain account built only from the data on this page (no claims of Eleven's own)
         hard = next((v for k, v in (p.get("specs") or []) if k.lower().startswith("sponge hardness")), None)
         sides = {}
         for pl, side in u:
-            if pl["rank"] and pl["rank"] <= 50:
+            if pl["rank"] and pl["rank"] <= TOP:
                 for x in side if isinstance(side, list) else [side]:
                     sides[x] = sides.get(x, 0) + 1
-        ranked = [pl for pl, _ in sorted(merged_pre(u), key=lambda x: x[0]["rank"] or 999) if pl["rank"] and pl["rank"] <= 50] if u else []
+        ranked = [pl for pl, _ in sorted(merged_pre(u), key=lambda x: x[0]["rank"] or 999) if pl["rank"] and pl["rank"] <= TOP] if u else []
         g1 = f'{e(p["maker"])}&#8217;s {e(p["name"])} is {"an" if (p.get("type") or "x")[0].lower() in "aeiou" else "a"} {e(lc1(p.get("type") or ("rubber" if p["kind"] == "rubber" else "blade")))}' + (f' with a {e(hard)} sponge' if hard else "") + "."
         if used50:
             nm = ", ".join(e(pl["name"]) for pl in ranked[:3])
             sd = " and ".join(f'{c} on the {SIDE_WORD[k].lower()}' for k, c in sides.items() if k in ("forehand", "backhand"))
-            g1 += f' {used50} of the world top 50 women and men use it{f" ({sd})" if sd and p["kind"] == "rubber" else ""}, including {nm}.'
+            g1 += f' {used50} of the world top {TOP} women and men use it{f" ({sd})" if sd and p["kind"] == "rubber" else ""}, including {nm}.'
         if n:
             g1 += f' Eleven has counted {n} independent review{"s" if n != 1 else ""} so far: {pos} positive, {n - pos} negative.'
         glance = f'<p class="eq-glance">{g1}</p>' if not p.get("summary") else ""
@@ -304,11 +305,11 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 </main>"""
         url = f"{site}/equipment/{slug}.html"
         # Search (Tom, 22 December 2026): rank for what only Eleven has, the critics' score and which top players use it.
-        # Indexed once a page has a critics' score or three top-50 users; thinner pages wait (AdSense refused thin pages).
+        # Indexed once a page has a critics' score or three top-100 users; thinner pages wait (AdSense refused thin pages).
         indexable = s is not None or used50 >= 3
-        names = [pl["name"] for pl, _ in u_sorted if pl["rank"] and pl["rank"] <= 50]
+        names = [pl["name"] for pl, _ in u_sorted if pl["rank"] and pl["rank"] <= TOP]
         names = list(dict.fromkeys(names))
-        used = (f"used by {', '.join(names[:3])}{' and ' + str(len(names) - 3) + ' more of the world top 50' if len(names) > 3 else ''}" if names else "")
+        used = (f"used by {', '.join(names[:3])}{' and ' + str(len(names) - 3) + f' more of the world top {TOP}' if len(names) > 3 else ''}" if names else "")
         lead = f"{s}% positive from {n} independent reviews" + (f", {used}" if used else "") if s is not None else used
         desc = (f"{p['maker']} {p['name']}: {lead}. " if lead else f"{p['maker']} {p['name']}. ") + "How it plays for speed, spin and control, and the maker's details."
         title = (f"{p['maker']} {p['name']} review: {s}% critics' score, speed, spin and who uses it" if s is not None
@@ -326,7 +327,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
     # ---- the hub
     order = sorted(products, key=lambda k: (-(info[k][0][0] if info[k][0][0] is not None else -1), -info[k][3], products[k]["name"]))
     def top_names(k):
-        return list(dict.fromkeys(pl["name"] for pl, _ in sorted(info[k][2], key=lambda x: x[0]["rank"] or 999) if pl["rank"] and pl["rank"] <= 50))
+        return list(dict.fromkeys(pl["name"] for pl, _ in sorted(info[k][2], key=lambda x: x[0]["rank"] or 999) if pl["rank"] and pl["rank"] <= TOP))
     cards = "".join(card(products[k], info[k][0], info[k][3], info[k][1], top_names(k)) for k in order)
     reviewed = sum(1 for k in products if info[k][0][0] is not None)
     lvl_opts = '<option value="0">Any</option><option value="3">Medium and above</option><option value="4">High and above</option><option value="5">Very high</option>'
@@ -343,7 +344,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 </form>
 <p class="small eq-count" aria-live="polite"></p>
 <ul class="eq-cards" id="eq-cards">{cards}</ul>
-<section class="eq-pros-band"><div><p class="eq-kicker">What the pros use</p><h2>The blades and rubbers of the world top 50, women and men</h2>
+<section class="eq-pros-band"><div><p class="eq-kicker">What the pros use</p><h2>The blades and rubbers of the world top {TOP}, women and men</h2>
 <p>{tw} women&#8217;s and {tm} men&#8217;s setups confirmed so far, each with a source and a date.</p><a class="eq-btn" href="/equipment/pros.html">See the full list</a></div></section>
 <p class="small">How the scores work: each published review is read and counted as positive or negative; the critics&#8217; score is the share that are positive, shown once there are {MIN_SCORE} independent reviews. Shop and sponsored reviews are listed but not counted. Speed, spin and the other attributes come from what each review says, shown once {MIN_ATTR} reviews cover them. {reviewed} of {len(products)} products have a score so far.</p>
 </main>
@@ -385,7 +386,7 @@ f.addEventListener('change',run);f.querySelectorAll('.eq-kinds button').forEach(
             mx = rows[0][0] if rows else 1
             lis = "".join(f'<li><span>{plink(pid, nm)}</span>'
                           f'<span class="eq-hbar"><i style="width:{round(100 * c / mx)}%"></i></span><b>{c}</b></li>' for c, nm, pid in rows[:8])
-            cols.append(f'<div><h3>{gl}<span class="meta">{known} of 50 confirmed</span></h3>{('<ol class="eq-count-list">' + lis + '</ol>') if lis else "<p>None confirmed yet.</p>"}</div>')
+            cols.append(f'<div><h3>{gl}<span class="meta">{known} of {TOP} confirmed</span></h3>{('<ol class="eq-count-list">' + lis + '</ol>') if lis else "<p>None confirmed yet.</p>"}</div>')
         blocks.append(f'<section class="hub-sec" id="{side}"><h2 class="section-title">{label}</h2><div class="eq-gcols">{"".join(cols)}</div></section>')
 
     def cell(pl, side):
@@ -402,15 +403,15 @@ f.addEventListener('change',run);f.querySelectorAll('.eq-kinds button').forEach(
     body = f"""<main class="wrap eq-pros-page">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/equipment/">Equipment</a> / What the pros use</nav>
 <section class="sched-head"><div><h1>What the pros use</h1>
-<p class="lede">The blades and rubbers of the world top 50 women and men. Every setup has a source and the date it was last confirmed; players whose setup can&#8217;t be confirmed are left out rather than guessed.</p></div></section>
+<p class="lede">The blades and rubbers of the world top {TOP} women and men. Every setup has a source and the date it was last confirmed; players whose setup can&#8217;t be confirmed are left out rather than guessed.</p></div></section>
 <nav class="eq-jump" aria-label="On this page"><a href="#forehand">Forehand rubbers</a><a href="#backhand">Backhand rubbers</a><a href="#blade">Blades</a><a href="#setups">Every setup</a></nav>
 {"".join(blocks)}
 <section class="hub-sec" id="setups"><h2 class="section-title">Every setup</h2><div class="eq-gcols">{"".join(tables)}</div>
 <p class="small">Players change rubbers often and some use custom blades, so a setup can go out of date between checks. Rankings from {e(str((rankings or {}).get("date", "")))}.</p></section>
 </main>"""
     open(os.path.join(ROOT, "equipment", "pros.html"), "w", encoding="utf-8").write(
-        page("What the pros use: the blades and rubbers of the top 50 table tennis players | Eleven",
-             f"The bats of the world's best table tennis players: blade, forehand and backhand rubber for the top 50 women and men, from {top[0]['name'] if top else 'the No 1'} down, each with a source and date.",
+        page("What the pros use: the blades and rubbers of the top 100 table tennis players | Eleven",
+             f"The bats of the world's best table tennis players: blade, forehand and backhand rubber for the top {TOP} women and men, from {top[0]['name'] if top else 'the No 1'} down, each with a source and date.",
              f"{site}/equipment/pros.html", body))
     urls.append((f"{site}/equipment/pros.html", today))
     return urls
