@@ -4,7 +4,25 @@
  "maker": "Butterfly",
  "kind": "rubber",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "takkyu-log (Japanese)",
+   "url": "https://takkyu-log.com/rubber/376/",
+   "kind": "written",
+   "date": "2026-04",
+   "independent": true,
+   "verdict": "positive"
+  },
+  {
+   "source": "Megaspin (shop)",
+   "url": "https://www.megaspin.net/store/default.asp?pid=b-bugller",
+   "kind": "written",
+   "date": "2025-06",
+   "independent": false,
+   "verdict": "positive",
+   "quote": "the Butterfly Bugller delivers what it promises"
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/00470.html",
  "type": "High tension pimples-out",
  "specs": [

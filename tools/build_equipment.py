@@ -235,8 +235,9 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
         plays = "".join(f'<li><span class="eq-al">{e(a["label"])}</span>{bar(a["level"])}<span class="eq-aw"><b>{e(a["word"])}</b>'
                         f'{(" · " + str(a["n"]) + (" reviews" if a["n"] != 1 else " review")) if a["n"] else ""}</span></li>' for a in shown)
         if not shown:
-            plays = (f'<li class="eq-none">Speed, spin, control and the rest appear here once three independent reviews cover them. '
-                     f'{len([r for r in p["reviews"] if r.get("independent")])} so far.</li>')
+            plays = (f'<li class="eq-none">Speed, {"spin, " if p["kind"] == "rubber" else ""}control and the rest appear here once {MIN_ATTR} independent reviews rate them. '
+                     f'The reviews collected so far give a verdict without rating them.</li>' if any(r.get("independent") for r in p["reviews"]) else
+                     f'<li class="eq-none">Speed, {"spin, " if p["kind"] == "rubber" else ""}control and the rest appear here once {MIN_ATTR} independent reviews rate them.</li>')
         figs = "".join(f"<dt>{e(k)}</dt><dd>{e(str(v))}</dd>" for k, v in (p.get("maker_figures") or {}).items())
         specs = "".join(f"<dt>{e(k)}</dt><dd>{e(str(v))}</dd>" for k, v in (p.get("specs") or []))
         merged = {}
