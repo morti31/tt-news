@@ -109,7 +109,7 @@ def index_entry(ev):
     bg, rule, ink = TINTS.get(c, ("#f1f3f7", "#dde1e8", "#111418"))
     return {"url": f"/events/{ev['id']}.html", "name": ev["name"], "year": ev["year"], "poster": poster(ev), "tile": tile(ev), "poster_w": webp(ev["id"], 640), "poster_w2": webp(ev["id"], 1280), "tile_w": webp(ev["id"] + "-sq", 640),
             "wtt": ev.get("wtt_id"), "series": ev["series"], **({"minor": 1} if ev.get("series") in MINOR else {}), "city": ev["city"], "venue": ev.get("venue"), "start": ev.get("start"),
-            "end": ev.get("end"), "group": ev["group"], "stream_q": ev.get("stream_q") or f'{ev["city"]} {ev["year"]}', **({"stream_src": ev["stream_src"]} if ev.get("stream_src") else {}), "colour": c, "tint": bg, "tint_rule": rule, "tint_ink": ink,
+            "end": ev.get("end"), "group": ev["group"], "stream_q": ev.get("stream_q") or f'{ev["city"]} {ev["year"]}', **({"stream_src": ev["stream_src"]} if ev.get("stream_src") else {}), **({"highlights_q": ev["highlights_q"]} if ev.get("highlights_q") else {}), "colour": c, "tint": bg, "tint_rule": rule, "tint_ink": ink,
             "champions": components.champions(ev.get("draw"))}
 
 
@@ -615,9 +615,17 @@ def hub(ev, items, schedule, today, news):
             if v["id"] not in vseen:
                 vseen.add(v["id"])
                 vids.append(v)
+    # Events streamed by another channel ("stream_src"): hlchan.js adds that channel's uploads for the event (Tom, 23 Dec 2026)
+    hl_live = ""
+    if ev.get("stream_src") and not ev.get("wtt_id"):
+        hq = ev.get("highlights_q") or ev.get("stream_q") or f'{ev["name"]} {ev["year"]}'
+        hl_live = (f'<div class="hl-chan" data-hl-src="{e(ev["stream_src"])}" data-hl-q="{e(hq)}" data-hl-have="{e(" ".join(v["id"] for v in vids))}"></div>'
+                   '<script src="/hlchan.js" defer></script>')
     # Always present, so the homepage's Highlights link lands here even before the first video
     watch = (f'<section class="hub-sec" id="watch">{components.videos(vids)}</section>' if vids else "" if (st == "past" or ev.get("tier") == "national") else
              '<section class="hub-sec" id="watch"><h2 class="section-title">Highlights</h2><p class="hub-empty">WTT highlights will appear here as matches are played.</p></section>')
+    if hl_live:
+        watch = (watch[:-len("</section>")] + hl_live + "</section>") if watch else f'<section class="hub-sec" id="watch" hidden><h2 class="section-title">Highlights</h2>{hl_live}</section>'
     stories = "".join(f'''<li class="archive-item"><a href="{e(url)}"><h3>{e(it.get("title") or it.get("headline"))}</h3>
 <p>{e(it.get("standfirst") or it.get("summary", ""))}</p><time>{e(byline)}</time></a></li>''' for it, url, pub, byline in items)
     news_sec = f'<section class="hub-sec" id="news"><h2 class="section-title">News</h2><ul class="archive hub-news">{stories}</ul></section>' if items else ""

@@ -498,7 +498,9 @@ async function highlights(ctx, q, src) {
     let list = [];
     try { list = streamList(await page(`${c}/videos`, ctx, 1800)); } catch (e) {}
     const clips = list.filter((v) => !v.live && !v.upcoming && !/^\s*LIVE\b/i.test(v.title));
-    const hit = clips.filter((v) => words.length && words.every((w) => v.title.toLowerCase().includes(w)));
+    // q may hold alternatives split by "|" (KTTA's titles come in Korean or, translated by YouTube, in English)
+    const alts = String(q || "").toLowerCase().split("|").map((a) => a.split(/[\s,]+/).filter(Boolean)).filter((a) => a.length);
+    const hit = clips.filter((v) => alts.some((a) => a.every((w) => v.title.toLowerCase().includes(w))));
     return { videos: (hit.length ? hit : words.length ? [] : clips).slice(0, 24).map((v) => ({ id: v.id, title: v.title, gender: "X", channel: name })),
              all: clips.slice(0, 30).map((v) => v.title), ...(list.length ? {} : { detail: "YouTube listed no videos" }) };
   }
