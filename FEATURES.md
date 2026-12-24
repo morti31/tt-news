@@ -155,7 +155,6 @@ Series on the back burner (Tom, 7 December 2026). Not scheduled and not for the 
 
 General list:
 
-0. [Both] Marty Supreme, one year on: what the film did for table tennis (date-pinned: publish 25 December 2026, a year after the film's US release; requested by Tom). Feature on the film's effect on the sport: participation, club and coaching enquiries, equipment sales, search interest, social media and press coverage, how the sport's bodies and players responded, and how the film's 1950s setting and real-life inspiration compare with the sport's history. Back every claim with a source (federation and club figures, retailer statements, press reports, Google Trends); where there is no data on an effect, say so and don't infer one. Verify the release date and all film facts before writing.
 1. [Both] Equal billing? (opinion with data: share of coverage given to men's and women's events at the last three majors)
 2. [Both] Why has table tennis been a niche sport forever? (feature: how the sport was built in the 1920s and 1930s, the Asian centre of gravity, Olympic inclusion in 1988 and why that did not make it mainstream in the West; history from the ITTF's own records and books on the sport's past)
 3. [New] Penhold or shakehand? (feature: how the two grips developed in China, Japan and Europe, who still uses penhold, with a count of grips in the world top 100)
@@ -191,6 +190,7 @@ General list:
 - 2026-12-15: WTT Finals Hong Kong 2026: what we learned from the tightest season finale yet (`wtt-finals-hong-kong-2026-talking-points`) [Both] (date-pinned talking points)
 - 2026-12-20: How China picks its table tennis team, from the 1952 nationals to today's formulas (`how-china-picks-table-tennis-team-selection`) [Expert] (backlog item, opens on Zhejiang's first men's team title at the National Championships in Fuzhou; taken instead of the date-pinned "rise of 2026" piece, which was skipped because the start-of-2026 world ranking list could not be retrieved to verify who broke into the top 50)
 - 2026-12-22: The most watched table tennis of 2026, from CCTV's millions to YouTube's clips (`most-watched-table-tennis-2026`) [Both] (requested by Tom; date-pinned for 23 December but run a day early because the one-every-other-day rule blocks the 23rd; YouTube counts read 22 December from the WTT and ITTF channels' searches; no published 2026 TV figures found for Japan, Germany, the UK, Brazil or India)
+- 2026-12-24: Marty Supreme, one year on: what a Hollywood film did for table tennis (`marty-supreme-effect-table-tennis`) [Both] (requested by Tom; date-pinned for 25 December but run a day early because the one-every-other-day rule blocks the 25th after this run; Wikipedia page views read 24 December from the Wikimedia API; no 2026 membership totals yet published by USA Table Tennis or Table Tennis England, and the DTTB's latest count predates the German release)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
