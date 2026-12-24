@@ -10,6 +10,7 @@
     "run_worker_first": ["/api/*", "/admin/comments", "/tag/*", "/", "/defensive", "/defensive/*", "/defenders*", "/defender/*", "/calendar*", "/reading*", "/legends*", "/glossary*", "/videos*", "/chop*", "/search", "/search.html"]
   },
   // Reader comments (comments.js): one Durable Object with SQLite storage
-  "durable_objects": { "bindings": [{ "name": "COMMENTS", "class_name": "Comments" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Comments"] }]
+  "durable_objects": { "bindings": [{ "name": "COMMENTS", "class_name": "Comments" }, { "name": "RATINGS", "class_name": "Ratings" }] },
+  // Players' score for the equipment hub (ratings.js)
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Comments"] }, { "tag": "v2", "new_sqlite_classes": ["Ratings"] }]
 }

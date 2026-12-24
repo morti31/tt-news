@@ -28,7 +28,8 @@ import glob, html, json, os, re, unicodedata, datetime as dt
 e = html.escape
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 TOP = 100   # Tom, 23 Dec 2026: "What the pros use" covers the world top 100 women and men
-MIN_SCORE, MIN_ATTR = 3, 2   # Tom, 23 Dec 2026: show a score from three counted reviews; every figure says how many it rests on
+MIN_SCORE, MIN_ATTR = 3, 2
+PLAYERS_MIN = 5   # readers' ratings (ratings.js) show from five   # Tom, 23 Dec 2026: show a score from three counted reviews; every figure says how many it rests on
 ATTRS = {"rubber": [("speed", "Speed"), ("spin", "Spin"), ("control", "Control"), ("hardness", "Hardness"), ("throw", "Throw"),
                     ("weight", "Weight"), ("durability", "Durability")],
          "blade": [("speed", "Speed"), ("control", "Control"), ("stiffness", "Stiffness"), ("feel", "Feel"), ("weight", "Weight")]}
@@ -171,6 +172,45 @@ def bar(level, small=False):
             "".join(f'<i class="{"on" if i <= level else ""}"></i>' for i in range(1, 6)) + "</span>")
 
 
+NEWS_WORDS = ("alc", "zlc", "cnf", "zlf", "dignics", "tenergy", "zyre", "glayzer", "hurricane", "rakza", "evolution", "hybrid", "bluestar",
+              "bluegrip", "nuzn", "viscaria", "rozena", "sriver", "bugller", "innerforce", "outerforce", "roundell")
+
+
+def equipment_news(products):
+    """Stories that name a product (Equipment news, phase 2): {product slug: [(published, title, url)]}, newest first.
+    A product is matched by "<maker> <name>", or by its name alone when the name can't be a person's (a model word or a digit)."""
+    try:
+        news = json.load(open(os.path.join(ROOT, "data", "news.json"), encoding="utf-8"))["stories"]
+    except (OSError, ValueError, KeyError):
+        return {}
+    arts = {}
+    for f in glob.glob(os.path.join(ROOT, "data", "articles", "*.json")):
+        try:
+            a = json.load(open(f, encoding="utf-8"))
+        except ValueError:
+            continue
+        if isinstance(a, dict) and a.get("story_id"):
+            arts[a["story_id"]] = a
+    pats = {}
+    for slug, p in products.items():
+        names = [f'{p["maker"]} {p["name"]}'] + ([p["name"]] if (re.search(r"\d", p["name"]) or any(w in p["name"].lower().split() for w in NEWS_WORDS)) else [])
+        names += [a for a in p.get("aliases") or [] if len(a) > 6 and re.search(r"\d|alc|zlc", a.lower())]
+        pats[slug] = re.compile(r"(?<![\w-])(" + "|".join(re.escape(x) for x in names) + r")(?![\w-])", re.I)
+    out = {}
+    for st in news:
+        a = arts.get(st["id"])
+        body = st.get("body")
+        text = " ".join([st.get("headline", ""), st.get("summary", ""), " ".join(body) if isinstance(body, list) else str(body or "")]
+                        + ([json.dumps(a.get("body", ""), ensure_ascii=False)] if a else []))
+        url = f'/news/{a["slug"]}.html' if a and a.get("slug") else f'/news/{st["id"]}.html'
+        for slug, rx in pats.items():
+            if rx.search(text):
+                out.setdefault(slug, []).append((st.get("published") or st.get("date", ""), (a or {}).get("headline") or st.get("headline", ""), url))
+    for v in out.values():
+        v.sort(reverse=True)
+    return out
+
+
 def card(p, sc, used50, at, names):
     s, pos, n = sc
     have = [a for a in at if a["mean"] is not None]
@@ -183,9 +223,9 @@ def card(p, sc, used50, at, names):
     who = (f'<p class="eq-who">{e(", ".join(names[:2]))}{f" and {len(names) - 2} more" if len(names) > 2 else ""}</p>' if names else "")
     status = "" if s is not None else f'<p class="eq-wait">{f"{n} review" + ("s" if n != 1 else "") + " so far" if n else "Reviews being gathered"}</p>'
     data = " ".join(f'data-{a["k"]}="{a["level"]}"' for a in at)
-    return (f'<li class="eq-card" data-kind="{p["kind"]}" data-score="{s if s is not None else -1}" data-pros="{used50}" data-name="{e(p["name"].lower())}" {data}>'
+    return (f'<li class="eq-card" data-slug="{p["slug"]}" data-kind="{p["kind"]}" data-score="{s if s is not None else -1}" data-pros="{used50}" data-name="{e(p["name"].lower())}" {data}>'
             f'<a href="/equipment/{p["slug"]}.html"><div class="eq-card-head"><div><span class="eq-maker">{e(p["maker"])}</span>'
-            f'<h3>{e(p["name"])}</h3><span class="eq-type">{e(p.get("type", ""))}</span></div>{ring}</div>'
+            f'<h3>{e(p["name"])}</h3><span class="eq-type">{e(p.get("type", ""))}</span></div>{ring}</div><p class="eq-pl" hidden></p>'
             f'{f"<ul class={chr(34)}eq-mini{chr(34)}>{lines}</ul>" if lines else ""}{mfig}{status}'
             + (f'<div class="eq-pros"><p><b>{used50}</b> of the world top {TOP} women and men use it</p>{who}</div>' if used50 else f'<div class="eq-pros"><p>No top-{TOP} player confirmed yet</p></div>')
             + '</a></li>')
@@ -200,6 +240,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
         os.remove(old)
     players, users = setups(products, rankings, roster_urls)
     top = [pl for pl in players if pl["rank"] and pl["rank"] <= TOP]
+    in_news = equipment_news(products)
     urls = []
     today = dt.date.today().isoformat()
 
@@ -275,6 +316,10 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
             g1 += f' Eleven has counted {n} independent review{"s" if n != 1 else ""} so far: {pos} positive, {n - pos} negative.'
         glance = f'<p class="eq-glance">{g1}</p>' if not p.get("summary") else ""
         kind_word = "Rubbers" if p["kind"] == "rubber" else "Blades"
+        nws = in_news.get(slug, [])[:6]
+        news_html = (f'<section class="hub-sec" id="news"><h2 class="section-title">In the news</h2><ul class="eq-news">' +
+                     "".join(f'<li><a href="{e(u_)}">{e(t)}</a> <span class="meta">{e(short_date(d[:10]))}</span></li>' for d, t, u_ in nws) +
+                     "</ul></section>") if nws else ""
         body = f"""<main class="wrap eq-page">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/equipment/">Equipment</a> / <a href="/equipment/#{p["kind"]}s">{kind_word}</a></nav>
 <div class="eq-top"><div>
@@ -283,7 +328,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 {summary}{glance}
 <div class="eq-badges">{"".join(badges)}</div>
 </div>
-<aside class="eq-scores">{score_box}{pros_box}</aside></div>
+<aside class="eq-scores">{score_box}<div class="eq-crit eq-plscore none" data-eq-players="{slug}"><span class="eq-lab">Players</span><b>–</b><span>Ratings from readers who play with it</span></div>{pros_box}</aside></div>
 
 <section class="hub-sec"><h2 class="section-title">How it plays</h2>
 <p class="small">From the reviews below; each line shows how many reviews it rests on. The maker's own figures use its own scale, so they sit apart.</p>
@@ -300,7 +345,20 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 {f'<ul class="eq-users">{users_html}</ul>' if users_html else '<p>No ranked player is confirmed using it yet.</p>'}
 </section></div>
 
+<section class="hub-sec eq-rate" id="rate"><h2 class="section-title">Played with it? Rate it</h2>
+<div class="eq-rate-grid"><div class="eq-rate-sum" data-eq-sum="{slug}"><p class="small">Readers&#8217; ratings appear here once {PLAYERS_MIN} players have rated it.</p></div>
+<form class="eq-rate-form" data-eq-form="{slug}" data-kind="{p["kind"]}" onsubmit="return false">
+<fieldset><legend>Would you recommend the {e(p["name"])}?</legend><label><input type="radio" name="rec" value="1"> Yes</label><label><input type="radio" name="rec" value="0"> No</label></fieldset>
+{"".join(f'<label class="eq-rate-attr">{lab} <select name="{k}"><option value="">Skip</option>' + "".join(f'<option value="{i}">{i} · {LEVEL[i - 1].lower()}</option>' for i in range(1, 6)) + '</select></label>' for k, lab in (("speed", "Speed"), ("spin", "Spin"), ("control", "Control")) if not (k == "spin" and p["kind"] == "blade"))}
+<label class="eq-rate-attr">Your level <select name="level"><option value="">Skip</option><option value="beginner">Beginner</option><option value="club">Club player</option><option value="advanced">Advanced</option></select></label>
+<label class="eq-hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
+<label class="eq-played"><input type="checkbox" name="played"> I&#8217;ve played with it</label>
+<button type="submit" class="eq-btn">Send rating</button><p class="small eq-rate-msg" aria-live="polite"></p>
+<p class="small">One rating per player; you can change yours later. Ratings are numbers only, kept apart from the critics&#8217; score.</p></form></div></section>
+
+{news_html}
 {f'<section class="hub-sec"><h2 class="section-title">The maker&#8217;s details</h2><dl class="eq-specs">{specs}</dl></section>' if specs else ""}
+<p class="small eq-tools-links"><a class="eq-btn ghost" href="/equipment/compare.html?p={slug}">Compare with another {"rubber" if p["kind"] == "rubber" else "blade"}</a> <a class="eq-btn ghost" href="/equipment/bat-builder.html?{"b" if p["kind"] == "blade" else "f"}={slug}">Build a bat with it</a></p>
 <p class="small eq-foot"><a href="/equipment/">All blades and rubbers</a> · <a href="/equipment/pros.html">What the pros use</a> · <a href="/guide/#kit">Equipment guides</a></p>
 </main>"""
         url = f"{site}/equipment/{slug}.html"
@@ -317,12 +375,80 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
         crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Equipment", "item": f"{site}/equipment/"},
             {"@type": "ListItem", "position": 2, "name": f"{p['maker']} {p['name']}", "item": url}]}
-        head = f'<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>'
+        head = f'<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script><script src="/eqtools.js" defer></script>'
         open(os.path.join(ROOT, "equipment", f"{slug}.html"), "w", encoding="utf-8").write(
             page(f"{title} | Eleven", desc[:300], url, body, extra_head=head,
                  robots=None if indexable else "noindex, follow"))
         if indexable:
             urls.append((url, p.get("checked", today)))
+
+    # ---- phase 2 (Tom, 24 December 2026): data for the compare tool, the bat builder and the players' score
+    def slot(pl, side):
+        t = pl["slots"].get(side)
+        return {"text": t[0], "p": t[1]} if t else None
+    data = {"products": [], "pros": [], "min_players": PLAYERS_MIN}
+    for slug, p in sorted(products.items(), key=lambda kv: (kv[1]["kind"], kv[1]["maker"], kv[1]["name"])):
+        sc, at, u, used50 = info[slug]
+        data["products"].append({
+            "slug": slug, "name": p["name"], "maker": p["maker"], "kind": p["kind"], "type": p.get("type", ""),
+            "critics": {"score": sc[0], "pos": sc[1], "n": sc[2]},
+            "attrs": {a["k"]: {"label": a["label"], "level": a["level"], "word": a["word"], "n": a["n"], "mean": round(a["mean"], 2)} for a in at if a["mean"] is not None},
+            "figs": p.get("maker_figures") or {}, "scale": p.get("maker_scale", ""), "specs": p.get("specs") or [],
+            "used": used50, "names": list(dict.fromkeys(pl["name"] for pl, _ in sorted(u, key=lambda x: x[0]["rank"] or 999) if pl["rank"] and pl["rank"] <= TOP))[:6],
+            "news": len(in_news.get(slug, []))})
+    for pl in sorted(top, key=lambda pl: (pl["g"], pl["rank"])):
+        row = {"name": pl["name"], "slug": pl["slug"], "url": pl.get("url"), "rank": pl["rank"], "g": pl["g"], "nat": pl.get("nat")}
+        for side in ("blade", "forehand", "backhand"):
+            row[side] = slot(pl, side)
+        if row["blade"] or row["forehand"] or row["backhand"]:
+            data["pros"].append(row)
+    json.dump(data, open(os.path.join(ROOT, "equipment", "data.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+
+    def opts(kind, pre=""):
+        groups = {}
+        for slug, p in sorted(products.items(), key=lambda kv: (kv[1]["maker"], kv[1]["name"])):
+            if p["kind"] == kind:
+                groups.setdefault(p["maker"], []).append(f'<option value="{slug}">{e(p["name"])}</option>')
+        return "".join(f'<optgroup label="{e(pre + m)}">{"".join(v)}</optgroup>' for m, v in groups.items())
+    all_opts = opts("rubber", "Rubbers: ") + opts("blade", "Blades: ")
+    crumbs2 = lambda t: f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/equipment/">Equipment</a> / {t}</nav>'
+    body = f"""<main class="wrap eq-tool" data-eq-tool="compare">
+{crumbs2("Compare")}
+<section class="sched-head"><div><h1>Compare blades and rubbers</h1>
+<p class="lede">Up to three side by side: the critics&#8217; score, what players say, speed, spin and control from the reviews, the maker&#8217;s own figures and which of the world&#8217;s best use each one.</p></div></section>
+<form class="eq-pick" onsubmit="return false" aria-label="Choose what to compare">
+{"".join(f'<label>{lab} <select name="p{i}"><option value="">Choose…</option>{all_opts}</select></label>' for i, lab in ((1, "First"), (2, "Second"), (3, "Third")))}
+</form>
+<div class="eq-cmp" aria-live="polite"><p class="small">Pick two or three to compare. Comparing like with like works best: rubbers with rubbers, blades with blades.</p></div>
+<p class="small">The critics&#8217; score counts independent published reviews; the players&#8217; score is readers&#8217; ratings, shown once {PLAYERS_MIN} players have rated a product. Makers&#8217; figures use each maker&#8217;s own scale, so they compare only within a maker.</p>
+</main><script src="/eqtools.js" defer></script>"""
+    open(os.path.join(ROOT, "equipment", "compare.html"), "w", encoding="utf-8").write(
+        page("Compare table tennis blades and rubbers: scores, speed, spin and control | Eleven",
+             "Put up to three blades or rubbers side by side: critics' and players' scores, speed, spin and control from the reviews, makers' figures and which top players use them.",
+             f"{site}/equipment/compare.html", body))
+    urls.append((f"{site}/equipment/compare.html", today))
+
+    pro_opts = "".join(f'<option value="{e(pl["slug"])}">{e(pl["name"])} (No {pl["rank"]}, {"women" if pl["g"] == "W" else "men"})</option>'
+                       for pl in sorted(top, key=lambda pl: (pl["rank"], pl["g"])) if all(pl["slots"].get(sd) for sd in ("blade", "forehand", "backhand")))
+    body = f"""<main class="wrap eq-tool" data-eq-tool="builder">
+{crumbs2("Bat builder")}
+<section class="sched-head"><div><h1>Bat builder</h1>
+<p class="lede">Put a blade and two rubbers together and see how each part plays, what the reviews and players make of them, and which of the world&#8217;s top 100 women and men use the same parts.</p></div></section>
+<form class="eq-pick eq-build" onsubmit="return false" aria-label="Build a bat">
+<label>Blade <select name="b"><option value="">Choose…</option>{opts("blade")}</select></label>
+<label>Forehand rubber <select name="f"><option value="">Choose…</option>{opts("rubber")}</select></label>
+<label>Backhand rubber <select name="k"><option value="">Choose…</option>{opts("rubber")}</select></label>
+<label class="eq-load">Or start from a pro&#8217;s bat <select name="pro"><option value="">Choose a player…</option>{pro_opts}</select></label>
+</form>
+<p class="small eq-load-note" aria-live="polite"></p>
+<div class="eq-bat" aria-live="polite"><p class="small">Choose a blade and rubbers, or load a top player&#8217;s bat to start from.</p></div>
+<p class="small">Each part is shown as the reviews describe it. How a blade and rubbers play together depends on the player, so Eleven doesn&#8217;t add them up into one number.</p>
+</main><script src="/eqtools.js" defer></script>"""
+    open(os.path.join(ROOT, "equipment", "bat-builder.html"), "w", encoding="utf-8").write(
+        page("Table tennis bat builder: choose a blade and rubbers, see who uses them | Eleven",
+             "Build a table tennis bat from a blade and two rubbers: speed, spin and control from the reviews, players' ratings, and the top players who use the same parts.",
+             f"{site}/equipment/bat-builder.html", body))
+    urls.append((f"{site}/equipment/bat-builder.html", today))
 
     # ---- the hub
     order = sorted(products, key=lambda k: (-(info[k][0][0] if info[k][0][0] is not None else -1), -info[k][3], products[k]["name"]))
@@ -330,6 +456,15 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
         return list(dict.fromkeys(pl["name"] for pl, _ in sorted(info[k][2], key=lambda x: x[0]["rank"] or 999) if pl["rank"] and pl["rank"] <= TOP))
     cards = "".join(card(products[k], info[k][0], info[k][3], info[k][1], top_names(k)) for k in order)
     reviewed = sum(1 for k in products if info[k][0][0] is not None)
+    seen, items = set(), []
+    for k, lst in in_news.items():
+        for d, t, u_ in lst:
+            if u_ not in seen:
+                seen.add(u_); items.append((d, t, u_, [products[x]["name"] for x, l2 in in_news.items() if any(z[2] == u_ for z in l2)]))
+    items.sort(reverse=True)
+    hub_news = (f'<section class="hub-sec" id="news"><h2 class="section-title">Equipment in the news</h2><ul class="eq-news">' +
+                "".join(f'<li><a href="{e(u_)}">{e(t)}</a> <span class="meta">{e(", ".join(nm[:3]))} · {e(short_date(d[:10]))}</span></li>' for d, t, u_, nm in items[:8]) +
+                "</ul></section>") if items else ""
     lvl_opts = '<option value="0">Any</option><option value="3">Medium and above</option><option value="4">High and above</option><option value="5">Very high</option>'
     tw, tm = sum(1 for pl in top if pl["g"] == "W"), sum(1 for pl in top if pl["g"] == "M")
     body = f"""<main class="wrap eq-home">
@@ -344,6 +479,8 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 </form>
 <p class="small eq-count" aria-live="polite"></p>
 <ul class="eq-cards" id="eq-cards">{cards}</ul>
+<section class="eq-tools-band" aria-label="Equipment tools"><a href="/equipment/compare.html"><b>Compare</b><span>Up to three blades or rubbers side by side</span></a><a href="/equipment/bat-builder.html"><b>Bat builder</b><span>Pick a blade and rubbers, see which pros use them</span></a><a href="/equipment/pros.html"><b>What the pros use</b><span>The bats of the world top {TOP}</span></a></section>
+{hub_news}
 <section class="eq-pros-band"><div><p class="eq-kicker">What the pros use</p><h2>The blades and rubbers of the world top {TOP}, women and men</h2>
 <p>{tw} women&#8217;s and {tm} men&#8217;s setups confirmed so far, each with a source and a date.</p><a class="eq-btn" href="/equipment/pros.html">See the full list</a></div></section>
 <p class="small">How the scores work: each published review is read and counted as positive or negative; the critics&#8217; score is the share that are positive, shown once there are {MIN_SCORE} independent reviews. Shop and sponsored reviews are listed but not counted. Speed, spin and the other attributes come from what each review says, shown once {MIN_ATTR} reviews cover them. {reviewed} of {len(products)} products have a score so far.</p>
@@ -358,7 +495,7 @@ f.querySelectorAll('.eq-kinds button').forEach(function(b){{b.setAttribute('aria
 f.querySelectorAll('.rub-only').forEach(function(x){{x.hidden=k!=='rubber';}});
 n.textContent=shown+(k==='rubber'?' rubbers':' blades')+(sel.some(function(q){{return +q.value;}})?' match. Filters use the reviews, so products still waiting for reviews drop out.':'');}}
 f.addEventListener('change',run);f.querySelectorAll('.eq-kinds button').forEach(function(b){{b.addEventListener('click',function(){{k=b.dataset.k;try{{history.replaceState(null,'','#'+k+'s');}}catch(x){{}}run();}});}});run();}})();
-</script>"""
+</script><script src="/eqtools.js" defer></script>"""
     open(os.path.join(ROOT, "equipment", "index.html"), "w", encoding="utf-8").write(
         page("Table tennis equipment: blade and rubber reviews, ratings and what the pros use | Eleven",
              "Blades and rubbers rated from the published reviews, with speed, spin and control profiles and the setups of the world's top table tennis players.",

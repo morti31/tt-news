@@ -51,4 +51,9 @@ is one), "<player>'s bat" on profiles (linked to /equipment/pros.html#<player sl
   products that reach two top-100 users.
 - **Monthly**: re-confirm about a quarter of the top-100 setups, oldest first; re-run `python3 tools/equipment_butterfly.py`.
 - **News runs**: a reported kit switch or sponsor change updates the player's `equipment` (UPDATE.md knock-on changes).
-- **Phase 2** (not built yet): reader ratings, a compare tool, a bat builder, equipment news, club-level products.
+- **Phase 2** (built 24 December 2026):
+  - **Players' score**: readers who have played with a product say whether they'd recommend it and may rate speed, spin and control 1 to 5 (`ratings.js`, a Durable Object; numbers only, one rating per product per reader, 30 a day per address). It shows from 5 ratings, apart from the critics' score, on product pages, hub cards, the compare tool and the bat builder. Never add, edit or seed ratings by hand.
+  - **Compare** (`/equipment/compare.html?p=a,b,c`) and **Bat builder** (`/equipment/bat-builder.html?b=&f=&k=`): built from `/equipment/data.json`, the script is `eqtools.js`. The builder shows each part as the reviews describe it and which top-100 players share the parts; it never adds the parts up into one number.
+  - **Equipment in the news**: stories naming a product ("<maker> <name>", or a name with a model word or digit) are listed on its page and on the hub, automatically.
+  - **Club products**: 14 popular Butterfly products added (Rozena, Glayzer, Tenergy 80 and 25, Sriver, Sriver EL, Roundell, Primorac, Primorac Carbon, Petr Korbel, SK7 Classic, SK Carbon, Timo Boll Spirit, Innerforce Layer ALC.S). Add others that readers ask about or that club players widely use, with the maker's figures.
+- **Phase 3** (not built): where to buy.

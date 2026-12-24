@@ -2185,3 +2185,54 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .eq-mfig dl{display:flex;gap:1.1rem;margin:.3rem 0 0}
 .eq-mfig dt{font-size:12px;color:var(--muted)}
 .eq-mfig dd{margin:0;font-weight:700;font-size:15px}
+/* Equipment hub, phase 2: players' score, rating form, compare, bat builder, news */
+.eq-crit.eq-plscore:not(.none) { background: #23895c; }
+.eq-crit.eq-plscore:not(.none) .eq-lab { color: #d9f5e6; }
+.eq-crit.eq-plscore:not(.none) span { color: #e3f4ec; }
+.eq-pl { font-size: 13px; margin: 6px 0 0; color: #23895c; }
+.eq-pl b { font-size: 15px; }
+.eq-btn.ghost { background: none; border: 1px solid var(--rule); color: var(--ink); padding: 10px 16px; }
+.eq-tools-links { display: flex; gap: 10px; flex-wrap: wrap; }
+.eq-tools-band { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 26px 0; }
+.eq-tools-band a { background: var(--card); border-radius: 14px; box-shadow: var(--shadow); padding: 16px 18px; color: inherit; text-decoration: none; border-top: 3px solid var(--ball); }
+.eq-tools-band b { display: block; font-size: 17px; }
+.eq-tools-band span { font-size: 14px; color: var(--muted); }
+.eq-tools-band a:hover b { text-decoration: underline; }
+.eq-news { list-style: none; padding: 0; margin: 0; }
+.eq-news li { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.eq-news a { font-weight: 600; color: inherit; }
+.eq-rate-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; align-items: start; }
+.eq-plbig { font-size: 15px; margin: 0 0 10px; }
+.eq-plbig b { font-size: 36px; color: #23895c; display: block; line-height: 1.1; }
+.eq-rate-form { background: var(--card); border-radius: 14px; box-shadow: var(--shadow); padding: 18px; display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: end; }
+.eq-rate-form fieldset { border: 0; padding: 0; margin: 0; width: 100%; display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.eq-rate-form legend { font-weight: 700; margin-bottom: 6px; width: 100%; }
+.eq-rate-form select { display: block; margin-top: 4px; font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); }
+.eq-rate-attr { font-size: 14px; }
+.eq-played { width: 100%; font-size: 14px; }
+.eq-rate-form .eq-btn { border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.eq-rate-form .small { width: 100%; margin: 0; }
+.eq-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.eq-pick { display: flex; flex-wrap: wrap; gap: 12px 18px; margin: 18px 0; align-items: end; }
+.eq-pick label { font-size: 14px; font-weight: 600; flex: 1 1 200px; }
+.eq-pick select { display: block; width: 100%; margin-top: 4px; font: inherit; font-weight: 400; padding: 9px 10px; border-radius: 10px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); }
+.eq-load { flex-basis: 100% !important; }
+.eq-cmp-table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 14px; overflow: hidden; }
+.eq-cmp-table th, .eq-cmp-table td { padding: 10px 12px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; font-size: 14px; }
+.eq-cmp-table th[scope=row] { color: var(--muted); font-weight: 600; width: 22%; }
+.eq-cmp-head th[scope=col] a { display: block; font-size: 18px; font-weight: 800; color: inherit; }
+.eq-cmp-head .eq-maker, .eq-cmp-head .eq-type { display: block; font-size: 12px; color: var(--muted); font-weight: 400; }
+.eq-cmp-table .eq-bar { vertical-align: middle; margin-right: 6px; }
+.eq-parts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.eq-part { background: var(--card); border-radius: 14px; box-shadow: var(--shadow); padding: 16px; }
+.eq-part.empty { box-shadow: none; border: 1px dashed var(--rule); background: none; }
+.eq-part h3 { margin: 2px 0; font-size: 18px; }
+.eq-part h3 a { color: inherit; }
+.eq-part .eq-type { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+@media (max-width: 760px) {
+  .eq-tools-band, .eq-parts, .eq-rate-grid { grid-template-columns: 1fr; }
+  .eq-cmp-table th[scope=row] { width: auto; }
+}
+.eq-bat-users { list-style: none; padding: 0; margin: 0; }
+.eq-bat-users li { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.eq-bat-users li > .meta:last-child { margin-left: auto; }
