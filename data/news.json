@@ -1,7 +1,196 @@
 {
-  "updated": "2026-12-24T00:30:00Z",
+  "updated": "2026-12-24T16:11:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "cttsl-finals-2026-day1-preview",
+      "day": 1,
+      "category": "Clubs",
+      "league": "super-league",
+      "kind": "Preview",
+      "lang": "Chinese",
+      "headline": "China Super League finals preview: Shandong Luneng and Weiqiao's women open the knockout in Guangzhou",
+      "summary": "The China Super League finals open in Guangzhou on Friday with Shandong Luneng v Huangshi Dongchu in the women's semi-finals, played under a new first-to-eight format.",
+      "published": "2026-12-24T16:10:00Z",
+      "date": "2026-12-25",
+      "top": true,
+      "sources": [
+        {
+          "name": "Xinhua: new China Super League format (19 July, Chinese)",
+          "url": "https://www.news.cn/sports/20260719/e866d7dea52748ebaae0c9f1789f2b04/c.html"
+        },
+        {
+          "name": "Xinhua: Shandong Weiqiao win the 2025 men's final (29 December 2025, Chinese)",
+          "url": "https://www.news.cn/sports/20251229/cd93e83116c14f6899170835570c16e2/c.html"
+        },
+        {
+          "name": "Sohu: four things to watch at the finals (24 December, Chinese)",
+          "url": "https://www.sohu.com/a/1119126797_122387568"
+        },
+        {
+          "name": "Sina Sports: finals schedule and format (24 December, Chinese)",
+          "url": "https://k.sina.cn/article_7879995911_1d5af320706803bmfm.html"
+        }
+      ]
+    },
+    {
+      "id": "tleague-2026-27-nippon-life-red-elf-3-2-kanagawa-hayata-beats-harimoto-victory-match",
+      "category": "Clubs",
+      "league": "t-league",
+      "kind": "Update",
+      "date": "2026-12-24",
+      "published": "2026-12-24T16:08:00Z",
+      "headline": "Hina Hayata beats Miwa Harimoto 11-4 in the Victory Match as Nippon Life Red Elf edge Kanagawa 3-2 in the women's T.League",
+      "summary": "Nippon Life Red Elf stay top of the women's T.League after Hayata won the one-game Victory Match against Harimoto at Yoyogi on Christmas Eve.",
+      "body": [
+        "Hina Hayata beat Miwa Harimoto 11-4 in the one-game Victory Match to give Nippon Life Red Elf a 3-2 win over Kinoshita Abyell Kanagawa at Tokyo's Yoyogi No 2 Gymnasium on Thursday. The result is the 12th win in 16 matches for Red Elf, who stay top of the women's table on 41 points, 3 clear of Nippon Paint Mallets ([Sporting News Japan](https://www.sportingnews.com/jp/tsn/news/20261224-hina-hayata-miwa-harimoto-t-league/0a68e64ba1dcb14b18dff8ea)).",
+        "The tie went level at 2-2 after the first four rubbers. Anne Uesawa and Asuka Sasao won the opening doubles 11-7, 4-11, 11-6 against Miyu Nagasaki and Zhu Yuling. Harimoto then beat Sasao 11-7, 11-3, 11-5, Hayata beat Mirei Makino 11-9, 11-6, 11-6, and Nagasaki beat Kaho Akae 11-3, 11-8, 11-5 to force the Victory Match. The crowd was 907.",
+        "Both players were at the WTT Finals Hong Kong earlier this month, where Hayata beat world No 1 Wang Manyu in the first round and Harimoto reached the semi-finals. Harimoto has won nine singles matches this season, third in the league ([Sporting News Japan](https://www.sportingnews.com/jp/tsn/news/20261224-hina-hayata-miwa-harimoto-t-league/0a68e64ba1dcb14b18dff8ea)).",
+        "Kanagawa are fourth on 27 points. Kyushu Karina are fifth on 17."
+      ],
+      "sources": [
+        {
+          "name": "Sporting News Japan: Hayata beats Harimoto in the Victory Match",
+          "url": "https://www.sportingnews.com/jp/tsn/news/20261224-hina-hayata-miwa-harimoto-t-league/0a68e64ba1dcb14b18dff8ea"
+        }
+      ],
+      "matches": [
+        {
+          "label": "Women's T.League",
+          "event": "Japan T.League",
+          "sides": [
+            {
+              "name": "Nippon Life Red Elf",
+              "nat": "JPN"
+            },
+            {
+              "name": "Kinoshita Abyell Kanagawa",
+              "nat": "JPN"
+            }
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "domestic": true
+        }
+      ],
+      "lang": "Japanese",
+      "league_table": {
+        "comp": "tleague-women",
+        "label": "T.League women's table",
+        "as_of": "After Red Elf v Kanagawa, 24 December",
+        "page": "/clubs/t-league.html",
+        "table": {
+          "columns": [
+            "p",
+            "w",
+            "l",
+            "matches",
+            "pts"
+          ],
+          "groups": [
+            {
+              "name": null,
+              "rows": [
+                {
+                  "pos": 1,
+                  "team": "Nippon Life Red Elf",
+                  "pts": 41,
+                  "p": 16,
+                  "w": 12,
+                  "l": 4,
+                  "for": 45,
+                  "against": 22,
+                  "diff": 23
+                },
+                {
+                  "pos": 2,
+                  "team": "Nippon Paint Mallets",
+                  "pts": 38,
+                  "p": 16,
+                  "w": 11,
+                  "l": 5,
+                  "for": 43,
+                  "against": 25,
+                  "diff": 18
+                },
+                {
+                  "pos": 3,
+                  "team": "Top Otome Pingpongs Nagoya",
+                  "pts": 35,
+                  "p": 16,
+                  "w": 11,
+                  "l": 5,
+                  "for": 40,
+                  "against": 30,
+                  "diff": 10
+                },
+                {
+                  "pos": 4,
+                  "team": "Kinoshita Abyell Kanagawa",
+                  "pts": 27,
+                  "p": 17,
+                  "w": 8,
+                  "l": 9,
+                  "for": 34,
+                  "against": 41,
+                  "diff": -7
+                },
+                {
+                  "pos": 5,
+                  "team": "Kyushu Karina",
+                  "pts": 17,
+                  "p": 17,
+                  "w": 4,
+                  "l": 13,
+                  "for": 28,
+                  "against": 46,
+                  "diff": -18
+                },
+                {
+                  "pos": 6,
+                  "team": "Kyoto Kaguya Rise",
+                  "pts": 12,
+                  "p": 16,
+                  "w": 3,
+                  "l": 13,
+                  "for": 20,
+                  "against": 46,
+                  "diff": -26
+                }
+              ]
+            }
+          ],
+          "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
+        },
+        "round": {
+          "name": "This weekend's matches",
+          "matches": [
+            {
+              "when": "2026-12-23T09:30:00Z",
+              "home": "Nippon Life Red Elf",
+              "away": "Kyushu Karina",
+              "score": [
+                4,
+                0
+              ],
+              "status": "finished"
+            },
+            {
+              "when": "2026-12-24T09:30:00Z",
+              "home": "Nippon Life Red Elf",
+              "away": "Kinoshita Abyell Kanagawa",
+              "score": [
+                3,
+                2
+              ],
+              "status": "finished"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "tleague-2026-27-nippon-life-red-elf-4-0-kyushu-karina-top-women",
       "category": "Clubs",
@@ -346,7 +535,6 @@
           ]
         }
       ],
-      "top": true,
       "videos": [
         {
           "id": "dCGr52jQOfE",
