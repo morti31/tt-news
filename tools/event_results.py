@@ -13,7 +13,9 @@ search), group tables, a format explainer and the fixtures still to come. Format
   "fixtures": [{"date", "event", "sides", "when" optional, "stage" optional, "note" optional: shown under a played tie
                whose score is not out yet, e.g. "Fujian won; score not published yet"}]
   "format":   optional list of paragraphs replacing the default explanation
-  "note", "sources", "updated"   (the note and sources are kept for the record only: Tom asked on 20 December 2026
+  "note", "sources", "updated"
+  "nat": "KOR"                                         optional country code of the teams (default CHN)
+                                                        (the note and sources are kept for the record only: Tom asked on 20 December 2026
                                   for no explanatory text under the matches, so the page does not show them)
 """
 import json, os, html, datetime as dt
@@ -68,7 +70,7 @@ def rows(ev):
         return []
     sess = d.get("sessions") or {}
     out = []
-    side = lambda n: {"name": n, "nat": "CHN"}
+    side = lambda n: {"name": n, "nat": d.get("nat", "CHN")}
     for i, t in enumerate(d.get("ties") or []):
         when = t.get("when") or sess.get(str(t.get("round"))) or f'{t["date"]}T09:00:00Z'
         g = _group_of(d, t["sides"][0], t["event"])
@@ -112,7 +114,7 @@ def tables(d):
     out = []
     ties = d.get("ties") or []
     for g in d.get("groups") or []:
-        rec = {t: {"name": t, "nat": "CHN", "p": 0, "w": 0, "l": 0, "gf": 0, "ga": 0, "pts": 0} for t in g["teams"]}
+        rec = {t: {"name": t, "nat": d.get("nat", "CHN"), "p": 0, "w": 0, "l": 0, "gf": 0, "ga": 0, "pts": 0} for t in g["teams"]}
         for t in ties:
             a, b = t["sides"]
             if t.get("event") != g["event"] or a not in rec or b not in rec or t.get("stage") or not t.get("score"):
