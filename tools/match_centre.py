@@ -330,7 +330,7 @@ def _foot(ev):
 def section(ev, schedule, today_iso=None):
     """The Matches section, or "" if there is nothing to show."""
     matches, sessions = rows(ev, schedule)
-    if not matches:
+    if not matches and not ev.get("results_file"):   # hand-kept events show their day tabs from the start
         return ""
     wtt = ev.get("wtt_id") or ev.get("draw")
     start, end = dt.date.fromisoformat(ev["start"]), dt.date.fromisoformat(ev["end"])
@@ -364,7 +364,8 @@ def section(ev, schedule, today_iso=None):
             first = _uk(ss[0]["start"]) - dt.timedelta(minutes=5)
             early = [r for r in by_day[d] if _uk(r["when"]) < first]
             items = [_row(r, wtt) for r in early] + items
-        note = "" if by_day[d] else ('<p class="mc-empty">The matches for this day appear here once the organisers or score services publish them.</p>' if ev.get("results_file") else
+        note = "" if by_day[d] else (('<p class="mc-empty">Scores for this day have not been published.</p>' if d < today else
+                                      '<p class="mc-empty">The matches for this day appear here once the organisers or score services publish them.</p>') if ev.get("results_file") else
                                      '<p class="mc-empty">The matches for this day appear here once WTT publishes the order of play, usually the evening before.</p>')
         panels.append(f'<div class="mc-day" role="tabpanel" data-day="{d.isoformat()}"{"" if d == pick else " hidden"}><ol class="mc-list">{"".join(items)}</ol>{note}</div>')
 
