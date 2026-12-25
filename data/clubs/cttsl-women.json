@@ -1,9 +1,9 @@
 {
  "id": "cttsl-women",
  "auto": false,
- "updated": "2026-12-22T12:20:00Z",
+ "updated": "2026-12-25T20:15:00Z",
  "season": "2026",
- "status": "Regular season complete; finals in Guangzhou, 25 to 27 December",
+ "status": "Finals in Guangzhou: women's final Shandong Luneng v Shanghai Centre on 27 December",
  "source": {
   "name": "Chinese Table Tennis Association",
   "url": "https://www.news.cn/sports/20260727/88752232a9894fefb7f4c5b903b33081/c.html"
@@ -636,20 +636,22 @@
    "when": "2026-12-25T11:00:00Z",
    "home": "Shandong Weiqiao",
    "away": "Shanghai Centre",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    3,
+    8
+   ],
+   "status": "finished",
    "round": "Finals, semi-final (Guangzhou)",
    "venue": "Baoneng Guangzhou International Sports and Performing Arts Center"
   },
   {
    "when": "2026-12-27T08:00:00Z",
-   "home": "Semi-final winners",
-   "away": "",
+   "home": "Shandong Luneng",
+   "away": "Shanghai Centre",
    "score": null,
    "status": "scheduled",
    "round": "Finals, final (Guangzhou)",
-   "venue": "Baoneng Guangzhou International Sports and Performing Arts Center",
-   "label": "Super League women's final"
+   "venue": "Baoneng Guangzhou International Sports and Performing Arts Center"
   }
  ],
  "sources": [

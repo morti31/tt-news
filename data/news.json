@@ -1,7 +1,248 @@
 {
-  "updated": "2026-12-25T08:15:00Z",
+  "updated": "2026-12-25T20:20:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "cttsl-finals-2026-day1-review",
+      "day": 1,
+      "category": "Clubs",
+      "league": "super-league",
+      "kind": "Review",
+      "lang": "Chinese",
+      "headline": "China Super League finals day one: Chen Yi fights back as Shanghai Centre meet Luneng in women's final",
+      "summary": "Shanghai Centre beat Shandong Weiqiao 8-3 and Shandong Luneng beat Huangshi Dongchu by the same score, so the women's final on Sunday is Luneng v Shanghai Centre.",
+      "published": "2026-12-25T20:15:00Z",
+      "date": "2026-12-25",
+      "top": true,
+      "matches": [
+        {
+          "label": "Women's semi-final",
+          "event": "China Super League finals, Guangzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shanghai Centre",
+              "nat": "CHN"
+            },
+            {
+              "name": "Shandong Weiqiao",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Sun Mingyang / Wang Yuan",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Qian Tianyi / Zhu Qihui",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Chen Yi",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Wang Yidi",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  12,
+                  10
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  4,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Shi Xunyao",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "He Zhuojia",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Chen Yi / Shi Xunyao",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Wang Yidi / He Zhuojia",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Women's semi-final",
+          "event": "China Super League finals, Guangzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shandong Luneng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Huangshi Dongchu",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Li Rensijia / Hu Yi",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Yang Huize / Li Yihui",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Kuai Man",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Han Feier",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Chen Xingtong",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Fan Shuhan",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  4
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Chen Xingtong / Kuai Man",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Wang Tianyi / Han Feier",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                1,
+                1
+              ],
+              "games": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  11,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Xinhua via The Paper: Luneng and Shanghai Centre reach women's final (25 December, Chinese)",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34789422"
+        },
+        {
+          "name": "China.com: Chen Xingtong and Kuai Man on the Guangzhou venue (25 December, Chinese)",
+          "url": "https://news.china.com/socialgd/10000169/20261225/50087910.html"
+        },
+        {
+          "name": "Xinhua photo report via Sohu: Shanghai Centre v Shandong Weiqiao (25 December, Chinese)",
+          "url": "https://m.sohu.com/a/1119931324_267106"
+        },
+        {
+          "name": "Xinhua: Shenzhen University win the 2025 women's final (28 December 2025, Chinese)",
+          "url": "https://www.news.cn/sports/20251228/1462badf0dc546378a5e95bf12a8ceb5/c.html"
+        }
+      ]
+    },
     {
       "id": "year-end-world-number-ones-2026-matsushima-sun-lebrun-hayata-harimoto-lim-shin",
       "category": "International",
@@ -42,7 +283,6 @@
       "summary": "The China Super League finals open in Guangzhou on Friday with Shandong Luneng v Huangshi Dongchu in the women's semi-finals, played under a new first-to-eight format.",
       "published": "2026-12-24T16:10:00Z",
       "date": "2026-12-25",
-      "top": true,
       "sources": [
         {
           "name": "Xinhua: new China Super League format (19 July, Chinese)",

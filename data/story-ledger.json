@@ -33815,6 +33815,20 @@
       ]
      ]
     }
+   ],
+   "videos": [
+    {
+     "id": "sq1m9FsAP8A",
+     "title": "Lin Gaoyuan v Li Hechen, men's singles quarter-final",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "M"
+    },
+    {
+     "id": "b1FcaUCKuYw",
+     "title": "Wen Ruibo v Huang Youzheng, men's singles quarter-final",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "M"
+    }
    ]
   },
   "chinese-national-championships-2026-day7-preview": {
@@ -35206,6 +35220,20 @@
      "name": "ITTF world ranking",
      "url": "https://www.worldtabletennis.com/rankings"
     }
+   ],
+   "videos": [
+    {
+     "id": "JcysvhZGNWM",
+     "title": "Ma Te v Zhao Zihao, men's singles last 32",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "M"
+    },
+    {
+     "id": "LUSiU6YCNAc",
+     "title": "Xie Yunxi v Chen Yuanyu, men's singles last 32",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "M"
+    }
    ]
   },
   "us-open-2026-zhang-jianhao-omoda-titles-an-jaehyun-beaten": {
@@ -35951,6 +35979,26 @@
        ]
       }
      ]
+    }
+   ],
+   "videos": [
+    {
+     "id": "Imj47EuSbzE",
+     "title": "Lin Gaoyuan v Xiang Peng, men's team final",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "M"
+    },
+    {
+     "id": "F0v81C3-gys",
+     "title": "Zhou Qihao v Yu Jining, men's team final",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "M"
+    },
+    {
+     "id": "rVP6WF70Sqc",
+     "title": "Xia Yizheng v Huang Xunan, men's team final",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "M"
     }
    ]
   },
@@ -38883,7 +38931,490 @@
      ]
     }
    ],
-   "top": true
+   "videos": [
+    {
+     "id": "dCGr52jQOfE",
+     "title": "Kuai Man v Shi Xunyao, women's singles final",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "W"
+    },
+    {
+     "id": "jNr3reS3FOI",
+     "title": "Lin Gaoyuan v Wen Ruibo, men's singles final",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "M"
+    },
+    {
+     "id": "XmWipj-0YXE",
+     "title": "Kuai Man v Guo Ruichen, women's singles semi-final",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "W"
+    },
+    {
+     "id": "wUbDz839Ux8",
+     "title": "Lin Gaoyuan v Xiang Peng, men's singles semi-final",
+     "channel": "MALONG Fanmade Channel",
+     "gender": "M"
+    }
+   ]
+  },
+  "cttsl-finals-2026-day1-review": {
+   "id": "cttsl-finals-2026-day1-review",
+   "day": 1,
+   "category": "Clubs",
+   "league": "super-league",
+   "kind": "Review",
+   "lang": "Chinese",
+   "headline": "China Super League finals day one: Chen Yi fights back as Shanghai Centre meet Luneng in women's final",
+   "summary": "Shanghai Centre beat Shandong Weiqiao 8-3 and Shandong Luneng beat Huangshi Dongchu by the same score, so the women's final on Sunday is Luneng v Shanghai Centre.",
+   "published": "2026-12-25T20:15:00Z",
+   "date": "2026-12-25",
+   "top": true,
+   "matches": [
+    {
+     "label": "Women's semi-final",
+     "event": "China Super League finals, Guangzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Shanghai Centre",
+       "nat": "CHN"
+      },
+      {
+       "name": "Shandong Weiqiao",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      8,
+      3
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Sun Mingyang / Wang Yuan",
+         "nat": "CHN"
+        },
+        {
+         "name": "Qian Tianyi / Zhu Qihui",
+         "nat": "CHN"
+        }
+       ],
+       "score": [
+        1,
+        2
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Chen Yi",
+         "nat": "CHN"
+        },
+        {
+         "name": "Wang Yidi",
+         "nat": "CHN"
+        }
+       ],
+       "score": [
+        2,
+        1
+       ],
+       "games": [
+        [
+         12,
+         10
+        ],
+        [
+         11,
+         4
+        ],
+        [
+         4,
+         11
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Shi Xunyao",
+         "nat": "CHN"
+        },
+        {
+         "name": "He Zhuojia",
+         "nat": "CHN"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Chen Yi / Shi Xunyao",
+         "nat": "CHN"
+        },
+        {
+         "name": "Wang Yidi / He Zhuojia",
+         "nat": "CHN"
+        }
+       ],
+       "score": [
+        2,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Women's semi-final",
+     "event": "China Super League finals, Guangzhou",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Shandong Luneng",
+       "nat": "CHN"
+      },
+      {
+       "name": "Huangshi Dongchu",
+       "nat": "CHN"
+      }
+     ],
+     "score": [
+      8,
+      3
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Li Rensijia / Hu Yi",
+         "nat": "CHN"
+        },
+        {
+         "name": "Yang Huize / Li Yihui",
+         "nat": "CHN"
+        }
+       ],
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Kuai Man",
+         "nat": "CHN"
+        },
+        {
+         "name": "Han Feier",
+         "nat": "CHN"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Chen Xingtong",
+         "nat": "CHN"
+        },
+        {
+         "name": "Fan Shuhan",
+         "nat": "CHN"
+        }
+       ],
+       "score": [
+        2,
+        1
+       ],
+       "games": [
+        [
+         11,
+         4
+        ],
+        [
+         10,
+         12
+        ],
+        [
+         11,
+         4
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Chen Xingtong / Kuai Man",
+         "nat": "CHN"
+        },
+        {
+         "name": "Wang Tianyi / Han Feier",
+         "nat": "CHN"
+        }
+       ],
+       "score": [
+        1,
+        1
+       ],
+       "games": [
+        [
+         5,
+         11
+        ],
+        [
+         11,
+         3
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Xinhua via The Paper: Luneng and Shanghai Centre reach women's final (25 December, Chinese)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34789422"
+    },
+    {
+     "name": "China.com: Chen Xingtong and Kuai Man on the Guangzhou venue (25 December, Chinese)",
+     "url": "https://news.china.com/socialgd/10000169/20261225/50087910.html"
+    },
+    {
+     "name": "Xinhua photo report via Sohu: Shanghai Centre v Shandong Weiqiao (25 December, Chinese)",
+     "url": "https://m.sohu.com/a/1119931324_267106"
+    },
+    {
+     "name": "Xinhua: Shenzhen University win the 2025 women's final (28 December 2025, Chinese)",
+     "url": "https://www.news.cn/sports/20251228/1462badf0dc546378a5e95bf12a8ceb5/c.html"
+    }
+   ]
+  },
+  "year-end-world-number-ones-2026-matsushima-sun-lebrun-hayata-harimoto-lim-shin": {
+   "id": "year-end-world-number-ones-2026-matsushima-sun-lebrun-hayata-harimoto-lim-shin",
+   "category": "International",
+   "kind": "Update",
+   "date": "2026-12-24",
+   "published": "2026-12-24T20:10:00Z",
+   "headline": "Year-end world No 1s 2026: Sun Yingsha holds women's singles, Sora Matsushima tops men's, China wins one of five titles",
+   "summary": "Sun Yingsha finished 2026 as women's singles world No 1 for a fifth year, while Sora Matsushima, the Lebrun brothers, Hina Hayata and Miwa Harimoto, and Lim Jonghoon and Shin Yubin top the other four lists.",
+   "body": [
+    "Sun Yingsha ends the ranking year as women's singles world No 1 for the fifth year in a row, on 9,761 points, [1,954 ahead of Wang Manyu](https://www.worldtabletennis.com/rankings). It is the only one of the five year-end No 1 places that China holds, according to Chinese reports of the 23 December year-end list.",
+    "Sora Matsushima finishes top of the men's singles on 7,680 points, 942 clear of Wang Chuqin, the only Chinese man in the men's top 10. Japan has three men in the top 10 (Matsushima, Tomokazu Harimoto and Shunsuke Togami); Lin Shidong is 11th, Wen Ruibo 13th and Zhou Qihao 14th. In the women's top 10, China has six places and Japan four.",
+    "In the doubles lists, Alexis and Félix Lebrun of France lead the men's pairs on 5,915 points, Hina Hayata and Miwa Harimoto of Japan lead the women's on 7,750, and South Korea's Lim Jonghoon and Shin Yubin lead mixed doubles on 6,845. See the full [singles rankings](/rankings.html) for the final 2026 list, unchanged since the [week 52 roundup](/news/world-rankings-roundup-2026-12-21.html)."
+   ],
+   "tags": [
+    "Sun Yingsha",
+    "Sora Matsushima"
+   ],
+   "sources": [
+    {
+     "name": "World Table Tennis: ITTF world rankings, week 52",
+     "url": "https://www.worldtabletennis.com/rankings"
+    },
+    {
+     "name": "Jiefang Daily via Sina (Chinese)",
+     "url": "https://k.sina.com.cn/article_3363163410_c875cd12040022db1.html"
+    }
+   ],
+   "lang": "Chinese"
+  },
+  "cttsl-finals-2026-day1-preview": {
+   "id": "cttsl-finals-2026-day1-preview",
+   "day": 1,
+   "category": "Clubs",
+   "league": "super-league",
+   "kind": "Preview",
+   "lang": "Chinese",
+   "headline": "China Super League finals preview: Shandong Luneng and Weiqiao's women open the knockout in Guangzhou",
+   "summary": "The China Super League finals open in Guangzhou on Friday with Shandong Luneng v Huangshi Dongchu in the women's semi-finals, played under a new first-to-eight format.",
+   "published": "2026-12-24T16:10:00Z",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "name": "Xinhua: new China Super League format (19 July, Chinese)",
+     "url": "https://www.news.cn/sports/20260719/e866d7dea52748ebaae0c9f1789f2b04/c.html"
+    },
+    {
+     "name": "Xinhua: Shandong Weiqiao win the 2025 men's final (29 December 2025, Chinese)",
+     "url": "https://www.news.cn/sports/20251229/cd93e83116c14f6899170835570c16e2/c.html"
+    },
+    {
+     "name": "Sohu: four things to watch at the finals (24 December, Chinese)",
+     "url": "https://www.sohu.com/a/1119126797_122387568"
+    },
+    {
+     "name": "Sina Sports: finals schedule and format (24 December, Chinese)",
+     "url": "https://k.sina.cn/article_7879995911_1d5af320706803bmfm.html"
+    }
+   ]
+  },
+  "tleague-2026-27-nippon-life-red-elf-3-2-kanagawa-hayata-beats-harimoto-victory-match": {
+   "id": "tleague-2026-27-nippon-life-red-elf-3-2-kanagawa-hayata-beats-harimoto-victory-match",
+   "category": "Clubs",
+   "league": "t-league",
+   "kind": "Update",
+   "date": "2026-12-24",
+   "published": "2026-12-24T16:08:00Z",
+   "headline": "Hina Hayata beats Miwa Harimoto 11-4 in the Victory Match as Nippon Life Red Elf edge Kanagawa 3-2 in the women's T.League",
+   "summary": "Nippon Life Red Elf stay top of the women's T.League after Hayata won the one-game Victory Match against Harimoto at Yoyogi on Christmas Eve.",
+   "body": [
+    "Hina Hayata beat Miwa Harimoto 11-4 in the one-game Victory Match to give Nippon Life Red Elf a 3-2 win over Kinoshita Abyell Kanagawa at Tokyo's Yoyogi No 2 Gymnasium on Thursday. The result is the 12th win in 16 matches for Red Elf, who stay top of the women's table on 41 points, 3 clear of Nippon Paint Mallets ([Sporting News Japan](https://www.sportingnews.com/jp/tsn/news/20261224-hina-hayata-miwa-harimoto-t-league/0a68e64ba1dcb14b18dff8ea)).",
+    "The tie went level at 2-2 after the first four rubbers. Anne Uesawa and Asuka Sasao won the opening doubles 11-7, 4-11, 11-6 against Miyu Nagasaki and Zhu Yuling. Harimoto then beat Sasao 11-7, 11-3, 11-5, Hayata beat Mirei Makino 11-9, 11-6, 11-6, and Nagasaki beat Kaho Akae 11-3, 11-8, 11-5 to force the Victory Match. The crowd was 907.",
+    "Both players were at the WTT Finals Hong Kong earlier this month, where Hayata beat world No 1 Wang Manyu in the first round and Harimoto reached the semi-finals. Harimoto has won nine singles matches this season, third in the league ([Sporting News Japan](https://www.sportingnews.com/jp/tsn/news/20261224-hina-hayata-miwa-harimoto-t-league/0a68e64ba1dcb14b18dff8ea)).",
+    "Kanagawa are fourth on 27 points. Kyushu Karina are fifth on 17."
+   ],
+   "sources": [
+    {
+     "name": "Sporting News Japan: Hayata beats Harimoto in the Victory Match",
+     "url": "https://www.sportingnews.com/jp/tsn/news/20261224-hina-hayata-miwa-harimoto-t-league/0a68e64ba1dcb14b18dff8ea"
+    }
+   ],
+   "matches": [
+    {
+     "label": "Women's T.League",
+     "event": "Japan T.League",
+     "sides": [
+      {
+       "name": "Nippon Life Red Elf",
+       "nat": "JPN"
+      },
+      {
+       "name": "Kinoshita Abyell Kanagawa",
+       "nat": "JPN"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "domestic": true
+    }
+   ],
+   "lang": "Japanese",
+   "league_table": {
+    "comp": "tleague-women",
+    "label": "T.League women's table",
+    "as_of": "After Red Elf v Kanagawa, 24 December",
+    "page": "/clubs/t-league.html",
+    "table": {
+     "columns": [
+      "p",
+      "w",
+      "l",
+      "matches",
+      "pts"
+     ],
+     "groups": [
+      {
+       "name": null,
+       "rows": [
+        {
+         "pos": 1,
+         "team": "Nippon Life Red Elf",
+         "pts": 41,
+         "p": 16,
+         "w": 12,
+         "l": 4,
+         "for": 45,
+         "against": 22,
+         "diff": 23
+        },
+        {
+         "pos": 2,
+         "team": "Nippon Paint Mallets",
+         "pts": 38,
+         "p": 16,
+         "w": 11,
+         "l": 5,
+         "for": 43,
+         "against": 25,
+         "diff": 18
+        },
+        {
+         "pos": 3,
+         "team": "Top Otome Pingpongs Nagoya",
+         "pts": 35,
+         "p": 16,
+         "w": 11,
+         "l": 5,
+         "for": 40,
+         "against": 30,
+         "diff": 10
+        },
+        {
+         "pos": 4,
+         "team": "Kinoshita Abyell Kanagawa",
+         "pts": 27,
+         "p": 17,
+         "w": 8,
+         "l": 9,
+         "for": 34,
+         "against": 41,
+         "diff": -7
+        },
+        {
+         "pos": 5,
+         "team": "Kyushu Karina",
+         "pts": 17,
+         "p": 17,
+         "w": 4,
+         "l": 13,
+         "for": 28,
+         "against": 46,
+         "diff": -18
+        },
+        {
+         "pos": 6,
+         "team": "Kyoto Kaguya Rise",
+         "pts": 12,
+         "p": 16,
+         "w": 3,
+         "l": 13,
+         "for": 20,
+         "against": 46,
+         "diff": -26
+        }
+       ]
+      }
+     ],
+     "note": "Three points for a win (four for a 4-0 win), including wins after the Victory Match, and one for a loss after the Victory Match. The top two reach the play-off final."
+    },
+    "round": {
+     "name": "This weekend's matches",
+     "matches": [
+      {
+       "when": "2026-12-23T09:30:00Z",
+       "home": "Nippon Life Red Elf",
+       "away": "Kyushu Karina",
+       "score": [
+        4,
+        0
+       ],
+       "status": "finished"
+      },
+      {
+       "when": "2026-12-24T09:30:00Z",
+       "home": "Nippon Life Red Elf",
+       "away": "Kinoshita Abyell Kanagawa",
+       "score": [
+        3,
+        2
+       ],
+       "status": "finished"
+      }
+     ]
+    }
+   }
   }
  },
  "storylines": {
