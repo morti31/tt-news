@@ -624,8 +624,11 @@
    "when": "2026-12-25T03:00:00Z",
    "home": "Shandong Luneng",
    "away": "Huangshi Dongchu",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    8,
+    3
+   ],
+   "status": "finished",
    "round": "Finals, semi-final (Guangzhou)",
    "venue": "Baoneng Guangzhou International Sports and Performing Arts Center"
   },
@@ -661,6 +664,10 @@
   {
    "name": "Yangtse Evening Post (Chinese): regular season ends, 1 August",
    "url": "https://www.yzwb.net/news/ty/202608/t20260802_378578.html"
+  },
+  {
+   "name": "Sina Sports (Chinese): Shandong Luneng beat Huangshi Dongchu 8-3, 25 December",
+   "url": "https://www.sina.cn/news/detail/5380018200904346.html"
   },
   {
    "name": "CCTV (Chinese): results, 29 July",
