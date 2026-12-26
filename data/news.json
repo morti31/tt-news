@@ -214,6 +214,40 @@
       ]
     },
     {
+      "id": "korean-national-championships-2026-day5-preview",
+      "category": "International",
+      "kind": "Preview",
+      "day": 5,
+      "lang": "Korean",
+      "event": "korean-national-championships-2026",
+      "date": "2026-12-27",
+      "published": "2026-12-26T22:40:00Z",
+      "headline": "Korean National Championships day five preview: Joo faces Kim Nayeong as eight singles quarter-finals are set",
+      "summary": "Defending champions Oh Junsung and Joo Cheonhui play singles quarter-finals in Jecheon on Sunday, and Lim Jonghoon and Shin Yubin meet Kwon Hyuk and Ryu Hanna for a mixed doubles final place.",
+      "sources": [
+        {
+          "name": "Jemin Ilbo (Korean)",
+          "url": "https://jemin.com/news/articleView.html?idxno=855391"
+        },
+        {
+          "name": "Newspim (Korean)",
+          "url": "https://newspim.com/news/view/20261226000141"
+        },
+        {
+          "name": "Ilgan Sports (Korean)",
+          "url": "https://isplus.com/article/view/isp202612260054"
+        },
+        {
+          "name": "Daily Sports Hankook (Korean)",
+          "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=423192"
+        },
+        {
+          "name": "Money Today (Korean)",
+          "url": "https://www.mt.co.kr/sports/2026/12/18/2026121815043513985"
+        }
+      ]
+    },
+    {
       "id": "cttsl-finals-2026-day3-preview",
       "day": 3,
       "category": "Clubs",
@@ -254,10 +288,10 @@
       "headline": "Lim Jonghoon and Shin Yubin reach Korean National Championships mixed doubles semi-finals as Kim Gaon beats Park Gyuhyeon",
       "summary": "The world No 1 mixed doubles pair Lim Jonghoon and Shin Yubin won twice in Jecheon on Saturday and meet Kwon Hyuk and Ryu Hanna in Sunday's semi-finals, while Kim Gaon knocked out last year's men's singles runner-up.",
       "body": [
-        "Lim Jonghoon and Shin Yubin, the top-ranked mixed doubles pair in the world, won both of their matches at the 80th Korean National Championships in Jecheon on Saturday. They beat Baek Donghun and Kim Seoyun 3-1 in the last 16, then [swept Lee Hoyun and Park Gahyeon 3-0](https://www.newsis.com/view/NISX20261226_0003924439) (11-6, 11-7, 11-8) in the quarter-finals. They won the title in January and are going for a second in a row.",
-        "On Sunday they face Kwon Hyuk and Ryu Hanna, who came from behind to beat Kim Gaon and Yu Yerin 3-2. In the other semi-final Oh Seunghwan and Kim Seongjin play Oh Junsung and Kim Nayeong, as [Money Today](https://www.mt.co.kr/sports/2026/12/26/202612261826779705O) listed the draw. Lim and Shin finished 2026 as world No 1 after winning the US Smash, China Smash and Star Contender Ljubljana titles.",
+        "Lim Jonghoon and Shin Yubin, the top-ranked mixed doubles pair in the world, won both of their matches at the 80th Korean National Championships in Jecheon on Saturday. They beat Back Donghoon and Kim Seoyun 3-1 in the last 16, then [swept Lee Hoyun and Park Gahyeon 3-0](https://www.newsis.com/view/NISX20261226_0003924439) (11-6, 11-7, 11-8) in the quarter-finals. They won the title in January and are going for a second in a row.",
+        "On Sunday they face Kwon Hyuk and Ryu Hanna, who came from behind to beat Kim Gaon and Yoo Yerin 3-2. In the other semi-final Oh Seunghwan and Kim Seongjin play Oh Junsung and Kim Nayeong, as [Money Today](https://www.mt.co.kr/sports/2026/12/26/202612261826779705O) listed the draw. Lim and Shin finished 2026 as world No 1 after winning the US Smash, China Smash and Star Contender Ljubljana titles.",
         "In the singles, Kim Gaon of Korea Exchange beat Park Gyuhyeon, last year's runner-up, 3-2 in the last 16. Choi Yeseo, who moved from Korean Air to Samsung Life this year, beat Choi Hyojoo 3-1.",
-        "The men's quarter-finals are Oh Junsung v Lim Yunoh, Kim Byunghyeon v Park Ganghyeon, Jang Woojin v Jo Seungmin and Kang Dongsoo v Kim Gaon. The women's are Joo Cheonhui v Kim Nayeong, Kim Seoyun v Choi Yeseo, Yang Ha Eun v Lim Jisoo and Ryu Hanna v Park Gahyeon. Both singles winners earn automatic places in the 2027 national team."
+        "The men's quarter-finals are Oh Junsung v Lim Yunoh, Kim Byunghyeon v Park Ganghyeon, Jang Woojin v Cho Seungmin and Kang Dongsoo v Kim Gaon. The women's are Joo Cheonhui v Kim Nayeong, Kim Seoyun v Choi Yeseo, Yang Ha Eun v Lim Jisoo and Ryu Hanna v Park Gahyeon. Both singles winners earn automatic places in the 2027 national team."
       ],
       "matches": [
         {
@@ -302,7 +336,8 @@
           "name": "Money Today (Korean)",
           "url": "https://www.mt.co.kr/sports/2026/12/26/202612261826779705O"
         }
-      ]
+      ],
+      "modified": "2026-12-26T22:40:00Z"
     },
     {
       "id": "asian-cup-2027-nanning-preliminary-entry-list-china-13",
@@ -37127,7 +37162,26 @@
       "event": "Korean National Championships",
       "ended": "2026-12-29",
       "url": "https://eleventabletennis.com/events/korean-national-championships-2026",
-      "matches": []
+      "matches": [
+        {
+          "round": "Women's singles, last 16",
+          "winner": "Choi Yeseo",
+          "loser": "Choi Hyojoo",
+          "score": "3-1"
+        },
+        {
+          "round": "Men's singles, last 16",
+          "winner": "Kim Gaon",
+          "loser": "Park Gyuhyeon",
+          "score": "3-2"
+        },
+        {
+          "round": "Mixed doubles, quarter-final",
+          "winner": "Lim Jonghoon / Shin Yubin",
+          "loser": "Lee Hoyun / Park Gahyeon",
+          "score": "3-0"
+        }
+      ]
     },
     {
       "event": "WTT Finals Hong Kong",

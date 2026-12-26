@@ -1,6 +1,6 @@
 {
  "event": "korean-national-championships-2026",
- "updated": "2026-12-26T12:30:00Z",
+ "updated": "2026-12-26T22:40:00Z",
  "nat": "KOR",
  "note": "Individual qualifying and team group matches were played on 23 and 24 December; main draw play was due from 25 December. No scores were found in named outlets or AiScore searches as of 25 December, 22:30 UK time.",
  "sources": [
@@ -15,6 +15,10 @@
   {
    "name": "Yonhap (Korean)",
    "url": "https://www.yna.co.kr/view/AKR20261218127400007"
+  },
+  {
+   "name": "Jemin Ilbo (Korean)",
+   "url": "https://jemin.com/news/articleView.html?idxno=855391"
   }
  ],
  "format": [
@@ -22,7 +26,7 @@
   "<b>Singles.</b> Each main draw is a 32-player knockout: 16 players go straight into it on past results and world ranking, and <a href=\"https://www.thepingpong.co.kr/news/articleView.html?idxno=12928\" rel=\"noopener\">16 come through qualifying</a>. The 2026 men's and women's champions also earn places in the 2027 national team.",
   "<b>Doubles.</b> Each main draw is a 16-pair knockout, with eight pairs seeded straight in and eight qualifiers.",
   "<b>Teams.</b> A tie is up to five singles matches between teams of three. Group matches come first, then a knockout.",
-  "<b>Timetable</b> (Korean dates; Korea is nine hours ahead of the UK). Individual qualifying and team group matches began on 23 December, and seeded players join the individual events on 25 December. 27 December: team and doubles semi-finals. 28 December: men's doubles, women's doubles, mixed doubles, men's singles and women's team finals. 29 December: women's singles and men's team finals.",
+  "<b>Timetable</b> (Korean dates; Korea is nine hours ahead of the UK). Individual qualifying and team group matches began on 23 December, and seeded players join the individual events on 25 December. 27 December: singles quarter-finals, mixed doubles semi-finals (from 1am UK time), and the finalists in doubles and teams are decided. 28 December: men's doubles, women's doubles, mixed doubles, men's singles and women's team finals. 29 December: women's singles and men's team finals.",
   "<b>Ranking points.</b> None. This is a domestic championship."
  ],
  "groups": [],
@@ -34,7 +38,7 @@
    "round": "last 16",
    "sides": [
     "Lim Jonghoon / Shin Yubin",
-    "Baek Donghun / Kim Seoyun"
+    "Back Donghoon / Kim Seoyun"
    ],
    "score": [
     3,
@@ -92,7 +96,7 @@
    "round": "quarter-final",
    "sides": [
     "Kwon Hyuk / Ryu Hanna",
-    "Kim Gaon / Yu Yerin"
+    "Kim Gaon / Yoo Yerin"
    ],
    "score": [
     3,
@@ -134,7 +138,8 @@
     "Lim Jonghoon / Shin Yubin",
     "Kwon Hyuk / Ryu Hanna"
    ],
-   "stage": "semi-final"
+   "stage": "semi-final",
+   "when": "2026-12-27T01:00:00Z"
   },
   {
    "date": "2026-12-27",
@@ -144,6 +149,78 @@
     "Oh Junsung / Kim Nayeong"
    ],
    "stage": "semi-final"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Men's singles",
+   "sides": [
+    "Oh Junsung",
+    "Lim Yunoh"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Men's singles",
+   "sides": [
+    "Kim Byunghyeon",
+    "Park Ganghyeon"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Men's singles",
+   "sides": [
+    "Jang Woojin",
+    "Cho Seungmin"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Men's singles",
+   "sides": [
+    "Kang Dongsoo",
+    "Kim Gaon"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Women's singles",
+   "sides": [
+    "Joo Cheonhui",
+    "Kim Nayeong"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Women's singles",
+   "sides": [
+    "Kim Seoyun",
+    "Choi Yeseo"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Women's singles",
+   "sides": [
+    "Yang Ha Eun",
+    "Lim Jisoo"
+   ],
+   "stage": "quarter-final"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Women's singles",
+   "sides": [
+    "Ryu Hanna",
+    "Park Gahyeon"
+   ],
+   "stage": "quarter-final"
   }
  ]
 }
