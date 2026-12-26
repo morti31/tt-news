@@ -1,6 +1,6 @@
 {
  "event": "korean-national-championships-2026",
- "updated": "2026-12-25T22:30:00Z",
+ "updated": "2026-12-26T12:30:00Z",
  "nat": "KOR",
  "note": "Individual qualifying and team group matches were played on 23 and 24 December; main draw play was due from 25 December. No scores were found in named outlets or AiScore searches as of 25 December, 22:30 UK time.",
  "sources": [
@@ -18,7 +18,7 @@
   }
  ],
  "format": [
-  "<b>Results.</b> <a href=\"https://www.thepingpong.co.kr/news/articleView.html?idxno=12941\" rel=\"noopener\">Individual qualifying and team group matches</a> were played on 23 and 24 December. Main draw play was due to begin on 25 December. No scores for 23 to 25 December are available yet.",
+  "<b>Results.</b> Individual qualifying and team group matches were played on 23 and 24 December and the main draws began on 25 December. Only the results of 26 December are listed so far.",
   "<b>Singles.</b> Each main draw is a 32-player knockout: 16 players go straight into it on past results and world ranking, and <a href=\"https://www.thepingpong.co.kr/news/articleView.html?idxno=12928\" rel=\"noopener\">16 come through qualifying</a>. The 2026 men's and women's champions also earn places in the 2027 national team.",
   "<b>Doubles.</b> Each main draw is a 16-pair knockout, with eight pairs seeded straight in and eight qualifiers.",
   "<b>Teams.</b> A tie is up to five singles matches between teams of three. Group matches come first, then a knockout.",
@@ -27,6 +27,123 @@
  ],
  "groups": [],
  "ties": [],
- "singles": [],
- "fixtures": []
+ "singles": [
+  {
+   "date": "2026-12-26",
+   "event": "Mixed doubles",
+   "round": "last 16",
+   "sides": [
+    "Lim Jonghoon / Shin Yubin",
+    "Baek Donghun / Kim Seoyun"
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "games": [
+    [
+     11,
+     7
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Mixed doubles",
+   "round": "quarter-final",
+   "sides": [
+    "Lim Jonghoon / Shin Yubin",
+    "Lee Hoyun / Park Gahyeon"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "games": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Mixed doubles",
+   "round": "quarter-final",
+   "sides": [
+    "Kwon Hyuk / Ryu Hanna",
+    "Kim Gaon / Yu Yerin"
+   ],
+   "score": [
+    3,
+    2
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Men's singles",
+   "round": "last 16",
+   "sides": [
+    "Kim Gaon",
+    "Park Gyuhyeon"
+   ],
+   "score": [
+    3,
+    2
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Women's singles",
+   "round": "last 16",
+   "sides": [
+    "Choi Yeseo",
+    "Choi Hyojoo"
+   ],
+   "score": [
+    3,
+    1
+   ]
+  }
+ ],
+ "fixtures": [
+  {
+   "date": "2026-12-27",
+   "event": "Mixed doubles",
+   "sides": [
+    "Lim Jonghoon / Shin Yubin",
+    "Kwon Hyuk / Ryu Hanna"
+   ],
+   "stage": "semi-final"
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Mixed doubles",
+   "sides": [
+    "Oh Seunghwan / Kim Seongjin",
+    "Oh Junsung / Kim Nayeong"
+   ],
+   "stage": "semi-final"
+  }
+ ]
 }
