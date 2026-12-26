@@ -4,7 +4,22 @@
  "maker": "Butterfly",
  "kind": "rubber",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "Racket Insight",
+   "url": "https://racketinsight.com/table-tennis/butterfly-glayzer-review/",
+   "kind": "written",
+   "date": "2024-07",
+   "verdict": "positive",
+   "quote": "It’s a very stable and controllable offensive rubber.",
+   "ratings": {
+    "speed": 3,
+    "spin": 4,
+    "control": 5
+   },
+   "independent": true
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/06100.html",
  "type": "High tension rubber",
  "specs": [
@@ -36,5 +51,5 @@
   "Sponge hardness": "38"
  },
  "maker_scale": "Butterfly's own scale",
- "checked": "2026-12-24"
+ "checked": "2026-12-26"
 }

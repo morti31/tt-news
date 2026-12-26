@@ -4,7 +4,21 @@
  "maker": "Butterfly",
  "kind": "blade",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "TableTennisDaily (Dan Ives)",
+   "url": "https://www.tabletennisdaily.com/equipment/fan-zhendong-alc.5059/review/2075/",
+   "kind": "video",
+   "date": "2023-04",
+   "verdict": "positive",
+   "ratings": {
+    "speed": 5,
+    "control": 4,
+    "hardness": 4
+   },
+   "independent": true
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/37221.html",
  "type": "Offensive shakehand",
  "specs": [
@@ -34,5 +48,5 @@
   "Vibration property": "10.3"
  },
  "maker_scale": "Butterfly's own scale",
- "checked": "2026-12-22"
+ "checked": "2026-12-26"
 }

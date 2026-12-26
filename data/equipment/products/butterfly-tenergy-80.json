@@ -4,7 +4,23 @@
  "maker": "Butterfly",
  "kind": "rubber",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "Racket Insight",
+   "url": "https://racketinsight.com/table-tennis/butterfly-tenergy-80-review/",
+   "kind": "written",
+   "date": "2022-10",
+   "verdict": "positive",
+   "quote": "The Butterfly Tenergy 80 is a top-of-the-line offensive rubber.",
+   "ratings": {
+    "speed": 5,
+    "spin": 5,
+    "control": 3,
+    "hardness": 4
+   },
+   "independent": true
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/05930.html",
  "type": "High tension rubber",
  "specs": [
@@ -36,5 +52,5 @@
   "Sponge hardness": "36"
  },
  "maker_scale": "Butterfly's own scale",
- "checked": "2026-12-24"
+ "checked": "2026-12-26"
 }

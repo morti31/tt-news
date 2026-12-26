@@ -35,6 +35,10 @@ is one), "<player>'s bat" on profiles (linked to /equipment/pros.html#<player sl
   Not collected at all: user-review databases and forum votes (Revspin, the TableTennisDaily product ratings, Table
   Tennis Reference reviews); those are other sites' audience scores, and copying them breaches their terms. A
   substantial forum review written by a known reviewer may count; a forum thread doesn't.
+- **TableTennisDaily staff reviews** (Dan Ives, listed at tabletennisdaily.com/equipment/authors/dan.1/reviews) count:
+  the star rating and pros are his verdict, his own /10 scores are the attributes (not the page's user averages).
+  Skip unboxings. Members' reviews on the same pages are user reviews and are not collected.
+- **Table Tennis Spot** (tabletennisspot.com) is left out: it reuses maker copy and earns from a shop.
 - **Verdict**: positive or negative, from the review's own bottom line. A review that says most people should avoid
   the product is negative even if it praises it for top players.
 - **Quote**: one exact line under 15 words, always with the link. Never more.
