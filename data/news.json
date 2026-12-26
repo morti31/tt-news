@@ -1,7 +1,248 @@
 {
-  "updated": "2026-12-26T12:30:00Z",
+  "updated": "2026-12-26T16:30:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "cttsl-finals-2026-day2-review",
+      "day": 2,
+      "category": "Clubs",
+      "league": "super-league",
+      "kind": "Review",
+      "lang": "Chinese",
+      "headline": "China Super League finals day two: Wang Chuqin's Weiqiao and Lin Shidong's Shanghai reach men's final",
+      "summary": "Shandong Weiqiao beat Huangshi Dongchu 8-4 and Shanghai Real Estate Group beat Beijing Yidian Xindong 8-3, so the China Super League men's final is Weiqiao v Shanghai on Sunday.",
+      "published": "2026-12-26T16:15:00Z",
+      "date": "2026-12-26",
+      "top": true,
+      "matches": [
+        {
+          "label": "Men's semi-final",
+          "event": "China Super League finals, Guangzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shandong Weiqiao",
+              "nat": "CHN"
+            },
+            {
+              "name": "Huangshi Dongchu",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Zhou Qihao / Li Hechen",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Xue Fei / Yan An",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Liang Jingkun",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Wen Ruibo",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  12,
+                  10
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Chuqin",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Xiang Peng",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  7,
+                  11
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  11,
+                  3
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Chuqin / Liang Jingkun",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Wen Ruibo / Xiang Peng",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  13,
+                  11
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Men's semi-final",
+          "event": "China Super League finals, Guangzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shanghai Real Estate Group",
+              "nat": "CHN"
+            },
+            {
+              "name": "Beijing Yidian Xindong",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Lin Shidong",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Huang Youzheng",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Guangzhou Daily: Weiqiao beat Huangshi Dongchu, Wang Chuqin interview (26 December, Chinese)",
+          "url": "https://huacheng.gz-cmc.com/pages/2026/12/26/1760b04d24e440a9ad7c6d76109439d1.html"
+        },
+        {
+          "name": "Sina: Weiqiao 8-4 Huangshi Dongchu, rubber scores (26 December, Chinese)",
+          "url": "https://k.sina.com.cn/article_7879923907_m1d5ae18c303301pv1i.html"
+        },
+        {
+          "name": "Sohu: Shanghai Real Estate Group 8-3 Beijing Yidian Xindong (26 December, Chinese)",
+          "url": "https://m.sohu.com/a/1120275537_267106"
+        },
+        {
+          "name": "Sina: Lin Shidong 2-1 Huang Youzheng (26 December, Chinese)",
+          "url": "https://k.sina.com.cn/article_7811049324_m1d193276c03301gmo4.html"
+        }
+      ]
+    },
+    {
+      "id": "cttsl-finals-2026-day3-preview",
+      "day": 3,
+      "category": "Clubs",
+      "league": "super-league",
+      "kind": "Preview",
+      "lang": "Chinese",
+      "headline": "China Super League finals preview: Luneng v Shanghai Centre and Weiqiao v Shanghai Real Estate Group for the titles",
+      "summary": "The women's final Shandong Luneng v Shanghai Centre is expected from 4pm Beijing time (8am UK) on Sunday, followed by Shandong Weiqiao v Shanghai Real Estate Group in the men's final.",
+      "published": "2026-12-26T16:25:00Z",
+      "date": "2026-12-27",
+      "sources": [
+        {
+          "name": "Guangzhou Daily: Weiqiao beat Huangshi Dongchu (26 December, Chinese)",
+          "url": "https://huacheng.gz-cmc.com/pages/2026/12/26/1760b04d24e440a9ad7c6d76109439d1.html"
+        },
+        {
+          "name": "Sohu: Shanghai Real Estate Group 8-3 Beijing Yidian Xindong (26 December, Chinese)",
+          "url": "https://m.sohu.com/a/1120275537_267106"
+        },
+        {
+          "name": "Xinhua via The Paper: Luneng and Shanghai Centre reach women's final (25 December, Chinese)",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34789422"
+        },
+        {
+          "name": "Sina: Weiqiao into the final, live at 4pm (26 December, Chinese)",
+          "url": "https://k.sina.com.cn/article_7879923907_m1d5ae18c303301pv2o.html"
+        }
+      ]
+    },
     {
       "id": "korean-national-championships-2026-mixed-doubles-lim-shin-semi-finals",
       "category": "International",
@@ -123,7 +364,6 @@
       "summary": "Shanghai Centre beat Shandong Weiqiao 8-3 and Shandong Luneng beat Huangshi Dongchu by the same score, so the women's final on Sunday is Luneng v Shanghai Centre.",
       "published": "2026-12-25T20:15:00Z",
       "date": "2026-12-25",
-      "top": true,
       "matches": [
         {
           "label": "Women's semi-final",

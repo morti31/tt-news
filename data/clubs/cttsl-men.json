@@ -1,9 +1,9 @@
 {
  "id": "cttsl-men",
  "auto": false,
- "updated": "2026-12-26T08:25:00Z",
+ "updated": "2026-12-26T16:20:00Z",
  "season": "2026",
- "status": "Finals in Guangzhou: Shanghai Real Estate Group beat Beijing Yidian Xindong 8-3 in the first men's semi-final; Shandong Weiqiao v Huangshi Dongchu at 7pm local on 26 December",
+ "status": "Finals in Guangzhou: Shandong Weiqiao beat Huangshi Dongchu 8-4 and Shanghai Real Estate Group beat Beijing Yidian Xindong 8-3 in the men's semi-finals; Weiqiao v Shanghai Real Estate Group in the final on 27 December",
  "source": {
   "name": "Chinese Table Tennis Association",
   "url": "https://www.news.cn/sports/20260727/88752232a9894fefb7f4c5b903b33081/c.html"
@@ -918,15 +918,18 @@
    "when": "2026-12-26T11:00:00Z",
    "home": "Shandong Weiqiao",
    "away": "Huangshi Dongchu",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    8,
+    4
+   ],
+   "status": "finished",
    "round": "Finals, semi-final (Guangzhou)",
    "venue": "Baoneng Guangzhou International Sports and Performing Arts Center"
   },
   {
    "when": "2026-12-27T08:00:00Z",
-   "home": "Semi-final winners",
-   "away": "",
+   "home": "Shandong Weiqiao",
+   "away": "Shanghai Real Estate Group",
    "score": null,
    "status": "scheduled",
    "round": "Finals, final (Guangzhou)",
