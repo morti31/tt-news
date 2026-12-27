@@ -1,9 +1,9 @@
 {
  "id": "cttsl-women",
  "auto": false,
- "updated": "2026-12-25T20:15:00Z",
+ "updated": "2026-12-27T12:20:00Z",
  "season": "2026",
- "status": "Finals in Guangzhou: women's final Shandong Luneng v Shanghai Centre on 27 December",
+ "status": "Shandong Luneng beat Shanghai Centre 8-5 in the women's final in Guangzhou on 27 December to win the title",
  "source": {
   "name": "Chinese Table Tennis Association",
   "url": "https://www.news.cn/sports/20260727/88752232a9894fefb7f4c5b903b33081/c.html"
@@ -648,8 +648,11 @@
    "when": "2026-12-27T08:00:00Z",
    "home": "Shandong Luneng",
    "away": "Shanghai Centre",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    8,
+    5
+   ],
+   "status": "finished",
    "round": "Finals, final (Guangzhou)",
    "venue": "Baoneng Guangzhou International Sports and Performing Arts Center"
   }
@@ -674,6 +677,18 @@
   {
    "name": "CCTV (Chinese): results, 29 July",
    "url": "https://sports.cctv.com/2026/07/29/ARTIN6G6oPks5rR3t5BKbdw4260729.shtml"
+  },
+  {
+   "name": "The Paper (Chinese): women's final, 27 December",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34797337"
+  },
+  {
+   "name": "Liberty Times (Chinese): Luneng beat Shanghai Centre, 27 December",
+   "url": "https://sports.ltn.com.tw/news/breakingnews/5685245"
+  },
+  {
+   "name": "Beijing Daily (Chinese): Luneng win the women's title, 27 December",
+   "url": "https://mobile.bjd.com.cn/pages/article/detail?id=s6b30e677e4b039a8e2f54fec&columnId=5b16573ae4b02a9fe2d558f9"
   }
  ]
 }
