@@ -366,21 +366,58 @@
       ]
     },
     {
-      "id": "korean-national-championships-2026-mixed-doubles-kwon-ryu-beat-lim-shin-final",
+      "id": "korean-national-championships-2026-day6-preview",
       "category": "International",
-      "kind": "Update",
+      "kind": "Preview",
+      "day": 6,
+      "lang": "Korean",
+      "event": "korean-national-championships-2026",
+      "date": "2026-12-28",
+      "published": "2026-12-27T22:24:00Z",
+      "headline": "Korean National Championships day six preview: Oh chases titles as five finals are due",
+      "summary": "Oh Junsung is in two doubles finals and a singles semi-final on Monday in Jecheon, and Joo Cheonhui is still in three events.",
+      "sources": [
+        {
+          "name": "Newspim (Korean)",
+          "url": "https://www.newspim.com/news/view/20261227000202"
+        },
+        {
+          "name": "Topstarnews (Korean)",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311045"
+        },
+        {
+          "name": "Yonhap, via Korea Times US (Korean)",
+          "url": "https://www.koreatimes.com/article/11636959"
+        },
+        {
+          "name": "Global Economic (Korean)",
+          "url": "https://www.g-enews.com/article/Sports/2026/12/202612272156489636740eacf404_1"
+        },
+        {
+          "name": "Jemin Ilbo (Korean)",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855578"
+        },
+        {
+          "name": "Daily Sports Hankook (Korean)",
+          "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=423192"
+        },
+        {
+          "name": "Money Today (Korean)",
+          "url": "https://www.mt.co.kr/sports/2026/12/18/2026121815043513985"
+        }
+      ]
+    },
+    {
+      "id": "korean-national-championships-2026-day5-review",
+      "category": "International",
+      "kind": "Review",
+      "day": 5,
       "lang": "Korean",
       "event": "korean-national-championships-2026",
       "date": "2026-12-27",
-      "published": "2026-12-27T12:20:00Z",
-      "headline": "Kwon Hyuk and Ryu Hanna beat world No 1 pair Lim Jonghoon and Shin Yubin to reach Korean National Championships mixed doubles final",
-      "summary": "Making their debut as a pair, 18-year-old Kwon Hyuk and Ryu Hanna won 3-1 in Jecheon to end the defending champions' run, and meet Oh Junsung and Kim Nayeong in Monday's final.",
-      "body": [
-        "Kwon Hyuk and Ryu Hanna beat Lim Jonghoon and Shin Yubin, the world No 1 mixed doubles pair, 3-1 (11-6, 10-12, 11-8, 11-8) in the semi-finals of the 80th Korean National Championships in Jecheon on Sunday. Kwon, 18, and Ryu, 24, were playing together for the first time. Lim and Shin won the title last year and had come into the event as favourites.",
-        "Kwon, a high-school student in Daejeon who has just joined Korea Exchange, beat his new club-mate Lim in his first tournament as a professional. Ryu and Shin won a world championship women's doubles bronze together in Doha last year. Korea Exchange coach Yoo Nam-kyu said Kwon had been the top-ranked player of his age since primary school and that he expects him to carry Korea at the 2028 Olympics alongside Oh Junsung, according to [Newspim](https://www.newspim.com/news/view/20261227000202).",
-        "Kwon and Ryu meet Oh Junsung and Kim Nayeong in Monday's final. Oh and Kim beat Oh Seunghwan and Kim Seongjin 3-1 (11-8, 11-9, 8-11, 11-8). Oh Junsung is also in the men's doubles final with Lim, against last year's winners Woo Hyeonggyu and Choi Jiwook, and in the men's singles semi-finals against Park Ganghyeon, so he is still in line for four titles.",
-        "In the women's doubles, defending champions Joo Cheonhui and Kim Seongjin face Kim Seoyun and Yoon Hyobin in the final. The singles semi-finals are Oh v Park Ganghyeon and Jang Woojin v Kang Dongsoo for the men, and Joo v Kim Seoyun and Yang Ha Eun v Park Gahyeon for the women. The team finals follow, with Korean Air against Samsung Life for the women on Monday and Korea Exchange against SeAH for the men on Tuesday."
-      ],
+      "published": "2026-12-27T22:18:00Z",
+      "headline": "Korean National Championships day five: Kwon and Ryu shock Lim and Shin as Joo beats Kim twice",
+      "summary": "Kwon Hyuk and Ryu Hanna beat the world No 1 mixed pair Lim Jonghoon and Shin Yubin in Jecheon, and Joo Cheonhui beat Kim Nayeong twice.",
       "matches": [
         {
           "label": "Mixed doubles semi-final",
@@ -419,15 +456,15 @@
           ]
         },
         {
-          "label": "Mixed doubles semi-final",
+          "label": "Women's singles quarter-final",
           "event": "Korean National Championships",
           "sides": [
             {
-              "name": "Oh Junsung / Kim Nayeong",
+              "name": "Joo Cheonhui",
               "nat": "KOR"
             },
             {
-              "name": "Oh Seunghwan / Kim Seongjin",
+              "name": "Kim Nayeong",
               "nat": "KOR"
             }
           ],
@@ -442,84 +479,92 @@
             ],
             [
               11,
-              9
+              5
             ],
             [
-              8,
+              5,
               11
             ],
             [
               11,
-              8
+              7
             ]
           ]
         },
         {
-          "label": "Men's doubles semi-final",
+          "label": "Men's singles quarter-final",
           "event": "Korean National Championships",
           "sides": [
             {
-              "name": "Lim Jonghoon / Oh Junsung",
+              "name": "Oh Junsung",
               "nat": "KOR"
             },
             {
-              "name": "Park Ganghyeon / Back Donghoon",
+              "name": "Lim Yunoh",
               "nat": "KOR"
             }
           ],
           "score": [
             3,
-            0
+            2
           ],
           "games": [
             [
-              11,
-              3
-            ],
-            [
-              13,
+              5,
               11
             ],
-            [
-              11,
-              3
-            ]
-          ]
-        },
-        {
-          "label": "Women's doubles semi-final",
-          "event": "Korean National Championships",
-          "sides": [
-            {
-              "name": "Joo Cheonhui / Kim Seongjin",
-              "nat": "KOR"
-            },
-            {
-              "name": "Lee Dahye / Choi Hyojoo",
-              "nat": "KOR"
-            }
-          ],
-          "score": [
-            3,
-            1
-          ],
-          "games": [
             [
               11,
               6
             ],
             [
-              14,
-              16
+              11,
+              6
+            ],
+            [
+              7,
+              11
             ],
             [
               11,
               9
-            ],
-            [
-              12,
-              10
             ]
+          ]
+        },
+        {
+          "label": "Women's team semi-final",
+          "event": "Korean National Championships",
+          "sides": [
+            {
+              "name": "Samsung Life",
+              "nat": "KOR"
+            },
+            {
+              "name": "POSCO International",
+              "nat": "KOR"
+            }
+          ],
+          "score": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Men's team semi-final",
+          "event": "Korean National Championships",
+          "sides": [
+            {
+              "name": "SeAH",
+              "nat": "KOR"
+            },
+            {
+              "name": "Armed Forces Sports Unit",
+              "nat": "KOR"
+            }
+          ],
+          "score": [
+            3,
+            1
           ]
         }
       ],
@@ -529,12 +574,20 @@
           "url": "https://www.newspim.com/news/view/20261227000202"
         },
         {
-          "name": "SBS, from Yonhap (Korean)",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911475"
+          "name": "Topstarnews (Korean)",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311045"
         },
         {
-          "name": "Etoday (Korean)",
-          "url": "https://www.etoday.co.kr/news/view/2665538"
+          "name": "Yonhap, via Korea Times US (Korean)",
+          "url": "https://www.koreatimes.com/article/11636959"
+        },
+        {
+          "name": "Global Economic (Korean)",
+          "url": "https://www.g-enews.com/article/Sports/2026/12/202612272156489636740eacf404_1"
+        },
+        {
+          "name": "Jemin Ilbo (Korean)",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855578"
         }
       ]
     },
@@ -37730,22 +37783,22 @@
       "url": "https://eleventabletennis.com/events/korean-national-championships-2026",
       "matches": [
         {
-          "round": "Women's singles, last 16",
-          "winner": "Choi Yeseo",
-          "loser": "Choi Hyojoo",
+          "round": "Women's singles, quarter-final",
+          "winner": "Joo Cheonhui",
+          "loser": "Kim Nayeong",
           "score": "3-1"
         },
         {
-          "round": "Men's singles, last 16",
-          "winner": "Kim Gaon",
-          "loser": "Park Gyuhyeon",
+          "round": "Men's singles, quarter-final",
+          "winner": "Oh Junsung",
+          "loser": "Lim Yunoh",
           "score": "3-2"
         },
         {
-          "round": "Mixed doubles, quarter-final",
-          "winner": "Lim Jonghoon / Shin Yubin",
-          "loser": "Lee Hoyun / Park Gahyeon",
-          "score": "3-0"
+          "round": "Mixed doubles, semi-final",
+          "winner": "Kwon Hyuk / Ryu Hanna",
+          "loser": "Lim Jonghoon / Shin Yubin",
+          "score": "3-1"
         }
       ]
     },

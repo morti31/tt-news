@@ -1,6 +1,6 @@
 {
  "event": "korean-national-championships-2026",
- "updated": "2026-12-27T12:20:00Z",
+ "updated": "2026-12-27T22:18:00Z",
  "nat": "KOR",
  "note": "Individual qualifying and team group matches were played on 23 and 24 December; main draw play was due from 25 December. No scores were found in named outlets or AiScore searches as of 25 December, 22:30 UK time.",
  "sources": [
@@ -19,6 +19,18 @@
   {
    "name": "Jemin Ilbo (Korean)",
    "url": "https://jemin.com/news/articleView.html?idxno=855391"
+  },
+  {
+   "name": "Topstarnews (Korean)",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311045"
+  },
+  {
+   "name": "Yonhap, via Korea Times US (Korean)",
+   "url": "https://www.koreatimes.com/article/11636959"
+  },
+  {
+   "name": "Jemin Ilbo (Korean)",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=855578"
   }
  ],
  "format": [
@@ -26,11 +38,312 @@
   "<b>Singles.</b> Each main draw is a 32-player knockout: 16 players go straight into it on past results and world ranking, and <a href=\"https://www.thepingpong.co.kr/news/articleView.html?idxno=12928\" rel=\"noopener\">16 come through qualifying</a>. The 2026 men's and women's champions also earn places in the 2027 national team.",
   "<b>Doubles.</b> Each main draw is a 16-pair knockout, with eight pairs seeded straight in and eight qualifiers.",
   "<b>Teams.</b> A tie is up to five singles matches between teams of three. Group matches come first, then a knockout.",
-  "<b>Timetable</b> (Korean dates; Korea is nine hours ahead of the UK). Individual qualifying and team group matches began on 23 December, and seeded players join the individual events on 25 December. 27 December: singles quarter-finals, mixed doubles semi-finals (from 1am UK time), and the finalists in doubles and teams are decided. 28 December: men's doubles, women's doubles, mixed doubles, men's singles and women's team finals. 29 December: women's singles and men's team finals.",
+  "<b>Timetable</b> (Korean dates; Korea is nine hours ahead of the UK). Individual qualifying and team group matches began on 23 December, and seeded players joined the individual events on 25 December. 28 December: men's doubles, women's doubles, mixed doubles (from 5am UK time), men's singles and women's team finals, with the women's singles semi-finals. 29 December: women's singles and men's team finals.",
   "<b>Ranking points.</b> None. This is a domestic championship."
  ],
  "groups": [],
- "ties": [],
+ "ties": [
+  {
+   "date": "2026-12-27",
+   "event": "Men's team",
+   "stage": "semi-final",
+   "sides": [
+    "Korea Exchange",
+    "Boram Halleluya"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      "Oh Junsung",
+      "Lee Seungsoo"
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       6
+      ]
+     ]
+    },
+    {
+     "sides": [
+      "Lim Jonghoon",
+      "Jang Seongil"
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "games": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ]
+    },
+    {
+     "sides": [
+      "Kim Gaon",
+      "Park Gyeongtae"
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Men's team",
+   "stage": "semi-final",
+   "sides": [
+    "SeAH",
+    "Armed Forces Sports Unit"
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      "Jang Woojin",
+      "Jang Hanjae"
+     ],
+     "score": [
+      3,
+      1
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Women's team",
+   "stage": "semi-final",
+   "sides": [
+    "Korean Air",
+    "Korea Racing Authority"
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      "Choi Hyojoo",
+      "Lee Daeun"
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Park Gahyeon",
+      "Lee Chaeyeon"
+     ],
+     "score": [
+      3,
+      0
+     ]
+    },
+    {
+     "sides": [
+      "Lee Eunhye",
+      "Kim Eunseo"
+     ],
+     "score": [
+      3,
+      2
+     ]
+    },
+    {
+     "sides": [
+      "Park Gahyeon",
+      "Lee Daeun"
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Women's team",
+   "stage": "semi-final",
+   "sides": [
+    "Samsung Life",
+    "POSCO International"
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "rubbers": [
+    {
+     "sides": [
+      "Lim Jisoo",
+      "Kim Nayeong"
+     ],
+     "score": [
+      0,
+      3
+     ]
+    },
+    {
+     "sides": [
+      "Joo Cheonhui",
+      "Ryu Hanna"
+     ],
+     "score": [
+      3,
+      1
+     ]
+    },
+    {
+     "sides": [
+      "Kim Seongjin",
+      "Yoo Yerin"
+     ],
+     "score": [
+      3,
+      1
+     ]
+    },
+    {
+     "sides": [
+      "Joo Cheonhui",
+      "Kim Nayeong"
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "games": [
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ]
+     ]
+    }
+   ]
+  }
+ ],
  "singles": [
   {
    "date": "2026-12-26",
@@ -248,99 +561,360 @@
      10
     ]
    ]
-  }
- ],
- "fixtures": [
-  {
-   "date": "2026-12-27",
-   "event": "Mixed doubles",
-   "sides": [
-    "Lim Jonghoon / Shin Yubin",
-    "Kwon Hyuk / Ryu Hanna"
-   ],
-   "stage": "semi-final",
-   "when": "2026-12-27T01:00:00Z"
-  },
-  {
-   "date": "2026-12-27",
-   "event": "Mixed doubles",
-   "sides": [
-    "Oh Seunghwan / Kim Seongjin",
-    "Oh Junsung / Kim Nayeong"
-   ],
-   "stage": "semi-final"
   },
   {
    "date": "2026-12-27",
    "event": "Men's singles",
+   "round": "quarter-final",
    "sides": [
     "Oh Junsung",
     "Lim Yunoh"
    ],
-   "stage": "quarter-final"
-  },
-  {
-   "date": "2026-12-27",
-   "event": "Men's singles",
-   "sides": [
-    "Kim Byunghyeon",
-    "Park Ganghyeon"
+   "score": [
+    3,
+    2
    ],
-   "stage": "quarter-final"
+   "games": [
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ]
+   ]
   },
   {
    "date": "2026-12-27",
    "event": "Men's singles",
+   "round": "quarter-final",
+   "sides": [
+    "Park Ganghyeon",
+    "Kim Byunghyeon"
+   ],
+   "score": [
+    3,
+    1
+   ],
+   "games": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Men's singles",
+   "round": "quarter-final",
    "sides": [
     "Jang Woojin",
     "Cho Seungmin"
    ],
-   "stage": "quarter-final"
+   "score": [
+    3,
+    1
+   ],
+   "games": [
+    [
+     11,
+     4
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ]
+   ]
   },
   {
    "date": "2026-12-27",
    "event": "Men's singles",
+   "round": "quarter-final",
    "sides": [
     "Kang Dongsoo",
     "Kim Gaon"
    ],
-   "stage": "quarter-final"
+   "score": [
+    3,
+    1
+   ],
+   "games": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     5
+    ]
+   ]
   },
   {
    "date": "2026-12-27",
    "event": "Women's singles",
+   "round": "quarter-final",
    "sides": [
     "Joo Cheonhui",
     "Kim Nayeong"
    ],
-   "stage": "quarter-final"
+   "score": [
+    3,
+    1
+   ],
+   "games": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ]
   },
   {
    "date": "2026-12-27",
    "event": "Women's singles",
+   "round": "quarter-final",
    "sides": [
     "Kim Seoyun",
     "Choi Yeseo"
    ],
-   "stage": "quarter-final"
+   "score": [
+    3,
+    1
+   ],
+   "games": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ]
   },
   {
    "date": "2026-12-27",
    "event": "Women's singles",
+   "round": "quarter-final",
    "sides": [
     "Yang Ha Eun",
     "Lim Jisoo"
    ],
-   "stage": "quarter-final"
+   "score": [
+    3,
+    0
+   ],
+   "games": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     4
+    ]
+   ]
   },
   {
    "date": "2026-12-27",
    "event": "Women's singles",
+   "round": "quarter-final",
    "sides": [
-    "Ryu Hanna",
+    "Park Gahyeon",
+    "Ryu Hanna"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "games": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     4
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Men's doubles",
+   "round": "semi-final",
+   "sides": [
+    "Woo Hyeonggyu / Choi Jiwook",
+    "Park Chanhyeok / Oh Yujin"
+   ],
+   "score": [
+    3,
+    1
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "event": "Women's doubles",
+   "round": "semi-final",
+   "sides": [
+    "Kim Seoyun / Yoon Hyobin",
+    "Lee Daeun / Lee Chaeyeon"
+   ],
+   "score": [
+    3,
+    1
+   ]
+  }
+ ],
+ "fixtures": [
+  {
+   "date": "2026-12-28",
+   "event": "Mixed doubles",
+   "sides": [
+    "Kwon Hyuk / Ryu Hanna",
+    "Oh Junsung / Kim Nayeong"
+   ],
+   "stage": "final",
+   "when": "2026-12-28T05:00:00Z"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Men's singles",
+   "sides": [
+    "Oh Junsung",
+    "Park Ganghyeon"
+   ],
+   "stage": "semi-final"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Men's singles",
+   "sides": [
+    "Jang Woojin",
+    "Kang Dongsoo"
+   ],
+   "stage": "semi-final"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Women's singles",
+   "sides": [
+    "Joo Cheonhui",
+    "Kim Seoyun"
+   ],
+   "stage": "semi-final"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Women's singles",
+   "sides": [
+    "Yang Ha Eun",
     "Park Gahyeon"
    ],
-   "stage": "quarter-final"
+   "stage": "semi-final"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Men's doubles",
+   "sides": [
+    "Lim Jonghoon / Oh Junsung",
+    "Woo Hyeonggyu / Choi Jiwook"
+   ],
+   "stage": "final"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Women's doubles",
+   "sides": [
+    "Joo Cheonhui / Kim Seongjin",
+    "Kim Seoyun / Yoon Hyobin"
+   ],
+   "stage": "final"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Women's team",
+   "sides": [
+    "Korean Air",
+    "Samsung Life"
+   ],
+   "stage": "final"
+  },
+  {
+   "date": "2026-12-29",
+   "event": "Men's team",
+   "sides": [
+    "Korea Exchange",
+    "SeAH"
+   ],
+   "stage": "final"
   }
  ]
 }
