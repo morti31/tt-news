@@ -1,9 +1,9 @@
 {
  "id": "cttsl-men",
  "auto": false,
- "updated": "2026-12-26T16:20:00Z",
+ "updated": "2026-12-27T16:20:00Z",
  "season": "2026",
- "status": "Finals in Guangzhou: Shandong Weiqiao beat Huangshi Dongchu 8-4 and Shanghai Real Estate Group beat Beijing Yidian Xindong 8-3 in the men's semi-finals; Weiqiao v Shanghai Real Estate Group in the final on 27 December",
+ "status": "Shandong Weiqiao beat Shanghai Real Estate Group 8-5 in the men's final in Guangzhou on 27 December to win the title for a third year running",
  "source": {
   "name": "Chinese Table Tennis Association",
   "url": "https://www.news.cn/sports/20260727/88752232a9894fefb7f4c5b903b33081/c.html"
@@ -930,12 +930,13 @@
    "when": "2026-12-27T08:00:00Z",
    "home": "Shandong Weiqiao",
    "away": "Shanghai Real Estate Group",
-   "score": null,
-   "status": "scheduled",
+   "score": [
+    8,
+    5
+   ],
+   "status": "finished",
    "round": "Finals, final (Guangzhou)",
-   "venue": "Baoneng Guangzhou International Sports and Performing Arts Center",
-   "label": "Super League men's final, after the women's final (from 4pm local)",
-   "date_only": true
+   "venue": "Baoneng Guangzhou International Sports and Performing Arts Center"
   }
  ],
  "sources": [
@@ -954,6 +955,10 @@
   {
    "name": "CCTV (Chinese): results, 29 July",
    "url": "https://sports.cctv.com/2026/07/29/ARTIN6G6oPks5rR3t5BKbdw4260729.shtml"
+  },
+  {
+   "name": "Guangzhou Daily: Weiqiao win the men's final 8-5 (27 December, Chinese)",
+   "url": "https://huacheng.gz-cmc.com/pages/2026/12/27/ca192d7cf52343c5beee13178e3557dd.html"
   }
  ]
 }

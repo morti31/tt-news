@@ -1,7 +1,370 @@
 {
-  "updated": "2026-12-27T12:20:00Z",
+  "updated": "2026-12-27T16:20:00Z",
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
+    {
+      "id": "cttsl-finals-2026-day3-review",
+      "day": 3,
+      "category": "Clubs",
+      "league": "super-league",
+      "kind": "Review",
+      "lang": "Chinese",
+      "headline": "China Super League finals: Weiqiao win a third straight men's title and Luneng a tenth women's crown",
+      "summary": "Shandong Weiqiao beat Shanghai Real Estate Group 8-5 for a third straight men's title and Shandong Luneng beat Shanghai Centre 8-5 for the women's title in Guangzhou.",
+      "published": "2026-12-27T16:15:00Z",
+      "date": "2026-12-27",
+      "top": true,
+      "matches": [
+        {
+          "label": "Women's final",
+          "event": "China Super League finals, Guangzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shandong Luneng",
+              "nat": "CHN"
+            },
+            {
+              "name": "Shanghai Centre",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            8,
+            5
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Li Rensijia / Hu Yi",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Sun Mingyang / Wang Yuan",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  5
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Kuai Man",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Shi Xunyao",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  4,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Chen Xingtong",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Chen Yi",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  6,
+                  11
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  3,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Chen Xingtong / Kuai Man",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Chen Yi / Shi Xunyao",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                1,
+                2
+              ],
+              "games": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  4
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Xiaotong",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Yang Yiyun",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                1,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  6
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Men's final",
+          "event": "China Super League finals, Guangzhou",
+          "domestic": true,
+          "sides": [
+            {
+              "name": "Shandong Weiqiao",
+              "nat": "CHN"
+            },
+            {
+              "name": "Shanghai Real Estate Group",
+              "nat": "CHN"
+            }
+          ],
+          "score": [
+            8,
+            5
+          ],
+          "rubbers": [
+            {
+              "sides": [
+                {
+                  "name": "Zhou Qihao / Li Hechen",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Zhou Kai / Yuan Licen",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                0,
+                3
+              ],
+              "games": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  5,
+                  11
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Liang Jingkun",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Lin Shidong",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  6,
+                  11
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Chuqin",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Zhou Guanhong",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                2,
+                1
+              ],
+              "games": [
+                [
+                  11,
+                  9
+                ],
+                [
+                  6,
+                  11
+                ],
+                [
+                  11,
+                  6
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Wang Chuqin / Liang Jingkun",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Lin Shidong / Zhao Zhaoyan",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                3,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  8
+                ]
+              ]
+            },
+            {
+              "sides": [
+                {
+                  "name": "Zhou Qihao",
+                  "nat": "CHN"
+                },
+                {
+                  "name": "Yuan Licen",
+                  "nat": "CHN"
+                }
+              ],
+              "score": [
+                1,
+                0
+              ],
+              "games": [
+                [
+                  11,
+                  9
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Guangzhou Daily: Weiqiao win the men's final 8-5 (27 December, Chinese)",
+          "url": "https://huacheng.gz-cmc.com/pages/2026/12/27/ca192d7cf52343c5beee13178e3557dd.html"
+        },
+        {
+          "name": "Sina News: men's final rubber scores (27 December, Chinese)",
+          "url": "https://news.sina.com.cn/zx/2026-12-27/doc-inkfquez5671531.shtml"
+        },
+        {
+          "name": "The Paper: Luneng beat Shanghai Centre in the women's final (27 December, Chinese)",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34797337"
+        },
+        {
+          "name": "Sohu: Luneng 8-5 Shanghai Centre, tenth title (27 December, Chinese)",
+          "url": "https://www.sohu.com/a/1120570708_122541764"
+        },
+        {
+          "name": "Sina: Wang Chuqin on the ups and downs of form (26 December, Chinese)",
+          "url": "https://k.sina.com.cn/article_2992050891_mb25712cb03301ykec.html"
+        }
+      ]
+    },
     {
       "id": "korean-national-championships-2026-mixed-doubles-kwon-ryu-beat-lim-shin-final",
       "category": "International",
@@ -217,7 +580,6 @@
       "summary": "Shandong Weiqiao beat Huangshi Dongchu 8-4 and Shanghai Real Estate Group beat Beijing Yidian Xindong 8-3, so the China Super League men's final is Weiqiao v Shanghai on Sunday.",
       "published": "2026-12-26T16:15:00Z",
       "date": "2026-12-26",
-      "top": true,
       "matches": [
         {
           "label": "Men's semi-final",
