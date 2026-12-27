@@ -5,7 +5,7 @@ Leads that a news run could not confirm. Every run rechecks these first (see UPD
 Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm it: ... Last checked: ...`
 
 ## Open
-- [2026-12-27] WTT commentators Fraser Riley and Joe Ratajczak named their 2026 awards on the Off the Bounce podcast (Wang Chuqin best man, Miwa Harimoto best woman, Kuai Man/Lin Shidong best doubles pair, Wang Hao best coach), reported only by NOWnews (https://www.nownews.com/news/6903919) from an ITTF page. Two commentators' opinion list, not official WTT awards. Checked: no WTT or ITTF text found in the scan. Would confirm: the WTT or ITTF page or podcast listing; publish only as the commentators' picks. Last checked: 2026-12-27 00:30.
+- [2026-12-27] WTT commentators Fraser Riley and Joe Ratajczak named their 2026 awards on the Off the Bounce podcast (Wang Chuqin best man, Miwa Harimoto best woman, Kuai Man/Lin Shidong best doubles pair, Wang Hao best coach), reported only by NOWnews (https://www.nownews.com/news/6903919) from an ITTF page. Two commentators' opinion list, not official WTT awards. Checked: no WTT or ITTF text found in the scan. Would confirm: the WTT or ITTF page or podcast listing; publish only as the commentators' picks. Last checked: 2026-12-27 08:15.
 
 
 
