@@ -1,6 +1,6 @@
 {
  "event": "korean-national-championships-2026",
- "updated": "2026-12-27T22:18:00Z",
+ "updated": "2026-12-28T08:30:00Z",
  "nat": "KOR",
  "note": "Individual qualifying and team group matches were played on 23 and 24 December; main draw play was due from 25 December. No scores were found in named outlets or AiScore searches as of 25 December, 22:30 UK time.",
  "sources": [
@@ -31,6 +31,10 @@
   {
    "name": "Jemin Ilbo (Korean)",
    "url": "https://www.jemin.com/news/articleView.html?idxno=855578"
+  },
+  {
+   "name": "Star News Korea (Korean)",
+   "url": "https://www.starnewskorea.com/sports/2026/12/28/2026122816064346690"
   }
  ],
  "format": [
@@ -831,19 +835,94 @@
     3,
     1
    ]
-  }
- ],
- "fixtures": [
+  },
   {
    "date": "2026-12-28",
    "event": "Mixed doubles",
+   "round": "final",
    "sides": [
-    "Kwon Hyuk / Ryu Hanna",
-    "Oh Junsung / Kim Nayeong"
+    "Oh Junsung / Kim Nayeong",
+    "Kwon Hyuk / Ryu Hanna"
    ],
-   "stage": "final",
-   "when": "2026-12-28T05:00:00Z"
+   "score": [
+    3,
+    1
+   ],
+   "games": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     14,
+     16
+    ],
+    [
+     11,
+     5
+    ]
+   ]
   },
+  {
+   "date": "2026-12-28",
+   "event": "Men's doubles",
+   "round": "final",
+   "sides": [
+    "Woo Hyeonggyu / Choi Jiwook",
+    "Lim Jonghoon / Oh Junsung"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "games": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Women's doubles",
+   "round": "final",
+   "sides": [
+    "Joo Cheonhui / Kim Seongjin",
+    "Kim Seoyun / Yoon Hyobin"
+   ],
+   "score": [
+    3,
+    0
+   ],
+   "games": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     4
+    ]
+   ]
+  }
+ ],
+ "fixtures": [
   {
    "date": "2026-12-28",
    "event": "Men's singles",
@@ -879,24 +958,6 @@
     "Park Gahyeon"
    ],
    "stage": "semi-final"
-  },
-  {
-   "date": "2026-12-28",
-   "event": "Men's doubles",
-   "sides": [
-    "Lim Jonghoon / Oh Junsung",
-    "Woo Hyeonggyu / Choi Jiwook"
-   ],
-   "stage": "final"
-  },
-  {
-   "date": "2026-12-28",
-   "event": "Women's doubles",
-   "sides": [
-    "Joo Cheonhui / Kim Seongjin",
-    "Kim Seoyun / Yoon Hyobin"
-   ],
-   "stage": "final"
   },
   {
    "date": "2026-12-28",
