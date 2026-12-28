@@ -110,7 +110,6 @@ Date-pinned calendar pieces (run on or near the date given):
 - [Expert] (talking-points) Tactics room: one WTT Finals final broken down rally by rally from Eleven's point-by-point data (publish 16 December)
 - [Both] (season) 2026 in numbers: titles by country, the biggest ranking climbers, who played the most matches (publish 18 December)
 - [Both] (season) The rise of 2026: the young players who broke into the world top 50 (publish 20 December)
-- [Both] (season) Eleven's players of the year, breakthrough players and match of the year, men and women (publish 28 December)
 - [Both] (season) Ten storylines for 2027 (publish 2 January 2027)
 - [New] (season) Under-19s to watch in 2027 (publish 5 January 2027)
 - [Both] (lookbacks) The WTT Champions series since 2021: who has won it and who keeps missing out (publish about 15 January 2027, before Champions Shanghai)
@@ -191,6 +190,7 @@ General list:
 - 2026-12-22: The most watched table tennis of 2026, from CCTV's millions to YouTube's clips (`most-watched-table-tennis-2026`) [Both] (requested by Tom; date-pinned for 23 December but run a day early because the one-every-other-day rule blocks the 23rd; YouTube counts read 22 December from the WTT and ITTF channels' searches; no published 2026 TV figures found for Japan, Germany, the UK, Brazil or India)
 - 2026-12-24: Marty Supreme, one year on: what a Hollywood film did for table tennis (`marty-supreme-effect-table-tennis`) [Both] (requested by Tom; date-pinned for 25 December but run a day early because the one-every-other-day rule blocks the 25th after this run; Wikipedia page views read 24 December from the Wikimedia API; no 2026 membership totals yet published by USA Table Tennis or Table Tennis England, and the DTTB's latest count predates the German release)
 - 2026-12-26: How the table tennis world ranking works, and why an Olympic champion can be left off it (`table-tennis-world-ranking-explained`) [New] (backlog item, opens on Matsushima's rise to No 1 and the year-end list, tied to WTT Champions Shanghai and Japan's All Japan clash; points tables and shares read from the week 52 ranking breakdowns of 21 December; the ITTF's ranking regulation PDFs could not be fetched, so rules are taken from ITTF and ETTU announcements and the breakdown data)
+- 2026-12-28: Eleven's players of the year 2026: Sun Yingsha, Sora Matsushima and the matches that made the season (`table-tennis-players-of-the-year-2026`) [Both] (date-pinned season piece; breakthroughs Miwa Harimoto and Wen Ruibo, matches of the year the Macao World Cup men's final and the London world team women's final; records counted from WTT and ITTF events, Olympic Games, Asian Games and continental events left out)
 
 
 Series: when a feature runs in parts, name them "<Series>, part one: ..." and "<Series>, part two: ...", link each part to the other in the first paragraph, and publish the parts on consecutive days.
