@@ -40373,7 +40373,7 @@
    "kind": "Update",
    "lang": "Vietnamese",
    "date": "2026-12-28",
-   "published": "2026-12-28T19:35:00Z",
+   "published": "2026-12-28T18:52:00Z",
    "headline": "Đinh Anh Hoàng and Trần Diệu Linh win singles titles at Vietnam's national top players' tournament",
    "summary": "Hoàng beat his club-mate Tạ Hồng Khánh 4-1 to keep the men's title in Cao Bằng, and Diệu Linh beat Trần Mai Ngọc 4-2 in the women's final.",
    "matches": [
@@ -40444,7 +40444,7 @@
    "lang": "Korean",
    "event": "korean-national-championships-2026",
    "date": "2026-12-29",
-   "published": "2026-12-28T19:20:00Z",
+   "published": "2026-12-28T18:48:00Z",
    "headline": "Korean National Championships finals day preview: Joo and Park meet again as Korea Exchange face SeAH",
    "summary": "Joo Cheonhui plays Park Gahyeon in the women's singles final in Jecheon on Tuesday, and Korea Exchange meet SeAH in the men's team final.",
    "sources": [
@@ -40484,7 +40484,6 @@
    "date": "2026-12-28",
    "published": "2026-12-28T12:05:00Z",
    "headline": "Korean National Championships day six: Jang saves a match point as Korean Air retain the team title",
-   "top": true,
    "summary": "Jang Woojin came from a game and a match point down to beat Park Ganghyeon 3-2 in the Korean national singles final, and Korean Air won the women's team title 3-2 over Samsung Life.",
    "matches": [
     {
@@ -41115,6 +41114,273 @@
      "url": "https://www.jemin.com/news/articleView.html?idxno=855578"
     }
    ]
+  },
+  "korean-national-championships-2026-day7-review": {
+   "id": "korean-national-championships-2026-day7-review",
+   "category": "International",
+   "kind": "Review",
+   "day": 7,
+   "lang": "Korean",
+   "event": "korean-national-championships-2026",
+   "date": "2026-12-29",
+   "published": "2026-12-29T10:05:00Z",
+   "headline": "Korean National Championships finals day review: Joo retains the singles title, Korea Exchange beat SeAH",
+   "top": true,
+   "summary": "Joo Cheonhui beat Park Gahyeon 3-0 for a second straight Korean national singles title, and Korea Exchange beat SeAH 3-2 in the men's team final.",
+   "matches": [
+    {
+     "label": "Women's singles final",
+     "event": "Korean National Championships",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Joo Cheonhui",
+       "nat": "KOR"
+      },
+      {
+       "name": "Park Gahyeon",
+       "nat": "KOR"
+      }
+     ],
+     "score": [
+      3,
+      0
+     ],
+     "games": [
+      [
+       12,
+       10
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       11,
+       8
+      ]
+     ]
+    },
+    {
+     "label": "Men's team final",
+     "event": "Korean National Championships",
+     "domestic": true,
+     "sides": [
+      {
+       "name": "Korea Exchange",
+       "nat": "KOR"
+      },
+      {
+       "name": "SeAH",
+       "nat": "KOR"
+      }
+     ],
+     "score": [
+      3,
+      2
+     ],
+     "rubbers": [
+      {
+       "sides": [
+        {
+         "name": "Oh Junsung",
+         "nat": "KOR",
+         "team": "Korea Exchange"
+        },
+        {
+         "name": "Jang Woojin",
+         "nat": "KOR",
+         "team": "SeAH"
+        }
+       ],
+       "score": [
+        1,
+        3
+       ],
+       "games": [
+        [
+         9,
+         11
+        ],
+        [
+         8,
+         11
+        ],
+        [
+         11,
+         9
+        ],
+        [
+         7,
+         11
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Lim Jonghoon",
+         "nat": "KOR",
+         "team": "Korea Exchange"
+        },
+        {
+         "name": "Lee Seongmin",
+         "nat": "KOR",
+         "team": "SeAH"
+        }
+       ],
+       "score": [
+        3,
+        0
+       ],
+       "games": [
+        [
+         11,
+         6
+        ],
+        [
+         11,
+         5
+        ],
+        [
+         12,
+         10
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Kwon Hyuk",
+         "nat": "KOR",
+         "team": "Korea Exchange"
+        },
+        {
+         "name": "Kim Jangwon",
+         "nat": "KOR",
+         "team": "SeAH"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ],
+       "games": [
+        [
+         5,
+         11
+        ],
+        [
+         11,
+         7
+        ],
+        [
+         11,
+         6
+        ],
+        [
+         11,
+         7
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Lim Jonghoon",
+         "nat": "KOR",
+         "team": "Korea Exchange"
+        },
+        {
+         "name": "Jang Woojin",
+         "nat": "KOR",
+         "team": "SeAH"
+        }
+       ],
+       "score": [
+        0,
+        3
+       ],
+       "games": [
+        [
+         5,
+         11
+        ],
+        [
+         7,
+         11
+        ],
+        [
+         5,
+         11
+        ]
+       ]
+      },
+      {
+       "sides": [
+        {
+         "name": "Oh Junsung",
+         "nat": "KOR",
+         "team": "Korea Exchange"
+        },
+        {
+         "name": "Lee Seongmin",
+         "nat": "KOR",
+         "team": "SeAH"
+        }
+       ],
+       "score": [
+        3,
+        1
+       ],
+       "games": [
+        [
+         11,
+         6
+        ],
+        [
+         9,
+         11
+        ],
+        [
+         11,
+         2
+        ],
+        [
+         11,
+         8
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yonhap (Korean)",
+     "url": "https://www.yna.co.kr/view/AKR20261229171500007"
+    },
+    {
+     "name": "Sports World (Korean)",
+     "url": "https://www.sportsworldi.com/newsView/20261229517128"
+    },
+    {
+     "name": "MBC News (Korean)",
+     "url": "https://imnews.imbc.com/news/2026/sports/article/10003986_36946.html"
+    },
+    {
+     "name": "Jemin Ilbo, men's team final (Korean)",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856097"
+    },
+    {
+     "name": "Topstarnews (Korean)",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313042"
+    },
+    {
+     "name": "Topstarnews (Korean), 2025-26 women's singles final",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=15945656"
+    }
+   ]
   }
  },
  "storylines": {
@@ -41146,13 +41412,13 @@
    "Lin Gaoyuan's hip injury (said after the semi-final, 19 December); Niu Guankai withdrew from the men's singles; beat 14-year-old Min Ming 3-2 in the last 32, plays Zhang Rundong"
   ],
   "korean-national-championships-2026": [
-   "Oh Junsung's bid for four titles (singles, men's doubles, mixed, team): ended on 28 December with the mixed title only, after a singles semi-final loss to Park Ganghyeon and a men's doubles final loss; team final still to play (answered except the team)",
-   "Joo Cheonhui's defence in singles, women's doubles and team: third straight doubles title won; singles final against Park Gahyeon on 29 December; team lost to Korean Air in the final",
-   "Lim Jonghoon and Shin Yubin: mixed title lost on day five; Lim lost the men's doubles final; Shin won two rubbers as Korean Air kept the women's team title (answered)",
-   "Kwon Hyuk and Ryu Hanna's debut as a pair: beat Lim and Shin in the semi-final, lost the mixed final to Oh and Kim Nayeong 3-1 (answered)",
-   "Jang Woojin's run in singles and with SeAH: won the singles title 3-2 from a match point down; SeAH meet Korea Exchange in the team final on 29 December",
-   "Automatic 2027 national team places for the singles champions: Jang's secured; the women's place goes to Joo or Park Gahyeon on 29 December",
-   "Park Gahyeon's double-duty Monday: five-game semi-final then the deciding rubber of the team final; meets Joo in the final"
+   "Oh Junsung's bid for four titles: ended with two, mixed doubles and the men's team title (answered)",
+   "Joo Cheonhui's defence: won singles 3-0 over Park Gahyeon and doubles; team lost to Korean Air (answered)",
+   "Lim Jonghoon and Shin Yubin: mixed title lost on day five; Lim won one rubber in the men's team final; Shin won two rubbers as Korean Air kept the women's team title (answered)",
+   "Kwon Hyuk and Ryu Hanna's debut as a pair: beat Lim and Shin in the semi-final, lost the mixed final; Kwon won the third rubber of the team final (answered)",
+   "Jang Woojin's run in singles and with SeAH: singles title won, SeAH lost the team final 3-2 to Korea Exchange despite his two rubbers (answered)",
+   "Automatic 2027 national team places for the singles champions: Jang and Joo (answered)",
+   "Park Gahyeon's double-duty Monday: won the deciding rubber, then lost the singles final to Joo (answered)"
   ]
  }
 }
