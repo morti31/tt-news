@@ -1,6 +1,6 @@
 {
  "event": "korean-national-championships-2026",
- "updated": "2026-12-28T18:55:00Z",
+ "updated": "2026-12-29T08:20:00Z",
  "nat": "KOR",
  "note": "Individual qualifying and team group matches were played on 23 and 24 December; main draw play was due from 25 December. No scores were found in named outlets or AiScore searches as of 25 December, 22:30 UK time.",
  "sources": [
@@ -35,6 +35,18 @@
   {
    "name": "Star News Korea (Korean)",
    "url": "https://www.starnewskorea.com/sports/2026/12/28/2026122816064346690"
+  },
+  {
+   "name": "Newspim (Korean)",
+   "url": "https://www.newspim.com/news/view/20261229000990"
+  },
+  {
+   "name": "Ilgan Sports (Korean), women's singles final",
+   "url": "https://isplus.com/article/view/isp202612290096"
+  },
+  {
+   "name": "NoCut News (Korean)",
+   "url": "https://www.nocutnews.co.kr/news/6628635"
   }
  ],
  "format": [
@@ -1210,18 +1222,36 @@
      5
     ]
    ]
-  }
- ],
- "fixtures": [
+  },
   {
    "date": "2026-12-29",
    "event": "Women's singles",
+   "round": "final",
    "sides": [
     "Joo Cheonhui",
     "Park Gahyeon"
    ],
-   "stage": "final"
-  },
+   "score": [
+    3,
+    0
+   ],
+   "games": [
+    [
+     12,
+     10
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     11,
+     8
+    ]
+   ]
+  }
+ ],
+ "fixtures": [
   {
    "date": "2026-12-29",
    "event": "Men's team",
