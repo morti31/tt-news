@@ -1,5 +1,5 @@
 {
- "week": "ITTF world ranking, week 52, 21 December 2026",
+ "week": "ITTF world ranking, week 53, 28 December 2026",
  "movers": [],
  "defending": [
   {
@@ -46,6 +46,20 @@
   },
   {
    "gender": "women",
+   "name": "Hitomi Sato",
+   "nat": "JPN",
+   "rank": 9,
+   "points": 4220,
+   "drops": [
+    {
+     "date": "2027-01-25",
+     "points": 420,
+     "event": "WTT Star Contender Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "women",
    "name": "Sabine Winter",
    "nat": "GER",
    "rank": 12,
@@ -69,6 +83,11 @@
      "date": "2027-01-18",
      "points": 1000,
      "event": "WTT Champions Doha 2026"
+    },
+    {
+     "date": "2027-01-25",
+     "points": 600,
+     "event": "WTT Star Contender Doha 2026"
     }
    ]
   },
@@ -111,6 +130,20 @@
      "date": "2027-01-18",
      "points": 140,
      "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "women",
+   "name": "Adriana Diaz",
+   "nat": "PUR",
+   "rank": 20,
+   "points": 1872,
+   "drops": [
+    {
+     "date": "2027-01-25",
+     "points": 270,
+     "event": "WTT Star Contender Doha 2026"
     }
    ]
   },
@@ -167,6 +200,34 @@
      "date": "2027-01-18",
      "points": 450,
      "event": "WTT Champions Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "men",
+   "name": "Wen Ruibo",
+   "nat": "CHN",
+   "rank": 13,
+   "points": 3050,
+   "drops": [
+    {
+     "date": "2027-01-25",
+     "points": 420,
+     "event": "WTT Star Contender Doha 2026"
+    }
+   ]
+  },
+  {
+   "gender": "men",
+   "name": "Zhou Qihao",
+   "nat": "CHN",
+   "rank": 14,
+   "points": 3030,
+   "drops": [
+    {
+     "date": "2027-01-25",
+     "points": 600,
+     "event": "WTT Star Contender Doha 2026"
     }
    ]
   }
