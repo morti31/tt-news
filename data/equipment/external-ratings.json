@@ -7,7 +7,8 @@
    "how": "email to the partnerships address on revspin.net/contact",
    "granted": null,
    "terms": null,
-   "show": true
+   "show": false,
+   "note": "Tom, 30 December 2026: don't show Revspin's figures for now; link through only."
   },
   "TableTennisDaily": {
    "allowed": false,
@@ -29,13 +30,6 @@
  "ratings": {
   "andro-nuzn-55": [
    {
-    "site": "Revspin",
-    "overall": 9.4,
-    "scale": 10,
-    "n": 12,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.83,
     "scale": 10,
@@ -44,13 +38,6 @@
    }
   ],
   "andro-synteliac-vci-off": [
-   {
-    "site": "Revspin",
-    "overall": 9.5,
-    "scale": 10,
-    "n": 23,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 10.0,
@@ -61,13 +48,6 @@
   ],
   "andro-synteliac-vco-off": [
    {
-    "site": "Revspin",
-    "overall": 9.2,
-    "scale": 10,
-    "n": 8,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.0,
     "scale": 10,
@@ -76,13 +56,6 @@
    }
   ],
   "butterfly-dignics-05": [
-   {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 81,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.59,
@@ -100,13 +73,6 @@
   ],
   "butterfly-dignics-09c": [
    {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 94,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.54,
     "scale": 10,
@@ -121,32 +87,7 @@
     "read": "2026-12-30"
    }
   ],
-  "butterfly-dignics-64": [
-   {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 18,
-    "read": "2026-12-30"
-   }
-  ],
-  "butterfly-dignics-80": [
-   {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 30,
-    "read": "2026-12-30"
-   }
-  ],
   "butterfly-fan-zhendong-super-alc": [
-   {
-    "site": "Revspin",
-    "overall": 7.8,
-    "scale": 10,
-    "n": 20,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.63,
@@ -157,13 +98,6 @@
   ],
   "butterfly-franziska-innerforce-zlc": [
    {
-    "site": "Revspin",
-    "overall": 9.6,
-    "scale": 10,
-    "n": 36,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.33,
     "scale": 10,
@@ -171,32 +105,7 @@
     "read": "2026-12-30"
    }
   ],
-  "butterfly-glayzer-09c": [
-   {
-    "site": "Revspin",
-    "overall": 8.9,
-    "scale": 10,
-    "n": 34,
-    "read": "2026-12-30"
-   }
-  ],
-  "butterfly-glayzer": [
-   {
-    "site": "Revspin",
-    "overall": 8.8,
-    "scale": 10,
-    "n": 16,
-    "read": "2026-12-30"
-   }
-  ],
   "butterfly-harimoto-tomokazu-innerforce-alc": [
-   {
-    "site": "Revspin",
-    "overall": 8.9,
-    "scale": 10,
-    "n": 34,
-    "read": "2026-12-30"
-   },
    {
     "site": "TableTennisDaily",
     "overall": 4.63,
@@ -205,32 +114,7 @@
     "read": "2026-12-30"
    }
   ],
-  "butterfly-harimoto-tomokazu-innerforce-super-alc": [
-   {
-    "site": "Revspin",
-    "overall": 9.7,
-    "scale": 10,
-    "n": 14,
-    "read": "2026-12-30"
-   }
-  ],
-  "butterfly-innerforce-layer-alc-s": [
-   {
-    "site": "Revspin",
-    "overall": 9.1,
-    "scale": 10,
-    "n": 21,
-    "read": "2026-12-30"
-   }
-  ],
   "butterfly-innerforce-layer-alc": [
-   {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 51,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.26,
@@ -241,13 +125,6 @@
   ],
   "butterfly-innerforce-layer-zlc": [
    {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 59,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.24,
     "scale": 10,
@@ -256,13 +133,6 @@
    }
   ],
   "butterfly-mizutani-jun-super-zlc": [
-   {
-    "site": "Revspin",
-    "overall": 9.5,
-    "scale": 10,
-    "n": 40,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.15,
@@ -280,13 +150,6 @@
   ],
   "butterfly-mizutani-jun-zlc": [
    {
-    "site": "Revspin",
-    "overall": 9.4,
-    "scale": 10,
-    "n": 25,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.12,
     "scale": 10,
@@ -296,13 +159,6 @@
   ],
   "butterfly-ovtcharov-innerforce-alc": [
    {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 37,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.57,
     "scale": 10,
@@ -310,41 +166,7 @@
     "read": "2026-12-30"
    }
   ],
-  "butterfly-petr-korbel": [
-   {
-    "site": "Revspin",
-    "overall": 9.0,
-    "scale": 10,
-    "n": 120,
-    "read": "2026-12-30"
-   }
-  ],
-  "butterfly-primorac": [
-   {
-    "site": "Revspin",
-    "overall": 8.6,
-    "scale": 10,
-    "n": 89,
-    "read": "2026-12-30"
-   }
-  ],
-  "butterfly-roundell": [
-   {
-    "site": "Revspin",
-    "overall": 8.6,
-    "scale": 10,
-    "n": 28,
-    "read": "2026-12-30"
-   }
-  ],
   "butterfly-rozena": [
-   {
-    "site": "Revspin",
-    "overall": 8.8,
-    "scale": 10,
-    "n": 92,
-    "read": "2026-12-30"
-   },
    {
     "site": "TableTennisDaily",
     "overall": 4.29,
@@ -353,23 +175,7 @@
     "read": "2026-12-30"
    }
   ],
-  "butterfly-sk-carbon": [
-   {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 14,
-    "read": "2026-12-30"
-   }
-  ],
   "butterfly-sk7-classic": [
-   {
-    "site": "Revspin",
-    "overall": 8.9,
-    "scale": 10,
-    "n": 10,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 8.67,
@@ -378,32 +184,7 @@
     "read": "2026-12-30"
    }
   ],
-  "butterfly-sriver-el": [
-   {
-    "site": "Revspin",
-    "overall": 8.5,
-    "scale": 10,
-    "n": 65,
-    "read": "2026-12-30"
-   }
-  ],
-  "butterfly-sriver": [
-   {
-    "site": "Revspin",
-    "overall": 8.5,
-    "scale": 10,
-    "n": 103,
-    "read": "2026-12-30"
-   }
-  ],
   "butterfly-tenergy-05-hard": [
-   {
-    "site": "Revspin",
-    "overall": 9.1,
-    "scale": 10,
-    "n": 33,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.35,
@@ -430,26 +211,10 @@
   ],
   "butterfly-tenergy-19": [
    {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 39,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.35,
     "scale": 10,
     "n": 52,
-    "read": "2026-12-30"
-   }
-  ],
-  "butterfly-tenergy-25": [
-   {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 75,
     "read": "2026-12-30"
    }
   ],
@@ -462,23 +227,7 @@
     "read": "2026-12-30"
    }
   ],
-  "butterfly-tenergy-80": [
-   {
-    "site": "Revspin",
-    "overall": 9.4,
-    "scale": 10,
-    "n": 120,
-    "read": "2026-12-30"
-   }
-  ],
   "butterfly-timo-boll-alc": [
-   {
-    "site": "Revspin",
-    "overall": 9.4,
-    "scale": 10,
-    "n": 160,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.11,
@@ -494,23 +243,7 @@
     "read": "2026-12-30"
    }
   ],
-  "butterfly-timo-boll-spirit": [
-   {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 124,
-    "read": "2026-12-30"
-   }
-  ],
   "butterfly-timo-boll-zlc": [
-   {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 51,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.0,
@@ -521,13 +254,6 @@
   ],
   "butterfly-viscaria-super-alc": [
    {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 21,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.84,
     "scale": 10,
@@ -536,13 +262,6 @@
    }
   ],
   "butterfly-viscaria": [
-   {
-    "site": "Revspin",
-    "overall": 9.4,
-    "scale": 10,
-    "n": 180,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.49,
@@ -560,13 +279,6 @@
   ],
   "butterfly-zyre-03": [
    {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 17,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.8,
     "scale": 10,
@@ -574,23 +286,7 @@
     "read": "2026-12-30"
    }
   ],
-  "dhs-hurricane-3-national": [
-   {
-    "site": "Revspin",
-    "overall": 8.7,
-    "scale": 10,
-    "n": 18,
-    "read": "2026-12-30"
-   }
-  ],
   "dhs-hurricane-3": [
-   {
-    "site": "Revspin",
-    "overall": 8.5,
-    "scale": 10,
-    "n": 144,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 7.33,
@@ -600,13 +296,6 @@
    }
   ],
   "dhs-hurricane-8": [
-   {
-    "site": "Revspin",
-    "overall": 9.1,
-    "scale": 10,
-    "n": 70,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 8.88,
@@ -624,13 +313,6 @@
   ],
   "dhs-hurricane-long-5": [
    {
-    "site": "Revspin",
-    "overall": 9.5,
-    "scale": 10,
-    "n": 87,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.52,
     "scale": 10,
@@ -639,13 +321,6 @@
    }
   ],
   "dhs-neo-hurricane-3": [
-   {
-    "site": "Revspin",
-    "overall": 9.0,
-    "scale": 10,
-    "n": 320,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 8.92,
@@ -656,13 +331,6 @@
   ],
   "donic-bluegrip-c2": [
    {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 42,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.33,
     "scale": 10,
@@ -671,13 +339,6 @@
    }
   ],
   "donic-bluestar-a1": [
-   {
-    "site": "Revspin",
-    "overall": 9.4,
-    "scale": 10,
-    "n": 22,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.67,
@@ -695,13 +356,6 @@
   ],
   "stiga-dna-hybrid-xh": [
    {
-    "site": "Revspin",
-    "overall": 8.0,
-    "scale": 10,
-    "n": 1,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.67,
     "scale": 10,
@@ -711,13 +365,6 @@
   ],
   "tibhar-evolution-el-p": [
    {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 72,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.22,
     "scale": 10,
@@ -726,13 +373,6 @@
    }
   ],
   "tibhar-evolution-mx-p": [
-   {
-    "site": "Revspin",
-    "overall": 9.4,
-    "scale": 10,
-    "n": 138,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.08,
@@ -750,13 +390,6 @@
   ],
   "tibhar-hybrid-k3-pro": [
    {
-    "site": "Revspin",
-    "overall": 9.1,
-    "scale": 10,
-    "n": 3,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.71,
     "scale": 10,
@@ -766,13 +399,6 @@
   ],
   "tibhar-hybrid-k3": [
    {
-    "site": "Revspin",
-    "overall": 9.3,
-    "scale": 10,
-    "n": 36,
-    "read": "2026-12-30"
-   },
-   {
     "site": "Tabletennis Reference",
     "overall": 9.35,
     "scale": 10,
@@ -781,13 +407,6 @@
    }
   ],
   "yasaka-rakza-xx": [
-   {
-    "site": "Revspin",
-    "overall": 9.4,
-    "scale": 10,
-    "n": 13,
-    "read": "2026-12-30"
-   },
    {
     "site": "Tabletennis Reference",
     "overall": 9.57,

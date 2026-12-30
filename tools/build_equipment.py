@@ -292,8 +292,13 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
             return (f"{v:.2f}".rstrip("0").rstrip(".") if isinstance(v, float) else str(v))
         def xcard(x):
             f = figs_x.get(x["site"])
-            num = (f'<span class="eq-xnum"><b>{e(fmt(f["overall"]))}</b>/{e(str(f["scale"]))}</span><span class="eq-xn">{f["n"]} rating{"s" if f["n"] != 1 else ""}</span>' if f else
-                   '<span class="eq-xnum none"><b>&#8211;</b></span><span class="eq-xn">No overall rating</span>')
+            if f:
+                num = f'<span class="eq-xnum"><b>{e(fmt(f["overall"]))}</b>/{e(str(f["scale"]))}</span><span class="eq-xn">{f["n"]} rating{"s" if f["n"] != 1 else ""}</span>'
+            elif x["site"] in shown:
+                num = '<span class="eq-xnum none"><b>&#8211;</b></span><span class="eq-xn">No overall rating yet</span>'
+            else:
+                num = '<span class="eq-xn">Players&#8217; ratings and reviews on the site</span>'
+
             lang = f' <span class="eq-xl">{e(x["lang"])}</span>' if x.get("lang") and x["lang"] != "English" else ""
             return f'<li><a class="eq-else" href="{e(x["url"])}" rel="noopener">{num}<span class="eq-xs">{e(x["site"])}{lang}</span><span class="eq-arrow" aria-hidden="true">&#8599;</span></a></li>'
         el = sorted(el, key=lambda x: -(figs_x.get(x["site"], {}).get("n") or 0))
@@ -355,7 +360,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 <div class="eq-badges">{"".join(badges)}</div>
 </div>
 <aside class="eq-scores">{score_box}<div class="eq-crit eq-plscore none" data-eq-players="{slug}"><span class="eq-lab">Players</span><b>–</b><span>Ratings from readers who play with it</span></div>{pros_box}</aside></div>
-{f"""<section class="eq-xwrap" id="elsewhere"><h2 class="eq-xh">Players&#8217; ratings on other sites{f' <span class="meta">{tot_x} ratings</span>' if tot_x else ""}</h2><ul class="eq-elsewhere">{elsewhere_html}</ul><p class="small">Each site&#8217;s overall rating from its own users, on its own scale, read {e(short_date(max((f.get("read") or "") for f in figs_x.values()))) if figs_x else "recently"}. Follow a card for the full ratings and reviews. Not part of Eleven&#8217;s scores.</p></section>""" if elsewhere_html else ""}
+{f"""<section class="eq-xwrap" id="elsewhere"><h2 class="eq-xh">Players&#8217; ratings on other sites{f' <span class="meta">{tot_x} ratings</span>' if tot_x else ""}</h2><ul class="eq-elsewhere">{elsewhere_html}</ul><p class="small">Where shown, each site&#8217;s overall rating from its own users, on its own scale, read {e(short_date(max((f.get("read") or "") for f in figs_x.values()))) if figs_x else "recently"}. Follow a card for the full ratings and reviews. Not part of Eleven&#8217;s scores.</p></section>""" if elsewhere_html else ""}
 
 <section class="hub-sec"><h2 class="section-title">How it plays</h2>
 <p class="small">From the reviews below; each line shows how many reviews it rests on. The maker's own figures use its own scale, so they sit apart.</p>
