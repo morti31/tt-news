@@ -11,7 +11,9 @@
    "kind": "written",
    "date": "2022-04",
    "independent": true,
-   "verdict": "positive"
+   "verdict": "positive",
+   "quote": "A classic racket, no doubt about it!",
+   "quote_lang": "Japanese"
   },
   {
    "source": "WRM monitor review (Japanese, shop)",
@@ -19,7 +21,9 @@
    "kind": "written",
    "date": "2021-07",
    "independent": false,
-   "verdict": "positive"
+   "verdict": "positive",
+   "quote": "outstanding power and high stability",
+   "quote_lang": "Japanese"
   },
   {
    "source": "Aoki's table tennis blog (Japanese)",
@@ -59,5 +63,18 @@
   "Vibration property": "10.5"
  },
  "maker_scale": "Butterfly's own scale",
- "checked": "2026-12-22"
+ "checked": "2026-12-22",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/blade/butterfly-dimitrij-ovtcharov-innerforce-alc.html"
+  },
+  {
+   "site": "Tabletennis Reference",
+   "lang": "Japanese",
+   "url": "https://tabletennis-reference.com/racket/detail/1130"
+  }
+ ],
+ "maker_says": "This blade supports powerful shots due to its high reaction property"
 }

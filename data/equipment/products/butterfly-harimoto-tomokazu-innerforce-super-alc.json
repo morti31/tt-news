@@ -19,7 +19,9 @@
     "speed": 4,
     "control": 4,
     "stiffness": 2
-   }
+   },
+   "quote": "a racket that combines ease of use with power",
+   "quote_lang": "Japanese"
   },
   {
    "source": "Doppel Drop Shot",
@@ -40,7 +42,9 @@
    "kind": "written",
    "date": "2025-11",
    "independent": true,
-   "verdict": "positive"
+   "verdict": "positive",
+   "quote": "highly recommended if you want the Harimoto ALC with just more bounce",
+   "quote_lang": "Japanese"
   }
  ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/37331.html",
@@ -72,5 +76,13 @@
   "Vibration property": "9.5"
  },
  "maker_scale": "Butterfly's own scale",
- "checked": "2026-12-28"
+ "checked": "2026-12-28",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/blade/butterfly-harimoto-innerforce-super-alc.html"
+  }
+ ],
+ "maker_says": "Tomokazu & Miwa Harimoto’s blade, with excellent balance of high speed and stability"
 }

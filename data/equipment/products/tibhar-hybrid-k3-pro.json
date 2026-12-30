@@ -21,7 +21,9 @@
     "control": 2,
     "hardness": 4,
     "throw": 4
-   }
+   },
+   "quote": "easy to use, because even a light touch gives length",
+   "quote_lang": "Japanese"
   },
   {
    "source": "PPongsuper (shop)",
@@ -44,7 +46,9 @@
     "control": 4,
     "hardness": 4,
     "throw": 4
-   }
+   },
+   "quote": "its all-round performance makes up for the lack of speed",
+   "quote_lang": "Japanese"
   }
  ],
  "specs": [
@@ -72,5 +76,18 @@
   "Spin": "130",
   "Control": "90"
  },
- "maker_scale": "Tibhar's own scale"
+ "maker_scale": "Tibhar's own scale",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/rubber/tibhar-hybrid-k3-pro.html"
+  },
+  {
+   "site": "Tabletennis Reference",
+   "lang": "Japanese",
+   "url": "https://tabletennis-reference.com/rubber/detail/941"
+  }
+ ],
+ "maker_says": "Hybrid K3 Pro is perfectly adapted to the game of the uncompromising offensive player."
 }

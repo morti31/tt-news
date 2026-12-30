@@ -4,7 +4,17 @@
  "maker": "Butterfly",
  "kind": "blade",
  "aliases": [],
- "reviews": [],
+ "reviews": [
+  {
+   "source": "PPongsuper (shop)",
+   "kind": "written",
+   "independent": false,
+   "url": "https://www.ppongsuper.com/butterfly-innerforce-layer-alc-s-review/",
+   "date": "2022-06",
+   "verdict": "positive",
+   "quote": "Butterfly Innerforce layer alc.s is a great choice."
+  }
+ ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/36861.html",
  "type": "Offensive shakehand",
  "specs": [
@@ -34,5 +44,13 @@
   "Vibration property": "8.4"
  },
  "maker_scale": "Butterfly's own scale",
- "checked": "2026-12-24"
+ "checked": "2026-12-24",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/blade/butterfly-innerforce-layer-alcs.html"
+  }
+ ],
+ "maker_says": "Improved ease of imparting spin on the ball"
 }

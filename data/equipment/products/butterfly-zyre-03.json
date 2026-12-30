@@ -45,7 +45,9 @@
     "spin": 5,
     "hardness": 2,
     "throw": 5
-   }
+   },
+   "quote": "This rubber makes the chiquita very easy.",
+   "quote_lang": "Japanese"
   },
   {
    "source": "PingSunday",
@@ -65,7 +67,9 @@
    "ratings": {
     "speed": 5,
     "control": 2
-   }
+   },
+   "quote": "Hard to play over the table",
+   "quote_lang": "Japanese"
   },
   {
    "source": "Takuro, coach (Japanese, note)",
@@ -77,7 +81,9 @@
    "ratings": {
     "speed": 4,
     "hardness": 4
-   }
+   },
+   "quote": "It was a perfect match for my backhand.",
+   "quote_lang": "Japanese"
   },
   {
    "source": "Isamu's equipment review blog (Japanese)",
@@ -89,7 +95,9 @@
    "ratings": {
     "speed": 4,
     "spin": 4
-   }
+   },
+   "quote": "Zyre 03 is a perfectly sound choice as a backhand rubber",
+   "quote_lang": "Japanese"
   }
  ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/06140.html",
@@ -123,5 +131,18 @@
   "Sponge hardness": "44"
  },
  "maker_scale": "Butterfly's own scale",
- "checked": "2026-12-28"
+ "checked": "2026-12-28",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/rubber/butterfly-zyre-03.html"
+  },
+  {
+   "site": "Tabletennis Reference",
+   "lang": "Japanese",
+   "url": "https://tabletennis-reference.com/rubber/detail/974"
+  }
+ ],
+ "maker_says": "Ricosheet with No. 303 pimple code creates power with spin"
 }

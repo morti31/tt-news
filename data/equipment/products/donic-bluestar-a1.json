@@ -20,7 +20,9 @@
     "spin": 4,
     "hardness": 3,
     "throw": 5
-   }
+   },
+   "quote": "a very high-performing rubber you can safely recommend",
+   "quote_lang": "Japanese"
   },
   {
    "source": "TableTennisDaily (Dan Ives)",
@@ -61,5 +63,23 @@
   "Control": "Challenging",
   "Hardness": "Hard"
  },
- "maker_scale": "Donic's own words"
+ "maker_scale": "Donic's own words",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/rubber/donic-bluestar-a1.html"
+  },
+  {
+   "site": "TableTennisDaily",
+   "lang": "English",
+   "url": "https://www.tabletennisdaily.com/equipment/bluestar-a1.5099/"
+  },
+  {
+   "site": "Tabletennis Reference",
+   "lang": "Japanese",
+   "url": "https://tabletennis-reference.com/rubber/detail/902"
+  }
+ ],
+ "maker_says": "Professional table tennis rubber for ambitious offensive players"
 }

@@ -23,7 +23,9 @@
    "ratings": {
     "speed": 4,
     "spin": 5
-   }
+   },
+   "quote": "A good, stable racket.",
+   "quote_lang": "Japanese"
   },
   {
    "source": "Fujitaku blog (Japanese)",
@@ -31,7 +33,9 @@
    "kind": "written",
    "date": "2025-09",
    "independent": true,
-   "verdict": "positive"
+   "verdict": "positive",
+   "quote": "recommended for players who value ease of use and stability but want power",
+   "quote_lang": "Japanese"
   },
   {
    "source": "Teru's diary (Japanese)",
@@ -42,7 +46,9 @@
    "verdict": "positive",
    "ratings": {
     "control": 5
-   }
+   },
+   "quote": "Its control is outstanding.",
+   "quote_lang": "Japanese"
   },
   {
    "source": "TableTennisDaily (Dan Ives)",
@@ -87,5 +93,18 @@
   "Vibration property": "9.2"
  },
  "maker_scale": "Butterfly's own scale",
- "checked": "2026-12-26"
+ "checked": "2026-12-26",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/blade/butterfly-harimoto-tomokazu-innerforce-alc.html"
+  },
+  {
+   "site": "TableTennisDaily",
+   "lang": "English",
+   "url": "https://www.tabletennisdaily.com/equipment/tomokazu-harimoto-innerforce-alc.2005/"
+  }
+ ],
+ "maker_says": "The slightly larger blade creates increased power"
 }

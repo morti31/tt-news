@@ -267,12 +267,17 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
             v = r.get("verdict")
             cls = "pos" if v == "positive" and r.get("independent") else "neg" if v == "negative" and r.get("independent") else "nc"
             mark = {"pos": "+", "neg": "−", "nc": "·"}[cls]
-            q = f'<q>{e(r["quote"])}</q>' if r.get("quote") else ""
-            note = "" if r.get("independent") else " · shop or sponsored review, not counted"
+            q = (f'<q>{e(r["quote"])}</q>' + (f' <span class="eq-tr">(translated from {e(r["quote_lang"])})</span>' if r.get("quote_lang") else "")) if r.get("quote") else ""
+            note = "" if r.get("independent") else " · not counted"
             return (f'<li class="eq-rev {cls}"><span class="eq-mark" aria-label="{e(v or "")}">{mark}</span><div>{q}'
                     f'<p class="meta"><a href="{e(r["url"])}" rel="noopener">{e(r["source"])}</a> · {"Video" if r.get("kind") == "video" else "Written"} review'
                     f'{" · " + e(short_date(r["date"])) if r.get("date") else ""}{note}</p></div></li>')
-        reviews_html = "".join(rrow(r) for r in rev_sorted)
+        reviews_html = "".join(rrow(r) for r in rev_sorted if r.get("independent"))
+        trade_html = "".join(rrow(r) for r in rev_sorted if not r.get("independent"))
+        maker_html = (f'<li class="eq-rev nc eq-mk"><span class="eq-mark" aria-hidden="true">M</span><div><q>{e(p["maker_says"])}</q>'
+                      f'<p class="meta"><a href="{e(p.get("maker_url") or "#")}" rel="noopener">{e(p["maker"])}</a> · the maker&#8217;s own description · not counted</p></div></li>') if p.get("maker_says") else ""
+        el = p.get("elsewhere") or []
+        elsewhere_html = "".join(f'<li><a class="eq-else" href="{e(x["url"])}" rel="noopener"><b>{e(x["site"])}</b><span>Players&#8217; ratings and reviews{" (" + e(x["lang"]) + ")" if x.get("lang") and x["lang"] != "English" else ""}</span><span class="eq-arrow" aria-hidden="true">&#8599;</span></a></li>' for x in el)
         shown = [a for a in at if a["mean"] is not None]
         plays = "".join(f'<li><span class="eq-al">{e(a["label"])}</span>{bar(a["level"])}<span class="eq-aw"><b>{e(a["word"])}</b>'
                         f'{(" · " + str(a["n"]) + (" reviews" if a["n"] != 1 else " review")) if a["n"] else ""}</span></li>' for a in shown)
@@ -337,8 +342,10 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 
 <div class="eq-two">
 <section class="hub-sec" id="reviews"><h2 class="section-title">The reviews</h2>
-<p class="small">{f"{pos} positive, {neg} negative. " if n else ""}{"Shop and sponsored reviews are shown but not counted. " if shop else ""}Each links to the full review.</p>
-{f'<ul class="eq-revs">{reviews_html}</ul>' if reviews_html else '<p>No reviews collected yet. Eleven adds published reviews every week.</p>'}
+<p class="small">{f"{pos} positive, {neg} negative. " if n else ""}Independent reviews in any language, each linking to the full review. Quotes from reviews not in English are Eleven&#8217;s translations.</p>
+{f'<ul class="eq-revs">{reviews_html}</ul>' if reviews_html else '<p>No independent reviews collected yet. Eleven adds published reviews every week.</p>'}
+{f"""<h3 class="eq-subh">From the maker and shops</h3><p class="small">What {e(p["maker"])} says, and reviews by shops, sponsored players or anyone paid by the maker. Shown for the full picture, not counted in the score.</p><ul class="eq-revs">{maker_html}{trade_html}</ul>""" if maker_html or trade_html else ""}
+{f"""<h3 class="eq-subh">Players&#8217; ratings elsewhere</h3><p class="small">Other sites where players rate and review it. Their scores stay on their sites; follow the link to see them.</p><ul class="eq-elsewhere">{elsewhere_html}</ul>""" if elsewhere_html else ""}
 </section>
 <section class="hub-sec" id="users"><h2 class="section-title">Who uses it</h2>
 <p class="small">Ranked players with a source for their setup and the date it was confirmed.</p>

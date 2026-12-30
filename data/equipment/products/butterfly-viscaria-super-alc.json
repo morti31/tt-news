@@ -28,7 +28,9 @@
    "kind": "written",
    "date": "2022-03",
    "independent": true,
-   "verdict": "positive"
+   "verdict": "positive",
+   "quote": "the Viscaria Super ALC is super great",
+   "quote_lang": "Japanese"
   },
   {
    "source": "Gachi Taku (Japanese blog)",
@@ -42,7 +44,9 @@
     "control": 2,
     "stiffness": 4,
     "feel": 2
-   }
+   },
+   "quote": "intermediate players will struggle to see its value",
+   "quote_lang": "Japanese"
   },
   {
    "source": "Isamu's equipment review blog (Japanese)",
@@ -54,7 +58,9 @@
    "ratings": {
     "speed": 4,
     "stiffness": 4
-   }
+   },
+   "quote": "I like it so much I'm glad I bought it",
+   "quote_lang": "Japanese"
   }
  ],
  "maker_url": "https://www.butterfly-global.com/en/products/detail/37191.html",
@@ -86,5 +92,18 @@
   "Vibration property": "10.1"
  },
  "maker_scale": "Butterfly's own scale",
- "checked": "2026-12-28"
+ "checked": "2026-12-28",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/blade/butterfly-viscaria-super-alc.html"
+  },
+  {
+   "site": "Tabletennis Reference",
+   "lang": "Japanese",
+   "url": "https://tabletennis-reference.com/racket/detail/1254"
+  }
+ ],
+ "maker_says": "The first blade equipped with Super Arylate-Carbon"
 }

@@ -31,7 +31,9 @@
     "speed": 4,
     "spin": 5,
     "hardness": 3
-   }
+   },
+   "quote": "Loop drives were very easy. This could be a weapon.",
+   "quote_lang": "Japanese"
   }
  ],
  "specs": [
@@ -59,5 +61,18 @@
   "Spin": "130",
   "Control": "100"
  },
- "maker_scale": "Tibhar's own scale"
+ "maker_scale": "Tibhar's own scale",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/rubber/tibhar-hybrid-k3.html"
+  },
+  {
+   "site": "Tabletennis Reference",
+   "lang": "Japanese",
+   "url": "https://tabletennis-reference.com/rubber/detail/866"
+  }
+ ],
+ "maker_says": "Despite its enormous tackiness, HYBRID K3 convinces by its high dynamic"
 }

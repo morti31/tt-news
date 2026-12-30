@@ -32,10 +32,24 @@
     "spin": 5,
     "control": 4,
     "hardness": 4
-   }
+   },
+   "quote": "it grips the ball even away from the table, so loops come easily",
+   "quote_lang": "Japanese"
   }
  ],
  "specs": [],
  "checked": "2026-12-22",
- "needs": "maker's specifications and page"
+ "needs": "maker's specifications and page",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/rubber/yasaka-rakza-xx.html"
+  },
+  {
+   "site": "Tabletennis Reference",
+   "lang": "Japanese",
+   "url": "https://tabletennis-reference.com/rubber/detail/892"
+  }
+ ]
 }

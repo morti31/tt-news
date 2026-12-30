@@ -29,7 +29,9 @@
    "kind": "written",
    "date": "2016-10",
    "independent": true,
-   "verdict": "positive"
+   "verdict": "positive",
+   "quote": "the weak bounce of tacky rubbers seems solved with the 8",
+   "quote_lang": "Japanese"
   },
   {
    "source": "Teru's diary (Japanese)",
@@ -37,7 +39,9 @@
    "kind": "written",
    "date": "2015-04",
    "independent": true,
-   "verdict": "positive"
+   "verdict": "positive",
+   "quote": "Its control seems good too.",
+   "quote_lang": "Japanese"
   },
   {
    "source": "WRM monitor review (Japanese, shop)",
@@ -45,7 +49,9 @@
    "kind": "written",
    "date": "2015-08",
    "independent": false,
-   "verdict": "positive"
+   "verdict": "positive",
+   "quote": "no tacky rubber since the glue ban had combined speed and spin this well",
+   "quote_lang": "Japanese"
   },
   {
    "source": "TableTennisDaily (Dan Ives)",
@@ -63,5 +69,22 @@
  ],
  "specs": [],
  "checked": "2026-12-26",
- "needs": "maker's specifications and page"
+ "needs": "maker's specifications and page",
+ "elsewhere": [
+  {
+   "site": "Revspin",
+   "lang": "English",
+   "url": "https://revspin.net/rubber/dhs-hurricane-8.html"
+  },
+  {
+   "site": "TableTennisDaily",
+   "lang": "English",
+   "url": "https://www.tabletennisdaily.com/equipment/hurricane-8.1141/"
+  },
+  {
+   "site": "Tabletennis Reference",
+   "lang": "Japanese",
+   "url": "https://tabletennis-reference.com/rubber/detail/466"
+  }
+ ]
 }

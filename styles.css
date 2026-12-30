@@ -2236,3 +2236,11 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .eq-bat-users { list-style: none; padding: 0; margin: 0; }
 .eq-bat-users li { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--rule); }
 .eq-bat-users li > .meta:last-child { margin-left: auto; }
+.eq-subh { font-size: 1rem; margin: 22px 0 4px; }
+.eq-tr { font-size: .8em; color: var(--muted, #666); font-style: normal; }
+.eq-rev.eq-mk .eq-mark { font-size: .7rem; font-weight: 700; }
+.eq-elsewhere { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.eq-else { display: flex; flex-direction: column; gap: 2px; position: relative; padding: 10px 28px 10px 12px; border: 1px solid var(--rule); border-radius: 6px; text-decoration: none; color: inherit; }
+.eq-else:hover, .eq-else:focus-visible { border-color: currentColor; }
+.eq-else span { font-size: .82rem; color: var(--muted, #666); }
+.eq-else .eq-arrow { position: absolute; right: 10px; top: 10px; }
