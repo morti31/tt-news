@@ -108,13 +108,13 @@ These calendar pieces take priority over the general list on their dates: when a
 
 Date-pinned calendar pieces (run on or near the date given):
 - [Expert] (talking-points) Tactics room: one WTT Finals final broken down rally by rally from Eleven's point-by-point data (publish 16 December)
-- [Both] (season) 2026 in numbers: titles by country, the biggest ranking climbers, who played the most matches (publish 18 December)
-- [Both] (season) The rise of 2026: the young players who broke into the world top 50 (publish 20 December)
-- [Both] (season) Ten storylines for 2027 (publish 2 January 2027)
-- [New] (season) Under-19s to watch in 2027 (publish 5 January 2027)
-- [Both] (lookbacks) The WTT Champions series since 2021: who has won it and who keeps missing out (publish about 15 January 2027, before Champions Shanghai)
-- [Both] (previews) WTT Champions Shanghai: ones to watch (publish about 17 January 2027)
-- [Both] (talking-points) WTT Champions Shanghai: what we learned (after it ends)
+- [Both] (season) 2026 in numbers: titles by country, the biggest ranking climbers, who played the most matches. PINNED FOR FRIDAY 1 JANUARY 2027 (Tom, 30 December 2026: the New Year's Day feature must be an end-of-year piece). Frame it as the year just ended, from Eleven's own data, and link the players of the year piece.
+- [Both] (season) The rise of 2026: dropped (30 December 2026); the breakthrough players are covered in the players of the year piece and 2026 in numbers.
+- [Both] (season) Ten storylines for 2027 (publish Sunday 3 January 2027)
+- [New] (season) Under-19s to watch in 2027 (publish about 31 January 2027, after the Tactics series)
+- [Both] (lookbacks) The WTT Champions series since 2021: who has won it and who keeps missing out (publish 15 January 2027, before Champions Shanghai)
+- [Both] (previews) WTT Champions Shanghai: ones to watch (publish 17 January 2027)
+- [Both] (talking-points) WTT Champions Shanghai: what we learned (publish 25 January 2027)
 - [Both] (lookbacks) Every Singapore Smash champion, the upsets, and how the Grand Smash tier came about (publish about 13 February 2027)
 - [Both] (previews) Singapore Smash: ones to watch and form guide (publish about 16 February 2027)
 - [Both] (talking-points) Singapore Smash: what we learned (after it ends)
@@ -136,9 +136,9 @@ Recurring formats (use when no calendar piece is due, and after events):
 - [Both] (previews) Head-to-head: the deep record of one rivalry, when the two are drawn to meet or meet in a final
 - [Both] (lookbacks) On this day: short lookbacks on the anniversary of a famous final (check `data/events.json` and history for anniversaries in the coming week)
 
-Series on the back burner (Tom, 7 December 2026). Not scheduled and not for the daily run to pick up until Tom says so. When one is started, it runs as a block: every instalment on consecutive days, a short time apart (the "Series" rule at the foot of this section), never spread across fallow weeks. Name them "<Series>, part N: ..." and add `"series"` to the file; link the previous and next instalment. Each instalment needs original Eleven data where possible and the history rule above.
+Series on the back burner (Tom, 7 December 2026). Not scheduled and not for the daily run to pick up until Tom says so (Tactics is now scheduled; see below). When one is started, it runs as a block: every instalment on consecutive days, a short time apart (the "Series" rule at the foot of this section), never spread across fallow weeks. Name them "<Series>, part N: ..." and add `"series"` to the file; link the previous and next instalment. Each instalment needs original Eleven data where possible and the history rule above.
 
-*Tactics series: how the game is played.* Ten parts, [New] and [Both] early, [Expert] later:
+*Tactics series: how the game is played.* SCHEDULED (Tom, 30 December 2026), in order, on the daily feature run's one-every-other-day rhythm: part 1 on 5 January 2027, part 2 on 7 January, part 3 on 9 January, part 4 on 11 January, part 5 on 13 January, then a break for WTT Champions Shanghai (lookback 15 January, preview 17 January), part 6 on 19 January, part 7 on 21 January, part 8 on 23 January, Champions Shanghai talking points on 25 January, part 9 on 27 January, part 10 on 29 January. On those dates the part comes before any other backlog topic. Ten parts, [New] and [Both] early, [Expert] later:
 1. [New] The rally in four shots: serve, receive, third ball, then everything after (what each does, who has the advantage and why the first four shots decide most points; use Eleven's point-by-point data for the share of points ended by shot four)
 2. [New] The serve: spin, deception, the 2002 hidden-serve ban and the rules an umpire checks
 3. [New] Receiving: short, long, flick and push, and why the banana flip changed the game
@@ -150,7 +150,7 @@ Series on the back burner (Tom, 7 December 2026). Not scheduled and not for the 
 9. [Expert] Timeouts, the towel rule and in-match coaching: what changes in a final game
 10. [Expert] Doubles tactics and the mixed team: partnering, serving order and the Mixed Team World Cup rules
 
-*Top 100 players of all time: two series, one for the men and one for the women.* Each is a separate ten-instalment countdown in tens (100 to 91, then 90 to 81 and so on to the top ten, which gets two parts), [Both] throughout, men's and women's published as two blocks, not interleaved. Part one of each opens with a "How we ranked them" section naming the criteria (world titles, Olympic medals, years at number one, team titles, era-adjusted dominance, longevity), the sources (ITTF records, Wikipedia lists as a starting point checked against the ITTF and federation pages) and the data Eleven holds. Each entry is a few sentences naming titles with years. Never invent a ranking position or title count: verify every title against the competition pages on Eleven (/competitions/) and the ITTF, and say so where a source disagrees. End each series with the full list on one page, linking the winners tables on the competition pages from each entry. Say where ranking living players in the top ten is a close call.
+*Top 100 players of all time: two series, one for the men and one for the women.* ON HOLD (Tom, 30 December 2026): not before February 2027, and not started until Tom confirms in chat; a reminder goes to him in late January. Daily and scheduled runs must not start it. Each is a separate ten-instalment countdown in tens (100 to 91, then 90 to 81 and so on to the top ten, which gets two parts), [Both] throughout, men's and women's published as two blocks, not interleaved. Part one of each opens with a "How we ranked them" section naming the criteria (world titles, Olympic medals, years at number one, team titles, era-adjusted dominance, longevity), the sources (ITTF records, Wikipedia lists as a starting point checked against the ITTF and federation pages) and the data Eleven holds. Each entry is a few sentences naming titles with years. Never invent a ranking position or title count: verify every title against the competition pages on Eleven (/competitions/) and the ITTF, and say so where a source disagrees. End each series with the full list on one page, linking the winners tables on the competition pages from each entry. Say where ranking living players in the top ten is a close call.
 
 General list:
 
