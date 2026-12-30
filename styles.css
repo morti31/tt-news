@@ -2244,3 +2244,16 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .eq-else:hover, .eq-else:focus-visible { border-color: currentColor; }
 .eq-else span { font-size: .82rem; color: var(--muted, #666); }
 .eq-else .eq-arrow { position: absolute; right: 10px; top: 10px; }
+
+.eq-xwrap { margin: 18px 0 8px; padding: 16px; border: 1px solid var(--rule); border-radius: 10px; }
+.eq-xh { font-size: 1.05rem; margin: 0 0 10px; }
+.eq-xh .meta { font-weight: 400; font-size: .85rem; margin-left: 6px; }
+.eq-xwrap .eq-elsewhere { margin: 0 0 8px; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+.eq-xwrap .small { margin: 0; }
+.eq-xnum { font-size: .95rem; color: var(--muted, #666); }
+.eq-xnum b { font-size: 1.9rem; line-height: 1.1; color: var(--ink, inherit); font-weight: 800; }
+.eq-xnum.none b { color: var(--muted, #666); }
+.eq-else .eq-xn { font-size: .82rem; }
+.eq-xs { font-weight: 700; margin-top: 4px; color: inherit !important; font-size: .95rem !important; }
+.eq-xl { font-weight: 400; font-size: .78rem; color: var(--muted, #666); }
+.eq-xh .meta { display: inline; }

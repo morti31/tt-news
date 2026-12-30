@@ -231,6 +231,14 @@ def card(p, sc, used50, at, names):
             + '</a></li>')
 
 
+def load_external():
+    """Players' ratings from other sites (data/equipment/external-ratings.json): shown where a site has "show", counted only where "allowed"."""
+    try:
+        return json.load(open(os.path.join(ROOT, "data", "equipment", "external-ratings.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"sites": {}, "ratings": {}}
+
+
 def build(page, site, rankings, roster_urls, guides_kit=None):
     products = load_products()
     if not products:
@@ -277,7 +285,20 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
         maker_html = (f'<li class="eq-rev nc eq-mk"><span class="eq-mark" aria-hidden="true">M</span><div><q>{e(p["maker_says"])}</q>'
                       f'<p class="meta"><a href="{e(p.get("maker_url") or "#")}" rel="noopener">{e(p["maker"])}</a> · the maker&#8217;s own description · not counted</p></div></li>') if p.get("maker_says") else ""
         el = p.get("elsewhere") or []
-        elsewhere_html = "".join(f'<li><a class="eq-else" href="{e(x["url"])}" rel="noopener"><b>{e(x["site"])}</b><span>Players&#8217; ratings and reviews{" (" + e(x["lang"]) + ")" if x.get("lang") and x["lang"] != "English" else ""}</span><span class="eq-arrow" aria-hidden="true">&#8599;</span></a></li>' for x in el)
+        XR = load_external()
+        shown = {k for k, v in XR.get("sites", {}).items() if v.get("show")}
+        figs_x = {x["site"]: x for x in XR.get("ratings", {}).get(slug, []) if x.get("site") in shown}
+        def fmt(v):
+            return (f"{v:.2f}".rstrip("0").rstrip(".") if isinstance(v, float) else str(v))
+        def xcard(x):
+            f = figs_x.get(x["site"])
+            num = (f'<span class="eq-xnum"><b>{e(fmt(f["overall"]))}</b>/{e(str(f["scale"]))}</span><span class="eq-xn">{f["n"]} rating{"s" if f["n"] != 1 else ""}</span>' if f else
+                   '<span class="eq-xnum none"><b>&#8211;</b></span><span class="eq-xn">No overall rating</span>')
+            lang = f' <span class="eq-xl">{e(x["lang"])}</span>' if x.get("lang") and x["lang"] != "English" else ""
+            return f'<li><a class="eq-else" href="{e(x["url"])}" rel="noopener">{num}<span class="eq-xs">{e(x["site"])}{lang}</span><span class="eq-arrow" aria-hidden="true">&#8599;</span></a></li>'
+        el = sorted(el, key=lambda x: -(figs_x.get(x["site"], {}).get("n") or 0))
+        elsewhere_html = "".join(xcard(x) for x in el)
+        tot_x = sum(f["n"] for f in figs_x.values())
         shown = [a for a in at if a["mean"] is not None]
         plays = "".join(f'<li><span class="eq-al">{e(a["label"])}</span>{bar(a["level"])}<span class="eq-aw"><b>{e(a["word"])}</b>'
                         f'{(" · " + str(a["n"]) + (" reviews" if a["n"] != 1 else " review")) if a["n"] else ""}</span></li>' for a in shown)
@@ -334,6 +355,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 <div class="eq-badges">{"".join(badges)}</div>
 </div>
 <aside class="eq-scores">{score_box}<div class="eq-crit eq-plscore none" data-eq-players="{slug}"><span class="eq-lab">Players</span><b>–</b><span>Ratings from readers who play with it</span></div>{pros_box}</aside></div>
+{f"""<section class="eq-xwrap" id="elsewhere"><h2 class="eq-xh">Players&#8217; ratings on other sites{f' <span class="meta">{tot_x} ratings</span>' if tot_x else ""}</h2><ul class="eq-elsewhere">{elsewhere_html}</ul><p class="small">Each site&#8217;s overall rating from its own users, on its own scale, read {e(short_date(max((f.get("read") or "") for f in figs_x.values()))) if figs_x else "recently"}. Follow a card for the full ratings and reviews. Not part of Eleven&#8217;s scores.</p></section>""" if elsewhere_html else ""}
 
 <section class="hub-sec"><h2 class="section-title">How it plays</h2>
 <p class="small">From the reviews below; each line shows how many reviews it rests on. The maker's own figures use its own scale, so they sit apart.</p>
@@ -345,7 +367,6 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 <p class="small">{f"{pos} positive, {neg} negative. " if n else ""}Independent reviews in any language, each linking to the full review. Quotes from reviews not in English are Eleven&#8217;s translations.</p>
 {f'<ul class="eq-revs">{reviews_html}</ul>' if reviews_html else '<p>No independent reviews collected yet. Eleven adds published reviews every week.</p>'}
 {f"""<h3 class="eq-subh">From the maker and shops</h3><p class="small">What {e(p["maker"])} says, and reviews by shops, sponsored players or anyone paid by the maker. Shown for the full picture, not counted in the score.</p><ul class="eq-revs">{maker_html}{trade_html}</ul>""" if maker_html or trade_html else ""}
-{f"""<h3 class="eq-subh">Players&#8217; ratings elsewhere</h3><p class="small">Other sites where players rate and review it. Their scores stay on their sites; follow the link to see them.</p><ul class="eq-elsewhere">{elsewhere_html}</ul>""" if elsewhere_html else ""}
 </section>
 <section class="hub-sec" id="users"><h2 class="section-title">Who uses it</h2>
 <p class="small">Ranked players with a source for their setup and the date it was confirmed.</p>
@@ -395,10 +416,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
         return {"text": t[0], "p": t[1]} if t else None
     data = {"products": [], "pros": [], "min_players": PLAYERS_MIN}
     # Players' ratings from other sites: only sites that have given written permission (data/equipment/external-ratings.json)
-    try:
-        xr = json.load(open(os.path.join(ROOT, "data", "equipment", "external-ratings.json"), encoding="utf-8"))
-    except (OSError, ValueError):
-        xr = {"sites": {}, "ratings": {}}
+    xr = load_external()
     allowed = {k for k, v in xr.get("sites", {}).items() if v.get("allowed")}
     def ext_for(slug, p):
         out = []
