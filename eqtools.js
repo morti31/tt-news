@@ -10,10 +10,25 @@
   const pct = (r) => Math.round((100 * r.rec) / r.n);
 
   // ---------- players' score on a product page
-  function showPlayers(slug, r, min) {
+  // Players' ratings from other sites, counted only where the site has given permission (built into data.json as "ext").
+  // Each site's overall rating becomes a 0-100 score; readers' ratings count as 100 (recommend) or 0; weighted by ratings.
+  function combined(r, ext) {
+    const en = (ext || []).reduce((a, x) => a + x.n, 0), rn = r ? r.n : 0;
+    if (!en) return null;
+    const val = Math.round(((ext || []).reduce((a, x) => a + x.score * x.n, 0) + (rn ? 100 * r.rec : 0)) / (en + rn));
+    return { val, tot: en + rn, parts: ext.map((x) => `${x.n} on <a href="${es(x.url)}" rel="noopener">${es(x.site)}</a>`).concat(rn ? [`${rn} on Eleven`] : []) };
+  }
+  const extOf = (d, slug) => ((d.products || []).find((p) => p.slug === slug) || {}).ext || [];
+  function showPlayers(slug, r, min, ext) {
     const box = document.querySelector(`[data-eq-players="${slug}"]`), sum = document.querySelector(`[data-eq-sum="${slug}"]`);
+    const cb = combined(r, ext);
+    if (box && cb && cb.tot >= min) {
+      box.classList.remove("none");
+      box.querySelector("b").textContent = cb.val;
+      box.querySelector("span:last-child").innerHTML = `out of 100, from ${cb.tot} players&#8217; ratings: ${cb.parts.join(", ")}`;
+    }
     if (!r) return;
-    if (box) {
+    if (box && !(cb && cb.tot >= min)) {
       if (r.n >= min) {
         box.classList.remove("none");
         box.querySelector("b").textContent = pct(r) + "%";
@@ -38,7 +53,7 @@
   function ratingForm(form) {
     const slug = form.dataset.eqForm, msg = form.querySelector(".eq-rate-msg");
     data().then((d) => fetch(`/api/ratings?p=${encodeURIComponent(slug)}`).then((r) => r.json()).then((r) => {
-      showPlayers(slug, r, d.min_players);
+      showPlayers(slug, r, d.min_players, extOf(d, slug));
       if (r.mine) {
         const m = r.mine;
         const rb = form.querySelector(`input[name=rec][value="${m.rec}"]`); if (rb) rb.checked = true;
@@ -58,7 +73,7 @@
         const r = await fetch("/api/ratings", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).then((x) => x.json());
         if (!r.ok) { msg.textContent = r.error || "That didn't go through. Please try again."; return; }
         msg.textContent = "Thanks, your rating is in.";
-        const d = await data(); showPlayers(slug, r, d.min_players);
+        const d = await data(); showPlayers(slug, r, d.min_players, extOf(d, slug));
       } catch (e) { msg.textContent = "That didn't go through. Please try again."; }
     });
   }

@@ -1,0 +1,9 @@
+{
+ "about": "Players' ratings from other sites, counted in Eleven's players' score only for sites that have given written permission (Tom, 30 December 2026). Set a site's \"allowed\" to true, with \"granted\" (date) and \"terms\" (what it agreed to), only after its written yes. Until then nothing from that site is shown or counted, even if figures are recorded below. \"overall\" is the site's overall rating on its own \"scale\"; \"n\" its number of ratings; \"read\" the date it was read. EQUIPMENT.md, \"Players' ratings from other sites\".",
+ "sites": {
+  "Revspin": {"allowed": false, "asked": "2026-12-30", "how": "email to the partnerships address on revspin.net/contact", "granted": null, "terms": null},
+  "TableTennisDaily": {"allowed": false, "asked": null, "how": "contact form only (tabletennisdaily.com/forum/misc/contact)", "granted": null, "terms": null},
+  "Tabletennis Reference": {"allowed": false, "asked": null, "how": "contact form only (tabletennis-reference.com/top/contact_navi)", "granted": null, "terms": null}
+ },
+ "ratings": {}
+}

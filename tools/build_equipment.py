@@ -394,6 +394,20 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
         t = pl["slots"].get(side)
         return {"text": t[0], "p": t[1]} if t else None
     data = {"products": [], "pros": [], "min_players": PLAYERS_MIN}
+    # Players' ratings from other sites: only sites that have given written permission (data/equipment/external-ratings.json)
+    try:
+        xr = json.load(open(os.path.join(ROOT, "data", "equipment", "external-ratings.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        xr = {"sites": {}, "ratings": {}}
+    allowed = {k for k, v in xr.get("sites", {}).items() if v.get("allowed")}
+    def ext_for(slug, p):
+        out = []
+        for x in xr.get("ratings", {}).get(slug, []):
+            if x.get("site") in allowed and x.get("n") and x.get("overall") is not None and x.get("scale"):
+                link = next((y["url"] for y in p.get("elsewhere") or [] if y.get("site") == x["site"]), x.get("url"))
+                out.append({"site": x["site"], "score": round(100 * float(x["overall"]) / float(x["scale"])), "overall": x["overall"],
+                            "scale": x["scale"], "n": int(x["n"]), "url": link, "read": x.get("read")})
+        return out
     for slug, p in sorted(products.items(), key=lambda kv: (kv[1]["kind"], kv[1]["maker"], kv[1]["name"])):
         sc, at, u, used50 = info[slug]
         data["products"].append({
@@ -402,7 +416,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
             "attrs": {a["k"]: {"label": a["label"], "level": a["level"], "word": a["word"], "n": a["n"], "mean": round(a["mean"], 2)} for a in at if a["mean"] is not None},
             "figs": p.get("maker_figures") or {}, "scale": p.get("maker_scale", ""), "specs": p.get("specs") or [],
             "used": used50, "names": list(dict.fromkeys(pl["name"] for pl, _ in sorted(u, key=lambda x: x[0]["rank"] or 999) if pl["rank"] and pl["rank"] <= TOP))[:6],
-            "news": len(in_news.get(slug, []))})
+            "news": len(in_news.get(slug, [])), "ext": ext_for(slug, p)})
     for pl in sorted(top, key=lambda pl: (pl["g"], pl["rank"])):
         row = {"name": pl["name"], "slug": pl["slug"], "url": pl.get("url"), "rank": pl["rank"], "g": pl["g"], "nat": pl.get("nat")}
         for side in ("blade", "forehand", "backhand"):
