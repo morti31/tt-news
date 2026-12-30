@@ -34,6 +34,8 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 - [2026-12-28] Beijing Yidian Xindong (men's China Super League finals semi-finalist) reportedly owe players wages; Xu Yingbin said to have live-streamed silently on 27 and 28 December in protest, coach quoted as saying nothing has been paid. Carried only by NetEase and Sohu self-media (https://www.163.com/dy/article/LF7K2MCT0553AOVQ.html, https://www.sohu.com/a/1120654840_122845922) and Knews (Taiwan, https://www.knews.com.tw/news/46CC29DAAF7719AF11681D6D082BE304); an earlier Sohu post of 18 December says the club was short of funds. Checked: no CTTA, league, club or named mainland outlet report. Would confirm: club, CTTA or CTTSL statement, or a named outlet quoting the players. Allegation, so not published. Last checked: 2026-12-28 18:55 (still only NetEase, Sohu and Knews).
 
+- [2026-12-30] PUT TO TOM: Nadia Lasota, a 13-year-old Polish table tennis talent, reportedly died of an inoperable brain tumour (KarloBag.eu aggregator pages only, e.g. https://karlobag.eu/en/sports/polish-table-tennis-talent-nadia-lasota-dies-at-13-after-battle-with-inoperable-hr9by/). Under-15 rule and a child's death, so not published; no Polish outlet or federation (PZTS) report found yet. Would confirm: PZTS or a named Polish outlet. Last checked: 2026-12-30 12:20.
+
 ## Waiting on events (will confirm themselves)
 
 
