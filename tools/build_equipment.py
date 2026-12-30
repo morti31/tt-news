@@ -225,7 +225,9 @@ def card(p, sc, used50, at, names):
     data = " ".join(f'data-{a["k"]}="{a["level"]}"' for a in at)
     return (f'<li class="eq-card" data-slug="{p["slug"]}" data-kind="{p["kind"]}" data-score="{s if s is not None else -1}" data-pros="{used50}" data-name="{e(p["name"].lower())}" {data}>'
             f'<a href="/equipment/{p["slug"]}.html"><div class="eq-card-head"><div><span class="eq-maker">{e(p["maker"])}</span>'
-            f'<h3>{e(p["name"])}</h3><span class="eq-type">{e(p.get("type", ""))}</span></div>{ring}</div><p class="eq-pl" hidden></p>'
+            f'<h3>{e(p["name"])}</h3><span class="eq-type">{e(p.get("type", ""))}</span></div>{ring}</div>'
+            + (f'<p class="eq-plain-s">{e(p["plain"]["short"])} <span class="eq-more">Read more</span></p>' if p.get("plain") else "")
+            + f'<p class="eq-pl" hidden></p>'
             f'{f"<ul class={chr(34)}eq-mini{chr(34)}>{lines}</ul>" if lines else ""}{mfig}{status}'
             + (f'<div class="eq-pros"><p><b>{used50}</b> of the world top {TOP} women and men use it</p>{who}</div>' if used50 else f'<div class="eq-pros"><p>No top-{TOP} player confirmed yet</p></div>')
             + '</a></li>')
@@ -330,6 +332,12 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
                      f'<div class="eq-crit none"><span class="eq-lab">Critics</span><b>–</b><span>{"Not enough independent reviews yet" if n else "Reviews being gathered"}{f" ({n} so far)" if n else ""}</span></div>')
         pros_box = (f'<a class="eq-usebox" href="#users"><b>{used50}</b><span>of the world top {TOP} women and men use it</span></a>' if used50 else "")
         summary = f'<p class="lede">{e(p["summary"])}</p>' if p.get("summary") else ""
+        pl = p.get("plain") or {}
+        plain_box = (('<div class="eq-plain"><span class="eq-lab">In plain English</span>'
+                      f'<p class="eq-plain-s">{e(pl["short"])}</p>'
+                      + (f'<p>{e(pl["more"])}</p>' if pl.get("more") else "")
+                      + '<p class="small">Eleven&#8217;s summary of what the reviews, the players&#8217; ratings and the maker say.</p></div>')
+                     if pl.get("short") else "")
         # "At a glance": a plain account built only from the data on this page (no claims of Eleven's own)
         hard = next((v for k, v in (p.get("specs") or []) if k.lower().startswith("sponge hardness")), None)
         sides = {}
@@ -356,7 +364,7 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 <div class="eq-top"><div>
 <p class="eq-kicker">{e(p["maker"])} · {e(p.get("type", ""))}</p>
 <h1>{e(p["name"])}</h1>
-{summary}{glance}
+{plain_box}{summary}{glance}
 <div class="eq-badges">{"".join(badges)}</div>
 </div>
 <aside class="eq-scores">{score_box}<div class="eq-crit eq-plscore none" data-eq-players="{slug}"><span class="eq-lab">Players</span><b>–</b><span>Ratings from readers who play with it</span></div>{pros_box}</aside></div>

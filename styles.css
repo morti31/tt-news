@@ -2257,3 +2257,10 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .eq-xs { font-weight: 700; margin-top: 4px; color: inherit !important; font-size: .95rem !important; }
 .eq-xl { font-weight: 400; font-size: .78rem; color: var(--muted, #666); }
 .eq-xh .meta { display: inline; }
+.eq-plain { margin: 18px 0 6px; padding: 16px 18px; border-left: 4px solid var(--accent, #f26b21); background: var(--card, rgba(127,127,127,.08)); border-radius: 0 10px 10px 0; max-width: 680px; }
+.eq-plain .eq-lab { display: block; margin-bottom: 6px; }
+.eq-plain p { margin: 0 0 8px; line-height: 1.5; }
+.eq-plain .eq-plain-s { font-size: 1.2rem; font-weight: 600; line-height: 1.4; }
+.eq-plain .small { margin: 0; }
+.eq-card .eq-plain-s { font-size: .9rem; line-height: 1.4; margin: 8px 0 6px; color: inherit; }
+.eq-card .eq-more { color: var(--accent, #f26b21); font-weight: 600; white-space: nowrap; }
