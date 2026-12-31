@@ -2264,3 +2264,5 @@ html.spoil .lt-gdone:not(.rv) { display: none; }
 .eq-plain .small { margin: 0; }
 .eq-card .eq-plain-s { font-size: .9rem; line-height: 1.4; margin: 8px 0 6px; color: inherit; }
 .eq-card .eq-more { color: var(--accent, #f26b21); font-weight: 600; white-space: nowrap; }
+.eq-xlogo { display: inline-flex; align-self: flex-start; background: #111; border-radius: 4px; padding: 4px 6px; margin-bottom: 6px; }
+.eq-xlogo img { display: block; width: 90px; height: auto; }

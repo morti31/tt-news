@@ -19,6 +19,13 @@
     return { val, tot: en + rn, parts: ext.map((x) => `${x.n} on <a href="${es(x.url)}" rel="noopener">${es(x.site)}</a>`).concat(rn ? [`${rn} on Eleven`] : []) };
   }
   const extOf = (d, slug) => ((d.products || []).find((p) => p.slug === slug) || {}).ext || [];
+  // One players' figure for cards, compare and builder: combined with other sites where allowed, else readers only.
+  function pscore(r, ext, min) {
+    const cb = combined(r, ext);
+    if (cb && cb.tot >= min) return { txt: `<b>${cb.val}</b>/100`, n: cb.tot, val: cb.val };
+    if (r && r.n >= min) return { txt: `<b>${pct(r)}%</b> recommend`, n: r.n, val: pct(r) };
+    return null;
+  }
   function showPlayers(slug, r, min, ext) {
     const box = document.querySelector(`[data-eq-players="${slug}"]`), sum = document.querySelector(`[data-eq-sum="${slug}"]`);
     const cb = combined(r, ext);
@@ -82,10 +89,10 @@
   // ---------- players' scores on the hub's cards
   const cards = document.querySelectorAll(".eq-card[data-slug]");
   if (cards.length) {
-    Promise.all([data(), fetch("/api/ratings/all").then((r) => r.json())]).then(([d, all]) => {
+    Promise.all([data(), fetch("/api/ratings/all").then((r) => r.json()).catch(() => ({}))]).then(([d, all]) => {
       cards.forEach((c) => {
-        const r = all[c.dataset.slug], p = c.querySelector(".eq-pl");
-        if (r && r.n >= d.min_players && p) { p.hidden = false; p.innerHTML = `<b>${pct(r)}%</b> of ${r.n} players recommend it`; c.dataset.players = pct(r); }
+        const p = c.querySelector(".eq-pl"), sc = pscore(all[c.dataset.slug], extOf(d, c.dataset.slug), d.min_players);
+        if (sc && p) { p.hidden = false; p.innerHTML = `Players ${sc.txt} <span class="meta">from ${sc.n} ratings</span>`; c.dataset.players = sc.val; }
       });
     }).catch(() => {});
   }
@@ -116,7 +123,7 @@
     const rows = [
       `<tr class="eq-cmp-head"><th scope="row"></th>${list.map((p) => `<th scope="col"><span class="eq-maker">${es(p.maker)}</span><a href="/equipment/${p.slug}.html">${es(p.name)}</a><span class="eq-type">${es(p.type)}</span></th>`).join("")}</tr>`,
       attrRow("Critics&#8217; score", list, (p) => p.critics.score != null ? `<b>${p.critics.score}%</b> <span class="meta">from ${p.critics.n} reviews</span>` : (p.critics.n ? `<span class="meta">${p.critics.n} review${p.critics.n === 1 ? "" : "s"} so far</span>` : "")),
-      attrRow("Players&#8217; score", list, (p) => { const r = all[p.slug]; return r && r.n >= d.min_players ? `<b>${pct(r)}%</b> <span class="meta">from ${r.n} players</span>` : (r ? `<span class="meta">${r.n} rating${r.n === 1 ? "" : "s"} so far</span>` : ""); }),
+      attrRow("Players&#8217; score", list, (p) => { const r = all[p.slug], sc = pscore(r, p.ext, d.min_players); return sc ? `${sc.txt} <span class="meta">from ${sc.n} ratings</span>` : (r ? `<span class="meta">${r.n} rating${r.n === 1 ? "" : "s"} so far</span>` : ""); }),
       ...order.map((k) => attrRow(list.map((p) => p.attrs[k] && p.attrs[k].label).find(Boolean) || k, list, (p) => p.attrs[k] ? `${bar(p.attrs[k].level)} ${es(p.attrs[k].word)} <span class="meta">${p.attrs[k].n} reviews</span>` : "")),
       attrRow("Top-100 players using it", list, (p) => p.used ? `<b>${p.used}</b> <span class="meta">${es(p.names.slice(0, 3).join(", "))}</span>` : ""),
       ...figKeys.map((k) => attrRow(`${es(k)} <span class="meta">(maker)</span>`, list, (p) => p.figs[k] != null ? es(p.figs[k]) : "")),
@@ -143,7 +150,7 @@
       const figs = Object.entries(p.figs).slice(0, 3).map(([k, v]) => `<div><dt>${es(k)}</dt><dd>${es(v)}</dd></div>`).join("");
       const r = all[p.slug];
       return `<div class="eq-part"><p class="eq-kicker">${lab}</p><h3><a href="/equipment/${p.slug}.html">${es(p.maker)} ${es(p.name)}</a></h3><p class="eq-type">${es(p.type)}</p>
-        <p class="small">${p.critics.score != null ? `Critics <b>${p.critics.score}%</b> from ${p.critics.n} reviews` : `${p.critics.n || "No"} review${p.critics.n === 1 ? "" : "s"} counted so far`}${r && r.n >= d.min_players ? ` · Players <b>${pct(r)}%</b> from ${r.n}` : ""}</p>
+        <p class="small">${p.critics.score != null ? `Critics <b>${p.critics.score}%</b> from ${p.critics.n} reviews` : `${p.critics.n || "No"} review${p.critics.n === 1 ? "" : "s"} counted so far`}${(() => { const sc = pscore(r, p.ext, d.min_players); return sc ? ` · Players ${sc.txt} from ${sc.n}` : ""; })()}</p>
         ${at ? `<ul class="eq-mini">${at}</ul>` : figs ? `<div class="eq-mfig"><span>${es(p.maker)}&#8217;s figures</span><dl>${figs}</dl></div>` : ""}</div>`;
     }).join("");
     // which top-100 players share the parts

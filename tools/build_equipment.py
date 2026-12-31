@@ -241,6 +241,21 @@ def load_external():
         return {"sites": {}, "ratings": {}}
 
 
+LOGOS = {"Revspin": "/img/partners/revspin-logo-on-dark-216.png"}  # Revspin asked for its logo beside the name (31 December 2026)
+
+
+def ext_counted(xr, slug, p):
+    """Other sites' ratings that count in the players' score: only sites with written permission ("allowed")."""
+    allowed = {k for k, v in xr.get("sites", {}).items() if v.get("allowed")}
+    out = []
+    for x in xr.get("ratings", {}).get(slug, []):
+        if x.get("site") in allowed and x.get("n") and x.get("overall") is not None and x.get("scale"):
+            link = next((y["url"] for y in p.get("elsewhere") or [] if y.get("site") == x["site"]), x.get("url"))
+            out.append({"site": x["site"], "score": round(100 * float(x["overall"]) / float(x["scale"])), "overall": x["overall"],
+                        "scale": x["scale"], "n": int(x["n"]), "url": link, "read": x.get("read")})
+    return out
+
+
 def build(page, site, rankings, roster_urls, guides_kit=None):
     products = load_products()
     if not products:
@@ -302,10 +317,22 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
                 num = '<span class="eq-xn">Players&#8217; ratings and reviews on the site</span>'
 
             lang = f' <span class="eq-xl">{e(x["lang"])}</span>' if x.get("lang") and x["lang"] != "English" else ""
-            return f'<li><a class="eq-else" href="{e(x["url"])}" rel="noopener">{num}<span class="eq-xs">{e(x["site"])}{lang}</span><span class="eq-arrow" aria-hidden="true">&#8599;</span></a></li>'
+            logo = f'<span class="eq-xlogo"><img src="{LOGOS[x["site"]]}" alt="" width="108" height="27" loading="lazy"></span>' if x["site"] in LOGOS else ""
+            return f'<li><a class="eq-else" href="{e(x["url"])}" rel="noopener">{logo}{num}<span class="eq-xs">{e(x["site"])}{lang}</span><span class="eq-arrow" aria-hidden="true">&#8599;</span></a></li>'
         el = sorted(el, key=lambda x: -(figs_x.get(x["site"], {}).get("n") or 0))
         elsewhere_html = "".join(xcard(x) for x in el)
         tot_x = sum(f["n"] for f in figs_x.values())
+        cnt = ext_counted(XR, slug, p)
+        cnames = sorted({x["site"] for x in cnt})
+        xnote = (f"{' and '.join(cnames)} ratings count towards Eleven&#8217;s players&#8217; score, with {'its' if len(cnames) == 1 else 'their'} permission; the others are shown for reference."
+                 if cnames else "Shown for reference; not part of Eleven&#8217;s scores.")
+        if cnt and sum(x["n"] for x in cnt) >= PLAYERS_MIN:
+            tn = sum(x["n"] for x in cnt); val = round(sum(x["score"] * x["n"] for x in cnt) / tn)
+            parts = ", ".join(f'{x["n"]} on <a href="{e(x["url"])}" rel="noopener">{e(x["site"])}</a>' for x in cnt)
+            players_box = (f'<div class="eq-crit eq-plscore" data-eq-players="{slug}"><span class="eq-lab">Players</span><b>{val}</b>'
+                           f'<span>out of 100, from {tn} players&#8217; ratings: {parts}</span></div>')
+        else:
+            players_box = f'<div class="eq-crit eq-plscore none" data-eq-players="{slug}"><span class="eq-lab">Players</span><b>–</b><span>Ratings from readers who play with it</span></div>'
         shown = [a for a in at if a["mean"] is not None]
         plays = "".join(f'<li><span class="eq-al">{e(a["label"])}</span>{bar(a["level"])}<span class="eq-aw"><b>{e(a["word"])}</b>'
                         f'{(" · " + str(a["n"]) + (" reviews" if a["n"] != 1 else " review")) if a["n"] else ""}</span></li>' for a in shown)
@@ -367,8 +394,8 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
 {plain_box}{summary}{glance}
 <div class="eq-badges">{"".join(badges)}</div>
 </div>
-<aside class="eq-scores">{score_box}<div class="eq-crit eq-plscore none" data-eq-players="{slug}"><span class="eq-lab">Players</span><b>–</b><span>Ratings from readers who play with it</span></div>{pros_box}</aside></div>
-{f"""<section class="eq-xwrap" id="elsewhere"><h2 class="eq-xh">Players&#8217; ratings on other sites{f' <span class="meta">{tot_x} ratings</span>' if tot_x else ""}</h2><ul class="eq-elsewhere">{elsewhere_html}</ul><p class="small">Where shown, each site&#8217;s overall rating from its own users, on its own scale, read {e(short_date(max((f.get("read") or "") for f in figs_x.values()))) if figs_x else "recently"}. Follow a card for the full ratings and reviews. Not part of Eleven&#8217;s scores.</p></section>""" if elsewhere_html else ""}
+<aside class="eq-scores">{score_box}{players_box}{pros_box}</aside></div>
+{f"""<section class="eq-xwrap" id="elsewhere"><h2 class="eq-xh">Players&#8217; ratings on other sites{f' <span class="meta">{tot_x} ratings</span>' if tot_x else ""}</h2><ul class="eq-elsewhere">{elsewhere_html}</ul><p class="small">Where shown, each site&#8217;s overall rating from its own users, on its own scale, read {e(short_date(max((f.get("read") or "") for f in figs_x.values()))) if figs_x else "recently"}. Follow a card for the full ratings and reviews. {xnote}</p></section>""" if elsewhere_html else ""}
 
 <section class="hub-sec"><h2 class="section-title">How it plays</h2>
 <p class="small">From the reviews below; each line shows how many reviews it rests on. The maker's own figures use its own scale, so they sit apart.</p>
@@ -430,15 +457,8 @@ def build(page, site, rankings, roster_urls, guides_kit=None):
     data = {"products": [], "pros": [], "min_players": PLAYERS_MIN}
     # Players' ratings from other sites: only sites that have given written permission (data/equipment/external-ratings.json)
     xr = load_external()
-    allowed = {k for k, v in xr.get("sites", {}).items() if v.get("allowed")}
     def ext_for(slug, p):
-        out = []
-        for x in xr.get("ratings", {}).get(slug, []):
-            if x.get("site") in allowed and x.get("n") and x.get("overall") is not None and x.get("scale"):
-                link = next((y["url"] for y in p.get("elsewhere") or [] if y.get("site") == x["site"]), x.get("url"))
-                out.append({"site": x["site"], "score": round(100 * float(x["overall"]) / float(x["scale"])), "overall": x["overall"],
-                            "scale": x["scale"], "n": int(x["n"]), "url": link, "read": x.get("read")})
-        return out
+        return ext_counted(xr, slug, p)
     for slug, p in sorted(products.items(), key=lambda kv: (kv[1]["kind"], kv[1]["maker"], kv[1]["name"])):
         sc, at, u, used50 = info[slug]
         data["products"].append({
