@@ -5,15 +5,27 @@
  "gender": "M",
  "born": "2002-10-13",
  "hand": "Left",
- "clubs": [],
+ "clubs": [
+  {
+   "club": "Ryukyu Asteeda",
+   "league": "T.League",
+   "from": "2025",
+   "to": "2026"
+  }
+ ],
  "honours": [],
  "sources": [
   "https://www.worldtabletennis.com/playerDescription?playerId=123971",
-  "https://starnewskorea.com/sports/2026/11/12/2026111210205424565"
+  "https://starnewskorea.com/sports/2026/11/12/2026111210205424565",
+  "https://ryukyushimpo.jp/sports/entry-5679589.html"
  ],
- "checked": "2026-11-10",
+ "checked": "2026-12-31",
  "stub": true,
  "notes": [
+  {
+   "date": "2026-12-30",
+   "text": "Cho left Ryukyu Asteeda in the T.League, the club announced on 30 December."
+  },
   {
    "date": "2026-11-22",
    "text": "Cho missed the KTTP Pro Table Tennis League Finals in Gwangmyeong in November 2026, where he was second in the season standings; Star News reported he was injured."
