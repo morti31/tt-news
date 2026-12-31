@@ -210,3 +210,6 @@ Every Analysis piece also appears in the "Go deeper" sections (picture card besi
 3. The subject's name in its title or standfirst.
 
 Every piece needs a cover image. News stories show the Analysis piece that shares the most tags with them.
+
+
+To-do list (Tom, 31 December 2026): https://claude.ai/artifact/MyQvMcBEY6hrhqbw2U4UuS (a Claude Docs doc, id a9d72a5d-c714-4d18-a754-128a47435df5). When a run finishes something on it, tick it off with the Claude Docs tools; when a run finds new work that needs Tom or a later session, add it under "For Tom" or "For Claude".

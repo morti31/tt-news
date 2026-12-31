@@ -67,3 +67,6 @@ is one), "<player>'s bat" on profiles (linked to /equipment/pros.html#<player sl
   - **Equipment in the news**: stories naming a product ("<maker> <name>", or a name with a model word or digit) are listed on its page and on the hub, automatically.
   - **Club products**: 14 popular Butterfly products added (Rozena, Glayzer, Tenergy 80 and 25, Sriver, Sriver EL, Roundell, Primorac, Primorac Carbon, Petr Korbel, SK7 Classic, SK Carbon, Timo Boll Spirit, Innerforce Layer ALC.S). Add others that readers ask about or that club players widely use, with the maker's figures.
 - **Phase 3** (not built): where to buy.
+
+
+To-do list (Tom, 31 December 2026): https://claude.ai/artifact/MyQvMcBEY6hrhqbw2U4UuS (a Claude Docs doc, id a9d72a5d-c714-4d18-a754-128a47435df5). When a run finishes something on it, tick it off with the Claude Docs tools; when a run finds new work that needs Tom or a later session, add it under "For Tom" or "For Claude".
