@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-31T12:01:04Z",
+ "updated": "2026-12-31T13:01:26Z",
  "source": {
   "name": "TTBL",
   "url": "https://www.ttbl.de/bundesliga/teams"
@@ -77,6 +77,10 @@
     {
      "name": "Danilo Faso",
      "nat": "FRA"
+    },
+    {
+     "name": "Ricardo Walther",
+     "nat": "GER"
     },
     {
      "name": "Dennis Klein",
@@ -341,10 +345,6 @@
     {
      "name": "Tom Jarvis",
      "nat": "GBR"
-    },
-    {
-     "name": "Ricardo Walther",
-     "nat": "GER"
     },
     {
      "name": "Tiago Apolonia",
