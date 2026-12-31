@@ -1,7 +1,7 @@
 {
  "id": "ttbl",
  "auto": true,
- "updated": "2026-12-31T11:00:55Z",
+ "updated": "2026-12-31T12:01:04Z",
  "source": {
   "name": "TTBL",
   "url": "https://www.ttbl.de/bundesliga/teams"
@@ -119,6 +119,10 @@
     {
      "name": "Daniel Berzosa",
      "nat": "ESP"
+    },
+    {
+     "name": "Lee Seungsoo",
+     "nat": "KOR"
     }
    ],
    "coach": "Bogdan Pugna"
@@ -191,6 +195,10 @@
     {
      "name": "Pepe Meteling",
      "nat": "GER"
+    },
+    {
+     "name": "Kazuki Hamada",
+     "nat": "JPN"
     }
    ],
    "coach": "Slobodan Grujic"
@@ -251,6 +259,10 @@
     {
      "name": "Phil Schweitzer",
      "nat": "GER"
+    },
+    {
+     "name": "Berk Oztoprak",
+     "nat": "TUR"
     }
    ],
    "coach": "Frederik Duda"
