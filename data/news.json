@@ -3,6 +3,34 @@
   "live_results_url": "https://www.worldtabletennis.com/",
   "stories": [
     {
+      "id": "equipment-hub-what-the-pros-use-2027",
+      "category": "Equipment",
+      "kind": "Analysis",
+      "date": "2027-01-01",
+      "published": "2027-01-01T12:00:00Z",
+      "headline": "Dignics 09C is on 36 top-100 bats: what the world's best players use, and what the reviews say",
+      "top": true,
+      "summary": "Butterfly's Dignics 09C is on 36 of the 148 top-100 bats Eleven has confirmed, ahead of Zyre 03 on 26 and Dignics 05 on 20.",
+      "sources": [
+        {
+          "name": "Eleven: What the pros use",
+          "url": "/equipment/pros.html"
+        },
+        {
+          "name": "ITTF world ranking, week 53 (28 December 2026)",
+          "url": "https://www.worldtabletennis.com/rankings"
+        },
+        {
+          "name": "Butterfly: sponsored players",
+          "url": "https://www.butterfly-global.com/en/sponsoring/"
+        },
+        {
+          "name": "Table Tennis Reference: top players",
+          "url": "https://tabletennis-reference.com/"
+        }
+      ]
+    },
+    {
       "id": "cho-daeseong-leaves-ryukyu-asteeda-t-league",
       "category": "Clubs",
       "kind": "Update",
@@ -141,7 +169,6 @@
       "date": "2026-12-29",
       "published": "2026-12-29T10:05:00Z",
       "headline": "Korean National Championships finals day review: Joo retains the singles title, Korea Exchange beat SeAH",
-      "top": true,
       "summary": "Joo Cheonhui beat Park Gahyeon 3-0 for a second straight Korean national singles title, and Korea Exchange beat SeAH 3-2 in the men's team final.",
       "matches": [
         {
