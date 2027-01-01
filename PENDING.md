@@ -6,6 +6,7 @@ Format: `- [first seen] Claim. Source of the claim. Checked: ... Would confirm i
 
 ## Open
 
+- [2027-01-01] gmw.cn (https://m.gmw.cn/2026-12/15/content_39154291.htm, 15 December) says a first batch of WTT Champions Shanghai (19-24 January 2027, Oriental Sports Center) entries is out, with Matsushima, T. Harimoto, Wang Chuqin, Lebrun, Lin Yun-ju (men) and Wang Manyu, Sun Yingsha, Miwa Harimoto, Kuai Man, Wang Yidi (women) as top-five seeds. The women's order conflicts with Eleven's rankings (Sun No 1), so the basis is unclear. Checked: no WTT text found. Would confirm: WTT player list on the event page; then add data/entries/wtt-champions-shanghai-2027.json. Last checked: 2027-01-01 12:30.
 - [2026-12-27] WTT commentators Fraser Riley and Joe Ratajczak named their 2026 awards on the Off the Bounce podcast (Wang Chuqin best man, Miwa Harimoto best woman, Kuai Man/Lin Shidong best doubles pair, Wang Hao best coach), reported only by NOWnews (https://www.nownews.com/news/6903919) from an ITTF page. Two commentators' opinion list, not official WTT awards. Checked: no WTT or ITTF text found in the scan. Would confirm: the WTT or ITTF page or podcast listing; publish only as the commentators' picks. Last checked: 2026-12-31 08:30 (still only NOWnews and Sina repeats; no WTT or ITTF text).
 
 
