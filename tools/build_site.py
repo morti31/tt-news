@@ -1076,7 +1076,8 @@ def main():
     # A feature's "top_title" (the newsy headline, see FEATURES.md) is used only where it shows as a Top story
     feats = [{"id": a["slug"], "slug": a["slug"], "url": f"/news/{a['slug']}.html", "title": a.get("top_title") or a["title"], "category": "Features", "top": False,
               "published": a.get("published", a["date"] + "T09:00:00Z"), "event": None, "video": None, "image": a.get("image"), "author": "team", "feature": True}
-             for a in arts if a.get("category") == "Features"]
+             for a in arts if a.get("category") == "Features"
+             and a.get("story_id") not in {s["id"] for s in STORIES}]   # a feature made the lead has a news card; don't list it twice
     global SUPERSEDED
     SUPERSEDED = supersessions(STORIES)
     for o, n in SUPERSEDED.items():
