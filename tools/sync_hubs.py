@@ -10,8 +10,9 @@ tools/posters.py --missing (the sync-hubs workflow does both). Prints the number
 import json, os, re, datetime as dt
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-TIER = {"WTT Feeder": "contender", "WTT Contender": "contender", "WTT Star Contender": "star", "WTT Champions": "champions", "Season finals": "champions"}
-EVENTS = {"WTT Champions": "Men's and women's singles", "Season finals": "Men's and women's singles"}
+TIER = {"WTT Youth Contender": "contender", "WTT Youth Star Contender": "contender", "WTT Feeder": "contender", "WTT Contender": "contender", "WTT Star Contender": "star", "WTT Champions": "champions", "Season finals": "champions"}
+EVENTS = {"WTT Champions": "Men's and women's singles", "Season finals": "Men's and women's singles",
+          "WTT Youth Contender": "Under-17 and under-19 singles and doubles", "WTT Youth Star Contender": "Under-17 and under-19 singles and doubles"}
 
 
 def main():

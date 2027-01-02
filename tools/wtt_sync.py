@@ -115,10 +115,15 @@ def fixtures(ev):
 YOUNG = re.compile(r"-U1[135]")   # under-15, -13 and -11 categories in WTT match codes (UPDATE.md, "Age level")
 
 
-WTT_NAME = re.compile(r"^WTT (Star Contender|Contender|Feeder|Champions|Grand Smash|Smash|Finals)\b", re.I)
+WTT_KINDS = r"(Youth Star Contender|Youth Contender|Star Contender|Contender|Feeder|Champions|Grand Smash|Smash|Finals)"
+WTT_NAME = re.compile(r"^WTT " + WTT_KINDS + r"\b", re.I)
+# Youth Contenders and Youth Star Contenders are treated like Feeders (Tom, 2 January 2027): a page, the schedule, live scores
+# and results, under-17 and under-19 categories only (the age rule; the Worker drops under-15 and younger matches).
+YOUTH_SERIES = {"WTT Youth Contender", "WTT Youth Star Contender"}
 SERIES = {"star contender": ("star", "WTT Star Contender"), "contender": ("contender", "WTT Contender"), "feeder": ("contender", "WTT Feeder"),
           "champions": ("champions", "WTT Champions"), "grand smash": ("smash", "WTT Grand Smash"), "smash": ("smash", "WTT Grand Smash"),
-          "finals": ("champions", "WTT Finals")}
+          "finals": ("champions", "WTT Finals"), "youth contender": ("contender", "WTT Youth Contender"),
+          "youth star contender": ("contender", "WTT Youth Star Contender")}
 
 
 def slug(s):
@@ -165,7 +170,9 @@ def auto_hubs(doc, sched, today):
         name = (info.get("name") or "").strip()
         m = WTT_NAME.match(name)
         year = re.search(r"\b(20\d\d)\b", name)
-        if not m or not year or info.get("skip") or info.get("done") or int(year.group(1)) not in (today.year, today.year + 1):
+        youth = bool(m) and m.group(1).lower().startswith("youth")
+        # the match sync marks youth events "skip" (they stay out of the senior database), but they still get a page
+        if not m or not year or (info.get("skip") and not youth) or info.get("done") or int(year.group(1)) not in (today.year, today.year + 1):
             continue
         mine = next((ev for ev in doc["events"] if str(ev.get("wtt_id")) == wid and ev.get("auto")), None)
         if wid in have and not mine:
@@ -187,7 +194,7 @@ def auto_hubs(doc, sched, today):
         sch_ev0 = sch.get(slug(re.sub(r"\s*\b20\d\d\b.*$", "", re.sub(r"\s+(Presented|Powered) [Bb]y.*$", "", name)).strip()) + "-" + year.group(1))
         known_start = [dt.date.fromisoformat(x) for x in (info.get("start"), (mine or {}).get("start"), (sch_ev0 or {}).get("start")) if x]
         a = min([a] + known_start)
-        b = max(b, a + dt.timedelta(days=4 if m.group(1).lower() == "feeder" else 5))
+        b = max(b, a + dt.timedelta(days=(2 if "star" in m.group(1).lower() else 3) if youth else 4 if m.group(1).lower() == "feeder" else 5))
         set_end = [dt.date.fromisoformat(x) for x in ((sch_ev0 or {}).get("end"), info.get("end")) if x]
         if set_end:   # the calendar or WTT says when it ends: never run past that (plus a day for a late final), never stop before what WTT has scheduled
             b = max(dt.date.fromisoformat(last), min(b, max(set_end) + dt.timedelta(days=1)))
@@ -198,7 +205,7 @@ def auto_hubs(doc, sched, today):
             continue
         base = re.sub(r"\s+(Presented|Powered) [Bb]y.*$", "", name)
         base = re.sub(r"\s*\b20\d\d\b.*$", "", base).strip()                      # "WTT Contender Istanbul"
-        city = re.sub(r"^WTT (Star Contender|Contender|Feeder|Champions|Grand Smash|Smash|Finals)\s*", "", base).strip()
+        city = re.sub(r"^WTT " + WTT_KINDS + r"\s*", "", base, flags=re.I).strip()
         city = re.sub(r"\s+[IVX]+$", "", city)                                            # "Doha II" is Doha
         city_key = slug(city)
         known_city = by_city.get(city_key)
@@ -207,14 +214,15 @@ def auto_hubs(doc, sched, today):
         offset = (known_city or (None, None, None))[2]
         hub = {"id": slug(base) + "-" + year.group(1), "name": base, "group": "Majors" if tier == "smash" else "WTT Series", "tier": tier, "series": series, "level": series,
                "city": city, "country": (sch_ev or {}).get("country") or (known_city or (city, COUNTRY_OF.get(city_key) or city))[1] or city, "year": year.group(1),
-               "start": first, "end": last, "events": kinds, "live": True, "wtt_id": wid, "draw": wid, "auto": True}
+               "start": first, "end": last, "events": (f"Under-17 and under-19 {kinds.lower()}" if kinds else "Under-17 and under-19 events") if youth else kinds,
+               "live": True, "wtt_id": wid, "draw": wid, "auto": True, **({"age": "U17 and U19"} if youth else {})}
         if sch_ev:
             hub["schedule_id"] = sch_ev["id"]
         elif not mine:
             # Events the calendar doesn't list (most Feeders) still need a schedule entry: the homepage, the scores strip and the
             # calendar read events from data/schedule.json. Prestige: 1 for a Feeder, 1.5 for a Contender (see TIER_PRESTIGE).
             sched["events"].append({"id": hub["id"], "name": base, "start": first, "end": last, "city": city, "country": hub["country"], "series": "WTT",
-                                    "type": series, "prestige": 1 if m.group(1).lower() == "feeder" else 1.5 if tier == "contender" else 2})
+                                    "type": series, "prestige": 1 if (m.group(1).lower() == "feeder" or youth) else 1.5 if tier == "contender" else 2})
             sched["events"].sort(key=lambda e: e["start"])
             hub["schedule_id"] = hub["id"]
             sched_changed.append(hub["id"])

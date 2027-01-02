@@ -505,7 +505,7 @@ def rotation_colour(ev):
 
 def colours(ev):
     if tiered(ev) and ev.get("tier") != "club" and not ev.get("colours"):
-        if ev.get("series") == "WTT Feeder":
+        if ev.get("series") in ("WTT Feeder", "WTT Youth Contender", "WTT Youth Star Contender"):
             return FEEDER_GREY
         if ev.get("series") in SERIES_COLOURS:
             return SERIES_COLOURS[ev["series"]]

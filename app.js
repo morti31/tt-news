@@ -384,7 +384,7 @@
   // ---- Events row: upcoming (on now and next) and recent (just finished), as two tabs
   function renderEvents() {
     const uniq = (arr) => { const u = new Set(); return arr.filter((h) => !u.has(h.url) && u.add(h.url)); };
-    const all = uniq(Object.values(hubs).filter((h) => h.end && h.start && h.series !== "WTT Feeder"));   // Feeders have pages but are not major events
+    const all = uniq(Object.values(hubs).filter((h) => h.end && h.start && !["WTT Feeder", "WTT Youth Contender", "WTT Youth Star Contender"].includes(h.series)));   // Feeders and Youth Contenders have pages but are not major events
     const up = all.filter((h) => h.end >= today).sort((a, b) => a.start.localeCompare(b.start)).slice(0, 4);
     const past = all.filter((h) => h.end < today).sort((a, b) => b.end.localeCompare(a.end)).slice(0, 4);
     if (!up.length && !past.length) return;

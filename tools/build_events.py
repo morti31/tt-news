@@ -18,7 +18,7 @@ TIER_NAMES = {"world": "World event", "smash": "Grand Smash", "champions": "WTT 
 
 
 # Events without the top players: off the homepage's "Major events" row, and no champions panel under the top stories
-MINOR = {"WTT Feeder", "WTT Contender"}
+MINOR = {"WTT Feeder", "WTT Contender", "WTT Youth Contender", "WTT Youth Star Contender"}
 
 
 def load():
@@ -813,12 +813,12 @@ def index_page(data, today):
                   f'<p class="small"><span data-tz-note>Times are UK time.</span> Times can change, so check with the clubs before travelling.</p></section></div>'
                   f'<p><a class="panel-link" href="/clubs/">All club tables, results and fixtures</a></p>')
     filt = "".join(f'<button data-g="{e(g)}" aria-pressed="false">{e(g)}</button>' for g in groups)
-    order = ["WTT Grand Smash", "WTT Finals", "WTT Champions", "WTT Star Contender", "WTT Contender", "WTT Feeder"]
+    order = ["WTT Grand Smash", "WTT Finals", "WTT Champions", "WTT Star Contender", "WTT Contender", "WTT Feeder", "WTT Youth Star Contender", "WTT Youth Contender"]
     present = {ev.get("series") for ev in data["events"] if ev["group"] == "WTT Series"}
     levels = "".join(f'<button data-s="{e(x)}" aria-pressed="false">{e(x.replace("WTT ", "", 1))}</button>' for x in order if x in present)
     return f"""<main class="wrap">
 <section class="sched-head"><div><h1>Tournaments</h1><p class="lede">Draws, results, schedules and news for every tournament. For every winner, host and record of the recurring titles, from the World Championships to the Grand Smashes, see <a href="/competitions/">Competitions</a>.</p>
-<p class="ev-intro">Listed below are the international tournaments: the majors (Grand Smashes, the World Championships, World Cups, World Youth Championships and the Olympic Games), the rest of the WTT Series (WTT Champions, Star Contenders, Contenders, Feeders and the WTT Finals) and the continental championships. Club fixtures and results are in the <a href="#clubs" data-tab-link="clubs">Club fixtures</a> tab, and each league's tables, results and fixtures are in <a href="/clubs/">Club game</a>.</p></div></section>
+<p class="ev-intro">Listed below are the international tournaments: the majors (Grand Smashes, the World Championships, World Cups, World Youth Championships and the Olympic Games), the rest of the WTT Series (WTT Champions, Star Contenders, Contenders, Feeders and the WTT Finals), the WTT Youth Contenders (under-17 and under-19 events) and the continental championships. Club fixtures and results are in the <a href="#clubs" data-tab-link="clubs">Club fixtures</a> tab, and each league's tables, results and fixtures are in <a href="/clubs/">Club game</a>.</p></div></section>
 {explainers.block(explainers.pick(["events"]), "top")}
 {components.tour_tabs("upcoming")}
 <div class="ev-filters"><div class="toggle sched-filter ev-filter" role="group" aria-label="Filter events"><button data-g="" aria-pressed="true">All</button>{filt}</div>

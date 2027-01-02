@@ -35,7 +35,7 @@ SILVER = ("#6d7480", "#b9c0cb", "#f4f6f9", "#9aa2ae", "#e3e7ee")
 def stars(ev):
     """Stars, 1 to 5 (Grand Smashes 4.5). Matches the schedule (schedule.js STARS)."""
     s, tier = ev.get("series", ""), ev.get("tier")
-    if s == "WTT Feeder":
+    if s in ("WTT Feeder", "WTT Youth Contender", "WTT Youth Star Contender"):   # Youth Contenders are treated like Feeders (Tom, 2 January 2027)
         return 1
     if tier == "contender":
         return 2
@@ -56,7 +56,7 @@ def type_name(ev):
     """The headline: what kind of competition this is."""
     s = ev.get("series", "")
     names = {"WTT Grand Smash": "Grand Smash", "WTT Champions": "WTT Champions", "WTT Star Contender": "Star Contender",
-             "WTT Contender": "WTT Contender", "WTT Feeder": "WTT Feeder", "WTT Finals": "WTT Finals", "ITTF World Cup": "World Cup", "ITTF Doubles World Cup": "Doubles World Cup"}
+             "WTT Contender": "WTT Contender", "WTT Feeder": "WTT Feeder", "WTT Youth Contender": "Youth Contender", "WTT Youth Star Contender": "Youth Star Contender", "WTT Finals": "WTT Finals", "ITTF World Cup": "World Cup", "ITTF Doubles World Cup": "Doubles World Cup"}
     return names.get(s, s)
 
 

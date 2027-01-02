@@ -32,7 +32,7 @@
   const timeFmt = new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
   const place = (e) => [e.venue, e.city !== e.country ? e.city : "", e.country].filter(Boolean).join(", ");
   // Stars as on the event posters (tools/poster_tiers.py), Grand Smashes 4.5; other events go by their prestige
-  const STARS = { "WTT Feeder": 1, "WTT Contender": 2, "WTT Star Contender": 3, "WTT Champions": 4, "Season finals": 4, "Continental games": 4,
+  const STARS = { "WTT Feeder": 1, "WTT Youth Contender": 1, "WTT Youth Star Contender": 1, "WTT Contender": 2, "WTT Star Contender": 3, "WTT Champions": 4, "Season finals": 4, "Continental games": 4,
     "Continental championships": 4, "European teams": 4, "Grand Smash": 4.5, "World Cup": 5, "Mixed team world event": 5, "World Championships": 5, "Olympic Games": 5 };
   // continental and national events carry no star rating on the site
   const NOSTARS = new Set(["Continental games", "Continental championships", "Continental cup", "European teams", "National championships"]);
