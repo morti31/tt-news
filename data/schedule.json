@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:50:00Z",
+  "updated": "2027-01-02T19:38:00Z",
   "note": "Dates from the ITTF/WTT, ETTU, T.League, TTBL and CTTSL calendars; WTT Champions, Star Contender, Contender and Finals for 2026 and 2027, and the 2027 Feeders, checked 7 December 2026. Organisers may amend dates.",
   "events": [
     {
@@ -235,6 +235,17 @@
       "prestige": 3.5
     },
     {
+      "id": "chinese-national-championships-2026",
+      "name": "Chinese National Championships",
+      "start": "2026-12-16",
+      "end": "2026-12-23",
+      "city": "Fuzhou",
+      "country": "China",
+      "series": "National",
+      "type": "National championships",
+      "prestige": 4
+    },
+    {
       "id": "ettu-cl-men-r16-2-2026",
       "name": "ETTU Champions League Men, last 16 second leg",
       "start": "2026-12-18",
@@ -279,6 +290,17 @@
       "prestige": 3
     },
     {
+      "id": "korean-national-championships-2026",
+      "name": "Korean National Championships",
+      "start": "2026-12-23",
+      "end": "2026-12-29",
+      "city": "Jecheon",
+      "country": "South Korea",
+      "series": "National",
+      "type": "National championships",
+      "prestige": 3
+    },
+    {
       "id": "cttsl-finals-2026",
       "name": "China Super League Finals",
       "start": "2026-12-25",
@@ -299,6 +321,17 @@
       "series": "Clubs",
       "type": "German cup",
       "prestige": 3
+    },
+    {
+      "id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara",
+      "start": "2027-01-03",
+      "end": "2027-01-06",
+      "city": "Vadodara",
+      "country": "India",
+      "series": "WTT",
+      "type": "WTT Youth Contender",
+      "prestige": 1
     },
     {
       "id": "wtt-feeder-vadodara-2027",
@@ -344,6 +377,17 @@
       "type": "WTT Champions",
       "prestige": 3,
       "venue": "Shanghai Oriental Sports Center"
+    },
+    {
+      "id": "all-japan-championships-2027",
+      "name": "All-Japan Championships",
+      "start": "2027-01-19",
+      "end": "2027-01-24",
+      "city": "Tokyo",
+      "country": "Japan",
+      "series": "National",
+      "type": "National championships",
+      "prestige": 4
     },
     {
       "id": "wtt-feeder-cappadocia-2027",
@@ -587,6 +631,17 @@
       "series": "WTT",
       "type": "WTT Feeder",
       "prestige": 1
+    },
+    {
+      "id": "german-national-championships-2027",
+      "name": "German National Championships",
+      "start": "2027-05-06",
+      "end": "2027-05-09",
+      "city": "Erfurt",
+      "country": "Germany",
+      "series": "National",
+      "type": "National championships",
+      "prestige": 3
     },
     {
       "id": "ettu-cl-men-final4-2027",
@@ -931,6 +986,17 @@
       "prestige": 1
     },
     {
+      "id": "african-championships-2027",
+      "name": "African Championships",
+      "start": "2027-10-16",
+      "end": "2027-10-24",
+      "city": "Algiers",
+      "country": "Algeria",
+      "series": "Continental",
+      "type": "Continental championships",
+      "prestige": 3
+    },
+    {
       "id": "european-team-championships-2027",
       "name": "European Team Championships",
       "start": "2027-10-17",
@@ -1050,61 +1116,6 @@
       "series": "WTT",
       "type": "Season finals",
       "prestige": 3.5
-    },
-    {
-      "id": "chinese-national-championships-2026",
-      "name": "Chinese National Championships",
-      "start": "2026-12-16",
-      "end": "2026-12-23",
-      "city": "Fuzhou",
-      "country": "China",
-      "series": "National",
-      "type": "National championships",
-      "prestige": 4
-    },
-    {
-      "id": "all-japan-championships-2027",
-      "name": "All-Japan Championships",
-      "start": "2027-01-19",
-      "end": "2027-01-24",
-      "city": "Tokyo",
-      "country": "Japan",
-      "series": "National",
-      "type": "National championships",
-      "prestige": 4
-    },
-    {
-      "id": "german-national-championships-2027",
-      "name": "German National Championships",
-      "start": "2027-05-06",
-      "end": "2027-05-09",
-      "city": "Erfurt",
-      "country": "Germany",
-      "series": "National",
-      "type": "National championships",
-      "prestige": 3
-    },
-    {
-      "id": "korean-national-championships-2026",
-      "name": "Korean National Championships",
-      "start": "2026-12-23",
-      "end": "2026-12-29",
-      "city": "Jecheon",
-      "country": "South Korea",
-      "series": "National",
-      "type": "National championships",
-      "prestige": 3
-    },
-    {
-      "id": "african-championships-2027",
-      "name": "African Championships",
-      "start": "2027-10-16",
-      "end": "2027-10-24",
-      "city": "Algiers",
-      "country": "Algeria",
-      "series": "Continental",
-      "type": "Continental championships",
-      "prestige": 3
     }
   ],
   "tbc": [
@@ -1207,12 +1218,1386 @@
       "source": "https://www.jemin.com/news/articleView.html?idxno=855578"
     },
     {
+      "id": "wtt-3571-ttemsinglesu17gp01000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ritvik Gupta v Yohaan Choudhary, u17 boys' singles, group 1",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP01000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp02000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Sahil Rawat v Gaurav Gowda, u17 boys' singles, group 2",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP02000100----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp03000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Aditya Das v Mradul Joshi, u17 boys' singles, group 3",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP03000100----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp04000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Vatsal Duklan v Dhairya Kadchhi, u17 boys' singles, group 4",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP04000100----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp05000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Sanjey Arwindh v Tamoghno Koley, u17 boys' singles, group 5",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP05000100----------",
+      "detail": "Table 5"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp06000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Vivaan Dave v Krishiv Krishiv, u17 boys' singles, group 6",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP06000100----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp07000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Akash Rajavelu v Shabd Mahajan, u17 boys' singles, group 7",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP07000100----------",
+      "detail": "Table 7"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp08000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Rishaan Chattopadhayay v Mainak Malaker, u17 boys' singles, group 8",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP08000100----------",
+      "detail": "Table 8"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp09000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Trishal Surapureddy v Dharmateja Mandela, u17 boys' singles, group 9",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP09000100----------",
+      "detail": "Table 9"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp10000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Prateek Tulsani v Aarnav Naveen, u17 boys' singles, group 10",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP10000100----------",
+      "detail": "Table 10"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp11000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ved Panchal v Ishaan Rai, u17 boys' singles, group 11",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP11000100----------",
+      "detail": "Table 11"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp12000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Himon Mondal v Vishruth Ramakrishnan, u17 boys' singles, group 12",
+      "start": "2027-01-03T03:30:00Z",
+      "end": "2027-01-03T03:55:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP12000100----------",
+      "detail": "Table 12"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp13000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Jayanth Rajashekhar v Krishay Shah, u17 boys' singles, group 13",
+      "start": "2027-01-03T03:55:00Z",
+      "end": "2027-01-03T04:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP13000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp14000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Dev Pranav Bhatt v Riaan Shah, u17 boys' singles, group 14",
+      "start": "2027-01-03T03:55:00Z",
+      "end": "2027-01-03T04:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP14000100----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp15000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Parth Prabhakar v Harshvardhan Singh, u17 boys' singles, group 15",
+      "start": "2027-01-03T03:55:00Z",
+      "end": "2027-01-03T04:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP15000100----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp15000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Somdev Sengupta v Trijal Vohra, u17 boys' singles, group 15",
+      "start": "2027-01-03T03:55:00Z",
+      "end": "2027-01-03T04:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP15000200----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp16000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ashvajith Muthukumaran v Shreeraj Singh, u17 boys' singles, group 16",
+      "start": "2027-01-03T03:55:00Z",
+      "end": "2027-01-03T04:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP16000100----------",
+      "detail": "Table 5"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp16000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Param Bhiwandkar v Vandan Sutariya, u17 boys' singles, group 16",
+      "start": "2027-01-03T03:55:00Z",
+      "end": "2027-01-03T04:20:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP16000200----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp01000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Divyanshi Bhowmick v Riana Bhoota, u17 girls' singles, group 1",
+      "start": "2027-01-03T04:45:00Z",
+      "end": "2027-01-03T05:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP01000100----------",
+      "detail": "Table 11"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp02000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Pooja Ambati v Aadhishree Dasoondi, u17 girls' singles, group 2",
+      "start": "2027-01-03T04:45:00Z",
+      "end": "2027-01-03T05:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP02000100----------",
+      "detail": "Table 12"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp03000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ananya Muralidharan v Avni Dua, u17 girls' singles, group 3",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP03000100----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp04000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ankolika Chakraborty v Samyra Rajesh, u17 girls' singles, group 4",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP04000100----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp05000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Swara Karmarkar v Anokhi Keshari, u17 girls' singles, group 5",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP05000100----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp06000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Sreejani Chakraborty v Khyati Pande, u17 girls' singles, group 6",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP06000100----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp07000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ahona Ray v Meher Meher, u17 girls' singles, group 7",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP07000100----------",
+      "detail": "Table 5"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp08000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Tanishka Kalbhairav v Pratigya Pratigya, u17 girls' singles, group 8",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP08000100----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp09000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Sri Saanvi Kamarapu v Srisha Sreekumaran, u17 girls' singles, group 9",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP09000100----------",
+      "detail": "Table 7"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp10000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Aarya Redkar v Irene Subhash, u17 girls' singles, group 10",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP10000100----------",
+      "detail": "Table 8"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp11000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Janvi Garg v Vincy Tanna, u17 girls' singles, group 11",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP11000100----------",
+      "detail": "Table 9"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp12000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Aarushi Nandi v Dnyanashree Tarde, u17 girls' singles, group 12",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP12000100----------",
+      "detail": "Table 10"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp13000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Pragnya Pragnya v Shanaya Tyagi, u17 girls' singles, group 13",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP13000100----------",
+      "detail": "Table 11"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp14000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Daniya Godil v Raashi Vikas, u17 girls' singles, group 14",
+      "start": "2027-01-03T05:15:00Z",
+      "end": "2027-01-03T05:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP14000100----------",
+      "detail": "Table 12"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp02000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Sahil Rawat v Adharva Balasundar, u17 boys' singles, group 2",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP02000200----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp11000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ved Panchal v Nurdaulet Azamatuly, u17 boys' singles, group 11",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP11000200----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp07000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Akash Rajavelu v Shreyas Mankeshwar, u17 boys' singles, group 7",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP07000200----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp06000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Vivaan Dave v Aryan Kumar, u17 boys' singles, group 6",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP06000200----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp10000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Prateek Tulsani v Sathyanarayanan Karmeghakannan, u17 boys' singles, group 10",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP10000200----------",
+      "detail": "Table 5"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp04000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Vatsal Duklan v Akhil Achha, u17 boys' singles, group 4",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP04000200----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp09000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Trishal Surapureddy v Ahan Gosar, u17 boys' singles, group 9",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP09000200----------",
+      "detail": "Table 7"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp12000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Himon Mondal v Dhairya Rawat, u17 boys' singles, group 12",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP12000200----------",
+      "detail": "Table 8"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp08000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Rishaan Chattopadhayay v Rounak Sarkar, u17 boys' singles, group 8",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP08000200----------",
+      "detail": "Table 9"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp01000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ritvik Gupta v Ethan Bandyopadhyay, u17 boys' singles, group 1",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP01000200----------",
+      "detail": "Table 10"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp03000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Aditya Das v Achinth Ananda, u17 boys' singles, group 3",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP03000200----------",
+      "detail": "Table 11"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp05000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Sanjey Arwindh v Ansh Khamar, u17 boys' singles, group 5",
+      "start": "2027-01-03T05:45:00Z",
+      "end": "2027-01-03T06:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP05000200----------",
+      "detail": "Table 12"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp16000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ashvajith Muthukumaran v Param Bhiwandkar, u17 boys' singles, group 16",
+      "start": "2027-01-03T06:15:00Z",
+      "end": "2027-01-03T06:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP16000300----------",
+      "detail": "Table 10"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp16000400",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Shreeraj Singh v Vandan Sutariya, u17 boys' singles, group 16",
+      "start": "2027-01-03T06:15:00Z",
+      "end": "2027-01-03T06:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP16000400----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp14000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Dev Pranav Bhatt v Souswarya Banerjee, u17 boys' singles, group 14",
+      "start": "2027-01-03T06:15:00Z",
+      "end": "2027-01-03T06:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP14000200----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp13000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Jayanth Rajashekhar v Nilay Pattekar, u17 boys' singles, group 13",
+      "start": "2027-01-03T06:15:00Z",
+      "end": "2027-01-03T06:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP13000200----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp15000400",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Harshvardhan Singh v Trijal Vohra, u17 boys' singles, group 15",
+      "start": "2027-01-03T06:15:00Z",
+      "end": "2027-01-03T06:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP15000400----------",
+      "detail": "Table 5"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp15000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Parth Prabhakar v Somdev Sengupta, u17 boys' singles, group 15",
+      "start": "2027-01-03T06:15:00Z",
+      "end": "2027-01-03T06:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP15000300----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp02000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Adharva Balasundar v Gaurav Gowda, u17 boys' singles, group 2",
+      "start": "2027-01-03T07:15:00Z",
+      "end": "2027-01-03T07:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP02000300----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp01000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ethan Bandyopadhyay v Yohaan Choudhary, u17 boys' singles, group 1",
+      "start": "2027-01-03T07:15:00Z",
+      "end": "2027-01-03T07:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP01000300----------",
+      "detail": "Table 11"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp11000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Nurdaulet Azamatuly v Ishaan Rai, u17 boys' singles, group 11",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP11000300----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp04000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Akhil Achha v Dhairya Kadchhi, u17 boys' singles, group 4",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP04000300----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp05000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ansh Khamar v Tamoghno Koley, u17 boys' singles, group 5",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP05000300----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp06000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Aryan Kumar v Krishiv Krishiv, u17 boys' singles, group 6",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP06000300----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp07000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Shreyas Mankeshwar v Shabd Mahajan, u17 boys' singles, group 7",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP07000300----------",
+      "detail": "Table 5"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp08000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Rounak Sarkar v Mainak Malaker, u17 boys' singles, group 8",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP08000300----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp09000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ahan Gosar v Dharmateja Mandela, u17 boys' singles, group 9",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP09000300----------",
+      "detail": "Table 7"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp10000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Sathyanarayanan Karmeghakannan v Aarnav Naveen, u17 boys' singles, group 10",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP10000300----------",
+      "detail": "Table 8"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp03000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Achinth Ananda v Mradul Joshi, u17 boys' singles, group 3",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP03000300----------",
+      "detail": "Table 9"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp12000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Dhairya Rawat v Vishruth Ramakrishnan, u17 boys' singles, group 12",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP12000300----------",
+      "detail": "Table 10"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp13000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Nilay Pattekar v Krishay Shah, u17 boys' singles, group 13",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP13000300----------",
+      "detail": "Table 11"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp14000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Souswarya Banerjee v Riaan Shah, u17 boys' singles, group 14",
+      "start": "2027-01-03T07:45:00Z",
+      "end": "2027-01-03T08:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP14000300----------",
+      "detail": "Table 12"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp04000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ankolika Chakraborty v Aarohi Gurung, u17 girls' singles, group 4",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP04000200----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp02000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Pooja Ambati v Satya Aspathi, u17 girls' singles, group 2",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP02000200----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp06000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Sreejani Chakraborty v Emrin Maharjan, u17 girls' singles, group 6",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP06000200----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp16000600",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Param Bhiwandkar v Shreeraj Singh, u17 boys' singles, group 16",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP16000600----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp01000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Divyanshi Bhowmick v Suramya Shakya, u17 girls' singles, group 1",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP01000200----------",
+      "detail": "Table 5"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp15000600",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Somdev Sengupta v Harshvardhan Singh, u17 boys' singles, group 15",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP15000600----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp03000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ananya Muralidharan v Srishaanvi Muntimadugu, u17 girls' singles, group 3",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP03000200----------",
+      "detail": "Table 7"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp15000500",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Parth Prabhakar v Trijal Vohra, u17 boys' singles, group 15",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP15000500----------",
+      "detail": "Table 8"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp05000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Swara Karmarkar v Shreya Dhar, u17 girls' singles, group 5",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP05000200----------",
+      "detail": "Table 9"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17gp16000500",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ashvajith Muthukumaran v Vandan Sutariya, u17 boys' singles, group 16",
+      "start": "2027-01-03T08:15:00Z",
+      "end": "2027-01-03T08:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17GP16000500----------",
+      "detail": "Table 10"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp08000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Tanishka Kalbhairav v Venkata Bhimavarapu, u17 girls' singles, group 8",
+      "start": "2027-01-03T09:45:00Z",
+      "end": "2027-01-03T10:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP08000200----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp09000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Sri Saanvi Kamarapu v Kaira Bhandari, u17 girls' singles, group 9",
+      "start": "2027-01-03T09:45:00Z",
+      "end": "2027-01-03T10:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP09000200----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp10000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Aarya Redkar v Harshitha Nurani, u17 girls' singles, group 10",
+      "start": "2027-01-03T09:45:00Z",
+      "end": "2027-01-03T10:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP10000200----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp11000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Janvi Garg v Iniya Ilansezhiyan, u17 girls' singles, group 11",
+      "start": "2027-01-03T09:45:00Z",
+      "end": "2027-01-03T10:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP11000200----------",
+      "detail": "Table 5"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp12000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Aarushi Nandi v Mouboni Chatterjee, u17 girls' singles, group 12",
+      "start": "2027-01-03T09:45:00Z",
+      "end": "2027-01-03T10:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP12000200----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp13000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Pragnya Pragnya v Myraa Sangelkar, u17 girls' singles, group 13",
+      "start": "2027-01-03T09:45:00Z",
+      "end": "2027-01-03T10:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP13000200----------",
+      "detail": "Table 7"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp14000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Daniya Godil v Advika Agrawal, u17 girls' singles, group 14",
+      "start": "2027-01-03T09:45:00Z",
+      "end": "2027-01-03T10:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP14000200----------",
+      "detail": "Table 8"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp07000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Ahona Ray v Khanak Shah, u17 girls' singles, group 7",
+      "start": "2027-01-03T09:45:00Z",
+      "end": "2027-01-03T10:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP07000200----------",
+      "detail": "Table 11"
+    },
+    {
       "id": "liebherr-pokal-final4-2027-semi-finals",
       "event_id": "liebherr-pokal-final4-2027",
       "name": "Liebherr Pokal Final4: Saarbrücken v Dortmund and Bremen v Fulda-Maberzell, semi-finals",
       "start": "2027-01-03T10:00:00Z",
       "end": "2027-01-03T13:00:00Z",
       "source": "https://www.mvp.de/bayern/veranstaltungen/liebherr-pokal-final-four-2027-neu-ulm/"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp01000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Suramya Shakya v Riana Bhoota, u17 girls' singles, group 1",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP01000300----------",
+      "detail": "Table 1"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp02000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Satya Aspathi v Aadhishree Dasoondi, u17 girls' singles, group 2",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP02000300----------",
+      "detail": "Table 2"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp03000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Srishaanvi Muntimadugu v Avni Dua, u17 girls' singles, group 3",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP03000300----------",
+      "detail": "Table 3"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp04000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Aarohi Gurung v Samyra Rajesh, u17 girls' singles, group 4",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP04000300----------",
+      "detail": "Table 4"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp05000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Shreya Dhar v Anokhi Keshari, u17 girls' singles, group 5",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP05000300----------",
+      "detail": "Table 5"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp06000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Emrin Maharjan v Khyati Pande, u17 girls' singles, group 6",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP06000300----------",
+      "detail": "Table 6"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp07000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Khanak Shah v Meher Meher, u17 girls' singles, group 7",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP07000300----------",
+      "detail": "Table 7"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp08000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Venkata Bhimavarapu v Pratigya Pratigya, u17 girls' singles, group 8",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP08000300----------",
+      "detail": "Table 8"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp09000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Kaira Bhandari v Srisha Sreekumaran, u17 girls' singles, group 9",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP09000300----------",
+      "detail": "Table 9"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp10000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Harshitha Nurani v Irene Subhash, u17 girls' singles, group 10",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP10000300----------",
+      "detail": "Table 10"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp11000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Iniya Ilansezhiyan v Vincy Tanna, u17 girls' singles, group 11",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP11000300----------",
+      "detail": "Table 11"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp12000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Mouboni Chatterjee v Dnyanashree Tarde, u17 girls' singles, group 12",
+      "start": "2027-01-03T11:15:00Z",
+      "end": "2027-01-03T11:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP12000300----------",
+      "detail": "Table 12"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 1",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-000100----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 2",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-000200----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 3",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-000300----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32000400",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 4",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-000400----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32000500",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 5",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-000500----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32000600",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 6",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-000600----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32000700",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 7",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-000700----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32000800",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 8",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-000800----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32000900",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 9",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-000900----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32001000",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 10",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-001000----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp13000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Myraa Sangelkar v Shanaya Tyagi, u17 girls' singles, group 13",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP13000300----------",
+      "detail": "Table 11"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17gp14000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: Advika Agrawal v Raashi Vikas, u17 girls' singles, group 14",
+      "start": "2027-01-03T11:45:00Z",
+      "end": "2027-01-03T12:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17GP14000300----------",
+      "detail": "Table 12"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32001100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 11",
+      "start": "2027-01-03T12:15:00Z",
+      "end": "2027-01-03T12:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-001100----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32001200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 12",
+      "start": "2027-01-03T12:15:00Z",
+      "end": "2027-01-03T12:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-001200----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32001300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 13",
+      "start": "2027-01-03T12:15:00Z",
+      "end": "2027-01-03T12:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-001300----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32001400",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 14",
+      "start": "2027-01-03T12:15:00Z",
+      "end": "2027-01-03T12:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-001400----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32001500",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 15",
+      "start": "2027-01-03T12:15:00Z",
+      "end": "2027-01-03T12:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-001500----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu17r32001600",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 32, Match 16",
+      "start": "2027-01-03T12:15:00Z",
+      "end": "2027-01-03T12:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U17R32-001600----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu178fnl000100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 16, Match 1",
+      "start": "2027-01-03T13:45:00Z",
+      "end": "2027-01-03T14:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U178FNL000100----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu178fnl000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 16, Match 2",
+      "start": "2027-01-03T13:45:00Z",
+      "end": "2027-01-03T14:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U178FNL000200----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu178fnl000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 16, Match 3",
+      "start": "2027-01-03T13:45:00Z",
+      "end": "2027-01-03T14:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U178FNL000300----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu178fnl000400",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 16, Match 4",
+      "start": "2027-01-03T13:45:00Z",
+      "end": "2027-01-03T14:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U178FNL000400----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu178fnl000500",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 16, Match 5",
+      "start": "2027-01-03T13:45:00Z",
+      "end": "2027-01-03T14:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U178FNL000500----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu178fnl000600",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 16, Match 6",
+      "start": "2027-01-03T13:45:00Z",
+      "end": "2027-01-03T14:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U178FNL000600----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu178fnl000700",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 16, Match 7",
+      "start": "2027-01-03T13:45:00Z",
+      "end": "2027-01-03T14:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U178FNL000700----------"
+    },
+    {
+      "id": "wtt-3571-ttemsinglesu178fnl000800",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Boys' Singles, Round of 16, Match 8",
+      "start": "2027-01-03T13:45:00Z",
+      "end": "2027-01-03T14:15:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMSINGLES--------U178FNL000800----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 2",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-000200----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 3",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-000300----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32000400",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 4",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-000400----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32000500",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 5",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-000500----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32000600",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 6",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-000600----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32000700",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 7",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-000700----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32001000",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 10",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-001000----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32001100",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 11",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-001100----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32001200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 12",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-001200----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32001300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 13",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-001300----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32001400",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 14",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-001400----------"
+    },
+    {
+      "id": "wtt-3571-ttewsinglesu17r32001500",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U17 Girls' Singles, Round of 32, Match 15",
+      "start": "2027-01-03T14:15:00Z",
+      "end": "2027-01-03T14:45:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWSINGLES--------U17R32-001500----------"
+    },
+    {
+      "id": "wtt-3571-ttewdoublesu198fnl000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Girl's Doubles, Round of 16, Match 2",
+      "start": "2027-01-04T03:30:00Z",
+      "end": "2027-01-04T04:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWDOUBLES--------U198FNL000200----------"
+    },
+    {
+      "id": "wtt-3571-ttewdoublesu198fnl000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Girl's Doubles, Round of 16, Match 3",
+      "start": "2027-01-04T03:30:00Z",
+      "end": "2027-01-04T04:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWDOUBLES--------U198FNL000300----------"
+    },
+    {
+      "id": "wtt-3571-ttewdoublesu198fnl000600",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Girl's Doubles, Round of 16, Match 6",
+      "start": "2027-01-04T03:30:00Z",
+      "end": "2027-01-04T04:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWDOUBLES--------U198FNL000600----------"
+    },
+    {
+      "id": "wtt-3571-ttewdoublesu198fnl000700",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Girl's Doubles, Round of 16, Match 7",
+      "start": "2027-01-04T03:30:00Z",
+      "end": "2027-01-04T04:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEWDOUBLES--------U198FNL000700----------"
+    },
+    {
+      "id": "wtt-3571-ttemdoublesu198fnl000200",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Boys' Doubles, Round of 16, Match 2",
+      "start": "2027-01-04T04:30:00Z",
+      "end": "2027-01-04T05:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMDOUBLES--------U198FNL000200----------"
+    },
+    {
+      "id": "wtt-3571-ttemdoublesu198fnl000300",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Boys' Doubles, Round of 16, Match 3",
+      "start": "2027-01-04T04:30:00Z",
+      "end": "2027-01-04T05:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMDOUBLES--------U198FNL000300----------"
+    },
+    {
+      "id": "wtt-3571-ttemdoublesu198fnl000400",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Boys' Doubles, Round of 16, Match 4",
+      "start": "2027-01-04T04:30:00Z",
+      "end": "2027-01-04T05:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMDOUBLES--------U198FNL000400----------"
+    },
+    {
+      "id": "wtt-3571-ttemdoublesu198fnl000500",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Boys' Doubles, Round of 16, Match 5",
+      "start": "2027-01-04T04:30:00Z",
+      "end": "2027-01-04T05:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMDOUBLES--------U198FNL000500----------"
+    },
+    {
+      "id": "wtt-3571-ttemdoublesu198fnl000600",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Boys' Doubles, Round of 16, Match 6",
+      "start": "2027-01-04T04:30:00Z",
+      "end": "2027-01-04T05:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMDOUBLES--------U198FNL000600----------"
+    },
+    {
+      "id": "wtt-3571-ttemdoublesu198fnl000700",
+      "event_id": "wtt-youth-contender-vadodara-2027",
+      "name": "WTT Youth Contender Vadodara: U19 Boys' Doubles, Round of 16, Match 7",
+      "start": "2027-01-04T04:30:00Z",
+      "end": "2027-01-04T05:00:00Z",
+      "source": "https://www.worldtabletennis.com/eventInfo?eventId=3571",
+      "code": "TTEMDOUBLES--------U198FNL000700----------"
     }
   ]
 }
